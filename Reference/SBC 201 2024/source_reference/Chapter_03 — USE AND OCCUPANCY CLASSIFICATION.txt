@@ -1,4 +1,3 @@
-===== Page 0198 =====
 # CHAPTER 3—USE AND OCCUPANCY CLASSIFICATION
 
 ## General Comments
@@ -33,7 +32,7 @@ Other sections of the code also contain requirements respective to the classific
 
 The purpose of this chapter is to classify a building, structure or part thereof into a group based on the specific purpose for which it is designed, occupied and used. Throughout the code, occupancy group classifications are considered a fundamental principle in
 
-===== Page 0199 =====
+===== Page 0160 =====
 organizing and prescribing the appropriate features of construction and occupant safety requirements for buildings, especially general building limitations, means of egress, fire protection systems and interior finishes.
 
 ## SECTION 301 SCOPE.
@@ -73,7 +72,7 @@ Example: Both a restaurant (Group A-2) and a mosque (Group A-3) are included in 
 
 Buildings that contain more than one occupancy group are mixed-occupancy buildings. Buildings with mixed occupancies must comply with one of the design options contained in Section 508 to establish the allowable height, number of stories and area of the building. Options established in Section 508 include the regulation of the mixed-
 
-===== Page 0200 =====
+===== Page 0161 =====
 occupancy conditions as accessory occupancies, nonseparated occupancies or separated occupancies.
 
 Occasionally, a building or space is intended to be occupied for completely different purposes at different times. In these cases, the code provisions for each occupancy must be satisfied.
@@ -94,7 +93,7 @@ Because of the arrangement and density of the occupant load associated with occu
 
 A room or space with an occupant load of 50 or more persons should not be automatically classified as Group A. However, if a room or space is used for assembly purposes (i.e., gathering of persons for purposes such as civic, social or religious functions; recreation, food or drink consumption; or awaiting transportation per Section 303.1) and the occupant load is 50 or more, Group A is likely
 
-===== Page 0201 =====
+===== Page 0162 =====
 to be the appropriate designation. Other uses can have an occupant load of more than 50 in a space or room—for example, a large office space, a grocery store or the main floor of a major retail business—but these are not
 
 There are five specific assembly group classifications. Groups A-1 through A-5, described in this section. Where used in the code, the general term “Group A” is intended to include all five classifications.
@@ -123,7 +122,7 @@ Example 2: A 67.5 m² assembly area is located adjacent to a mercantile floor ar
 
 A typical educational facility for students in the high school and below invariably contains many types of assembly spaces other than classrooms, including auditoriums, cafeterias, gymnasiums and libraries. These assembly spaces in a Group E building are not intended to be regulated as separate Group A occupancies, regardless of their floor area, but
 
-===== Page 0202 =====
+===== Page 0163 =====
 rather an extension of the Group E classification. It is worth mentioning, for these assembly functions to be considered part of the primary Group E occupancy, the assembly functions must be ancillary and supportive to the educational operation of the building. The assembly functions are to be used solely by the students and staff of the school. If the spaces are to be used for functions where more than the students and staff are in attendance, they would be classified into the appropriate Group A occupancy based on their specific function. These assembly spaces, where classified as a portion of the Group E occupancy, are still considered as assembly in nature and must comply with assembly space requirements specified for accessibility and means of egress. However, often these school facilities are used for other functions such as a meeting of a community service organization or a community crafts fair. These types of uses fall outside of the intent of this section, and therefore such assembly spaces would need to be classified as Group A.
 
 ## 303.1.4 Reserved.
@@ -175,7 +174,7 @@ Group A-2 includes occupancies in which people congregate in high densities for 
 
 The fire records are very clear in identifying that the characteristics listed here often cause a delayed awareness of a fire situation and confuse occupants regarding the appropriate response, resulting in an increased egress time and sometimes panic. Together, these factors may result in extensive life and property losses. These characteristics are only advisory in
 
-===== Page 0203 =====
+===== Page 0164 =====
 determining whether Group A-2 is the appropriate classification. Often there are additional characteristics that are unique to a project, which also must be taken into consideration when a classification is made.
 
 Not all restaurants have all of these characteristics. Most fast-food restaurants will only have two or three of these, yet they are appropriately classified as Group A-2.
@@ -228,7 +227,7 @@ Schools (Group E) sometimes have assembly spaces ancillary to the place of educa
 
 “Greenhouse” is often a term describing a type of structure used for the growing of plants. The concern in this section is how is a greenhouse used. Where the use is the display and conservation of plants for public access, as
 
-===== Page 0204 =====
+===== Page 0165 =====
 opposed to cultivation or retail sale, then the use is similar to a museum and therefore a Group A-3 occupancy.
 
 The fire hazard in terms of combustible contents (fuel load) in structures classified in Group A-3 is most often expected to be moderate to low. Since structures classified in Group A-3 vary widely as to the purposes for which they are used, the range of fuel load varies widely. For example, the fuel load in a library or an exhibition hall usually is considerably greater than that normally found in a gymnasium. While the code specifically addresses kitchens associated with Group A-2 restaurants and similar dining facilities, it is silent regarding accessory kitchens one might find associated with community centers. These kitchens should be considered carefully by the building official. Each facility and its use will be unique. The intensity and frequency of the use of the space for serving of food as well as the type of cooking equipment installed are important factors. The occasional use of the fellowship hall for a fundraising dinner where food is brought in and warmed is one end of the spectrum and may warrant keeping a Group A-3 classification. But when the same hall becomes a daily charity “soup” kitchen, then a Group A-2 classification is more appropriate.
@@ -259,7 +258,7 @@ Since occupancies classified in Group A-5 are primarily viewing and sports parti
 
 Both Group A-4 and A-5 occupancies will include a variety of uses that support the viewing of sports and similar activities. There will likely be luxury seating suites, locker rooms, toilet facilities and press boxes, which are clearly part of the overall uses of the facility. There will also be offices, food concession stands and merchandise stands, which by their use are different occupancies, but are probably within the accessory occupancy limits established in Section 508.2. Because of the multimetered design of most Group A-4 and A-5
 
-===== Page 0205 =====
+===== Page 0166 =====
 occupancies, the limit for accessory occupancies to account for less than 10 percent of the story will need to be creatively applied. There may be full-fledged restaurants that are in the same building and open to guests, not just limited to those attending an event. A Group A-2 occupancy designation is likely the most appropriate classification and the mixed-occupancy conditions would be addressed under the provisions of Section 508.
 
 ## SECTION 304 BUSINESS GROUP B
@@ -318,7 +317,7 @@ College and university laboratories that comply with Section 428 and with Chapte
 
 While civic administration covers a broad range of government buildings, many such buildings will have a variety of uses and need to be considered under mixed-occupancy provisions. Frequently, police stations will include jails or holding cells. Fire stations will be a mix of offices, parking and maintenance facilities for the fire engines, and living spaces for the fire fighters. Often a meeting room that is open to the public is also included. This type
 
-===== Page 0206 =====
+===== Page 0167 =====
 of facility is a mix of Group A, B, R and S occupancies.
 
 Ambulatory care facilities are those that provide medical or similar care on less than a 24-hour basis to patients who are rendered incapable of self-preservation (see Section 202). Frequently called "day surgery centers" or "ambulatory surgical centers," ambulatory care facilities are where procedures are performed that render care recipients (patients) temporarily incapable of self-preservation due to the use of nerve blocks, sedation or anesthesia. Because of the condition of the care recipients, the need for medical staff to stabilize the patients before evacuation and the use of medical gases such as oxygen and nitrous oxide, these types of facilities pose greater fire and life safety hazards than other business occupancies. Accordingly, additional fire protection and means of egress requirements specific to ambulatory care facilities are provided in Section 422.
@@ -349,7 +348,7 @@ The risks to life safety in this occupancy vary with the composition of the faci
 
 This section identifies the criteria for classification of a building in Group E. The two fundamental characteristics of a Group E facility are as follows:
 
-===== Page 0207 =====
+===== Page 0168 =====
 The facility is occupied by more than five persons (excluding the instructor).
 
 2 The purpose of the facility is for educating persons at the 12th-grade level and below, but not including more than five occupants 2.5 years of age or less.
@@ -388,7 +387,7 @@ This is one of a series of pointers to Chapter 4 due to a concern that these ite
 
 The purpose of this section is to identify the characteristics of occupancies that are
 
-===== Page 0208 =====
+===== Page 0169 =====
 classified in factory and industrial occupancies and to differentiate Groups F-1 and F-2.
 
 Because of the vast number of diverse manufacturing and processing operations in the industrial community, it is more practical to classify such facilities by their level of hazard rather than their function. In industrial facilities, experience has shown that the loss of life or property is most directly related to fire hazards, particularly the fuel load contributed by the materials being fabricated, assembled or processed.
@@ -493,7 +492,7 @@ This section requires that all structures used for fabricating, finishing, manuf
 
 Structures classified in Group F-1 (moderate hazard) are occupied for the purpose of fabrication, finishing, manufacturing, packaging, assembly or processing of materials that are combustible or that use combustible products in the production process. Due to the potential use of hazardous materials in water and sewer treatment facilities, these types of structures are more appropriately classified as Group F-1 rather than Group F-2. Food processing facilities and commercial kitchens that are 230 m² or smaller
 
-===== Page 0209 =====
+===== Page 0170 =====
 in area fall under the Group B occupancy category (see Section 304.1).
 
 306.2.1 Aircraft manufacturing facilities. Aircraft manufacturing facilities shall comply with Section 412.6.
@@ -545,7 +544,7 @@ SECTION 307 HIGH-HAZARD GROUP H
 
 This section identifies the various types of facilities contained in the high-hazard Group H occupancy. This occupancy classification relates to those facilities where operations or the storage of materials are deemed to be extremely hazardous to life and property, especially when they involve the use of significant amounts of highly combustible, flammable or explosive materials, regardless of their composition (i.e., solids, liquids, gases or dust). Although they are not explosive or highly flammable, other hazardous materials, such as corrosive liquids, highly toxic materials and poisonous gases, still present an extreme hazard to life. Many materials possess multiple hazards, whether physical or health related.
 
-===== Page 0210 =====
+===== Page 0171 =====
 There is a wide range of high-hazard operations in the industrial community; therefore, it is more practical to categorize such facilities in terms of the degree of hazard they present, rather than attempt to define a facility in terms of its function. This method is similar to that used to categorize factory (see Section 306) and storage (see Section 311) occupancies.
 
 Group H is handled as a separate classification because it represents an unusually high degree of hazard that is not found in the other occupancies. It is important to isolate those industrial or storage operations that pose the greatest dangers to life and property and to reduce such hazards by providing systems or elements of protection through the regulatory provisions of the building code.
@@ -567,7 +566,7 @@ The maximum allowable quantities (MAQ) of high-hazard materials allowed in each 
 
 The presence of any one of the materials listed in Table 307.1(1) in an amount greater than
 
-===== Page 0211 =====
+===== Page 0172 =====
 allowed requires that the building or area in which the material is contained be classified as a Group H, high-hazard occupancy.
 
 If a building or area contains only the materials listed in either Table 307.1(1) or Table 307.1(2) in the maximum allowable quantity per control area or less, then that building or area would not be classified as a Group H, high-hazard occupancy. The possible increase in overall danger that might exist should this occur because of the storage and use of incompatible materials is an issue that the code does not specifically address. In such situations, the building official can seek the advice of chemical engineers, fire protection engineers, fire service personnel or other experts in the use of hazardous materials. Based on their advice, the building official can deem the building a high-hazard occupancy.
@@ -586,7 +585,7 @@ Note i is a specific exception for inside storage tanks of combustible liquids t
 
 Note k permits a larger amount of Class 3 oxidizers in a building when used for maintenance and sanitation purposes. An example is the use of 51 percent hydrogen peroxide ( \( H_{2}O_{2} \) ) during industrial-scale food production operations. In a diluted form, 51 percent hydrogen peroxide is used for disinfecting piping systems and machinery.
 
-===== Page 0212 =====
+===== Page 0173 =====
 used for manufacturing and packaging dairy products, such as ice cream, cheese and milk, to effectively sterilize all surfaces that are in contact with these milk products. The method used to store the oxidizers is subject to the evaluation and approval of the building official. Note I clarifies that the 55 kg of storage permitted for consumer fireworks represents the net weight of the pyrotechnic composition of the fireworks in a nonsprinklered building. This amount represents approximately 12.5 shipping cases (less than one and one-half pallet loads) of fireworks in a nonsprinklered storage condition. In cases where the net weight of the pyrotechnic composition of the fireworks is unknown, 25 percent of the gross weight of the fireworks is to be used. The gross weight is to include the weight of the packaging.
 
 Note n provides an exception when the amount of hazardous material in storage and display in Group M and S occupancies meets the requirements of Section 414.2.5.
@@ -610,7 +609,7 @@ Notes d and e are identical to Notes d and e to Table 307.1(1) and allow up to f
 
 Note f provides an exception when the amount of hazardous material in storage and display in Group M and S occupancies meets the requirements of Section 414.2.5.
 
-===== Page 0213 =====
+===== Page 0174 =====
 Note g is significant in that, for certain materials, their hazard is so great that their maximum allowable quantity per control area may be stored in the building only when approved exhausted enclosures or gas cabinets are utilized.
 
 307.1.1 Uses other than Group H. An occupancy that stores, uses or handles hazardous materials as described in one or more of the following items shall not be classified as Group H, but shall be classified as the occupancy that it most nearly resembles.
@@ -653,7 +652,7 @@ Item 1 exempts spray painting and similar operations within buildings from being
 
 Item 2 relies on the provisions of Section 5704.3.4.1 of SBC 801 to regulate the storage of flammable and combustible liquids for wholesale and retail sales and storage in mercantile occupancies. The overall permitted amount of flammable and combustible liquids is dependent on the class of liquid, storage arrangement, container size and level of sprinkler protection. For nonsprinklered buildings, the maximum allowable quantity per control area permitted by Table 5704.3.4.1 of SBC 801 is 6055 L of Class IB, IC, II and IIIA liquids with a maximum of 225 L of Class IA liquids. Depending on storage and ceiling heights, buildings equipped with a sprinkler system with a minimum design density for an Ordinary Hazard Group 2 occupancy may have an aggregate total of 28 390 L of Class IB, IC, II, and IIIA liquids with a maximum of 225 L of Class IA liquids. The quantities of Class IB, IC, II and IIIA liquids could be further increased.
 
-===== Page 0214 =====
+===== Page 0175 =====
 depending on the potential storage conditions and enhanced degree of sprinkler protection (see Section 5704.3.4.1 of SBC 801 for additional design information). Again, it should be noted that, despite the increased quantities far exceeding the base quantity limitations of Table 307.1(1), compliance with this item would result in the building not being classified as a Group H occupancy.
 
 Item 3 exempts from Group H classification closed systems that are used exclusively for the operation of machinery or equipment. The closed piping systems, which are essentially not open to the atmosphere, keep flammable or combustible liquids from direct exposure to external sources of ignition and prevent the users from coming in direct contact with liquids or harmful vapors. This item would include systems such as oil-burning equipment, piping for diesel fuel generators and LP-gas cylinders for use in forklift trucks.
@@ -677,7 +676,7 @@ Item 12 permits certain products found in mercantile and storage occupancies, wh
 
 Item 13 permits the base maximum allowable quantity per control area of black powder, smokeless propellant and small arms primers in Groups M and R-3 occupancies to be exceeded, provided the material is stored in accordance with Chapter 56 of SBC 801. The requirements are based on the provisions in NFPA 495. Similarly, special industrial explosive devices are found in a number of occupancies other than Group H (Groups B, F, M and S). Storage of these devices in accordance with SBC 801 is not required to have a high-hazard Group H occupancy classification. Power drivers are commonly used in the construction industry, and there are stocks of these materials maintained for sale and use by the trade. The automotive airbag industry has evolved with the use of these devices, and they are located in automotive dealerships and personal use vehicles throughout society. SBC 801 currently exempts up to 23 kg of these materials from regulation under Chapter 56 (explosives).
 
-===== Page 0215 =====
+===== Page 0176 =====
 Item 14 exempts fuel cell power systems, which generate energy through the conversion of the chemical energy of a fuel and oxidant via an electrochemical process. Where the system complies with Section 1206 of SBC 801, it need not be classified as Group H.
 
 Item 15 exempts capacitor energy storage systems. Installation provisions are found in Section 1207.3 of SBC 801. Where installed and operated in accordance with SBC 801 provisions, such systems are not Group H. Item 16 exempts laboratories used for both education and research purposes in universities and colleges. Chapter 38 of SBC 801 and Section 428 of this code establish construction and operational requirements that allow such laboratories to be Group B rather than Group H.
@@ -726,7 +725,7 @@ There are certain explosive materials that pose a hazard level less than that an
 
 - Combustible dusts where manufactured, generated or used in such a manner that the concentration and conditions create a fire or explosion hazard based on information
 
-===== Page 0216 =====
+===== Page 0177 =====
 prepared in accordance with Section 414.1.3.
 
 • Cryogenic fluids, flammable.
@@ -784,7 +783,7 @@ HPM includes flammable liquids and gases, corrosives, oxidizers and, in many ins
 
 307.8 Multiple hazards. Buildings and structures containing a material or materials
 
-===== Page 0217 =====
+===== Page 0178 =====
 representing hazards that are classified in one or more of Groups H-1, H-2, H-3 and H-4 shall conform to the code requirements for each of the occupancies so classified.
 
 If materials are present that possess characteristics of more than one Group H, high-hazard occupancy, then the structure must be designed to protect against the hazards of each relevant high-hazard occupancy classification. For example, a material could be classified as both a Class 2 oxidizer (Group H-3) and a corrosive (Group H-4). If the given quantity exceeded the maximum allowable quantity per control area individually for both a Class 2 oxidizer and a corrosive, the structure is required to conform to the applicable requirements of both Groups H-3 and H-4.
@@ -802,7 +801,7 @@ Another of the distinguishing characteristics between the different Group I occu
 
 Each individual facility will have unique characteristics or a combination of characteristics that should be considered when classifying it as one occupancy and condition or another. For example, some of the newer care facilities are offering a combination of care levels to allow for persons to age in place within the same complex. A facility could easily have a mix of occupancies such as one wing providing full-time nursing care (Group I-2, Condition 1); a second wing with assisted living care for residents with dementia who may need some direct physical contact from staff to react to an emergency (Group I-1, Condition 2); and yet a third wing with custodial care where residents are capable of responding to an emergency on their own (Group I-1, Condition 1). Health care and custodial care facilities are subject to Law. Such regulations may factor in which SBC 201 occupancy classification is appropriate. Commentary Figure 308.1
 
-===== Page 0218 =====
+===== Page 0179 =====
 provides a summary of care facility classifications.
 
 308.2 Institutional Group I-1. Institutional Group I-1 occupancy shall include buildings, structures or portions thereof for more than 16 persons, excluding staff, who reside on a 24-hour basis in a supervised environment and receive custodial care. Buildings of Group I-1 shall be classified as one of the occupancy conditions specified in Section 308.2.1 or 308.2.2 and shall comply with Section 420. This group shall include, but not be limited to, the following:
@@ -830,7 +829,7 @@ How individual state licensing agencies name, classify and regulate many of the 
 
 The occupant load for occupancy classification purposes refers to the number of care recipients only. The number of guests or staff is not included. Note, however, that the number
 
-===== Page 0219 =====
+===== Page 0180 =====
 of guests and staff is included for means of egress purposes.
 
 For clarification purposes, a dormitory or apartment complex that houses only elderly people and has a nonmedically trained live-in manager is not classified as an institutional occupancy but rather as a residential occupancy (see Section 310). A critical phrase in the code to consider when evaluating this type of facility is "live in a supervised residential environment." Such dormitories or apartment complexes may contain features such as special emergency call switches that are located in each dwelling unit and monitored by health center staff. These emergency call switches are a convenience and do not necessarily indicate infirmity of the care recipients.
@@ -871,7 +870,7 @@ Due to the diversification of how medical care is provided in the five character
 
 • Within hospitals, there has been a general increase in the floor area per patient due to the increase in diagnostic equipment and the
 
-===== Page 0220 =====
+===== Page 0181 =====
 movement toward single-occupant patient rooms.
 
 Within nursing homes, there has been a trend to provide more residential-type accommodations, such as group/suite living, gathering areas and cooking facilities in residential areas.
@@ -898,7 +897,7 @@ Key components to building safety in Group I-2 occupancies include fully sprinkl
 
 Hospital (Group I-2, Condition 2) facilities typically have more than five care recipients, especially those that have been rendered incapable of self-preservation. The number of five comes from having two care recipients in a pre-operative mode, at least one care recipient
 
-===== Page 0221 =====
+===== Page 0182 =====
 actively undergoing a procedure, and two care recipients recovering from the procedure. This process demonstrates the continuum of procedural care; around which other functions of the hospital circulate. This logic can also be applied to inpatients receiving care, either in medical/surgical or inpatient psychiatric care, which usually involves some level of medication rather than procedural intervention.
 
 308.3.2 Five or fewer persons receiving medical care. A facility with five or fewer persons receiving medical care shall be classified as Group R-3 or shall comply with SBC 1101/1102 provided an automatic sprinkler system is installed in accordance with Section 903.3.1.3 or Section 2904 of SBC 1101/1102.
@@ -932,7 +931,7 @@ The five occupancy conditions are summarized in Commentary Figure 308.4. See the
 
 Condition 1 areas are those where the secured persons have unrestrained access to the exterior of the building. As such, a key or remote-control release device is not needed for any occupant to reach the exterior of the building (exit discharge) at any time. These types of buildings are referred to as low-security facilities. A work-release center is a typical Condition 1 facility (see Commentary Figure 308.4.1).
 
-===== Page 0222 =====
+===== Page 0183 =====
 Because of the lack of restraint associated with a Condition 1 building, it resembles a residential use more than a detention facility and, therefore, is permitted to be classified in Group R (see Section 310).
 
 308.4.2 Condition 2. This occupancy condition shall include buildings in which free movement is allowed from sleeping areas and any other occupied smoke compartment to one or more other smoke compartments. Egress to the exterior is impeded by locked exits.
@@ -963,7 +962,7 @@ Condition 5 facilities are most often used for maximum security or solitary conf
 
 Facilities that contain provisions for the custodial care of more than five persons of any age are classified as Group I-4 (see definitions of “Personal care” and “Custodial care”). Group I-4 facilities are less restrictive in some
 
-===== Page 0223 =====
+===== Page 0184 =====
 requirements (e.g., height and area) than the other Group I occupancies. Group I-4 facilities are intended to be used to provide care for less than 24 hours. Day care facilities are not intended to be a full-time residence for the people receiving care (see Sections 308.2 and 308.3). Staff members are assumed not to be related to individuals in day care facilities. The premise of the provisions is that the numbers receiving care are exclusive of staff. The care recipients in a Group I-4 occupancy are not expected to respond to an emergency without physical assistance from others. Group I-4 occupancies include both adult day care and child day care.
 
 Adult care facilities are assumed to be for people other than children who require some type of custodial (i.e., nonmedical) care. A facility where adults gather for social activities, such as a community center or a YMCA, is not an adult care facility (Group I) and would be regulated under other provisions of the code (Group A-3 or B). The classification of Group I-4 for an adult day care facility does not apply to facilities that provide personal care services for adults who are capable of responding to an emergency unassisted. In that case, the facility is simply classified into the occupancy group it most resembles. A facility providing a similar degree of custodial care for infants and toddlers on less than a 24-hour-per-day basis would be considered as a Group I-4-day care facility (see Sections 308.5.1).
@@ -985,7 +984,7 @@ See Commentary Figure 308.1.
 
 a) Ramp Slope: The ramp connecting the ground
 
-===== Page 0224 =====
+===== Page 0185 =====
 floor to the first floor shall have a maximum slope of 1:12 (one unit of vertical rise for every 12 units of horizontal run).
 
 b) Ramp Width and Railings: The ramp shall maintain a minimum clear width of 1.5 meters and shall be equipped with two handrails on both sides, designed and positioned to be suitable for children's use.
@@ -1024,7 +1023,7 @@ The key characteristics that differentiate occupancies classified in Group M fro
 
 Section 309.1 does not specifically include storage as part of the mercantile occupancy. Mercantile occupancies will usually operate either with most of their merchandise (stock) in open display, readily available for the public to see and access; or an operation could follow a model of display of a representative sample with quantities of the merchandise in back stockrooms open only to staff. Section 311.1.1 allows accessory storage to be classified as
 
-===== Page 0225 =====
+===== Page 0186 =====
 part of the principal occupancy. This would allow most typical retail stores to be of one classification—Group M and therefore not classifying the storage of merchandise as a Group S occupancy. The mixed-use occupancy approach is still an option and may offer benefits in determining allowed building height and area or other requirements such as sprinkler protection. It should be noted that Table 508.4 does not require a fire-resistance rating at the separation between Groups M and S-1.
 
 Automotive, fleet-vehicle, marine and self-service fuel-dispensing facilities, as defined in SBC 801, are classified in the mercantile occupancy, as are the convenience stores often associated with such occupancies [see Commentary Figure 309.1(2)]. Quick lube, tune-up, muffler and tire shops are not included in this classification. Those facilities that typically conduct automotive service and repair work are treated as a repair garage (Group S-1, also defined in SBC 801).
@@ -1049,7 +1048,7 @@ This is one of a series of pointers to Chapter 4 due to a concern that these ite
 
 Structures in the residential occupancy house the widest range of occupant types, i.e., infants to the aged, for the longest periods of time. As such, residential occupancies are more susceptible to the careless acts of the occupants; therefore, the consequences of exposure to the effects of fire are the most serious.
 
-===== Page 0226 =====
+===== Page 0187 =====
 Most residential occupants are asleep approximately one-third of every 24-hour period. When sleeping, they are not likely to become immediately aware of a developing fire. Also, if awakened from sleep by the presence of fire, the residents often may not immediately react in a rational manner and delay their evacuation.
 
 The fuel load in residential occupancies is often quite high, both in quantity and variety. Also, in the construction of residential buildings, it is common to use extensive amounts of combustible materials. Another portion of the fire problem in residential occupancies relates to the occupants' lack of vigilance in the prevention of fire hazards. In their own domicile or residence, people tend to relax and are often prone to allow fire hazards to go unabated; thus, in residential occupancies, fire hazards tend to accrue over an extended period of time and go unnoticed or are ignored.
@@ -1084,7 +1083,7 @@ The key characteristic of Group R-1 occupancies that differentiates it from othe
 
 The most common building types classified in Group R-1 are hotels and motels. Facilities classified as Group R-1 occupancies may include dwelling units, sleeping units or a combination of both. A standard guestroom, with its associated bathroom, is considered a sleeping unit. Some hotels offer a style of rooms that can include spaces similar to a living room and kitchenette. When a unit is not equipped with a kitchen with full cooking facilities (i.e., range), it does not meet the definition of a "dwelling unit" in Section 202. Where this occurs, such units are treated as
 
-===== Page 0227 =====
+===== Page 0188 =====
 sleeping units for the application of code provisions (see Commentary Figure 310.2). A recent trend in development is the construction of “extended-stay hotels”. While these units may have all of the characteristics of a typical dwelling unit (i.e., cooking, living, sleeping, eating, sanitation), the length of stay is still typically not more than 30 days. As such, these buildings would still be classified as Group R-1. If the length of stay is more than 30 days, these buildings would be classified as Group R-2. If a hotel offers rooms for short-term housing (i.e., more than 30 days), the facility must comply with the provisions for both Groups R-1 and R-2 (see Section 302.1).
 
 Other occupancies are often found in buildings classified in Group R-1. These occupancies include restaurants (Group A-2), gift shops (Group M), business offices (Group B), health clubs (Group A-3) and storage facilities (Group S-1). When this occurs, the building is a mixed occupancy and is subject to the provisions of Section 508.
@@ -1119,7 +1118,7 @@ Occasionally a condominium will establish actual lots and lot lines distinguishi
 
 A dwelling unit is defined in Section 202, and includes independent facilities for living, cooking, sleeping, eating and sanitation. Examples of sleeping units in a Group R-2 occupancy could be a bedroom in a congregate living facility, boarding house. The bedrooms provide independent provision for sleeping, but the living, sanitation and possibly kitchen facilities are shared. The new style of dormitory in colleges consists of two, three or four bedrooms with one or two single occupant bathrooms and a shared living space. These facilities are considered a sleeping unit. Only where there are full cooking and eating facilities (i.e., kitchen with a range) within the unit, is the unit considered a dwelling unit. The two-, three- or four-bedroom units operate similar to an apartment. Considering this group of rooms as a sleeping unit clarifies the separation requirements of Section 420. It allows for rated separations to be provided between adjoining groups of rooms but does
 
-===== Page 0228 =====
+===== Page 0189 =====
 not require individual bedrooms to be separated from the associated living room or bathrooms. This also clarifies that only the main corridors have fire alarms, and smoke detectors can be within the unit. Due to how universities administer dormitory assignments, the accessibility provisions in Section 1107 specify that bedrooms within sleeping units are counted separately for the purpose of determining the number of Accessible bedrooms required.
 
 When college classes are not in session, the sleeping units in dormitories are sometimes rented out for periods of less than 30 days to convention attendees and other visitors. When dormitories undergo this type of transient use, they more closely resemble Group R-1 and must comply with both Group R-1 and R-2 requirements.
@@ -1155,7 +1154,7 @@ In addition, congregate living facilities with no more than 16 nontransient occu
 
 Group R-3 occupancies include small care facilities where care is provided to five or fewer persons. The intent is to allow persons to be cared for in a residential, or home, environment, often by family members, in a manner that is typical within a single-family-type home. Allowances for the Group R-3 classification of smaller care facilities are established in Sections 305.2.3 (Group E), 308.2.4 (Group I-1), 308.3.2 (Group I-2) and 308.5.4 (Group I-4). Because the intent is to accommodate persons who might otherwise be in other group occupancies including Group I-2, the Group R-3 care facility is not limited to just persons who are capable of self-preservation. The only limit is the number receiving care, not the total number of occupants in the dwelling unit. If two people are receiving care, and the rest of the family is four people, the total of six occupants of the
 
-===== Page 0229 =====
+===== Page 0190 =====
 dwelling does not move this out of being a Group R-3 occupancy. See also Section 310.4.1.
 
 A lodging house with five or fewer guest rooms and 10 or fewer total occupants can be classified as a Group R-3 occupancy or, under Section 310.4.2, can be constructed under the provisions of SBC 1101/1102 provided that a sprinkler system is installed in accordance with NFPA 13D or Section 2904 of SBC 1101/1102. The definition of lodging house allows the rental of guest rooms to transients, provided that there are one or more occupants who are permanent in nature. While Section 310.4.2 requires owner occupancy of the dwelling unit in order for it to be built in compliance with SBC 1101/1102, there is no owner occupancy requirement for lodging houses that are established in compliance with the Group R-3 requirements. The broad intent of the lodging house provisions is to allow bed-and-breakfast and similar facilities under the Group R-3 category even though transient housing generally falls under the Group R-1 classification. There is a double limit of both the number of guest rooms and the number of occupants. Under Section 310.4.2, which requires the owner to be in occupancy, the owner and the owner's family in residence will count toward the total number of occupants. Under the Group R-3 occupancy, owner occupancy is not required, but by definition at least one occupant must be permanent in nature. Again, any permanent residents will count toward the total allowed occupant limit.
@@ -1187,7 +1186,7 @@ This section allows sprinklerbed bed-and-breakfast type hotels that are owner oc
 
 Where five to 16 residents live in a supervised environment and receive custodial care, such a facility is classified as Group R-4. Ninety-eight percent of households in the U.S. that identified themselves as a single-family household have less than 16 occupants. The 16-occupant limit is also consistent with the limits of an NFPA 13D sprinkler system. Thus the limit of 16 residents was established as an appropriate limit considering that this facility will operate similarly to a single-family home. If a Group R-4 occupancy is expanded or allowed to have more than 16 care recipients, the facility needs to be reclassified as a Group I-1 occupancy. The number of persons used in
 
-===== Page 0230 =====
+===== Page 0191 =====
 the determination includes those who receive care but does not include staff.
 
 Similar to Group I-1, a Group R-4 occupancy is also categorized under one of two "conditions." In a Condition 1 facility, care recipients may be slower during evacuation but are capable of self-preservation. In a Condition 2 facility, care recipients may require limited assistance with evacuation during emergency situations. See the commentary in Section 308.2 for Group I-1 for a further detailed explanation of both Group I-1 and R-4 custodial care occupancies. Also see Section 202 for the definition of "Custodial care."
@@ -1224,7 +1223,7 @@ This provision allows accessory storage areas to be classified in the same occup
 
 This is one of a series of pointers to Chapter 4 due to a concern that these items may be
 
-===== Page 0231 =====
+===== Page 0192 =====
 missed. See the commentary to Section 413 and the definition for 'Tires, bulk storage of.'
 
 311.2 Moderate-hazard storage, Group S-1. Storage Group S-1 occupancies are buildings occupied for storage uses that are not classified as Group S-2, including, but not limited to, storage of the following:
@@ -1317,7 +1316,7 @@ This is one of a series of pointers to Chapter 4 due to a concern that these ite
 
 • Dry cell batteries
 
-===== Page 0232 =====
+===== Page 0193 =====
 • Electrical coils
 
 • Electrical motors
@@ -1399,7 +1398,7 @@ This is one of a series of pointers to Chapter 4 due to a concern that these ite
 
 • Barns
 
-===== Page 0233 =====
+===== Page 0194 =====
 Carports
 
 • Communication equipment structures with a gross floor area of less than 140 m²
@@ -1443,7 +1442,7 @@ This is one of a series of pointers to Chapter 4 due to a concern that these ite
 
 This is one of a series of pointers to Chapter 4 due to a concern that these items may be missed. See the commentary to Section 412.4 and the definition for “Residential aircraft hangar.”
 
-===== Page 0234 =====
+===== Page 0195 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -1464,7 +1463,7 @@ The following resource materials were used in the preparation of the commentary 
 
 8 UL 30-95, Metal Safety Cans—with Revisions through December 2004. Northbrook, IL: Underwriters Laboratories, Inc., 1995.
 
-===== Page 0235 =====
+===== Page 0196 =====
 ## TABLES AND FIGURES OF CHAPTER 3
 
 TABLE 307.1(1)
@@ -1474,7 +1473,7 @@ POSING A PHYSICAL HAZARD a,j,m,n,p
 
 <table><td rowspan="2">MATERIAL<td rowspan="2">CLASS<td rowspan="2">GROUP WHEN THE MAXIMUM ALLOWABLE QUANTITY IS EXCEEDED<td colspan="3">STORAGEb<td colspan="3">USE-CLOSED SYSTEMSb<td colspan="3">USE-OPEN SYSTEMSbSolid kg (m3)Liquid liters (kg)Gas cubic meters at NTPSolid kg (m3)Liquid liters (kg)Gas m3 at NTPSolid kg (m3)Liquid liters (kg)Combustible dustNAH-2See Note qNANASee Note qNANASee Note qNACombustible fiberaLoose BaledbH-3(2.8) (28)NANA(2.8) (28)NANA(0.55) (5.5)NACombustible liquidd, iII IIIA IIIBH-2 or H-3 H-2 or H-3455e, 1250de, 50000e, fNANA455e, 1250de, 50000e, fNANA115d, 300d, 11400fConsumer fireworks1.4GH-355e, 1NANANANANANANACryogenic FlammableNAH-2NA170dNANA170dNANA3.75dCryogenic inertNANANANANLNANANLNANANACryogenic OxidizingNAH-3NA170dNANA170dNANA3.75d<td rowspan="6">ExplosivesDivision 1.1H-10.45e, g(0.45)e, g0.115e(0.115)e0.115e(0.115)e0.115e(0.115)eDivision 1.2H-10.45e, g(0.45)e, g0.115e(0.115)e0.115e(0.115)e0.115e(0.115)eDivision 1.3H-1 or H-22.25e, g(2.25)e, g0.45e(0.45)e0.45e(0.45)e0.45e(0.45)eDivision 1.4H-322.5e, g(22.5)e, g22.5e(22.5)e22.5e(22.5)eNANADivision 1.4GH-355e, g, 1NANANANANANANADivision 1.5H-10.45e, g(0.45)e, g0.115e(0.115)e0.115e(0.115)e0.114e(0.115)eDivision 1.6H-10.45d, e, gNANANANANANANAFlammable gasGaseous LiquefiedH-2NANA28d, eNA28d, eNANANAFlammable liquiddIA IB and ICH-2 or H-3NA115d, eNANA115dNANA38dFlammable liquid, (IA, IB, IC)NAH2 or H-3NA455d, e, hNANA455d, hNANA115d, hFlammable solidNAH-355d, eNANA55dNANA11.4dNA</table>
 
-===== Page 0236 =====
+===== Page 0197 =====
 TABLE 307.1(1)
 
 MAXIMUM ALLOWABLE QUANTITY PER CONTROL AREA OF HAZARDOUS MATERIALS
@@ -1482,7 +1481,7 @@ POSING A PHYSICAL HAZARD a, j m, n, p (CONTINUED)
 
 <table><td rowspan="2">MATERIAL<td rowspan="2">CLASS<td rowspan="2">GROUP WHEN THE MAXIMUM ALLOWABLE QUANTITY IS EXCEEDED<td colspan="4">STORAGE \( ^{b} \)<td colspan="4">USE-CLOSED SYSTEMS \( ^{b} \)<td colspan="2">USE-OPEN SYSTEMS \( ^{b} \)Solid kg (m \( ^{3} \) )Liquid liters (kg)Gas cubic meters (at NTP)Solid kg (m \( ^{3} \) )Liquid liters (kg)Gas m \( ^{3} \)  at NTPSolid kg (m \( ^{3} \) )Liquid liters (kg)Inert GasGaseous LiquefiedNA NANA NANA NANA NANA NANA NANA NANA NANA NANA NA<td rowspan="6">Organic peroxideUDH-10.45 \( ^{e} \) , g (0.45) \( ^{e} \) , g0.45 \( ^{e} \) , g (0.45) \( ^{e} \) , g0.115 \( ^{e} \)(0.115) \( ^{e} \)0.115 \( ^{e} \)(0.115) \( ^{e} \)(0.115) \( ^{e} \)(0.115) \( ^{e} \)(0.115) \( ^{e} \)IH-22.25 \( ^{d} \) , e (2.25) \( ^{d} \) , e2.25 \( ^{d} \) , e (2.25) \( ^{d} \) , e0.45 \( ^{d} \)(0.45) \( ^{d} \)0.45 \( ^{d} \)(0.45) \( ^{d} \)(0.45) \( ^{d} \)(0.45) \( ^{d} \)(0.45) \( ^{d} \)IIH-355 \( ^{d} \) , e (55) \( ^{d} \) , e55 \( ^{d} \) , e (55) \( ^{d} \) , e22.5 \( ^{d} \)(22.5) \( ^{d} \)4.5 \( ^{d} \)(4.5) \( ^{d} \)(4.5) \( ^{d} \)(4.5) \( ^{d} \)(4.5) \( ^{d} \)IIIH-3NotNotNANotNANotNotNotNotIVNAlimitedlimitedlimitedlimitedlimitedlimitedlimitedlimitedlimitedVNANotNotNotNotNotNotNotNotNot<td rowspan="4">Oxidizer4H-10.45 \( ^{g} \)(0.45) \( ^{e} \) , g0.115 \( ^{g} \)(0.114) \( ^{g} \)0.115 \( ^{g} \)(0.115) \( ^{g} \)(0.115) \( ^{g} \)(0.115) \( ^{g} \)(0.115) \( ^{g} \)3 \( ^{k} \)H-2 or H-34.5 \( ^{d} \) , e (4.5) \( ^{d} \) , e4.5 \( ^{d} \) , e (4.5) \( ^{d} \) , e0.90 \( ^{d} \)(0.9) \( ^{d} \)0.9 \( ^{d} \)(0.9) \( ^{d} \)(0.9) \( ^{d} \)(0.9) \( ^{d} \)(0.9) \( ^{d} \)2H-3115 \( ^{d} \) , e (115) \( ^{d} \) , e115 \( ^{d} \) , e (115) \( ^{d} \) , e115 \( ^{d} \)(113.5) \( ^{d} \)NA22.7 \( ^{d} \)(22.5) \( ^{d} \)(22.5) \( ^{d} \)(22.5) \( ^{d} \)1NA1800 \( ^{e} \) , f (1,800) \( ^{e} \) , f1,800 \( ^{f} \)1,800 \( ^{f} \)(1,816) \( ^{f} \)455 \( ^{f} \)(455) \( ^{f} \)(455) \( ^{f} \)(455) \( ^{f} \)(455) \( ^{f} \)Oxidizing gasGaseous LiquefiedH-3NANA42 \( ^{d} \) , e (70) \( ^{d} \) , eNA42 \( ^{d} \) , e (70) \( ^{d} \) , eNA42 \( ^{d} \) , e (70) \( ^{d} \) , eNANAPyrophoricNAH-21.8 \( ^{e} \) , g(1.8) \( ^{e} \) , g1.4 \( ^{e} \) , g0.45 \( ^{g} \)(0.45) \( ^{g} \)0.28 \( ^{g} \) , g000<td rowspan="2">Unstable (reactive)4H-10.45 \( ^{e} \) , g(0.45) \( ^{e} \) , g0.28 \( ^{e} \) , g0.115 \( ^{e} \)(0.115) \( ^{e} \)0.055 \( ^{e} \) , g0.115 \( ^{e} \)(0.115) \( ^{e} \)(0.115) \( ^{e} \)3H-1 or H-22.25 \( ^{d} \) , e2.25 \( ^{d} \) , e1.4 \( ^{d} \) , e0.45 \( ^{d} \)(0.45) \( ^{d} \)0.28 \( ^{d} \) , e0.45 \( ^{d} \)(0.45) \( ^{d} \)(0.45) \( ^{d} \)<td rowspan="2">Water reactive2H-322.5 \( ^{d} \) , e22.5 \( ^{d} \) , e22.5 \( ^{d} \)(22.5) \( ^{d} \)21 \( ^{d} \) , e4.5 \( ^{d} \)(4.5) \( ^{d} \)(4.5) \( ^{d} \)(4.5) \( ^{d} \)1NANLNotNotNotNotNotNotNotNot<td colspan="13">NL = Not Limited; NA = Not Applicable; UD = Unclassified Detonable.<td colspan="13">a. For use of control areas, see Section 414.2.<td colspan="13">b. The aggregate quantity is an issue or storage shall not exceed the quantity listed for storage.<td colspan="13">c. In retail and wholesale sales occupancies, the quantities of medicines, foodstuffs or consumer products, and cosmetics containing not more than 50 percent by volume of water-miscible liquids with the remainder of the solutions not being flammable, shall not be limited, provided that such materials are packaged in individual containers not exceeding 5 liters.<td colspan="13">d. Maximum allowable quantities shall be increased 100 percent in buildings equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1. Where Note e also applies, the increase for both notes shall be applied cumulatively.<td colspan="13">e. Maximum allowable quantities shall be increased 100 percent when stored in approved storage cabinets, day boxes, gas cabinets, gas rooms or exhausted enclosures or in listed safety cans in accordance with Section 5003.9.10 of SBC 801. Where Note d also applies, the increase for both notes shall be applied cumulatively.<td colspan="13">f. Quantities shall not be limited in a building equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1.<td colspan="13">g. Allowed only in buildings equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1.<td colspan="13">h. Containing not more than the maximum allowable quantity per control area of Class IA, IB or IC flammable liquids.<td colspan="13">i. The maximum allowable quantity shall not apply to fuel oil storage complying with Section 603.3.2 of SBC 801.<td colspan="13">j. Quantities in parenthesis indicate quantity units in parentheses at the head of each column.<td colspan="13">k. A maximum quantity of 90 kg of solid or 75 liters of liquid Class 3 oxidizers is allowed when such materials are necessary for maintenance purposes, operation or sanitation of equipment when the storage containers and the manner of storage are approved.</table>
 
-===== Page 0237 =====
+===== Page 0198 =====
 1. Net weight of the pyrotechnic composition of the fireworks. Where the net weight of the pyrotechnic composition of the fireworks is not known, 25 percent of the gross weight of the fireworks, including packaging, shall be used.
 m. For liquids conversions from mass to volume refer to Section 5003.1.2 of SBC 801.
 
@@ -1502,7 +1501,7 @@ p. The following shall not be included in determining the maximum allowable quan
 
 q. Where manufactured, generated or used in such a manner that the concentration and conditions create a fire or explosion hazard based on information prepared in accordance with Section 414.1.3.
 
-===== Page 0238 =====
+===== Page 0199 =====
 TABLE 307.1(2)
 
 MAXIMUM ALLOWABLE QUANTITY PER CONTROL AREA OF HAZARDOUS MATERIAL POSING A HEALTH HAZARDA, c, f, h, i
@@ -1527,7 +1526,7 @@ h. Quantities in parenthesis indicate quantity units in parenthesis at the head 
 
 i. For liquids conversions from mass to volume refer to Section 5003.1.2 of SBC 801.
 
-===== Page 0239 =====
+===== Page 0200 =====
 FIGURE 302.1
 GROUP CLASSIFICATION
 
@@ -1535,15 +1534,15 @@ FIGURE 303.1.2(1)
 ACCESSORY ASSEMBLY USE
 LIMITED BY OCCUPANT LOAD
 
-===== Page 0240 =====
+===== Page 0201 =====
 FIGURE 303.1.2(2)
 
 ACCESSORY ASSEMBLY USE GREATER THAN 10% OF FLOOR AREA BUT LESS THAN 67.5 m².
 
-===== Page 0241 =====
+===== Page 0202 =====
 
 
-===== Page 0242 =====
+===== Page 0203 =====
 <table><td colspan="8">24-HOUR CAREType of careCapability of patients receiving careTypes of facilities1-5 Occupants6-16 OccupantsMore than 16 occupantsCustodialCapable of responding to emergency situation and complete building evacuation without assistanceAssisted living; congregate care; group home; halfway house; residential board and care; social rehabilitationR-3a Sec. 308.3.4R-4, Condition 1 Sec. 308.3.3 &amp; 310.5.1I-1 Condition 1 Sec. 308.3.3CustodialAny residents who require limited verbal or physical assistance while responding to emergency situationA assisted living; congregate care; group home; halfway house; residential board and care; social rehabilitationR-3a Sec. 308.3.4R-4, Condition 2 Sec. 308.3.3 &amp; 310.5.2I-1 Condition 2 Sec. 308.3.3CustodialNursing homes; foster care facilities; facilities providing nursing and medical care but without emergency, surgery or obstetric services or inpatient stabilization for psychiatric or detoxification.R-3a Sec. 308.4.2I-2 Condition 1 Sec. 308.4.1.1I-2 Condition 1 Sec. 308.4.1.1I-2 Condition 1 Sec. 308.4.1.1MedicalIncapable of self-preservationHospitals; facilities providing nursing and medical care including emergency, surgery or obstetric services or inpatient stabilization for psychiatric or detoxification.R-3a Sec. 308.4.2I-2 Condition 2 Sec. 308.4.1.2I-2 Condition 2 Sec. 308.4.1.2<td colspan="8">LESS THAN 24-HOUR CAREType of Care or ServiceAge and Capability of occupantsTypes of Facilities1-5 In dwelling unita 1-5 occupants6 or more occupantsMedicalAny age—Capable of self-preservationOutpatient clinic; doctor&#x27;s officeNAB Sec. 304.1B Sec. 304.1Medical, surgical, psychiatric, nursingAny age—Rendered incapable of self-preservationAmbulatory care facilityNAB Sec. 304.1B Sec. 304.1Educational, supervisory or personal care servicesOlder than 21/2 years and high school or youngerDay care, ChildcareR-3 Sec. 305.2.3Same of primary occupancy of Building Sec. 305.2.1 &amp; 305.2.2Sec. 305.2.1 &amp; 305.2.2Custodial care21/2 years or less and older where incapable of self-preservationDay care, adult careR-3 Sec. 308.6.4Same of primary occupancy of Building Sec. 308.6.2 &amp; 308.6.3Sec. 308.6.2 &amp; 308.6.3</table>
 
 a. This is the option of complying with SBC 1101/1102 providing an NFPA 13D automatic sprinkler system installed in accordance with SBC 201 Section 903.3.1.3.
@@ -1556,21 +1555,21 @@ FIGURE 308.1
 
 OCCUPANCY CLASSIFICATION OF CARE FACILITIES
 
-===== Page 0243 =====
+===== Page 0204 =====
 FIGURE 308.3(1)
 GROUP I-2—HOSPITAL
 
 FIGURE 308.3(2)
 GROUP I-2—NURSING HOME
 
-===== Page 0244 =====
+===== Page 0205 =====
 FIGURE 308.4
 GROUP I-3—OCCUPANCY CONDITIONS
 
 FIGURE 308.4.1
 CONDITION 1
 
-===== Page 0245 =====
+===== Page 0206 =====
 • KEY OPERATION NOT NECESSARY WITHIN OR BETWEEN SMOKE COMPARTMENTS.
 
 FIGURE 308.4.2
@@ -1582,18 +1581,18 @@ KEY OPERATION FOR MEANS OF EGRESS DOORS WITHIN SMOKE COMPARTMENTS IS NOT REQUIRE
 FIGURE 308.4.3
 CONDITION 3
 
-===== Page 0246 =====
+===== Page 0207 =====
 FIGURE 308.4.4
 CONDITION 4
 
 FIGURE 308.4.5
 CONDITION 5
 
-===== Page 0247 =====
+===== Page 0208 =====
 FIGURE 309.1(1)
 GROUP M—DEPARTMENT STORE
 
-===== Page 0248 =====
+===== Page 0209 =====
 FIGURE 310.2
 GROUP R-1—HOTEL
 (OCCUPANTS PRIMARILY TRANSIENT)
@@ -1602,24 +1601,24 @@ FIGURE 310.3(1)
 GROUP R-2—APARTMENTS
 (OCCUPANTS PRIMARILY NON-TRANSIENT)
 
-===== Page 0249 =====
+===== Page 0210 =====
 FIGURE 310.3(2)
 GROUP R-2—DORMITORY
 (OCCUPANTS PRIMARILY NON-TRANSIENT)
 
 GROUP R-3—MIXED OCCUPANCY BUILDING
 
-===== Page 0250 =====
+===== Page 0211 =====
 FIGURE 310.4(2)
 GROUP R-3—MIXED OCCUPANCY BUILDING
 
 FIGURE 311.2
 GROUP S-1—REPAIR GARAGES
 
-===== Page 0251 =====
+===== Page 0212 =====
 FIGURE 311.3
 GROUP S-2—ENCLOSED PARKING GARAGE
 
-===== Page 0252 =====
+===== Page 0213 =====
 This page left intentionally blank
-
+===== Page 0214 =====

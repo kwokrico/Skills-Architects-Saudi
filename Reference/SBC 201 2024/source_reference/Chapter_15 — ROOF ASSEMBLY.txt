@@ -1,4 +1,3 @@
-===== Page 1463 =====
 # CHAPTER 15—ROOF ASSEMBLY
 
 ## General Comments
@@ -45,7 +44,7 @@ The purpose of this Section is to call attention to the need for providing roof 
 
 1502.2 Secondary (emergency overflow) drains or scuppers. Where roof drains are required, secondary (emergency overflow) roof drains or scuppers shall be provided where the roof perimeter construction extends above the roof in such a manner that water will be entrapped if the primary drains allow buildup for any reason. The installation and sizing of secondary emergency overflow
 
-===== Page 1464 =====
+===== Page 1425 =====
 drains, leaders and conductors shall comply with Section 1611 of this code and Chapter 11 of SBC 701.
 
 These requirements alert the roofer to the need for providing properly sized secondary drains or scuppers. A secondary drainage system is required where the building has parapet walls or other construction that could restrict drainage at the roof's perimeter. This section requires all buildings to have some method for preventing the accumulation of unplanned excessive rainwater.
@@ -74,7 +73,7 @@ Water that penetrates the building envelope can lead to the degradation of build
 
 ☑ Flashing consists of components that waterproof or seal the roof system at
 
-===== Page 1465 =====
+===== Page 1426 =====
 discontinuities, such as perimeters, penetrations, walls [see Commentary Figure 1404.4(1)], expansion joints, valleys, drains and other places, where the roof covering is interrupted or terminated. For example, membrane base flashing covers the edge of the field membrane, and cap flashings or counter flashings shield the upper edges of the base flashing.
 
 Metal flashing must be not less than the specified minimum thickness and be corrosion resistant. “Corrosion resistance” is defined as, “The ability of a material to withstand deterioration of its surface or its properties when exposed to its environment.” This definition includes metallic and nonmetallic materials.
@@ -111,7 +110,7 @@ Exception: Asphalt shingles not included in the scope of ASTM D7158 shall be tes
 
 This Section recognizes two test methods for the wind resistance of asphalt shingles: ASTM D7158, which provides a method of testing that is appropriate for sealed asphalt shingles, and ASTM D3161, as cited in the exception, which provides a method of testing that is appropriate for unsealed asphalt shingles. Each of these standards results in a shingle “classification” based on the ability of the asphalt shingle installation to resist wind uplift. Table 1504.2
 
-===== Page 1466 =====
+===== Page 1427 =====
 contains minimum classification requirements based on either the mapped wind speed or the nominal design wind speed as determined from Section 1609.3.1.
 
 See Table 1504.2.
@@ -152,7 +151,7 @@ Exceptions:
 
 1. Metal roofs constructed of cold-formed steel shall be permitted to be designed and
 
-===== Page 1467 =====
+===== Page 1428 =====
 tested in accordance with the applicable referenced structural design standard in Section 2210.1
 
 2. Metal roofs constructed of aluminium shall be permitted to be designed and tested in accordance with the applicable referenced structural design standard in Section 2002.1
@@ -181,7 +180,7 @@ Metal edge systems prevent water infiltration, and in many cases to also secure 
 
 These requirements are specific to low-slope membrane roofs, namely built-up, modified bitumen and single-ply roofs. This Section references the appropriate standard for low-slope roofs, which is ANSI/SPRI ES-1. This standard is important in preventing failures of the edge attachment on low-slope roof systems. ANSI/SPRI ES-1 consists of two primary parts. In the portion of ANSI/SPRI ES-1 that is included in the scope of reference, the edge metal flashings' wind resistance is determined according to RE-1, RE-2 and RE-3 test methods. By specifically referencing those test methods in ANSI/SPRI ES-1, any confusion with the determination of wind loads should be avoided since other portions of the standard can be used to determine the wind
 
-===== Page 1468 =====
+===== Page 1429 =====
 loads at a roof edge. Also, by referring the code user to code Chapter 16 wind speed figures, the intent that wind speeds must be determined using Chapter 16 is reinforced.
 
 Furthermore, any component of the edge system that becomes disengaged during a high wind event will become a projectile that can damage the roof membrane and other building components (windows, doors, walls, etc.), and possibly injure people. Therefore, metal edge systems should be tested per ES-1 whether they secure the membrane or not.
@@ -213,7 +212,7 @@ The code designates the use of any particular classification of roof coverings b
 
 The exception clarifies that skylights and sloped glazing are not required to be tested for fire classification. Skylights and sloped glazing are considered to be individual assemblies that are required to meet specific requirements listed in other portions of the code. For example, the fire requirements for light-transmitting plastic skylights are covered in Section 2610, and the material and curbing requirements for glass skylights and sloped glazing are given in Chapter 24. See the commentary to Section 1505.1.
 
-===== Page 1469 =====
+===== Page 1430 =====
 1505.2 Class A roof assemblies. Class A roof assemblies are those that are effective against severe fire test exposure. Class A roof assemblies and roof coverings shall be listed and identified as Class A by an approved testing agency. Class A roof assemblies shall be permitted for use in buildings or structures of all types of construction.
 
 Exceptions:
@@ -244,7 +243,7 @@ Nonclassified roofing is a roofing material that is approved by the building off
 
 This section specifically identifies the particular pressure-impregnation method to be used to treat wood shakes and shingles. This method consists of placing bundles of the roofing materials inside a retort, which is a huge cylindrical pressure container. A vacuum is then created inside the retort, which in turn draws the air and moisture from the millions of cells per square mm in western red cedar. The fire-retardant chemical mixture is then injected at pressures reaching 1035 kPa. The chemical is forced into every cell of the shakes and shingles even the innermost layers. After the
 
-===== Page 1470 =====
+===== Page 1431 =====
 products are pressure treated, they are then placed in a special drying kiln where they undergo finishing with a thermal cure at temperatures of up to  \( 1100^{\circ} \) C. This section further identifies the test standard to be followed, the method of labeling and the information required per bundle of shingles in order for the building official to evaluate code compliance. This includes the testing requirements found in Section 1505.1.
 
 1505.7 Special purpose roofs. Special purpose wood shingle or wood shake roofing shall conform to the grading and application requirements of Section 1507.8 or 1507.9. In addition, an underlayment of 16 mm Type X water-resistant gypsum backing board or gypsum sheathing shall be placed under minimum nominal 12.5 mm wood structural panel solid sheathing or 25 mm nominal spaced sheathing.
@@ -273,7 +272,7 @@ Whenever possible, this chapter references appropriate material standards for ro
 
 1506.3 Product identification. Roof-covering materials shall be delivered in packages bearing the manufacturer's identifying marks and approved testing agency labels required in accordance with Section 1505. Bulk shipments of materials shall be accompanied with the same information issued in the form of a certificate or on a bill of lading by the manufacturer.
 
-===== Page 1471 =====
+===== Page 1432 =====
 Identification of the roofing materials is mandatory in order to verify that they comply with quality standards. In addition to bearing the manufacturer's label or identifying mark, prepared roofing and built-up roofing materials are required by the code to carry a label of an approved agency that inspects the material and finished products during manufacture.
 
 ## SECTION 1507 REQUIREMENTS FOR ROOF COVERINGS
@@ -300,7 +299,7 @@ Underlayment for roof coverings is key to the success of the roof covering in pr
 
 This section establishes the criteria for asphalt shingle roofs. Two general types of asphalt shingles specifically apply to this section: strip shingles (e.g., three-tab shingles) and individual interlocking shingles (e.g., T-lock shingles). Asphalt strip shingles, which are the most common, are produced in a variety of finished appearances, including three-tab, random or multiple-tab, no-cutout and laminated architectural.
 
-===== Page 1472 =====
+===== Page 1433 =====
 Asphalt shingles are typically classified as one of two types: cellulose felt reinforced (e.g., organic shingles) and fiberglass mat reinforced (e.g., fiberglass shingles).
 
 Although it is not specifically addressed in this section, the roofing industry generally recommends the attic space below asphalt shingle roofs be properly ventilated (see Section 1503.4).
@@ -335,7 +334,7 @@ Some “20-year warranted” shingles and “25-year warranted” shingles curre
 
 The fasteners allowed are either of metal that is corrosion resistant or galvanized to be corrosion resistant. It is important to use fasteners that are long enough to penetrate the roof covering, flashing, underlayment and into the deck a minimum of 19 mm. When the deck is less than 19 mm in thickness, the fastener must penetrate through the deck. It is
 
-===== Page 1473 =====
+===== Page 1434 =====
 recommended that the nail be at least 3 mm through the deck.
 
 1507.2.6 Attachment. Asphalt shingles shall have the minimum number of fasteners required by the manufacturer, but not less than four fasteners per strip shingle or two fasteners per individual shingle. Where the roof slope exceeds 21 units vertical in 12 units horizontal (21:12), shingles shall be installed as required by the manufacturer.
@@ -378,7 +377,7 @@ These corrosion-resistant metals may be used in open-valley construction as vall
 
 A drip edge is a metal flashing or other overhanging component applied at the roof
 
-===== Page 1474 =====
+===== Page 1435 =====
 edge that is intended to control the direction of dripping water and help protect the underlying building components. Drip edges have an outward projecting lower edge to direct the water away from the building. It is also used to break the continuity of contact between the roof perimeter and the wall components to help prevent capillary action.
 
 A metal drip edge is a formed metal flashing that extends back from, and bends down over, the roof edge. Along roof gables and rakes, the drip edge is applied over the underlayment. Along the eave, the underlayment is applied over the drip edge.
@@ -414,7 +413,7 @@ ASTM C1492 is the standard that covers the physical properties and material char
 
 1507.3.6 Fasteners. Tile fasteners shall be corrosion resistant and not less than 11-gage, 8.0 mm head, and of sufficient length to penetrate the deck not less than 19 mm or through the thickness of the deck, whichever is less. Attaching wire for
 
-===== Page 1475 =====
+===== Page 1436 =====
 clay or concrete tile shall not be smaller than 2.1 mm. Perimeter fastening areas include three tile courses but not less than 900 mm from either side of hips or ridges and edges of eaves and gable rakes.
 
 Fasteners are to be corrosion resistant.
@@ -462,7 +461,7 @@ The deck for metal roofing is required to be solid or closely fitted, except whe
 
 3 The minimum slope for standing-seam metal roof panel systems shall be one-quarter unit vertical in 12 units horizontal (2-percent slope).
 
-===== Page 1476 =====
+===== Page 1437 =====
 Typically, structural metal roofing systems are designed to resist water at laps and seams with sealants applied in the seams. It is usually recommended that these types of roof systems have a slope of not less than 1/2:12, although some manufacturers allow slopes as low as 1/4:12. While the code requires a minimum slope of 3:12, a lower slope is permitted on standing-seam-type roof systems, which require only 1/4:12. The term “standing seam” is used to refer to almost any roof panel with a raised vertical rib. Strictly speaking, it only indicates those metal panels that interlock or are seamed together vertically above the panel’s pan.
 
 1507.4.3 Material standards. Metal-sheet roof covering systems that incorporate supporting structural members shall be designed in accordance with Chapter 22. Metal-sheet roof coverings installed over structural decking shall comply with Table 1507.4.3(1). The materials used for metal-sheet roof coverings shall be naturally corrosion resistant or provided with corrosion resistance in accordance with the standards and minimum thicknesses shown in Table 1507.4.3(2).
@@ -514,7 +513,7 @@ See the commentary to Section 1507.1.1.
 
 ASTM A653 regulates steel sheet for roofing and siding that is zinc coated on continuous lines and by the cut-length method. Material of
 
-===== Page 1477 =====
+===== Page 1438 =====
 this quality is furnished flat, in coils and cut lengths, and is formed in cut lengths. Roofing and siding includes corrugated,  \( V_{crimp} \) , roll roofing and many special patterns. Corrugated roofing and siding sheet is produced in a number of corrugations, with variations of pitch and depth. ASTM A755 covers steel sheet that is metallic coated by the hot-dipped process and prepainted by the coil-coating process with organic films for exterior-exposed building products of various qualities. Sheet material of this designation is furnished in coils, cut lengths and formed cut lengths. ASTM B101 covers lead-coated copper sheets for architectural uses.
 
 Many of the materials listed in Table 1507.4.3(1) are inherently corrosion resistant, such as aluminum, copper and lead. For these corrosion-resistant materials, a material standard is listed for the base material. However, for steel roofing products, coatings are added to the base material to provide the necessary corrosion resistance.
@@ -557,7 +556,7 @@ See commentary, Section 1507.1.1.
 
 ASTM D6380 covers asphalt roll roofing (organic felt). ASTM D3909 covers asphalt-impregnated and coated glass felt roll roofing surfaced on the weather side with mineral granules for use as a cap sheet in the construction of built-up roofs.
 
-===== Page 1478 =====
+===== Page 1439 =====
 1507.7 Slate shingles. The installation of slate shingles shall comply with the provisions of this section.
 
 Slate is a dense, tough, durable natural rock or stone material that is practically non-absorbent. This natural rock has cleavage planes that allow the slate to be easily split into relatively thin layers. Slate also possesses a natural grain that usually runs perpendicular to the cleavage. Slate is usually split so the length of the shingle runs in the direction of the grain. Slate roofing has a long service life when consideration is given to all components of the roofing system. Some grades of slate combined with proper roof deck, underlayments, fastening and accessories have a service life in excess of 75 years.
@@ -609,7 +608,7 @@ Wood shingles cannot be installed on roof slopes below 3:12.
 
 See commentary, Section 1507.1.1.
 
-===== Page 1479 =====
+===== Page 1440 =====
 1507.8.4 Ice Barriers. Not applicable in the Kingdom
 
 1507.8.5 Material standards. Wood shingles shall be of naturally durable wood and comply with the requirements of Table 1507.8.5.
@@ -648,7 +647,7 @@ See the commentary to Section 1507.8.1.
 
 1507.9.1.1 Solid Sheathing required Not applicable in the Kingdom
 
-===== Page 1480 =====
+===== Page 1441 =====
 1507.9.2 Deck slope. Wood shakes shall only be used on slopes of not less than four units vertical in 12 units horizontal (33-percent slope).
 
 Wood shakes cannot be installed on roof slopes less than 4:12 to provide for adequate drainage of the roof.
@@ -693,7 +692,7 @@ Labels need to be on the bundles of shakes and shingles so that building inspect
 
 A built-up roof membrane is a continuous, semi-flexible multiple-ply roof membrane, consisting of plies or layers of saturated felts, coated felts, fabrics or mats between which alternate layers of bitumen are applied. Generally, built-up roof membranes are
 
-===== Page 1481 =====
+===== Page 1442 =====
 surfaced with mineral aggregate and bitumen, a liquid-applied coating or granule-surfaced cap sheet.
 
 1507.10.1 Slope. Built-up roofs shall have a design slope of not less than one-fourth unit vertical in 12 units horizontal (2-percent slope) for drainage, except for coal-tar built-up roofs that shall have a design slope of not less than one-eighth unit vertical in 12 units horizontal (1-percent slope).
@@ -721,7 +720,7 @@ ASTM D3909 covers asphalt-impregnated and coated glass felt roofing surfaced on 
 
 Modified bitumen roofing is a membrane-type roofing made up of composite sheets consisting of polymer-modified bitumen often reinforced and sometimes surfaced with various types of mats, films, foils and mineral granules. The bitumen is modified through inclusion of one or more polymers. There are two general types of polymer-modified bitumen membranes: those with the principal modifier being atactic polypropylene (APP), and those with bitumen modified with styrene butadiene.
 
-===== Page 1482 =====
+===== Page 1443 =====
 styrene (SBS). They differ in characteristics, as well as application. For more information on the application of polymer-modified bitumen roofing membranes, refer to the NRCA Roofing Manual: Membrane Roof Systems.
 
 1507.11.1 Slope. Modified bitumen roofing shall have a design slope of not less than one-fourth unit vertical in 12 units horizontal (2-percent slope) for drainage.
@@ -760,7 +759,7 @@ Sprayed polyurethane foam is a foamed plastic material constructed by mixing a t
 
 All roofs must have a minimum slope of 1/4:12 so that there is positive drainage of storm water to gutters, roof drains and other components of an approved storm drainage system in order to divert water away from the building or structure.
 
-===== Page 1483 =====
+===== Page 1444 =====
 1507.13.2 Material standards. Spray-applied polyurethane foam insulation shall comply with ASTM C 1029 Type III or IV ASTM D7425.
 
 ASTM C1029 is the standard that regulates spray-applied rigid cellular polyurethane thermally insulated roof coverings. This specification covers the types and physical properties of spray-applied rigid cellular polyurethane intended for use as thermal insulation. Type III or IV foam insulation is required based on their higher compressive strengths. The operating temperatures of the surfaces to which the insulation is applied cannot be lower than  \( -30^{\circ} \) C or greater than  \( 107^{\circ} \) C.
@@ -803,7 +802,7 @@ This section provides guidance for the installation of photovoltaic shingles. Th
 
 These provisions provide requirements and limitations for roof decks, roof deck slope, underlayment, underlayment application, underlayment attachment in high wind regions, fasteners that are considered appropriate for the installation of photovoltaic shingles. The
 
-===== Page 1484 =====
+===== Page 1445 =====
 specific requirements included here have been adapted from and are intended to be consistent with similar attributes for other steep-slope, shingle-type roof coverings.
 
 1507.16.2 Deck slope. Photovoltaic shingles shall be installed on roof slopes of not less than two units vertical in 12 units horizontal (2:12).
@@ -851,7 +850,7 @@ This section addresses requirements for building integrated photovoltaic (BIPV) 
 
 1507.17.4.1 High-wind attachment. Underlayment applied in areas subject to high winds [Vad greater than 49 m/s as determined in accordance with Section 1609.3.1] shall be applied in accordance with the manufacturer's instructions. Fasteners shall be applied along the overlap at not more than 900 mm on center. Underlayment installed where Vad is not less than 54 m/s shall comply with ASTM D226, Type III, ASTM D4869, Type IV or ASTM D6757. The underlayment shall be attached in a grid pattern of 300 mm between side laps with a 150 mm spacing at the side laps. The underlayment shall be applied in accordance with Section 1507.1.1 except all laps shall be not less than 100 mm. Underlayment shall be attached using cap nails or cap staples. Caps shall be metal or plastic with a nominal head diameter of not less than 25 mm. Metal caps shall have a thickness of not less than 0.25 mm. Power-driven metal caps shall have a thickness of not less than 0.25 mm. Thickness of the outside edge of plastic caps shall be not less than 0.89 mm. The cap nail shank shall be not less than 2.11 mm for ring shank cap nails and 2.31 mm for smooth shank cap nails. Staple gage shall be not less than 21 gage [0.81 mm]. Cap nail shank and cap staple legs shall have a length sufficient to penetrate through-the-roof sheathing or not less than 19 mm into the roof sheathing.
 
-===== Page 1485 =====
+===== Page 1446 =====
 Exception: As an alternative, adhered underlayment complying with ASTM D1970 shall be permitted.
 
 See commentary, Section 1507.1.1.
@@ -908,7 +907,7 @@ This section provides requirements for fire testing, proper installation, and th
 
 1510.2 Fire testing. Radiant barriers shall be permitted for use above decks where the radiant barrier is covered with an approved roof covering and the system consisting of the radiant barrier and
 
-===== Page 1486 =====
+===== Page 1447 =====
 the roof covering complies with the requirements of either FM 4550 or UL 1256.
 
 The key issue addressed in this section is how the fire testing of the system utilizing a radiant barrier is to be done. It clarifies that the testing must be done using the combination of the radiant barrier and the approved roof covering, and that the system must pass the fire test.
@@ -949,7 +948,7 @@ The use of the penthouse is limited.
 
 Since the penthouse is a shelter for equipment or vertical shaft openings, it is often necessary to incorporate air intake and ventilation
 
-===== Page 1487 =====
+===== Page 1448 =====
 openings in the penthouse construction. In order to protect the equipment and the building from the detrimental effects of weather exposure, this section requires that measures be taken to minimize exposure to the elements. In so doing, this section essentially reiterates other provisions that address the integrity of the building envelope.
 
 1511.2.4 Type of construction. Penthouses shall be constructed of building elements as required for the type of construction of the building on which such penthouses are built.
@@ -962,7 +961,7 @@ Exceptions:
 
 3. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less than a 1-hour fire-resistance rating or a lesser fire-resistance rating as required by Table 705.5. On buildings of Type III, IV or V construction, the exterior walls of penthouses with a fire separation distance greater than 1.5 m and less than 6 m shall be permitted to have not less
 
-===== Page 1488 =====
+===== Page 1449 =====
 Tanks are not permitted to be located above a stairway or elevator enclosure unless a solid roof or floor deck is provided underneath the tank. This is intended to prevent discharges from a leaking tank from affecting a shaft.
 
 1511.3.3 Tank cover. Unenclosed roof tanks shall have covers sloping toward the perimeter of the tanks.
@@ -986,7 +985,7 @@ These roof-top structures include communication towers, spires, cupolas and simi
 
 As with penthouses and roof structures, the code intends to obtain construction and fire resistance for enclosed towers and spires that
 
-===== Page 1489 =====
+===== Page 1450 =====
 is consistent with that of the building on which they are supported.
 
 1511.6 Mechanical equipment screens. Mechanical equipment screens shall be constructed of the materials specified for the exterior walls in accordance with the type of construction of the building. Where the fire separation distance is greater than 1.5 m, mechanical equipment screens shall not be required to comply with the fire-resistance rating requirements.
@@ -1014,7 +1013,7 @@ Item 2 is based on Exceptions 2 and 3 for penthouses in Section 1511.2.4. The tw
 
 Item 3 applies where the combustible materials used to build the mechanical equipment screen are limited to a maximum flame spread index of 25 (similar to fire-retardant-treated wood)
 
-===== Page 1490 =====
+===== Page 1451 =====
 and the materials are successfully tested in accordance with NFPA 285, Standard Method of Test for the Evaluation of Flammability Characteristics of Exterior Non load-Bearing Wall Assemblies Containing Combustible Components. This is the test method that is used to validate the use of foam plastic insulations in exterior walls of Types I, II, III and IV construction, as well as for the use of metal composite materials in accordance with Section 1408.10. Although the material would be tested as the outer face of the exterior wall in the NFPA 285 test as part of an exterior wall assembly, the test assesses the surface flame spread resistance of the materials constituting the outer face, as well as to a certain degree, the inner face where it is exposed to any open cavities in the wall assembly. The NFPA 285 test is conducted for a full 30 minutes under severe fire-exposure conditions to both the inside of the wall assembly and the outside of the wall assembly with an exterior window burner replicating a fire that has gone to post-flashover and has broken out a window, exposing the outside face of the exterior wall finish. Since the materials used to construct the mechanical equipment screen do not comprise a completely enclosed wall assembly, the maximum flame spread index of 25 has been proposed as a conservative limitation for the backside face of the material, which may not have been directly exposed to the exterior window burner flame in the NFPA 285 test. Since the NFPA 285 test is used to qualify combustible materials for use where noncombustible exterior walls are required, it seems reasonable to allow panels tested as wall assemblies to be installed as equipment screen panels, utilizing the materials tested on the exterior face of the wall system in accordance with NFPA 285.
 
 1511.6.3 Type V construction. The height of mechanical equipment screens located on the roof decks of buildings of Type V construction, as measured from grade plane to the highest point on the mechanical equipment screen, shall be permitted to exceed the maximum building height allowed for the building by other provisions of this code where complying with any one of the following limitations, provided the fire separation distance is greater than 1500 mm:
@@ -1038,7 +1037,7 @@ Item 4 criteria follow from Item 3 since fire-retardant-treated wood is required
 
 This section addresses other roof-top structures that are not specifically regulated by Sections 1511.2 through 1511.7. These include roof-top structures such as aerial supports, bulkheads, dormers, fences and flagpoles.
 
-===== Page 1491 =====
+===== Page 1452 =====
 1511.7.1 Aerial supports. Aerial supports shall be constructed of noncombustible materials.
 
 Exception: Aerial supports not greater than 3650 mm in height as measured from the roof deck to the highest point on the aerial supports shall be permitted to be constructed of combustible materials.
@@ -1085,7 +1084,7 @@ Exception: Not applicable in the Kingdom.
 
 1512.2.1 Roof recover. The installation of a new roof covering over an existing roof covering shall be permitted where any of the following conditions occur:
 
-===== Page 1492 =====
+===== Page 1453 =====
 1 Where the new roof covering is installed in accordance with the roof covering manufacturer's approved instructions.
 
 2 Complete and separate roofing systems, such as standing-seam metal roof panel systems, that are designed to transmit the roof loads directly to the building's structural system and that do not rely on existing roofs and roof coverings for support, shall not require the removal of existing roof coverings.
@@ -1119,14 +1118,14 @@ When the existing roof has two or more layers of any type of covering system, al
 
 This section places conditions on the reuse of roof-covering materials. Historically, various types of materials have been removable
 
-===== Page 1493 =====
+===== Page 1454 =====
 without substantially damaging the material. Materials such as wood shingles and shakes, roll roofing and asphalt shingles are usually torn or cracked and cannot be reused. Fastener holes also violate the integrity of the material. Before reuse is allowed, materials such as slate, clay or cement tile should be examined thoroughly for cracks and deterioration.
 
 1512.5 Flashings. Flashings shall be reconstructed in accordance with approved manufacturer's installation instructions. Metal flashing to which bituminous materials are to be adhered shall be primed prior to installation.
 
 ☑ Flashings to be reused or reconstructed must be in accordance with the manufacturer's installation instructions. Metal flashings that are to be reused for bituminous materials must be primed in accordance with the manufacturer's instructions.
 
-===== Page 1494 =====
+===== Page 1455 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -1153,7 +1152,7 @@ The following resource materials were used in the preparation of the commentary 
 
 11 SBCCI SSTD 11-97, Standard for Determining Wind Resistance of Concrete or Clay Roof Tiles. Birmingham, AL: Southern Building Code Congress International, 1997.
 
-===== Page 1495 =====
+===== Page 1456 =====
 ## TABLES AND FIGURES OF CHAPTER 15
 
 TABLE 1504.2
@@ -1178,20 +1177,20 @@ c. Where the minimum required parapet height is indicated to be 50 mm, a gravel 
 
 d. For Exposure D, add 200 mm to the parapet height required for Exposure C and the parapet height shall not be less than 300 mm.
 
-===== Page 1496 =====
+===== Page 1457 =====
 TABLE 1507.1.1(1)
 
 UNDERLAYMENT TYPES
 
 <table>ROOF COVERINGSECTIONMAXIMUM BASIC DESIGN WIND SPEED, V &gt; 62.5 m/sMAXIMUM BASIC DESIGN WIND SPEED, V ≥ 62.5 m/s<td rowspan="2">Asphalt shingles<td rowspan="2">1507.2ASTM D226 Type I or IIASTM D226 Type IIASTM D4869 Type I, II, III or IVASTM D4869 Type IV<td rowspan="2">Clay and concrete tiles<td rowspan="2">1507.3ASTM D6757ASTM D6757ASTM D226 Type IIASTM D226 Type II<td rowspan="2">Metal panels<td rowspan="2">1507.4<td rowspan="2">ASTM D2626 Type IASTM D2626 Type IASTM D2626 Type I<td rowspan="2">Metal roof shingles<td rowspan="2">1507.5ASTM D26380 Class MASTM D26380 Class Mmineral surfaced roll roofingmineral surfaced roll roofing<td rowspan="2">Mineral-surfaced roll roofing<td rowspan="2">1507.6ASTM D226 Type I or IIASTM D226 Type IIASTM D4869 Type I, II, III or IVASTM D4869 Type IV<td rowspan="2">Slate shingles<td rowspan="2">1507.7ASTM D226 Type IIASTM D226 Type IIASTM D4869 Type II or IVASTM D4869 Type IV<td rowspan="2">Wood shingles<td rowspan="2">1507.8ASTM D226 Type I or IIASTM D226 Type IIASTM D4869 Type I, II, III or IVASTM D4869 Type IV<td rowspan="2">Wood shakes<td rowspan="2">1507.9ASTM D226 Type I or IIASTM D226 Type IIASTM D4869 Type I, II, III or IVASTM D4869 Type IV<td rowspan="2">Photovoltaic shingles<td rowspan="2">1507.17ASTM D226 Type I or IIASTM D226 Type IIASTM D4869 Type I, II, III or IVASTM D4869 Type IV</table>
 
-===== Page 1497 =====
+===== Page 1458 =====
 TABLE 1507.1.1(2)
 UNDERLAYMENT APPLICATION
 
 <table>ROOF COVERINGSECTIONMAXIMUM BASIC DESIGN WIND SPEED, V &lt; 62.5 m/sMAXIMUM BASIC DESIGN WIND SPEED, V ≥ 62.5 m/sAsphalt shingles1507.2For roof slopes from two units vertical in 12 units horizontal (2:12), up to four units vertical in 12 units horizontal (4:12), underlayment shall be two layers applied as follows: Apply a 475 mm strip of underlayment felt parallel to and starting at the eaves. Starting at the eave, apply 900 mm-wide sheets of underlayment, overlapping successive sheets 475 mm. End laps shall be 100 mm and shall be offset by 1800 mm. Distortions in the underlayment Wind Speed, V &lt; 62.5 m/s except shall not interfere with the ability of the shingles to seal. All laps shall be not less than 100 mm. For roof slopes from two units vertical in 12 units horizontal (4:12) or greater, underlayment shall be one layer applied as follows: Underlayment shall be applied shingle fashion, parallel to and starting from the eave and lapped 50 mm, Distortions in the underlayment shall not interfere with the ability of the shingles to seal. End laps shall be 100 mm and shall be offset by 1800 mm.Same as Maximum Basic Design Wind Speed, V &lt; 62.5 m/s except all laps shall be not less than 100 mm.Clay and concrete tile1507.3For roof slopes from two and one-half units vertical in 12 units horizontal (2:12), up to four units vertical in 12 units horizontal (4:12), underlayment shall be not forever than two layers applied as follows: Starting at the eave, a 475 mm strip of underlayment shall be applied parallel with the eave. Starting at the eave, a 900 mm-wide strip of underlayment felt shall be applied, overlapping successive sheets 475 mm. End laps shall be 100 mm and shall be offset by 1800 mm. For roof slopes of four units vertical in 12 units horizontal (4:12) or greater, underlayment shall be one layer applied as follows: Underlayment shall be applied shingle fashion, parallel to and starting from the eave and lapped 50 mm. End laps shall be 100 mm and shall be offset by 1800 mm.Same as Maximum Basic Design Wind Speed, V &lt; 62.5 m/s except all laps shall be not less than 100 mm.Metal panels1507.4<td rowspan="5">For roof slopes from two units vertical in 12 units horizontal (2:12), up to four units vertical in 12 units horizontal (4:12), underlayment shall be two layers applied as follows: Apply a 475 mm strip of underlayment felt parallel to and starting at the eaves. Starting at the eave, apply 900 mm-wide sheets of underlayment, overlapping successive sheets 475 mm. End laps shall be 100 mm and shall be offset by 1800 mm. For roof slopes of four units vertical in 12 units horizontal (4:12) or greater, underlayment shall be one layer applied as follows: Underlayment shall be applied shingle fashion, parallel to and starting from the eave and lapped 100 mm. End laps shall be 100 mm and shall be offset by 1800 mm.<td rowspan="5">For roof slopes from two units vertical in 12 units horizontal (2:12), up to four units vertical in 12 units horizontal (4:12), underlayment shall be two layers applied as follows: Apply a 475 mm strip of underlayment felt parallel to and starting at the eaves. Starting at the eave, apply 900 mm-wide sheets of underlayment, overlapping successive sheets 475 mm. End laps shall be 100 mm and shall be offset by 1800 mm. For roof slopes of four units vertical in 12 units horizontal (4:12) or greater, underlayment shall be one layer applied as follows: Underlayment shall be applied shingle fashion, parallel to and starting from the eave and lapped 100 mm. End laps shall be 100 mm and shall be offset by 1800 mm.Metal shingles1507.5Mineral-surfaced roofing1507.6Slate shingles1507.7Wood shakes1507.8Wood shingles1507.9Apply in accordance with the manufacturer&#x27;s installation instructionsSame as Maximum Basic Design Wind Speed, V &lt; 62.5 m/s except all laps shall be not less than 100 mm.</table>
 
-===== Page 1498 =====
+===== Page 1459 =====
 TABLE 1507.1.1(3)
 
 UNDERLAYMENT ATTACHMENT
@@ -1218,7 +1217,7 @@ Nonclassified roof coverings shall be permitted on buildings of Group R-3 and Gr
 
 Buildings that are not more than two stories in height and having not more than  \( 560 \, m^{2} \)  of projected roof area and where there is a minimum 3.0 meters fire-separation distance from the leading edge of the roof to a lot line on all sides of the building, except for street fronts or public ways, shall be permitted to have roofs of No. 1 cedar or redwood shakes and No. 1 shingles accordance with Section 1505.7.
 
-===== Page 1499 =====
+===== Page 1460 =====
 TABLE 1507.3.7
 
 CLAY AND CONCRETE TILE ATTACHMENT \( ^{a,b,c} \)
@@ -1237,7 +1236,7 @@ e. Perimeter fastening areas include three tile courses but not less than 900 mm
 
 f.  \( V_{asd} \)  shall be determined in accordance with Chapter 20.
 
-===== Page 1500 =====
+===== Page 1461 =====
 TABLE 1507.4.3(1)
 
 METAL ROOF COVERINGS
@@ -1260,7 +1259,7 @@ SLATE SHINGLE HEADLAP
 
 <table>SLOPEHEADLAP4:12 &lt; slope &lt; 8:12100 mm8:12 &lt; slope &lt; 20:1275 mmslope &gt; 20:1250 mm</table>
 
-===== Page 1501 =====
+===== Page 1462 =====
 TABLE 1507.8
 
 WOOD SHINGLE AND SHAKE INSTALLATION
@@ -1275,7 +1274,7 @@ WOOD SHINGLE MATERIAL REQUIREMENTS
 
 CSSB = Cedar Shake and Shingle Bureau
 
-===== Page 1502 =====
+===== Page 1463 =====
 TABLE 1507.8.7
 
 WOOD SHINGLE WEATHER EXPOSURE AND ROOF SLOPE
@@ -1298,7 +1297,7 @@ WOOD SHAKE WEATHER EXPOSURE AND ROOF SLOPE
 
 a For 600 mm by 9.5 mm handsplit shakes, the maximum exposure is 190 mm.
 
-===== Page 1503 =====
+===== Page 1464 =====
 TABLE 1507.10.2
 
 BUILT-UP ROOFING MATERIAL STANDARDS
@@ -1323,12 +1322,12 @@ MATERIAL STANDARDS FOR ROOF INSULATION
 
 <table>Cellular glass boardASTM C552Composite boardsASTM C1289, Type III, IV, V or VIIExpanded polystyreneASTM C578Extruded polystyreneASTM C578Fiber-reinforced gypsum boardASTM C1278Glass-faced gypsum boardASTM C1177High-density polyisocyanurate boardASTM C1289, Type II, Class 4Mineral fiber insulation boardASTM C726Perlite boardASTM C728Polyisocyanate boardASTM C1289, Type I or IIWood fiberboardASTM C208, Type II</table>
 
-===== Page 1504 =====
+===== Page 1465 =====
 TABLE 1509.2
 ROOF COATING MATERIAL STANDARDS
 
 <table>MATERIALSTANDARDAcrylic coatingASTM D6083Asphaltic emulsion coatingASTM D1227Asphalt coatingASTM D2823Asphalt roof coatingASTM D4479Aluminum-pigmented asphalt coatingASTM D2824Silicone coatingASTM D6694Moisture-cured polyurethane coatingASTM D6947</table>
 
-===== Page 1505 =====
+===== Page 1466 =====
 This page left intentionally blank
-
+===== Page 1467 =====

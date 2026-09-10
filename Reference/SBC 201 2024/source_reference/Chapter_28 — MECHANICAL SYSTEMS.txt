@@ -1,4 +1,3 @@
-===== Page 1869 =====
 # CHAPTER 28—MECHANICAL SYSTEMS
 
 ## General Comments
@@ -24,14 +23,14 @@ A key component of SBC 501 and SBC 1201 is Chapter 3 of both codes, which requir
 
 Another important element of SBC 501 and SBC 1201 is a set of unique definitions found in Chapter 2 of both codes. These definitions supersede any others with respect to mechanical and gas systems. Especially
 
-===== Page 1870 =====
+===== Page 1831 =====
 noteworthy is the definition of “Noncombustible material” in SBC 501, which does not include composite materials as provided for in Section 703.5.2 of this code. In the context of SBC 501, such composite materials are considered to be combustible.
 
 With regard to masonry chimneys, fireplaces and barbecues, compliance with SBC 501 and Chapter 21 of SBC 201 is required.
 
 For alterations, repairs, relocation, replacement and additions to mechanical components, appliances, equipment and systems, in addition to compliance with SBC 501 and SBC 1201, compliance is also required with SBC 901.
 
-===== Page 1871 =====
+===== Page 1832 =====
 ## FIGURES FOR Chapter 28
 
 MH12340
@@ -50,6 +49,6 @@ No. L 531505
 FIGURE 2801.1
 EXAMPLE LABELS
 
-===== Page 1872 =====
+===== Page 1833 =====
 This page left intentionally blank
-
+===== Page 1834 =====

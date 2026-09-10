@@ -1,4 +1,3 @@
-===== Page 0506 =====
 # CHAPTER 6—TYPES OF CONSTRUCTION
 
 ## General Comments
@@ -21,7 +20,7 @@ This Section requires that all buildings be assigned a type of construction clas
 
 Types I, II, III and V construction are further subdivided into two categories (A and B) and Type IV construction is further subdivided into four subcategories (A, B, C and HT). Types A, B, C and HT construction are not defined in the code. The designations simply refer to the hourly fire-resistance rating required for the structural elements. Types IV-A, IV-B and IV-C construction also differentiate based on percentage of required noncombustible protection. Type IV-A requires 100-percent noncombustible protection on mass timber structural elements whereas Types IV-B and IV-C permit a certain percentage of unprotected mass timber. Type A designations will typically have a higher fire-resistance rating for the structural element than Type B designations. In other than Type I and Type IV construction, Types A and B are often referred to as protected and unprotected construction.
 
-===== Page 0507 =====
+===== Page 0468 =====
 respectively. Please note this terminology does not refer to whether the building is protected by an installed automatic sprinkler system.
 
 Where HT is used in the table, a fire-resistance rating is not required, but the user should refer to Sections 602.4.4 and 2304.11 for minimum sizes of building elements.
@@ -40,7 +39,7 @@ Row 3: Nonbearing walls and partitions—exterior. This category includes all ex
 
 Row 4: Nonbearing walls and partitions interior. This category includes all interior nonload-bearing walls and partitions (for example, the common wall separating two offices in the same suite). These walls need only comply with the material requirements associated with their type of construction classification and are not required to have a fire-resistance rating. Where the walls occur in buildings of Type I or II construction and are to be constructed of wood, the wood must be fire-retardant-treated as indicated in Section 603.1. Nonload-bearing interior walls may be required to be fire-resistance-rated where they also serve another purpose. Examples include interior walls also serving to separate mixed occupancies, dwelling units, sleeping units and
 
-===== Page 0508 =====
+===== Page 0469 =====
 incidental uses, as well as corridor walls required to have a fire-resistance rating.
 
 Row 5: Floor construction and associated secondary structural members. Floor construction provides a natural fire compartment in a building by means of a horizontal barrier that retards the vertical passage of fire from floor to floor. In order to accomplish this, floor assemblies, including the beams and secondary structural members supporting the floor, must comply with Table 601 and Section 711. Ceilings are included if they are part of the tested assembly. A definition of "Secondary structural member" is provided in Section 202. Secondary structural members are not considered part of the primary structural frame.
@@ -63,7 +62,7 @@ Note e is a reminder that exterior bearing walls must also comply with the fire-
 
 Note f is a reminder of the provisions of Section 704.10 that load-bearing structural members located within the exterior walls or on the
 
-===== Page 0509 =====
+===== Page 0470 =====
 “outside” of the structure need to comply with the highest of three fire-resistance ratings: the requirement for the primary structural frame, the requirement for exterior bearing walls, or the requirement from Table 705.5 based on the fire separation distance of the exterior wall. In Types III and IV-HT construction, the rating for an exterior bearing wall is higher than that required for a primary structural frame alone. Note g applies the one-hour fire-resistance rating requirement only to interior bearing walls that support at least three floors, or more than a floor and a roof. In such cases, unprotected heavy timber shall be verified to have a 1-hour rating or shall be protected with a 1-hour rating. Interior bearing walls supporting only a floor and a roof, or two floors or less, only need to meet heavy timber requirements.
 
 ## SECTION 602 CONSTRUCTION CLASSIFICATION
@@ -82,7 +81,7 @@ Where Table 601 requires a building element to have a fire-resistance rating, th
 
 602.1.1 Minimum requirements. A building or portion thereof shall not be required to conform to the details of a type of construction higher than that
 
-===== Page 0510 =====
+===== Page 0471 =====
 type which meets the minimum requirements based on occupancy even though certain features of such a building actually conform to a higher type of construction.
 
 These requirements permit design flexibility by allowing various building materials and components to be used. A building must, as a minimum, meet all the requirements of a given type of construction to be classified as such, even though portions of that building meet the criteria of a higher construction type (e.g., greater fire-resistance ratings). This is consistent with the concept that the code is a minimum requirement. For example, a building classified as Type III construction is not prohibited from having construction that is superior (e.g., Type I), but it could not be reclassified into a higher type of construction unless it met all the requirements for that construction type. In a normal situation, the design professional has identified the construction classification on the drawings. When this assignment has not been made, the building official is placed in a position of verifying the designer's intent and selecting the least-restrictive type that will meet the code requirements.
@@ -99,7 +98,7 @@ Fire-retardant-treated wood (FRTV), although combustible, is permitted in limite
 
 Buildings of Type III construction are typically constructed with both combustible and noncombustible materials. The exterior walls are required to be noncombustible with load-bearing exterior walls required to have a minimum 2-hour fire-resistance rating (see Table 601). Exterior nonload-bearing walls are not required by Table 601 to have a fire-resistance rating but must comply with the provisions of Table 705.5. The elements within the perimeter established by the exterior walls (i.e., floors, roofs and walls) are permitted to be of combustible materials. An example of a typical building of Type III construction is a structure having its exterior walls constructed of concrete, masonry or other approved noncombustible materials, but with wood-framed floor, interior wall and roof construction (see Commentary Figure 602.3). The structural members of a building of Type IIIB construction are not required to have a fire-resistance rating, with the exception of the exterior load-bearing walls.
 
-===== Page 0511 =====
+===== Page 0472 =====
 Although fire-retardant-treated wood (FRTW) does not meet the specifications of the code as a noncombustible material, it is permitted as a substitute for noncombustible materials for framing and sheathing within exterior wall assemblies of Type III construction. While the exterior walls are permitted to be either nonload bearing or load bearing, to apply the allowance for FRTW, the required fire-resistance rating of the exterior wall must be not greater than 2 hours. FRTW is required to comply with the provisions in Section 2303.2.
 
 602.4 Type IV. Type IV construction is that type of construction in which the building elements are mass timber or noncombustible materials and have fire-resistance ratings in accordance with Table 601. Mass timber elements shall meet the fire-resistance-rating requirements of this Section based on either the fire-resistance rating of the noncombustible protection, the mass timber, or a combination of both and shall be determined in accordance with Section 703.2. The minimum dimensions and permitted materials for building elements shall comply with the provisions of this Section and Section 2304.11. Mass timber elements of Types IV-A, IV-B and IV-C construction shall be protected with noncombustible protection applied directly to the mass timber in accordance with Sections 602.4.1 through 602.4.3. The time assigned to the noncombustible protection shall be determined in accordance with Section 703.6 and comply with Section 722.7.
@@ -121,7 +120,7 @@ This Section provides the general regulations for Type IV construction. Due to a
 
 Traditional heavy timber buildings have a good fire record where sprinkler protection is provided. This is, in part, due to the general direction of current and legacy codes that combustible concealed spaces are not permitted. However, it was recognized that concealed spaces would be needed to accommodate mechanicals in the new construction types. This resulted in the development of provisions for protected concealed spaces allowing concealed spaces but requiring them to be protected with noncombustible materials or sprinkler
 
-===== Page 0512 =====
+===== Page 0473 =====
 coverage. Specific subsections for each new construction type address the details of the required protection. A similar allowance for protected concealed spaces in Type IV-HT construction was also developed. Wood stud partitions are permitted in Type IV-HT construction if the partitions are rated for 1 hour. For the purposes of this section, the stud spaces in 1-hour partitions are not considered concealed spaces and the studs do not require protection in the space formed by the studs and the interior face of gypsum.
 
 Lastly, this Section permits interior exit enclosures and elevator hoistway enclosures in high-rise buildings up to and including 12 stories or 54 m to be constructed of mass timber having noncombustible protection. For buildings above 12 stories or 54 m, interior exit and elevator hoistway enclosures must be constructed of noncombustible materials for the entire building height. Other shafts in buildings above 12 stories or 54 m, like those used for mechanical equipment, are permitted to be constructed of mass timber having noncombustible protection.
@@ -141,7 +140,7 @@ Requiring protection of the interior side of all mass timber is a part of the in
 
 602.4.1.2.1 Protection time. Noncombustible protection shall contribute a time equal to or greater than times assigned in Table 722.7.1(1), but not less than 80 minutes. The use of materials and their respective protection contributions specified in
 
-===== Page 0513 =====
+===== Page 0474 =====
 Table 722.7.1(2) shall be permitted to be used for compliance with Section 722.7.1.
 
 Protection rating of mass timber elements with noncombustible materials shall be per Table 722.7.1(1). Therefore, building elements required by Table 601 to have a 3-hour fire-resistance rating will require 120-minute noncombustible protection for mass timber elements. However, although some elements require less than a 2-hour rating, in no case shall the protection of mass timber elements be less than 80 minutes. Material ratings from Table 722.7.1(2) may be used in calculating the protection rating when installed as required. These requirements result in noncombustible protection providing at least two-thirds of the required fire resistance for all required fire-resistance-rated elements. Simply put, for each 1 hour of required fire-resistance rating, at least 40 minutes must be provided by noncombustible protection.
@@ -168,7 +167,7 @@ Type IV-B construction approximates the fire-resistance-rating requirements of T
 
 Exterior protection. The outside face of exterior walls of mass timber construction shall be protected with noncombustible protection with a minimum assigned time of 40 minutes, as specified in Table 722.7.1(1). Components of the exterior wall covering shall be of noncombustible material except water-resistive barriers having a peak heat release rate of less than 150 kW/m \( ^{2} \) , a total heat release of less than 20 MJ/m \( ^{2} \)  and an effective heat of combustion of less than 18 MJ/kg as determined in accordance with ASTM E1354, and having a flame spread index of 25 or less and a smoke-developed index of 450 or less as determined in accordance with ASTM E84 or UL 723. The ASTM E1354 test shall be conducted on specimens at the thickness intended for use, in the
 
-===== Page 0514 =====
+===== Page 0475 =====
 horizontal orientation and at an incident radiant heat flux of 50 kW/m².
 
 See the commentary to Section 602.4.1.1.
@@ -204,7 +203,7 @@ If mass timbers are unprotected on both ceilings and walls, Exception 1.3 states
 
 Exception 2 states that columns and beams that are not an integral part of a wall or ceiling, such as columns located in the middle of a space or room, are not required to be included in the area calculations for Exception 1 and are permitted to be unprotected without restriction as to area or separation from one another. "Freestanding" beams and columns are deemed acceptable since they are unlikely to be directly impinged by a fuel load. Conversely, columns integral to a wall are likely to have fuel loads immediately adjacent, and so columns and beams attached to a wall or ceiling are regulated like a portion of the wall or ceiling to which they are attached, per Exception 1.3. It
 
-===== Page 0515 =====
+===== Page 0476 =====
 follows that an exposed column that is attached to a wall connecting to any portion of an exposed ceiling is not permitted since exposed walls and ceilings can never come into contact. All structural columns and beams must be fire-resistant rated in accordance with Table 601, regardless of whether they have noncombustible protection or not.
 
 602.4.2.2.3 Mixed unprotected areas. In each dwelling unit or fire area, where both portions of ceilings and portions of walls are unprotected, the total allowable unprotected area shall be determined in accordance with Equation 6-1.
@@ -256,7 +255,7 @@ See the commentary to Section 602.4.1.5.
 
 Shafts are allowed in Type IV-B construction, as provided by Sections 713 and 718. All mass timber elements that are part of a shaft require protection on the inside and outside of the shaft with ratings applicable to Type IV-B.
 
-===== Page 0516 =====
+===== Page 0477 =====
 construction. In buildings of Type IV-B construction with an occupied floor located more than 23 m above the lowest level of fire department access, up to and including 12 stories or 54 m above grade plane, interior exit stairway enclosures are permitted to be constructed of mass timber elements.
 
 602.4.3 Type IV-C. Building elements in Type IV-C construction shall be protected in accordance with Sections 602.4.3.1 through 602.4.3.6. The required fire-resistance rating of building elements shall be determined in accordance with Section 703.2.
@@ -287,7 +286,7 @@ As in Types IV-A and IV-B construction, this Section allows Type IV-C constructi
 
 Shafts in Type IV-C construction are provided as allowed by Sections 713 and 718. All mass timber elements that are part of a shaft require full protection, but unlike Types IV-A and IV-B construction, a 40-minute minimum rated protection is allowed on the inside and outside of the shaft. This means mass timber alone cannot be used to calculate the enclosure's fire-resistance rating. To meet a 2-hour fire-
 
-===== Page 0517 =====
+===== Page 0478 =====
 resistance rating, the mass timber element must provide 80 minutes of the fire-resistance rating.
 
 602.4.4 Type IV-HT. Type IV-HT (Heavy Timber) construction is that type of construction in which the exterior walls are of noncombustible materials and the interior building elements are of solid wood, laminated heavy timber or structural composite lumber (SCL), without concealed spaces or with concealed spaces complying with Section 602.4.4.3. The minimum dimensions for permitted materials including solid timber, glued-laminated timber, SCL and cross-laminated timber (CLT) and the details of Type IV construction shall comply with the provisions of this Section and Section 2304.11. Exterior walls complying with Section 602.4.4.1 or 602.4.4.2 shall be permitted. Interior walls and partitions not less than 1-hour fire-resistance rated or heavy timber conforming with Section 2304.11.2.2 shall be permitted.
@@ -320,7 +319,7 @@ Exception: Concealed spaces within interior walls and partitions with a 1-hour o
 
 Similar to Types IV-A, IV-B and IV-C construction, no combustible materials are allowed in concealed spaces of Type IV-HT
 
-===== Page 0518 =====
+===== Page 0479 =====
 construction except as outlined in this section. Concealed spaces created by heavy timber elements must be protected by at least one of the three methods listed. In the third method, the protected surfaces refer to heavy timber elements. The exception to concealed space protection is limited to spaces inside cavities of rated walls of at least 1-hour fire-resistance rating.
 
 602.4.4.4 Exterior structural members. Where a horizontal separation of 6 m or more is provided, wood columns and arches conforming to heavy timber sizes complying with Section 2304.11 shall be permitted to be used externally.
@@ -364,7 +363,7 @@ CONSTRUCTION
 
 2. Insulation installed between a finished floor and solid decking without intervening airspace shall be allowed to have a flame spread index of not more than 200.
 
-===== Page 0519 =====
+===== Page 0480 =====
 3 Foam plastics in accordance with Chapter 26.
 
 4 Roof coverings that have an A, B or C classification.
@@ -416,7 +415,7 @@ CONSTRUCTION
 
 Section 603.1 provides a listing of circumstances where combustible materials can be used in buildings of Type I and II construction, which are otherwise required to be constructed of noncombustible materials. The list of 27 items frequently references the code user to other sections of the code where specific allowances are found. Most of these listed items, while of combustible materials, are either of minor quantities in the overall building or are of materials with fire-resistive properties. Treated wood: Fire-retardant-treated wood (FRTW) does not meet the criteria in the code for a noncombustible material. It is, however, permitted as an alternative to noncombustible materials in specific locations in Types I and II construction (see Items 1, 11 and 13). For example, the use of FRTW in walls of Types I and II construction has been limited to nonload-bearing partitions with a fire-resistance rating of not greater than 2 hours, with the exception of shaft enclosures in Group I-2 occupancies and ambulatory care facilities, and nonload-bearing exterior walls without a fire-resistance rating. Additionally, roofs in buildings of Types I and II construction are permitted to be constructed of FRTW. Exception 1 to Item 1.3 does not permit FRTW in the roofs of Type IA buildings over two stories in height if the distance from the uppermost floor to the roof is less than 6000 mm. If the distance is 6000 mm or greater, then FRTW is acceptable in the roof. FRTW is permitted in the roof of any Type IA building two stories or less in height, regardless of the distance from the floor to the roof. Similarly, FRTW is permitted in the roof of any Type IB or Type II building (no height restrictions) regardless of the distance from the floor to the roof. Where FRTW is included in a
 
-===== Page 0520 =====
+===== Page 0481 =====
 roof assembly of Type I and II construction as allowed by Item 1.3. Exception 2 requires a minimum Class A roof covering for buildings containing a Group I-2 occupancy. The roof assembly would still be required to comply with applicable fire-resistance-rated protection based on construction type per Table 601.
 
 Finally, Item 1.4 allows FRTW to be used on buildings three stories or less in height for specific exterior features (balconies, decks, porches and stairways). This is consistent with the first exception to Section 705.2.3.1. Its application is limited to three-story or shorter buildings; it is not applicable to the first three stories of taller buildings.
@@ -441,7 +440,7 @@ Concealed spaces and construction: Many combustible materials are used, and allo
 
 Finish and interior materials: Finish materials for floors, walls and ceilings must comply with various provisions of Chapter 8. Allowed materials include combustible
 
-===== Page 0521 =====
+===== Page 0482 =====
 materials, but typically they are limited in flame spread index and smoke generation. Items 5, 7 and 8 address interior finishes. Stages and platforms can be combustible when in compliance with Section 410 (see Item 12). Finally, per Item 6, doors and windows are not among the elements required to be noncombustible.
 
 603.1.1 Ducts. The use of nonmetallic ducts shall be permitted where installed in accordance with the limitations of SBC 501.
@@ -456,7 +455,7 @@ Piping is not addressed by construction-type requirements, and the use of piping
 
 Electrical wiring and equipment are not addressed by construction-type requirements and their use is not controlled by construction-type provisions. NFPA 70, National Electrical Code (or its equivalent in SBC 401), provides requirements for combustible wiring materials that address the issue of flammability and flame spread. This Section clarifies that this chapter is not intended to override those requirements.
 
-===== Page 0522 =====
+===== Page 0483 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -477,7 +476,7 @@ The following resource materials were used in the preparation of the commentary 
 
 8 Wood Construction Data No. 5, Heavy Timber Construction. Washington, DC: American Forest and Paper Association, 2004.
 
-===== Page 0523 =====
+===== Page 0484 =====
 ## TABLES AND FIGURES OF CHAPTER 6
 
 TABLE 601
@@ -486,7 +485,7 @@ FIRE-RESISTANCE RATING REQUIREMENTS FOR BUILDING ELEMENTS (HOURS)
 
 <table><td rowspan="2">BUILDING ELEMENT<td colspan="3">TYPE I<td colspan="3">TYPE II<td colspan="3">TYPE III<td colspan="3">TYPE IV<td colspan="3">TYPE VABABABABABCHTABPrimary Structural frame \( ^{f} \)  (see Section 202)3a,b2a,b,c1b,c0c1b,c03a2a2a2aHT1b,c0Bearing walls
 
-===== Page 0524 =====
+===== Page 0485 =====
 EXAMPLE APPLIES TO BUILDING OF TYPE IB, IIA, IIIA OR VA CONSTRUCTION
 
 FIGURE 601
@@ -495,14 +494,14 @@ PROTECTION OF ROOF CONSTRUCTION
 FIGURE 602.2
 EXAMPLES OF TYPE I AND II CONSTRUCTION
 
-===== Page 0525 =====
+===== Page 0486 =====
 EXAMPLE OF TYPE III CONSTRUCTION
 
 FIGURE 602.4.2.2.2(1)
 
 EXAMPLE OF TYPE IV-B EXPOSED CEILING MASS TIMBER
 
-===== Page 0526 =====
+===== Page 0487 =====
 FIGURE 602.4.2.2.2(2)
 EXAMPLE OF TYPE IV-B EXPOSED WALL MASS TIMBER
 
@@ -510,10 +509,10 @@ FIGURE 602.4.2.2.3
 
 EXAMPLE OF TYPE IV-B EXPOSED MIXED CEILING/WALL MASS TIMBER
 
-===== Page 0527 =====
+===== Page 0488 =====
 FIGURE 602.5
 EXAMPLE OF TYPE V CONSTRUCTION
 
-===== Page 0528 =====
+===== Page 0489 =====
 This page left intentionally blank
-
+===== Page 0490 =====

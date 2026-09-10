@@ -1,4 +1,3 @@
-===== Page 1618 =====
 # CHAPTER 19—CONCRETE
 
 ## * General Comments
@@ -25,7 +24,7 @@ The structural concrete provisions of the code comply strictly with the provisio
 
 This section also clarifies that slabs on grade that are used to transmit vertical loads, lateral forces or both from other parts of the structure to the soil must comply with all the applicable portions of this chapter and SBC 304. There are cases where a slab on grade can be used to transmit lateral forces due to wind or earthquakes into the ground. A common example is a typical pre-engineered metal building in which the shear at the bottom of the
 
-===== Page 1619 =====
+===== Page 1580 =====
 columns is resisted by placing “hairpins” around the column anchor bolts in the footing and extending the hairpins into the slab on grade.
 
 1901.3 Anchoring to concrete. Anchoring to concrete shall be in accordance with SBC 304 as amended in Section 1905, and applies to cast-in (headed bolts, headed studs and hooked J- or L-bolts), post-installed expansion (torque-controlled and displacement-controlled), undercut, screw, and adhesive anchors.
@@ -87,7 +86,7 @@ Exception: Group R-3 detached one- or two-family dwellings are not required to c
 
 This section provides a reference to ACI ITG-7 for precast concrete structural elements with an exception for Group R-3 detached one- or two-family dwellings.
 
-===== Page 1620 =====
+===== Page 1581 =====
 ## SECTION 1902 COORDINATION OF TERMINOLOGY
 
 1902.1 General. Coordination of terminology used in SBC 304 and SBC 301 shall be in accordance with Sections 1902.1.1 and 1902.1.2.
@@ -129,7 +128,7 @@ ASTM E2634 applies to ICF systems that consist of molded EPS insulation panels t
 
 Durability requirements of SBC 304 require the designer to classify concrete into exposure classes based on exposure conditions. The concrete classes must be applied by the designer, regardless of geographic location. The commentary to SBC 304 provides further
 
-===== Page 1621 =====
+===== Page 1582 =====
 discussion to help the designer determine the appropriate class.
 
 1904.2 Nonstructural concrete. The registered design professional shall assign appropriate durability requirements for nonstructural concrete.
@@ -170,7 +169,7 @@ tendency for concrete to develop both plastic and drying shrinkage cracking may 
 
 Section 1908 regulates the materials and test procedures for shotcrete construction. Shotcrete is the commonly accepted and generic name for pneumatically projected mortar or concrete. Terms such as gunite,
 
-===== Page 1622 =====
+===== Page 1583 =====
 sprayed concrete, spraycrete, pneumatically applied mortar and concrete are often used to refer to shotcrete.
 
 ACI 506R, the guide for shotcreting, defines "Shotcrete" as mortar or concrete conveyed through a hose and pneumatically projected at a high velocity onto a surface. The force of the jet impacting on the shotcrete surface compacts the material and, when applied properly, the shotcrete surface will support itself without sagging or sloughing, even for vertical and overhead applications. Shotcrete must conform to the requirements for structural concrete specified in this chapter and SBC 304 unless modified by Section 1908.
@@ -201,7 +200,7 @@ Experience has shown that 65 mm space between Dia 16 bars, and a six-bar diamete
 
 For welded wire fabric ACI 506R recommends a minimum spacing of 50 mm between wires in both directions. The minimum clearance between the reinforcement and the form or other backup surface may vary depending on whether a mortar mix (fine aggregate only) or concrete (fine and coarse aggregate) is used for shotcrete and whether conventional reinforcing steel or welded wire fabric is used.
 
-===== Page 1623 =====
+===== Page 1584 =====
 This spacing should be specified or shown on the construction documents. ACI 506R recommends that no less than a 50 mm clearance should be used for 16 Dia reinforcing bars. The minimum cover for reinforcement must comply with the requirements of SBC 304.
 
 1908.4.3 Splices. Lap splices of reinforcing bars shall utilize the noncontact lap splice method with a minimum clearance of 50 mm between bars. The use of contact lap splices necessary for support of the reinforcing is permitted when approved by the building official, based on satisfactory preconstruction tests that show that adequate encasement of the bars will be achieved, and provided that the splice is oriented so that a plane through the center of the spliced bars is perpendicular to the surface of the shotcrete.
@@ -224,7 +223,7 @@ Rebound is loose aggregate and cement paste that bounces off application surface
 
 Construction joints are generally tapered to a thin edge over a width of approximately 300 mm. square construction joints (nontapered) should be avoided wherever possible in shotcrete construction because they form a trap for rebound. Where the joint will be subjected to compressive stresses, however, square joints are frequently used and, in such cases, care must be taken to avoid or remove trapped rebound at the joint. All joints, tapered or square, must be thoroughly cleaned of loose
 
-===== Page 1624 =====
+===== Page 1585 =====
 material and wetted prior to the application of additional shotcrete.
 
 1908.8 Damage. In-place shotcrete that exhibits sags, sloughs, segregation, honeycombing, sand pockets or other obvious defects shall be removed and replaced. Shotcrete above sags and sloughs shall be removed and replaced while still plastic.
@@ -267,7 +266,7 @@ This section provides basic strength test criteria for shotcrete. Experience has
 
 Frequency of testing is a significant factor in the effectiveness of quality control of concrete. To ensure that test results will be representative of the concrete in the structure, specimens must be taken at the minimum frequency required by this section.
 
-===== Page 1625 =====
+===== Page 1586 =====
 1908.10.2 Panel criteria. When the maximum-size aggregate is larger than 9.5 mm, the test panels shall have minimum dimensions of 450 mm by 450 mm. When the maximum-size aggregate is 9.5 mm or smaller, the test panels shall have minimum dimensions of 300 mm by 300 mm. Panels shall be shot in the same position as the work, during the course of the work and by the nozzlemen doing the work. The conditions under which the panels are cured shall be the same as the work.
 
 When test panels are used, they are required to meet the criteria in this section. Experience has shown that aggregate size has a direct bearing on the ability to produce test panels that accurately portray the condition of in-place shotcrete. Evidence suggests that test panels containing aggregates larger than 9.5 mm must be a minimum of 450 mm square, and that test panels with aggregate 9.5 mm or smaller must be a minimum 300 mm square. The ability of the nozzle operator doing the work also prepares the test panels. Since the position of the work (flat, vertical or overhead) and the method of curing have an impact on the quality of work, they must also be accounted for when making test panels.
@@ -276,6 +275,6 @@ When test panels are used, they are required to meet the criteria in this sectio
 
 In evaluating core test results, the fact that core strengths may not equal the specified compressive strength of concrete,  \( f_{c} \) , should not be a cause for concern, provided they are within the limits specified. It is realistic to expect the compressive strength of cores to be less than  \( f_{c} \)  because the size of the core differs from that of a standard concrete test cylinder, and procedures for obtaining and curing the cores are different. Therefore, the shotcrete can be considered acceptable from the standpoint of strength if test results from the cores are at least 85 percent of  \( f_{c} \)  for the average of three cores and 75 percent of  \( f_{c} \)  for a single core. Cores should be obtained and tested in accordance with ASTM C 42. Cores for compressive strength testing must have a length-to-diameter ratio between 1.0 and 2.10. For ratios less than 1.94, the compressive strength is multiplied by a correction factor (less than 1) given in ASTM C 42 to correlate the strength of the core to that of a standard concrete test cylinder that has a length-to-diameter ratio of 2. Experience has shown that test results from cubes can be held to a higher standard, thus requiring the average of three cubes to equal or exceed  \( f_{c} \)  with no individual cube less than 0.88 \( f_{c} \) . Since the height-to-least-lateral dimension of a cube is 1, ACI 506R indicates that the compressive strength of a cube can be correlated to that of a standard test cylinder by multiplying the test results by 0.85. Either correlated or uncorrelated results for cubes can be used to determine if the specified acceptance criteria are met. Because of the less than delicate nature of the coring and sawing process, this section also permits erratic core and cube strengths to be discarded from the sample under consideration.
 
-===== Page 1626 =====
+===== Page 1587 =====
 This page left intentionally blank
-
+===== Page 1588 =====

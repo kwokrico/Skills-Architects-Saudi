@@ -1,4 +1,3 @@
-===== Page 1904 =====
 # CHAPTER 30—ELEVATORS AND CONVEYING SYSTEMS
 
 ## General Comments
@@ -47,7 +46,7 @@ This chapter provides requirements for building features associated with elevato
 
 This section clarifies what type of features and assistance are required for an emergency, text-based system (consisting of keyboard, visual indicators and buttons) to be used by entrapped deaf, hard of hearing and speech-impaired passengers. The terms “visual text and audible modes” and “live interactive system” are strongly intended to address the need for totally accessible communication in elevators between emergency authorities and individuals who are deaf, hard of hearing or speech impaired. Current technologies should
 
-===== Page 1905 =====
+===== Page 1866 =====
 be able to be readily adapted to meet these requirements.
 
 3001.3 Referenced standards. Except as otherwise provided for in this code, the design, construction, installation, alteration, repair and maintenance of elevators and conveying systems and their components shall conform to the applicable standard specified in Table 3001.3 and ASCE 24 for construction in flood hazard areas.
@@ -66,7 +65,7 @@ In terms of the maintenance of elevators, it should be noted that ASME A17.1/CSA
 
 Section 1110.8 requires elevators that form part of an accessible route to be accessible. Section 1009 provides that elevators may be required to be part of an accessible means of egress from a building. The ICC A117.1 standard addresses the accessibility requirements for elevators, including elevator location and access; operation and leveling; door operation; door size; door protective and reopening devices; door delay (dwell time) from hall and car calls; car inside dimensions, controls and position indicators and signals; telephone or intercom systems; floor coverings; minimum illumination; hall buttons; hall lanterns; door jamb markings; and clearance between sills. This standard provides acceptable and appropriate service for all users and makes multistory buildings accessible and usable by people with physical disabilities. The standard provides requirements for destination-oriented elevators, limited use/limited application elevators (LU/LA), private residential elevators as well as standard passenger elevators. Each type can be used to provide an accessible route. The choice of which type of elevator may be used depends on the limits of their use established in ASME A17.1/CSA B44. For example, private residence elevators may only be used to or in a private dwelling.
 
-===== Page 1906 =====
+===== Page 1867 =====
 3001.5 Change in use. A change in use of an elevator from freight to passenger, passenger to freight, or from one freight class to another freight class shall comply with Section 8.7 of ASME A17.1/CSA B44.
 
 This section is intended to require enforcement of Section 8.7 of ASME A17.1/CSA B44 whenever the elevator changes in use or freight class. The application of these requirements results in an elevator that will operate safely and comply with requirements that are unique to and necessary for the new use or freight class.
@@ -95,7 +94,7 @@ While many elevator hoistway shaft doors are tested and labeled for the 1-hour o
 
 In order to verify that hardware used with elevator doors will not affect their fire-resistance rating, door hardware not specifically exempt by this section is required to be part of the door assembly during the fire test. The devices that are exempt from the fire test have minimum fire and physical
 
-===== Page 1907 =====
+===== Page 1868 =====
 requirements contained in ASME A17.1/CSA B44. Passenger elevator door hardware consists of a header, track hangers, pendant bolts, floor sill with guides, sill support plates, sill brackets, retaining angles and closer assemblies. Each component may bear a separate label, or the assembly may have one label to cover all components. The label should clearly identify the assembly or component to which it applies. Typically, labels are viewed from inside the hoistway.
 
 3002.2 Number of elevator cars in a hoistway. Where four or more elevator cars serve all or the same portion of a building, the elevators shall be located in not fewer than two separate hoistways. Not more than four elevator cars shall be located in any single hoistway enclosure.
@@ -139,7 +138,7 @@ See Commentary Figure 3002.3 for an example of an emergency pictorial sign. Note
 
 3002.4 Elevator car to accommodate ambulance stretcher. Where elevators are provided in
 
-===== Page 1908 =====
+===== Page 1869 =====
 buildings four or more stories above, or four or more stories below, grade plane, not fewer than one elevator shall be provided for fire department emergency access to all floors. The elevator car shall be of such a size and arrangement to accommodate an ambulance stretcher 600 mm by 2100 mm with not less than 125 mm radius corners, in the horizontal, open position and shall be identified by the international symbol for emergency medical services (star of life). The symbol shall be not less than 75 mm in height and shall be placed inside on both sides of the hoistway door frame.
 
 A key aspect of the applicability of this section is limited to situations where elevators are already being provided. This section does not require elevators to be installed but simply specifies size requirements where elevators are provided. This particular section is intended to aid rescue efforts in taller buildings (greater than three stories above or below grade plane). One of the provided elevators must be sized to accommodate a typical ambulance stretcher and emergency personnel. The elevator meeting this requirement does not need to be the same elevator throughout the entire building, but each floor must be served by such an elevator. This becomes more of an issue in very tall buildings that generally do not have any elevators that extend the entire height of the building, or that serve all floors. Often, there are transfer floors to connect different banks of elevators. Additionally, to aid the emergency personnel in identifying which elevator is sized to accommodate a stretcher, the international symbol (star of life) is required to be located on each side of the hoistway door frame.
@@ -163,7 +162,7 @@ Exception: Elevators within open parking garages need not be separated from stai
 
 To avoid the potential of a fire spreading from the elevator or elevator hoistway and affecting an exit stairway, separate protective enclosures are required for each. There is an exception to this section that acknowledges that a separate shaft enclosure is not required for elevators in an open parking garage. This correlates with Section 712.1.10 and Exception 3 of Section 1006.3.1. More specifically,
 
-===== Page 1909 =====
+===== Page 1870 =====
 Section 712.1.10.2 allows elevators in open parking garages without a shaft enclosure. Exception 3 of Section 1006.3.1 allows exit stairways in open parking structures to not be enclosed within a shaft enclosure. Thus, elevators need not be separated from exit stairways in open parking structures as the stairways and elevators do not require a shaft enclosure.
 
 3002.8 Glass in elevator enclosures. Glass in elevator enclosures shall comply with Section 2409.2.
@@ -202,7 +201,7 @@ Note that the requirement of standby power for fire service access elevators and
 
 To allow emergency personnel to provide standby power to any elevator(s) at any time, this section requires a manual means of transferring standby power to all elevators in each bank. This does not mean that all elevators need to be running on standby power at the same time but that all elevators are capable of being switched to standby power individually. This manual transfer system could
 
-===== Page 1910 =====
+===== Page 1871 =====
 assist emergency personnel in evacuating building occupants (see also the requirements in ASME A17.1/CSA B44, Section 2.27.2).
 
 3003.1.2 One elevator. Where only one elevator is installed, the elevator shall automatically transfer to standby power within 60 seconds after failure of normal power.
@@ -235,7 +234,7 @@ Elevators are required to have recall capability to reduce the possibility of ta
 
 When fire departments and other emergency response agencies respond to emergencies, their ability to quickly access the location of the emergency can be the deciding factor of a successful response. Elevators are increasingly being relied on for emergency operations, and their importance has been highlighted by the addition to the code of Section 3007, which requires the installation of fire service access elevators. One of the
 
-===== Page 1911 =====
+===== Page 1872 =====
 difficulties fire service and other emergency response agencies have when accessing facilities and attempting to use elevators is the number of nonstandardized keys that may not be available at the time of response. Even when emergency responders are provided the necessary keys, the correct key may have to be identified from a large collection of keys for any one building. In larger jurisdictions, the sheer number of keys makes possession of the keys unwieldy for the emergency responders. An elevator key is an important tool to fire fighters. The key allows fire fighters to access the interior of the shaft housing of an elevator cabin to initiate rescue in case of a malfunction or the loss of building power. More often, an elevator key is used to capture and control an elevator in emergencies. This section establishes requirements for elevator keys used by the fire service that will only apply to those buildings that have elevators with Phase I or II emergency service or to those buildings equipped with a fire service access elevator. It should be noted that in some jurisdictions the building code and the elevator code are adopted under separate legislation such that one does not take precedence over the other. In these cases the jurisdiction's elevator inspector may be required to enforce the ASME A17.1/CSA B44 requirements for fire fighter keys that are different than those specified in SBC 801.
 
 ## SECTION 3004 CONVEYING SYSTEMS
@@ -258,7 +257,7 @@ The sprinkler draft curtain method is detailed in NFPA 13. The method consists o
 
 The second method is to provide power-operated automatic fire shutters at all floor openings. The rolling shutter completely closes off the opening between floors in the event of a fire. When the shutter is actuated, power to the escalator or moving walk must be automatically disconnected. To provide protection against entrapment of an occupant, the shutter is required to have a sensitive leading edge such that it stops closing when it comes in contact with an obstacle. Once the obstacle is removed, the shutter continues to close. ASME A17.1/CSA B44 does not have requirements for protection against falls at escalator floor openings; rather, it specifies compliance with the provisions of the applicable building code.
 
-===== Page 1912 =====
+===== Page 1873 =====
 3004.2.2 Escalators. Where provided in below-grade transportation stations, escalators shall have a clear width of not less than 0.8 m.
 
 A minimum 0.8 m width for escalators servicing below-grade transportation systems, such as subways, is based on minimum accessibility requirements to permit carrying a person in a wheelchair up a stopped escalator in an emergency.
@@ -291,7 +290,7 @@ A means of access to the elevator machine room, control room, control spaces and
 
 3005.2 Venting. Elevator machine rooms, machinery spaces that contain the driving machine, and control rooms or spaces that contain the operation or motion controller for elevator operation shall be provided with an independent ventilation or air-conditioning system to protect against the overheating of the electrical equipment. The system shall be capable of maintaining temperatures within the range established for the elevator equipment.
 
-===== Page 1913 =====
+===== Page 1874 =====
 Elevator machine rooms, machinery spaces that contain the driving machine, and control rooms or spaces that contain the operation or motion controller for elevator operation sometimes contain equipment that is temperature sensitive. If this equipment is not kept within its safe-temperature range, the possibility exists for a malfunction, which could trap occupants within the elevator. Additionally, if this malfunction occurred during an emergency condition, it could impede emergency personnel in their efforts to perform fire-fighting or rescue duties. ASME A17.1/CSA B44, Section 2.7.9.2, requires a tag in the machine room that specifies the temperature and humidity range required to be maintained for operation of the elevator equipment.
 
 Elevator technology has, in some cases, eliminated machine rooms (machine room less elevators or MRLs), but equipment still exists that may be temperature sensitive. Therefore the language contains several other locations where this venting is required.
@@ -324,7 +323,7 @@ Exception 2 provides that, for buildings four stories or fewer above grade plane
 
 3005.5 Shunt trip. Where elevator hoistways, elevator machine rooms, control rooms and control spaces containing elevator control equipment are
 
-===== Page 1914 =====
+===== Page 1875 =====
 protected with automatic sprinklers, a means installed in accordance with Section 21.4 of NFPA 72 shall be provided to automatically disconnect the main line power supply to the affected elevator prior to the application of water. This means shall not be self-resetting. The activation of automatic sprinklers outside the hoistway, machine room, machinery space, control room or control space shall not disconnect the main line power supply.
 
 This section acknowledges the hazards that a sprinkler system presents to an operating elevator and the elevator equipment contained in the machine room, control room, control space or machinery space. Therefore, the main power supply line to the affected elevator(s) is required to automatically disconnect, and not be reset, before the suppression system is activated.
@@ -377,7 +376,7 @@ Exceptions:
 
 1. Protection of elevator hoistway door openings is not required where the elevator
 
-===== Page 1915 =====
+===== Page 1876 =====
 serves only open parking garages in accordance with Section 406.5.
 
 2. Protection of elevator hoistway door openings is not required at the level(s) of exit discharge, provided the level(s) of exit discharge is equipped with an automatic sprinkler system in accordance with Section 903.3.1.1.
@@ -400,7 +399,7 @@ Exception 3 allows hoistway openings that open to the exterior. Such locations w
 
 Although a specific exception for atrium is not provided, Section 712.1.7 is often considered to allow elevator hoistways located entirely within the atrium to be unenclosed. If an elevator is not required to have a fire-resistance-rated enclosure, it serves no purpose to require a fire-resistance-rated elevator enclosure or hoistway protection.
 
-===== Page 1916 =====
+===== Page 1877 =====
 3006.2.1 Rated corridors. Where corridors are required to be fire-resistance rated in accordance with Section 1020.2, elevator hoistway openings shall be protected in accordance with Section 3006.3.
 
 This section requires protection of elevator hoistway openings based on the requirement for rated corridor construction. To further clarify this intent, Section 1020.2.1 has been referenced as a pointer to these specific lobby requirements. It should be noted that this requirement has limited application. The following is a list of the buildings not already addressed by Section 3006.2 that are required to have rated corridors:
@@ -439,7 +438,7 @@ The second option is also an enclosed elevator lobby. However, unlike Option 1, 
 
 Option 3 eliminates the need for an enclosed lobby, but still requires the additional layer of fire resistance and smoke control. Doors in addition to the normal hoistway door are provided in front of the hoistway opening.
 
-===== Page 1917 =====
+===== Page 1878 =====
 These doors must meet two requirements. First, they must be easily opened in accordance with Section 3002.6. This ensures that if the doors do close, they can be opened by someone who arrives at that level on the elevator, such as fire department personnel. This is very important if the doors are horizontal power-operated doors, such as those in Section 1010.3.3 of the code. Section 3002.6 states that the doors shall be readily openable from the car side without a key, tool, special knowledge or effort. The second requirement is the testing of the additional door or doors. They must be tested in accordance with UL 1784. This test is titled "Air Leakage Tests of Door Assemblies." This test does not provide a fire-resistance rating for the door. It also has no failure criteria as it only measures the leakage rate. The leakage rate for smoke and draft control doors in Section 716.2.2.1.1 is a maximum of 15.24 liters per second per square meter of door opening at 25 pascals pressure. It is assumed that they must meet the leakage rate requirements in Section 716.2.2.1.1 and they must be identified as smoke and draft control doors in accordance with Section 716.2.9.3.
 
 Option 4 allows elevator hoistway pressurization to be used in lieu of enclosed elevator lobbies in all buildings, regardless of height. This is similar to pressurization of interior exit stairways, which is used in lieu of smokeproof enclosures for interior exit stairways in Section 909.20.5. The hoistway pressurization requirements are found in Section 909.21.
@@ -464,7 +463,7 @@ Exceptions:
 
 Section 3007 provides a package of requirements for what is termed a fire service access elevator (FSAE). A minimum of two such elevators is required in buildings with an occupied floor more than 36 m above the lowest level of fire department vehicle access in accordance with Section 403.6.1. These requirements were developed based on a research initiative by the U.S. General Services Administration (GSA) and the National Institute of Standards and Technology (NIST), which
 
-===== Page 1918 =====
+===== Page 1879 =====
 focused on the development of performance requirements for the use of elevators for occupant egress and fire service access in buildings. Section 3007 is a byproduct of this research as well as preliminary information provided by a task group of ASME A17.1/CSA B44 for determining the required system features necessary for safe operation by trained fire fighters during a fire emergency.
 
 The requirements in Section 3007 are intended to provide a reasonable degree of safety for fire fighters operating the fire service access elevator to a location for staging fire fighters and equipment. In a typical situation, the staging area will be set up one or two floors below the fire. The staging location already will have access to an exit stairway and standpipe that will allow for fire-fighting operations to be conducted from just above the staging area.
@@ -497,7 +496,7 @@ This section allows the origin of the fire to be better determined and will assi
 
 This section provides performance-based language to prevent water from the discharge of automatic sprinklers located outside the elevator lobby from infiltrating the hoistway opening. It is important to stress that this requirement is only for protection from sprinkler system water and not water from fire fighter hoses. Also, the language is performance
 
-===== Page 1919 =====
+===== Page 1880 =====
 oriented, as there are several strategies that could be used to address this problem and a single solution may not fit in all situations. Solutions include concepts such as a door sweep, trench drains, sloped floors, curbs and gasketed openings, which may be used individually or in combination. Other methods may also be available to meet this intent. It should be stressed that the intent of this section is focused on the actual hoistway opening versus the walls surrounding the hoistway. The most water-sensitive aspects of the elevator are located at the hoistway opening. Further, this section does not necessarily require that the hoistway opening itself be protected. This protection could come at the entrance to the lobby.
 
 3007.4 Shunt trip. Means for elevator shutdown in accordance with Section 3005.5 shall not be installed on elevator systems used for fire service access elevators.
@@ -530,7 +529,7 @@ As noted in the commentary to Section 3006.1, this particular requirement for an
 
 3007.6.1 Access to interior exit stairway or ramp. The enclosed fire service access elevator
 
-===== Page 1920 =====
+===== Page 1881 =====
 lobby shall have direct access from the enclosed elevator lobby to an enclosure for an interior exit stairway or ramp.
 
 Exception: Access to an interior exit stairway or ramp shall be permitted to be through a protected path of travel that has a level of fire protection not less than the elevator lobby enclosure. The protected path shall be separated from the enclosed elevator lobby through an opening protected by a smoke and draft control assembly in accordance Section 716.2.2.1.
@@ -555,7 +554,7 @@ The requirement for a 3/4-hour door is more restrictive than what is required fo
 
 A minimum lobby size of 14 m² with a minimum dimension of 2.4 m has been included to ensure that the lobby is of adequate size for conducting necessary fire fighter operations. This size was intended for one or more FSAE.
 
-===== Page 1921 =====
+===== Page 1882 =====
 In other words, where there are two FSAE required, the lobby is only required to be 14 m² in area. A majority of fire departments operate with high-rise fire attack teams composed of either three or four fire fighters. The lobby should be large enough to accommodate one team preparing to enter the fire area (floor) and one team needing to withdraw from the fire area, while leaving access to the hoistway and exit enclosure doors clear. A minimum lobby size of 14 m² is intended to meet the above criteria. The minimum dimension of 2.4 m is included to avoid a long, narrow lobby.
 
 3007.6.5 Fire service access elevator symbol. A pictorial symbol of a standardized design designating which elevators are fire service access elevators shall be installed on each side of the hoistway door frame on the portion of the frame at right angles to the fire service access elevator lobby. The fire service access elevator symbol shall be designed as shown in Figure 3007.6.5 and shall comply with the following:
@@ -596,7 +595,7 @@ Exception: Wiring and cables to control signals are not required to be protected
 
 This section provides additional requirements for the protection of specific wiring and cables for each fire service access elevator. Typical building elevators do not require this level of protection for these wires and cables. Several
 
-===== Page 1922 =====
+===== Page 1883 =====
 options are provided. The first requires that critical circuit cables be listed in accordance with UL 2196 and have a fire-resistance rating of at least 2 hours. The second alternative is a listed electrical protective system with a 2-hour rating. The third requires that the wires and cables be protected by construction with at least a 2-hour fire-resistance rating. Note that protection is not required where the wiring or cable serves no purpose during the use of such elevators during Phase II operations. Phase II is the key fire-fighting and rescue aspect of elevator operation.
 
 3007.9 Standpipe hose connection. A Class I standpipe hose connection in accordance with Section 905 shall be provided in the interior exit stairway and ramp having direct access from the enclosed fire service access elevator lobby.
@@ -629,7 +628,7 @@ There are also some instances where elevators were not intended to be included, 
 
 Although elevators are specifically being used for evacuation, that would not prohibit building occupants from taking the exit stairways during a fire. Occupant evacuation elevators are an
 
-===== Page 1923 =====
+===== Page 1884 =====
 option that will decrease the time needed for evacuation and reduce the likelihood of interfering with the fire-fighting and rescue operations.
 
 Note that ASME A17.1/CSA B44 has specific provisions related to occupant evacuation elevators that must also be met. These provisions, which are focused on the operations of the elevators, are found in Section 2.27.11, Occupant Evacuation Operation. This includes provisions such as status indicators and how the elevator operations need to be prioritized.
@@ -660,7 +659,7 @@ This section simply explains that occupant self-evacuation with elevators is an 
 
 This section requires a fire safety and evacuation plan in accordance with Section
 
-===== Page 1924 =====
+===== Page 1885 =====
 404 of SBC 801. In high-rise buildings, occupant evacuation elevators are specifically required to be addressed. Occupant evacuation elevators are not necessarily limited to high-rise buildings and are individually addressed in Section 404. Two resources for discussions on high-rise building evacuation strategies can be found in Egress Design Solutions (Tubbs and Meacham 2007) and SFPE Engineering Guide, Fire Safety for Tall Buildings (SFPE/ICC 2013).
 
 SBC 201 and SBC 801 do not mandate how a building is to be evacuated, but instead provide the elements to assist in evacuation, including proper exit width; limitations on travel distance; life safety features such as sprinklers; and many other elements that assist occupants in exiting a building safely. Therefore, the way in which the elevators are used for evacuation must be tailored to the individual building and occupants. In most cases, when a fire occurs in a high-rise building, the protocol is not to evacuate the entire building but to phase the evacuation and possibly limit it only to the fire floor and the two floors above and below. Therefore, the use of elevators for evacuation must be coordinated with that procedure. An example of how such an operation would work is as follows:
@@ -678,7 +677,7 @@ The use of an occupant self-evacuation elevator is only allowed until the elevat
 
 All high-rise buildings are required to have a supervised sprinkler system. However, Section 3008 can apply to buildings that may or may not require such systems. This section simply ensures that all buildings using this option contain supervised sprinklered systems.
 
-===== Page 1925 =====
+===== Page 1886 =====
 3008.2.1 Prohibited locations. Automatic sprinklers shall not be installed in elevator machine rooms, machinery spaces, control rooms, control spaces and elevator hoist-ways of occupant evacuation elevators.
 
 There are a few locations wherein sprinklers may be a detriment to the use of elevators for evacuation. If sprinklers are located in a machine room, machine space, control room or control space and they activate, damage to the elevators may occur and threaten the safety of building occupants. Additionally, such spaces should be protected by smoke detection, which would initiate Phase I recall prior to sprinkler activation. See also the commentary to Section 903.3.1.1.1, Exception 6.
@@ -705,7 +704,7 @@ The code requires special structural provisions for exit stairways and elevator 
 
 3008.6 Occupant evacuation elevator lobby. Occupant evacuation elevators shall open into an
 
-===== Page 1926 =====
+===== Page 1887 =====
 enclosed elevator lobby in accordance with Sections 3008.6.1 through 3008.6.6. Egress is permitted through the elevator lobby in accordance with Item 1 of Section 1016.2.
 
 One of the concerns when using elevators for evacuation is the protection of occupants while they wait for elevators. Therefore, an enclosed elevator lobby is offered to occupants. As will be seen, these requirements have some similarities to the lobbies required for fire service access elevators. A major difference, however, is that lobbies be provided for all passenger elevators for general public use, not simply for one elevator designated as a fire service access elevator.
@@ -733,7 +732,7 @@ Exception: Enclosed occupant evacuation elevator lobbies are not required at the
 
 The enclosure rating is the same as that required for the fire service access elevator lobby, which is a 1-hour smoke barrier. A smoke barrier provides both a fire-resistance rating and an increased level of protection from smoke. This is more specific and restrictive than the hoistway opening protection requirements found in Section 3006.3. Again, the use of elevators for evacuation makes
 
-===== Page 1927 =====
+===== Page 1888 =====
 lobbies more critical, as they are now part of the life safety systems of a building.
 
 Similar to the fire service access elevators, there is a single exception to the enclosure requirement. In the case of occupant evacuation elevators, this exception is at the level of exit discharge.
@@ -776,7 +775,7 @@ In addition, wheelchair space is required as follows:
 
 Since this is such a departure from what the general public has been trained to do during a fire emergency, signage is imperative to let
 
-===== Page 1928 =====
+===== Page 1889 =====
 occupants know that elevators are available for evacuation during a fire. Occupants have been historically told to take the exit stairways during a fire. Additionally, only some buildings will have this feature, so signage needs to differentiate from buildings that do not anticipate this type of evacuation procedure.
 
 3008.6.6 Two-way communication system. A two-way communication system shall be provided in each occupant evacuation elevator lobby for the purpose of initiating communication with the fire command center or an alternate location approved by the fire department. The two-way communication system shall be designed and installed in accordance with Sections 1009.8.1 and 1009.8.2.
@@ -819,7 +818,7 @@ These requirements are almost identical to those for fire service access elevato
 
 The calculation of standby power loads must take into consideration the number of occupant evacuation elevators. The number of occupant
 
-===== Page 1929 =====
+===== Page 1890 =====
 evaluation elevators must comply with Section 3008.1.1.
 
 3008.8.2 Protection of wiring or cables. Wires or cables that are located outside of the elevator hoistway, machine room, control room and control space and that provide normal or standby power, control signals, communication with the car, lighting, heating, air conditioning, ventilation and fire-detecting systems to occupant evacuation elevators shall be protected using one of the following methods:
@@ -846,7 +845,7 @@ In addition to the normal requirements associated with emergency voice/alarm com
 
 This section prohibits any Group H occupancies in buildings that allow the use of elevators for evacuation. This is an added precaution in buildings allowing elevators for evacuation. It simply reduces the risk of fire and other hazardous conditions that could occur in a building.
 
-===== Page 1930 =====
+===== Page 1891 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -861,7 +860,7 @@ The following resource materials were used in the preparation of the commentary 
 
 5 Tubbs, J. and B. Meacham. Egress Design Solutions, A Guide to Evacuation and Crowd Management Planning. Hoboken, NJ: John Wiley and Sons, 2007.
 
-===== Page 1931 =====
+===== Page 1892 =====
 ## TABLES AND FIGURES OF CHAPTER 30
 
 TABLE 3001.3
@@ -874,7 +873,7 @@ FIGURE 3002.3
 
 ELEVATOR CORRIDOR CALL STATION PICTOGRAPH
 
-===== Page 1932 =====
+===== Page 1893 =====
 FIGURE 3002.4(1)
 
 EXAMPLES: ELEVATOR CAR SIZING – 1600 KG PASSENGER ELEVATOR
@@ -883,18 +882,18 @@ FIGURE 3002.4(2)
 
 EXAMPLES: ELEVATOR CAR SIZING – 1800 KG PASSENGER ELEVATOR
 
-===== Page 1933 =====
+===== Page 1894 =====
 FIGURE 3002.6
 ADDITIONAL DOOR IN FRONT OF HOISTWAY
 
-===== Page 1934 =====
+===== Page 1895 =====
 FIGURE 3004.2.1
 DRAFT AND SPRINKLER WATER CURTAIN
 
-===== Page 1935 =====
+===== Page 1896 =====
 
 
-===== Page 1936 =====
+===== Page 1897 =====
 <table><td colspan="3">LOBBY REQUIREMENT COMPARISONElement of LobbyFire Service Access Elevator (3007)Occupant Evacuation Elevators (3008)Lobby Size14 m minimum with 2.4-m minimum dimension0.3 m per person for 25% of occupants and 0.75-m by 1.2-m wheelchair for each 50 occupantsLobby EnclosureNot required at level(s) of exit dischargeNot required at level(s) of exit dischargeDoor3/4-hour door tested without bottom sealAutomatic closing 3/4-hour door with a vision panel tested without bottom sealWall1-hour smoke barrier1-hour smoke barrierAccessDirect access to exit enclosureDirect access to exit enclosure</table>
 
 FIGURE 3007.6
@@ -904,6 +903,6 @@ LOBBY COMPARISON TABLE – FIRE SERVICES ACCESS ELEVATORS AND OCCUPANT EVACUATIO
 FIGURE 3007.6.5
 FIRE SERVICE ACCESS ELEVATOR SYMBOL
 
-===== Page 1937 =====
+===== Page 1898 =====
 This page left intentionally blank
-
+===== Page 1899 =====

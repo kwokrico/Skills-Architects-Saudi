@@ -1,4 +1,3 @@
-===== Page 1792 =====
 # CHAPTER 25—GYPSUM BOARD, GYPSUM PANEL PRODUCTS AND PLASTER
 
 ## General Comments
@@ -46,7 +45,7 @@ Chapter 25 provides the minimum design requirements through referenced and indus
 
 Chapter 25 includes the requirements that govern the materials, design, construction, quality and application for interior and exterior gypsum board, gypsum panel products, plaster products and reinforced gypsum concrete. Although these products are most commonly used as interior or exterior finished wall and ceiling coverings, proper design and application are necessary to provide weather resistance and required fire protection for structural and nonstructural building components, and meet structural requirements.
 
-===== Page 1793 =====
+===== Page 1754 =====
 for gypsum board and plaster products and assemblies.
 
 Provisions for the quality, construction and labeling of all gypsum panel products and plaster materials used in the construction of wall and ceiling coverings are included in this chapter. Methods of fastening and, in the case of plaster, the permitted materials for lath, plaster and aggregate in all buildings and structures are also addressed. In general, all gypsum board and plaster materials are required to conform to the applicable standards as referenced in this chapter.
@@ -77,7 +76,7 @@ Plaster wall and ceiling assemblies as well as gypsum board wall and ceiling ass
 
 Section 2504 and the referenced standards, structural limitations and requirements addressed elsewhere define the minimum requirements for the structural members supporting the weight of gypsum board, gypsum panel products and plaster where used in the construction of walls and ceilings. Vertical assemblies (walls and partitions) must be designed in accordance with the engineering chapters of the code for proper structural support of gypsum board or plaster wall covering. If the wall or partition construction and assembly are not designed to resist the loads prescribed in the code, the wall
 
-===== Page 1794 =====
+===== Page 1755 =====
 covering materials will perform inadequately. The general design provisions of Chapter 16 and the deflection limitations are particularly important in this regard.
 
 The code requirements for the design and framing of horizontal assemblies (ceilings) are intended to achieve the same results as described for vertical assemblies. Gypsum board and plaster ceilings are generally supported by a suspended metal grid framing system of metal channels or T-bars suspended by steel wires tied to the structure above. The ceiling covering may also be fastened directly to the structural framing member or furring, which is fastened to the structural frame. All ceiling support systems must comply with the structural load requirements of Chapter 16.
@@ -107,7 +106,7 @@ Care must be taken when selecting gypsum board, gypsum panel products or plaster
 
 Shear walls designed to resist wind and seismic loads, constructed of light-gage steel stud framing members and sheathed with gypsum board or gypsum panel product are permitted by the code. Structural design guidelines and construction requirements for these shear walls are provided in Section 2211.1.1. Limitations for basic seismic force-resisting systems are found in Section 12.2.1 of SBC 301.
 
-===== Page 1795 =====
+===== Page 1756 =====
 ## SECTION 2506 GYPSUM BOARD AND GYPSUM PANEL PRODUCT MATERIALS
 
 2506.1 General. Gypsum board, gypsum panel products and accessories shall be identified by the manufacturer's designation to indicate compliance with the appropriate standards referenced in this section and stored to protect such materials from the weather.
@@ -126,7 +125,7 @@ Table 2506.2 provides a list of the materials and accessories recognized by the 
 
 In recent years, the gypsum industry has replaced several individual gypsum board product standards with the "umbrella" standard, ASTM C1396, Specification for Gypsum Board.
 
-===== Page 1796 =====
+===== Page 1757 =====
 By including ASTM C920, the code recognizes elastomeric joint sealants as an acceptable alternative to the traditional joint tape and compound. Some fire-resistance-rated assemblies have been successfully tested utilizing joints sealed with the elastomeric joint sealant material. The use of these materials must also comply with all applicable requirements in other parts of the code.
 
 2506.2.1 Other materials. Metal suspension systems for acoustical and lay-in panel ceilings shall comply with ASTM C635 and Section 13.5.6 of SBC 301 for installation in high seismic areas.
@@ -153,7 +152,7 @@ This section contains the referenced standards and requirements for the proper i
 
 This section references Table 2506.2 for the appropriate materials required in gypsum board, gypsum panel product and gypsum plaster construction, as well as the
 
-===== Page 1797 =====
+===== Page 1758 =====
 corresponding material standard. Table 2508.1 addresses the appropriate installation standards required for use in gypsum construction. Gypsum board or gypsum panel product in fire-resistance-rated assemblies is to be installed in accordance with the fastening schedule utilized in the tested assembly. The type and spacing of the fasteners are reflected in the fire test reports of various assemblies, including the summary of fire tests contained in various resource documents that compile summaries of fire test results, such as UL Fire Resistance Directory or the Gypsum Association's Fire Resistance Design Manual. Refer to Chapter 7 and its commentary for additional information related to fire-resistance-rated assemblies.
 
 Gypsum plaster is available in several forms and is designed for a variety of applications, including those where fire protection of building components, construction of fire-resistance-rated assemblies within the building or control of sound transmission is needed. Gypsum plaster can be applied using a two-or three-coat method, depending on the backing or lathing system. Gypsum plaster provides a hard, smooth finish surface that will readily receive most decorative finishes, such as paint, vinyl wall fabric, wallpaper and textured paint. Various aggregates can be added to the plaster composition to achieve different surface textures, from a smooth towled to a heavily textured finish.
@@ -174,7 +173,7 @@ The application of gypsum board and gypsum panel products is specified in this c
 
 Framing: As with any gypsum board or gypsum sheet product, it is critical to inspect the framing on which the gypsum material is to be attached. Finishing of gypsum board will be made extremely difficult when installed over unlevel, unplumb, out-of-square or structurally inadequate framing. All
 
-===== Page 1798 =====
+===== Page 1759 =====
 of these concerns must be satisfied before the installation of any gypsum board product can begin. Gypsum board can be attached to a variety of framing members, including but not necessarily limited to, wood or metal studs; joists and rafters; suspended metal-frame ceiling systems and wood or metal furring on concrete or masonry walls. Framing systems that are not installed square, level and plumb will create stress points where the gypsum board is attached to the framing. Stress points can cause the gypsum board to crack, shear or delaminate. This can become a significant issue where fire-resistance-rated assemblies are compromised.
 
 - Fastening: The type of fastening devices and methods for attaching gypsum board to framing are dependent on the type of framing system being used and the type of assembly being constructed. Screws, nails and construction adhesives are approved types of fasteners. Fasteners are to be selected and installed as required by the specifications referenced in GA 216, except as required elsewhere in the code for fire-resistance-rated assemblies, shear wall construction or where more restrictive requirements are provided by the referenced standards listed in Chapter 35.
@@ -195,7 +194,7 @@ This section permits the elimination of unnecessary fastening of gypsum board in
 
 This mandatory scoping provision clarifies that there are two separate adhesive standards listed in Table 2506.2 and that apply to different types of products, ASTM D6464 for expandable foam adhesives and ASTM C557.
 
-===== Page 1799 =====
+===== Page 1760 =====
 for all other types. Additionally, this section requires approved fastening methods for gypsum products used in ceiling assemblies.
 
 2508.5 Joint treatment. Gypsum board and gypsum panel product fire-resistance-rated assemblies shall have joints and fasteners treated.
@@ -233,7 +232,7 @@ Generally, a gypsum board or gypsum panel product ceiling does not serve as a lo
 
 Table 2508.6 provides the shear capacity that is to be used in designing a horizontal gypsum board or gypsum panel product ceiling diaphragm. Since the material thickness and fastener size do not vary, the capacity is strictly a function of the framing member spacing. Further qualifications on the tabulated shear capacities that are stated in the footnotes include: ceiling diaphragm capacities are not cumulative with other diaphragm capacities; the capacities given are applicable to short-term loads caused by wind and earthquakes; and, in structures classified as Seismic Design Category D, E or F, the capacities must be reduced by 50 percent.
 
-===== Page 1800 =====
+===== Page 1761 =====
 2508.6.1 Diaphragm proportions. The maximum allowable diaphragm proportions shall be 1½:1 between shear resisting elements. Rotation or cantilever conditions shall not be permitted.
 
 Limiting the diaphragm proportions and prohibiting cantilevers and rotation serves to limit the deflection and distortion of the ceiling diaphragm [see Commentary Figure 2508.6(1)].
@@ -266,7 +265,7 @@ Wet areas at interior locations, such as those identified in Section 1209.2, mus
 
 In areas that have routine exposure to heavy concentrations of water, it is necessary to use materials that are resistant to moisture as a backing for tile. Table 2509.2 lists materials for use as a base for wall tile in tub and shower areas and wall and ceiling panels in shower areas. The code also requires that moisture-resistant gypsum board (green board) is to be used as a base for ceramic and other hard tiles for water closet compartment walls. It can be used in these locations because of its resistance to incidental moisture exposure. All joints in gypsum board that will be covered by tile or wall panels must be taped and finished even though they will be unexposed to view when the installation of the wall-covering material is complete. This is necessary to prevent moisture from migrating through the unfinished joints and causing damage to the gypsum board and the wall-framing system. Corrosion-resistant fasteners must be used in wet areas.
 
-===== Page 1801 =====
+===== Page 1762 =====
 This table lists the materials, and the applicable referenced standard for each, that are recognized for use as a base for wall tile in tub and shower areas and wall and ceiling panels in shower areas.
 
 2509.3 Limitations. Water-resistant gypsum backing board shall not be used in the following locations:
@@ -303,7 +302,7 @@ Table 2511.1.1 also refers to ASTM C1063 as the standard specification for the i
 
 Because of the amount of water that is present in plaster when it is mixed and applied to a surface, all metal components and
 
-===== Page 1802 =====
+===== Page 1763 =====
 accessories, such as metal lath; screws; screeds; grounds; metal runners at the edges of the plaster; expansion and control joint molding; or any other metal component that will be in contact with the plaster, must be protected from corrosion and rusting from prolonged contact with wet plaster. Corrosion of metal components will cause failure and create voids in the plaster that will allow moisture to get into the wall and cause damage to the structural and nonstructural elements of the building. For these reasons, the code requires metal components made of corrosion-resistant materials. Table 2507.2 provides a listing of the required material standards for lath and related accessories.
 
 2510.5 Backing. Backing or a lath shall provide sufficient rigidity to permit plaster applications.
@@ -332,7 +331,7 @@ Because of its excellent water-resistant properties, cement plaster is the only 
 
 Gypsum lath and gypsum wallboard are permitted to be used as a backing for cement plaster when a water-resistive barrier, such as Grade D building paper, is installed at the back of the lath or to the face of the gypsum board to prevent the cement plaster from contacting the gypsum backing. The building paper must be securely attached to the face of the gypsum board before installing the self-furring metal lath or self-furring wire fabric to create a water-resistive barrier. Items 1 and 2 of the exception indicate locations where this may be applied.
 
-===== Page 1803 =====
+===== Page 1764 =====
 2510.5.2.2 Gypsum sheathing backing. Gypsum sheathing is permitted as a backing for metal or wire fabric lath and cement plaster on walls. A water-resistive barrier shall be provided in accordance with Section 2510.6.
 
 Gypsum board sheathing is permitted to be used as a backer for cement plaster when installed with a water-resistive barrier as described in Section 2510.5.2.1 and as required in Section 2510.6.
@@ -367,7 +366,7 @@ Moist (A) or marine (C) climate areas typically have the greatest susceptibility
 
 2510.7 Preparation of masonry and concrete. Surfaces shall be clean, free from efflorescence, sufficiently damp and rough for proper bond. If the surface is insufficiently rough, approved bonding agents or a Portland cement dash bond coat mixed in proportions of not more than two parts volume of sand to one part volume of Portland cement or plastic cement shall be applied. The dash bond coat shall be left undisturbed and shall be moist cured not less than 24 hours.
 
-===== Page 1804 =====
+===== Page 1765 =====
 The masonry surface must be properly prepared to receive the cement plaster base coat to ensure proper bond between the masonry base and the plaster. Masonry surfaces must be clean, damp, free of dust and efflorescence and reasonably flat, without excessive protrusions or indentations. These irregularities will affect the evenness and uniform thickness of the finished plaster. Mortar joints should be struck flush to help minimize any surface irregularities.
 
 Masonry bases for plaster have varying degrees of suction (water absorption rate) but generally provide a good adhesive as well as mechanical bond. Most masonry bases have enough suction so that special bonding agents will not be required to achieve the adequate bond between the plaster and the base. Where denser and harder masonry materials that have very low suction characteristics are used, preparation of the surface, similar to that of concrete, may be necessary. Such preparation can include mechanical scoring or the use of chemical bonding agents.
@@ -394,7 +393,7 @@ Interior surfaces are all surfaces, exposed and unexposed to view, on the inside
 
 Gypsum veneer plaster, as specified in ASTM C843, is specifically designed to be applied as a one coat plaster and is recognized by the code for that application. Gypsum veneer plaster must be applied over a solid base such as gypsum board lath, gypsum base for veneer plaster, concrete or concrete unit masonry. Although gypsum veneer plaster is designed to be applied in one coat, it can be applied in two coats, as long as the maximum thickness does
 
-===== Page 1805 =====
+===== Page 1766 =====
 not exceed 6 mm. Gypsum veneer plaster provides a hard, smooth finish surface, much like three-coat gypsum plaster, that will readily receive a variety of decorative finishes.
 
 Any one-coat system must be applied over a solid base in accordance with the code, a referenced standard or the product manufacturer's instructions.
@@ -422,7 +421,7 @@ Where a concrete ceiling is to receive a plaster finish, the code requires a tot
 
 2511.5 Wet areas. Showers and public toilet walls shall conform to Sections 1210.2 and 1210.3. Where wood frame walls and partitions are covered on the interior with cement plaster or tile of similar material and are subject to water splash, the framing
 
-===== Page 1806 =====
+===== Page 1767 =====
 shall be protected with an approved moisture barrier.
 
 Wet areas at interior locations such as those identified in Sections 1210.2 and 1210.3 must be protected from moisture by non-absorbent wall or ceiling material. Cement plaster (gypsum plaster is not permitted in wet areas) and tile or other like materials will provide moisture protection for the wall surface, provided an additional waterproofing membrane is installed where the wall is constructed of wood framing.
@@ -445,7 +444,7 @@ The code requires that the exterior plaster be installed to completely cover, bu
 
 Water and moisture can penetrate an exterior plaster wall for a variety of reasons and in a number of ways. It is expected that some moisture will penetrate the plaster in an exterior wall; therefore, the design of the wall should include a weep screed, which will provide a way to release the moisture (see Commentary Figure 2512.1.2). Once water or moisture penetrates the plaster, it will migrate down the exterior wall face of the water-resistive barrier until it reaches the sill plate or mud sill. At this point, the water will seek a way out of the wall. If the exterior plaster system is not detailed and constructed with provisions to allow the
 
-===== Page 1807 =====
+===== Page 1768 =====
 moisture to escape to the exterior, it will find its own way out. This exit will almost certainly be through the interior of the wall and cause leaking and damage to the interior of the building. For this reason, the code requires a continuous weep screed at the bottom of exterior walls to permit the moisture to escape to the exterior of the building.
 
 2512.2 Plasticity agents. Only approved plasticity agents and approved amounts thereof shall be added to Portland cement or blended cements. Where plastic cement or masonry cement is used, additional lime or plasticizers shall not be added. Hydrated lime or the equivalent amount of lime putty used as a plasticizer is permitted to be added to cement plaster or cement and lime plaster in an amount not to exceed that set forth in ASTM C926.
@@ -471,7 +470,7 @@ Sufficient time between coats is to be allowed to permit each coat to cure or de
 
 The timing between coats will vary with climate conditions and the type of plaster base being used. Table 2512.6 specifies the minimum curing times between coats; however, temperature and relative humidity will extend or
 
-===== Page 1808 =====
+===== Page 1769 =====
 reduce the curing time required between consecutive coats. Cold or wet weather will increase the required curing time, while hot or dry weather will shorten it. Moderate changes in temperature and humidity can be controlled by providing additional heating during cold and damp weather, and by reducing the loss of moisture by prewetting during hot or dry weather.
 
 All the conditions mentioned above must be taken into consideration when selecting the most appropriate method of curing based on the application being considered and the job conditions present during the curing process. Any of the three curing methods listed below, or any combination of the three, are permitted by the code:
@@ -500,7 +499,7 @@ When applied as specified in ASTM C926, the complete curing of the first (scratc
 
 2512.9 Finish coats. Cement plaster finish coats shall be applied over base coats that have been in place for the time periods set forth in ASTM C926. The third or finish coat shall be applied with sufficient material and pressure to bond and to cover the brown coat and shall be of sufficient thickness to conceal the brown coat.
 
-===== Page 1809 =====
+===== Page 1770 =====
 The base coats in plaster work provide the strength for the plaster membrane but generally do not provide a proper texture for a finished surface. Therefore, a thin, veneer-like coat of plaster or stucco is applied to the base coats as a finish coat. The finish coat can be applied as a textured, ornamental or decorative finish, or it can be applied as a smooth, flat surface appropriate to receive paint, wallpaper, applied textured finishes or a variety of architectural finishes. Finish plaster coats must be allowed to properly cure before applying any adhered or wet finishes.
 
 ## SECTION 2513 EXPOSED AGGREGATE
@@ -532,7 +531,7 @@ For the increased plasticity required of the bedding coat on an interior applica
 
 The requirements for the scratch coat used as part of the exposed aggregate plaster are the same as those for other scratch coats described and specified elsewhere in the code. The bedding coat may be used as the second
 
-===== Page 1810 =====
+===== Page 1771 =====
 coat, provided the total plaster thicknesses required in this section are maintained through the entire system.
 
 2513.5 Bases. Exposed aggregate plaster is permitted to be applied over concrete, masonry, cement plaster base coats or gypsum plaster base coats installed in accordance with Section 2511 or 2512.
@@ -571,7 +570,7 @@ The design and installation of reinforced gypsum concrete roof decks must comply
 
 This section provides an exception to the ASTM C956 minimum 50 mm-thickness requirement for reinforced gypsum concrete roof decks. The design live load mentioned in Item 4 should be interpreted to mean the larger of the design roof live load.
 
-===== Page 1811 =====
+===== Page 1772 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -590,7 +589,7 @@ The following resource materials were used in the preparation of the commentary 
 
 7 GA 216-13, Application and Finishing of Gypsum Panel Products. Hyatteville, MD: Gypsum Association, 2013.
 
-===== Page 1812 =====
+===== Page 1773 =====
 ## TABLES AND FIGURES OF CHAPTER 25
 
 TABLE 2506.2
@@ -605,7 +604,7 @@ LATH, PLASTERING MATERIALS AND ACCESSORIES
 
 <table>MATERIALSTANDARDAccessories for gypsum veneer baseASTM C1047Blended cementASTM C 595Cold-formed steel studs and track, structuralAISI S240Cold-formed steel studs and track, nonstructuralAISI S220Exterior plaster bonding compoundsASTM C 932Hydraulic cementASTM C1157; C1600Gypsum casting and molding plasterASTM C 59Gypsum Keene&#x27;s cementASTM C 61Gypsum base for veneer plastersASTM C 588Gypsum plasterASTM C 28Gypsum veneer plasterASTM C 587Interior bonding compounds, gypsumASTM C 631Lime plastersASTM C 5; C 206Masonry cementASTM C 91Metal lathASTM C 847Plaster aggregatesSandASTM C 35; C 897PerliteASTM C 35VermiculiteASTM C 35Plastic cementASTM C 1328Portland cementASTM C 150Steel screwsASTM C 1002; C 954Welded wire lathASTM C 933Woven wire plaster baseASTM C 1032</table>
 
-===== Page 1813 =====
+===== Page 1774 =====
 TABLE 2508.1
 
 INSTALLATION OF GYPSUM CONSTRUCTION
@@ -637,7 +636,7 @@ INSTALLATION OF PLASTER CONSTRUCTION
 
 <table>MATERIALSTANDARDGypsum plasterASTM C 842Gypsum veneer plasterASTM C 843Interior lathing and furring (gypsum plaster)ASTM C 841Lathing and furring (cement plaster)ASTM C 1063Portland cement plasterASTM C 926Steel framingASTM C 754; C 1007</table>
 
-===== Page 1814 =====
+===== Page 1775 =====
 TABLE 2512.6
 
 CEMENT PLASTERS
@@ -654,11 +653,11 @@ FIGURE 2504.1.2(1)
 
 STUDLESS PLASTER PARTITION WITH GYPSUM BOARD LATH
 
-===== Page 1815 =====
+===== Page 1776 =====
 FIGURE 2504.1.2(2)
 STUDLESS PLASTER PARTITION WITH RIBBED METAL LATH
 
-===== Page 1816 =====
+===== Page 1777 =====
 FIGURE 2508.6(1)
 HORIZONTAL GYPSUM BOARD CEILING DIAPHRAGM CONSTRUCTION
 
@@ -666,18 +665,18 @@ FIGURE 2508.6(2)
 
 PARTITION SUPPORTED LATERALLY BY GYPSUM BOARD CEILING DIAPHRAGM
 
-===== Page 1817 =====
+===== Page 1778 =====
 FIGURE 2508.6.3
 PERIMETER BLOCKING
 
 FIGURE 2510.5
 THREE-COAT PLASTER ON UNSHEATHED EXTERIOR STUD WALL
 
-===== Page 1818 =====
+===== Page 1779 =====
 FIGURE 2511.1(1)
 THREE-COAT PLASTER ON INTERIOR STUD WALL
 
-===== Page 1819 =====
+===== Page 1780 =====
 FIGURE 2512.1
 THREE-COAT PLASTER ON EXTERIOR STUD WALL
 
@@ -685,6 +684,6 @@ FIGURE 2512.1.2
 
 WEEP SCREED FOR EXTERIOR PLASTER ON STUD WALL AT SLAB ON GRADE
 
-===== Page 1820 =====
+===== Page 1781 =====
 This page left intentionally blank
-
+===== Page 1782 =====

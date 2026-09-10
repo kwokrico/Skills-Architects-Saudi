@@ -1,4 +1,3 @@
-===== Page 0070 =====
 # CHAPTER 2—DEFINITIONS
 
 ## General Comments
@@ -35,7 +34,7 @@ The intent of this statement is that a dictionary definition may suffice, provid
 
 Care offered on a 24-hour basis is used to differentiate groups and levels of protection between institutional facilities that typically house care recipients for more than a day, such as hospitals, detoxification facilities, foster care and nursing homes, from other care facilities that keep care recipients for only part of a day, such as day cares, clinics, day surgery centers and outpatient facilities. To better understand how these concepts work together, see the definitions for "Ambulatory care facility," "Custodial care," "Personal care," "Medical care" and "Incapable of self-preservation." Facilities that have care recipients
 
-===== Page 0071 =====
+===== Page 0032 =====
 /residents/customers who typically stay for 24 hours or more are considered to be providing care on a 24-hour care basis. However, a facility that operates 24 hours a day, such as a day care or an urgent care facility, would not be considered as providing care on a 24-hour basis provided that the clients did not stay 24 hours, but instead were in and out of the facility similar to one that closed for the night.
 
 AAC MASONRY. Masonry made of autoclaved aerated concrete (AAC) units, manufactured without internal reinforcement and bonded together using thin- or thick-bed mortar.
@@ -65,7 +64,7 @@ ACCESSIBLE UNIT. A dwelling unit or sleeping unit that complies with this code a
 
 There are three levels of accessibility described in the code pertaining to dwelling units: Accessible units (always spelled with a capital "A"), Type A units and Type B units. Accessible units are required to be constructed as fully accessible, meaning all required features are present at first occupancy. Unlike Type A and Type B units, Accessible units have no features left as adaptable. Accessible units provide a "higher" level of accessibility than
 
-===== Page 0072 =====
+===== Page 0033 =====
 Type A and Type B units and are mandated in all Group I occupancies (as a percentage), in Group R-1 occupancies (per Table 1108.6.1.1), in most Group R-2 congregate living (per Table 1108.6.1.1) and in Group R-4 (at least one unit for Group 1 and two units for Group 2). The technical criteria for Accessible dwelling units are identified in Section 1102 of the 2017 ICC A117.1, whereas in the 1998 ICC A117.1 they were spread throughout Chapters 1 through 9. Also see the commentary to the definitions of “Dwelling unit,” “Sleeping unit,” “Type A unit” and “Type B units,” and Section 1108.2.
 
 ACCREDITATION BODY. An approved, third-party organization that is independent of the grading and inspection agencies, and the lumber mills, and that initially accredits and subsequently monitors, on a continuing basis, the competency and performance of a grading or inspection agency related to carrying out specific tasks.
@@ -108,7 +107,7 @@ LEVEL 3 AEROSOL PRODUCTS. Those with a total chemical heat of combustion that is
 
 The code is intended to regulate those aerosol products that contain a flammable propellant
 
-===== Page 0073 =====
+===== Page 0034 =====
 such as butane, isobutane or propane. An aerosol product such as whipped cream is a water-based material with a nonflammable propellant (nitrous oxide) and would, therefore, not be regulated as a hazardous material. The contents of an aerosol container may be dispensed in the form of a mist spray, foam, gel or aerated powder.
 
 Because of the wide range of flammability of aerosol products, a classification system was established to determine the required level of fire protection. Categories are defined according to the aerosol's chemical heat of combustion expressed in kilo joules gram (KJ/g). Aerosol category classifications of Levels 1, 2 and 3 are used to avoid confusion with flammable liquid classifications.
@@ -142,7 +141,7 @@ An air-supported structure identifies those membrane structures that are complet
 
 A double-skin, air-supported structure contains multiple layers of membrane sheathing. The membranes are usually separated by enough distance to allow for pressurized air or other
 
-===== Page 0074 =====
+===== Page 0035 =====
 materials to be inserted between the plies. The pressurized air or other materials usually serve to increase the insulating and acoustical properties.
 
 A single-skin, air-supported structure consists of just one membrane covering that is directly supported by the interior pressurized air. No other membranes are provided for insulating or acoustical purposes. where the membrane covering consists of several laminated plies, such an arrangement is still considered a single-skin, air-supported structure.
@@ -171,7 +170,7 @@ ALLOWABLE STRESS DESIGN. A method of proportioning structural members, such that
 
 This definition describes the allowable stress design (ASD) method, which is one of the design approaches recognized under the code in Section 1604.1. In this approach, the computed stresses determined from the unfactored, or nominal, loads (see the definition for “Nominal loads”) cannot exceed allowable stresses, which provide a factor of safety. The material chapters of the code specify either the allowable stresses for a given material or, in some cases, provide allowable capacities of specific assemblies, such as the
 
-===== Page 0075 =====
+===== Page 0036 =====
 wood structural panel shear wall capacities specified in Chapter 23.
 
 ALTERATION. Any construction or renovation to an existing structure other than repair or addition.
@@ -199,7 +198,7 @@ ANNULAR SPACE. The opening around the penetrating item.
 
 The annular space is the space created between the outer surface of a penetrating item and the construction penetrated. Where left unfilled, the space can provide a means of free passage for smoke, fire and products of combustion [see Commentary Figure 202(3) for an example of an annular space]. Sections 714.4.1, 714.4.2, 714.5.1.1 and 714.5.1.2 contain the requirements for protection of
 
-===== Page 0076 =====
+===== Page 0037 =====
 annular spaces. Tested and listed through-penetration firestop systems (see Sections 714.4.1.2 and 714.5.1.2), which are commonly used to seal these annular spaces, generally specify maximum and minimum allowable annular spaces to ensure that the intended fire-resistance rating is achieved. The minimum and maximum annular spaces for a penetrating item are frequently not equal, as penetrating items are often located eccentrically in the hole (i.e., not perfectly centered).
 
 ANNUNCIATOR. A unit containing one or more indicator lamps, alphanumeric displays or other equivalent means in which each indication provides status information about a circuit, condition or location.
@@ -233,7 +232,7 @@ The net cross-sectional area encompasses the area of units, grout and mortar con
 
 AREA, BUILDING. The area included within surrounding exterior walls (or exterior walls and fire walls) exclusive of vent shafts and courts. Areas of the building not provided with surrounding
 
-===== Page 0077 =====
+===== Page 0038 =====
 walls shall be included in the building area if such areas are included within the horizontal projection of the roof or floor above.
 
 Allowable building areas (as established by the provisions of Chapter 5 and Table 506.2) are a function of the potential fire hazard and the level of fire endurance of the building's structural elements, as established for the types of construction in Chapter 6. A building area is the "footprint" of the building; that is, the area measured within the perimeter formed by the inside surface of the exterior walls. This excludes spaces that are inside this perimeter and open to the outside atmosphere at the top, such as open shafts and courts (see Section 1205). Where a portion of the building has no exterior walls, the area regulated by Chapter 5 is defined by the projection of the roof or floor above [see Commentary Figure 202(5)]. The roof overhang on portions of a building where there are exterior enclosure walls does not add to the building area because the area is defined by exterior walls.
@@ -261,7 +260,7 @@ ATTIC. The space between the ceiling framing of the top story and the underside 
 
 This definition identifies the portion of a building or structure that must meet requirements specific to attics, such as ventilation (see Section 1202) and draftstopping (see Section 718). Additionally, the code has access requirements (see Section 1208) and uniformly distributed live load requirements (see Table 1607.1) for attics. An attic is considered the space or area located immediately below the roof sheathing within the roof framing system of a building. Pitched roof systems, such as gabled, hip, sawtoothed or curved roofs, all create spaces
 
-===== Page 0078 =====
+===== Page 0039 =====
 between the roof sheathing and ceiling membrane, which are considered attics.
 
 AUDIBLE ALARM NOTIFICATION
@@ -291,7 +290,7 @@ There are many different types of automatic sprinkler systems—wet pipe, dry pi
 
 AUTOMATIC WATER MIST SYSTEM. A system consisting of a water supply, a pressure source, and a distribution piping system with attached nozzles, which, at or above a minimum operating pressure, defined by its listing, discharges water in fine droplets meeting the requirements of NFPA 750 for the purpose of the control, suppression or extinguishment of a fire. Such systems include wet-pipe, dry-pipe and pre-action types. The systems are designed as engineered, pre-engineered, local-application or total flooding
 
-===== Page 0079 =====
+===== Page 0040 =====
 ## systems.
 
 The code recognizes water mist systems as an alternative extinguishing system to automatic sprinkler systems. However, no exceptions, reductions, or “tradeoffs” for water mist systems are granted or permitted by the code because such systems are not considered to be equivalent to automatic sprinkler systems. Automatic water mist systems have been approved by FM Global for occupancies similar to Light Hazard (as defined by NFPA 13) and listed by UL for occupancies similar to Ordinary Hazard Group I (as defined by NFPA 13). These listings permit automatic water mist systems to be installed as the primary suppression system in a variety of occupancy classifications.
@@ -322,7 +321,7 @@ This definition of standard “Baled cotton” is being included only to disting
 
 BALED COTTON, DENSELY PACKED. Cotton made into banded bales with a packing
 
-===== Page 0080 =====
+===== Page 0041 =====
 density of not less than 360 kg per  \( m^{3} \) , and dimensions complying with the following: a length of 1400 mm, a width of 550 mm and a height of 700 to 900 mm.
 
 Currently, over 99 percent of all U.S. cotton is pressed and stored as densely packed baled cotton, with bales meeting the weight and dimension requirements of ISO 8115. Because such bales are very difficult to ignite, the industry is able to transport them without being labeled as "flammable solids" or "dangerous goods" by national or international transport authorities. This definition is intended to be used to distinguish such bales from other combustible fibers.
@@ -357,7 +356,7 @@ BASE FLOOD ELEVATION. The elevation of the base flood, including wave height, re
 
 The base flood elevation is the height to which floodwaters are predicted to rise during passage or occurrence of the base flood. It is determined using commonly accepted computer models that estimate hydrologic and hydraulic conditions to determine the 1-percent annual chance (base) flood. Along rivers and streams, statistical methods and computer models may be used to estimate runoff and to develop flood elevations. The models take into consideration watershed characteristics, and the shape and nature of the flood plain, including natural ground contours and the presence of buildings, bridges and culverts.
 
-===== Page 0081 =====
+===== Page 0042 =====
 Along coastal areas, base flood elevations may be developed using models that take into account offshore bathymetry, historical storms and typical wind patterns. In many coastal areas, the base flood elevation includes wave heights.
 
 BASEMENT. A story that is not a story above grade plane (see “Story above grade plane”). This definition of “Basement” does not apply to the provisions of Section 1612 for flood loads.
@@ -385,7 +384,7 @@ BOARDING HOUSE. A building arranged or used for lodging for compensation, with o
 
 A boarding house is a structure in which the occupants are provided sleeping accommodations or meals and accommodations for a fee. The individual rooms used usually do not contain all of the permanent living provisions of a dwelling unit (e.g., permanent cooking facilities). Most often, the term “boarding house” describes a facility that is primarily for transient occupants; however, these facilities might also be used for nontransient purposes. Depending on the extent of transiency, a boarding house could be classified as Group R-1, when an occupant typically stays for not more than 30 days, or Group R-2, when the length of stay is greater than 30 days [see Section 310 and Commentary Figure 202(9)]. Boarding houses are distinct from Lodging houses. Lodging houses allow transient guests within a residence that is also occupied by the owner or
 
-===== Page 0082 =====
+===== Page 0043 =====
 primary residents of the dwelling unit. Lodging houses are classified as Group R-3.
 
 BOILING POINT. The temperature at which the vapor pressure of a liquid equals the atmospheric pressure of 101.3 kPa or 760 mm of mercury. Where an accurate boiling point is unavailable for the material in question, or for mixtures which do not have a constant boiling point, for the purposes of this classification, the 20-percent evaporated point of a distillation performed in accordance with ASTM D86 shall be used as the boiling point of the liquid.
@@ -432,7 +431,7 @@ BUILDING HEIGHT. See “Height, building.”
 
 BUILDING LINE. The line established by law, beyond which a building shall not extend, except as specifically provided by law.
 
-===== Page 0083 =====
+===== Page 0044 =====
 This term defines the limitations or boundaries for construction of a building. This line is typically established by a zoning statute or rights-of-way dedication and is not specified in the code.
 
 BUILDING OFFICIAL. an officer or other designated authority charged with the administration and enforcement of SBC or a duly authorized representative. The municipal authority will act as the building official in application and administration of the code. The National Committee will be responsible to render technical interpretations and application of sections 104.10 and 104.11 of the SBC 201.
@@ -471,7 +470,7 @@ Carbon dioxide ( \( CO_{2} \) ) extinguishing systems are useful in extinguishin
 
 These types of gaseous extinguishing systems have some inherent disadvantages that should be considered before selection. Because the oxygen is being displaced, occupants should not be in the space for a period after discharge, depending on the concentration of  \( CO_{2} \)  to be achieved. Additionally, the discharge rate can result in a rapid increase in pressure within the space where the system is discharged. Where water is not a desired means of suppression,  \( CO_{2} \)  and other gaseous suppression systems
 
-===== Page 0084 =====
+===== Page 0045 =====
 can be very effective. NFPA 12 contains minimum requirements for the design, installation, testing, inspection, approval, operation and maintenance of carbon dioxide extinguishing systems.
 
 CARBON MONOXIDE ALARM. A single- or multiple-station alarm intended to detect carbon monoxide gas and alert occupants by a distinct audible signal. It incorporates a sensor, control components and an alarm notification appliance in a single unit.
@@ -500,7 +499,7 @@ A type of damper placed at penetrations in a rated ceiling for the purpose of re
 
 CELL (Group I-3 occupancy). A room within a
 
-===== Page 0085 =====
+===== Page 0046 =====
 housing unit in a detention or correctional facility used to confine inmates or prisoners.
 
 Cells are the smallest unit in the portion of a Group I-3 prison or jail for the housing of inmates. In contrast to other occupancies, many of the provisions in Section 408 refer to cells. Requirements for Group I-3 occupancies in other chapters may refer to cells that are parts of housing units as "sleeping units."
@@ -538,7 +537,7 @@ SBC 1201 and SBC 501 address the installation of chimneys and venting systems th
 
 FACTORY-BUILT CHIMNEY. A listed and labeled chimney composed of factory-made components, assembled in the field in accordance with manufacturer's instructions and the conditions
 
-===== Page 0086 =====
+===== Page 0047 =====
 of the listing.
 
 A factory-built chimney is a manufactured, listed and labeled chimney that has been tested by an approved agency to determine its performance characteristics. Factory-built chimneys are manufactured in two basic designs: a double-wall insulated design, or a triple-wall air-cooled design. Both designs use stainless steel inner liners to resist the corrosive effects of combustion products.
@@ -579,7 +578,7 @@ CLEAN AGENT. Electrically nonconducting, volatile or gaseous fire extinguishant 
 
 The two categories of clean agents are halocarbon compounds and inert gas agents. Halocarbon compounds include bromine, carbon, chloride, fluorine, hydrogen and iodine. Halocarbon compounds suppress the fire through a combination of breaking the chemical chain reaction of the fire, reducing the ambient oxygen supporting the fire and reducing the ambient temperature of the fire origin to reduce the propagation of fire. The clean agents that are inert gas agents contain primary components consisting of helium, neon
 
-===== Page 0087 =====
+===== Page 0048 =====
 or argon, or a combination of all three. Inert gases work by reducing the oxygen concentration around the fire origin to a level that does not support combustion (see commentary, Section 904.10).
 
 CLIMATE ZONE. A geographical region that has been assigned climatic criteria as specified in Figure 1404.3(1) and Figure 1404.3(2).
@@ -608,7 +607,7 @@ A collar joint is a filled space between masonry wythes [see Commentary Figure 2
 
 COLLECTOR. A horizontal diaphragm element parallel and in line with the applied force that collects and transfers diaphragm shear forces to the
 
-===== Page 0088 =====
+===== Page 0049 =====
 vertical elements of the lateral force-resisting system or distributes forces within the diaphragm, or both.
 
 The collector is an element of the diaphragm that transfers the diaphragm shear from the point of application into the adjoining vertical lateral force-resisting elements, usually the shear walls.
@@ -631,7 +630,7 @@ COMBUSTIBLE FIBERS. Readily ignitable and free burning materials in a fibrous or
 
 Operations involving combustible fibers are typically associated with paper milling, recycling, cloth manufacturing, carpet and textile mills and agricultural operations, among others. The primary hazards associated with such operations involve the abundance of materials and their ready ignitability. Many organic fibers are prone to spontaneous ignition if improperly dried and kept in areas without sufficient ventilation.
 
-===== Page 0089 =====
+===== Page 0050 =====
 The basic component of all textiles is fiber. Fibers may be either natural or man-made. Cellulosic, protein and mineral fibers are considered natural fibers. Fibers produced by chemical processes (nylon, rayon, Orlon, etc.) are considered man-made. The definition clarifies that densely packed baled cotton is not to be considered a hazardous material. The density and packaging arrangements of cotton fibers meeting the definition of "Baled cotton, densely packed" in this section reduce the hazard of the material such that the hazardous materials provisions of the code need no longer apply.
 
 COMBUSTIBLE LIQUID. A liquid having a closed cup flash point at or above  \( 38^{\circ} \) C. Combustible liquids shall be subdivided as follows: The category of combustible liquids does not include compressed gases or cryogenic fluids or liquids that do not have a fire point when tested in accordance with ASTM D92.
@@ -661,7 +660,7 @@ Some buildings include areas that are restricted to employees only or where publ
 
 COMPRESSED GAS. A material or mixture of
 
-===== Page 0090 =====
+===== Page 0051 =====
 materials that meets both of the following:
 
 1 Is a gas at  \( 20^{\circ} \) C or less at atmosphere 101.3 kPa of pressure.
@@ -700,7 +699,7 @@ Concrete made with this type of aggregate is listed in Tables 721.1(1), 721.1(2)
 
 SAND-LIGHTWEIGHT. Concrete made with a combination of expanded clay, shale, slag, slate, sintered fly ash, or any natural lightweight aggregate meeting ASTM C330 and possessing equivalent fire-resistance properties and natural sand. Its unit weight is generally between 1680 and 1920 kg per m \( ^{3} \) .
 
-===== Page 0091 =====
+===== Page 0052 =====
 Concrete made with this type of aggregate is listed in Table 721.1(1), Table 721.1(2) and Table 721.1(3) with prescriptive details regarding concrete fire-resistance ratings. This type of aggregate is also indicated for concrete assemblies that require calculations to determine the fire-resistance rating in accordance with Section 722.2.1 (i.e., Table 722.2.1.1) (also see Section 702.1). Concrete with this aggregate provides an average fire resistance compared to others.
 
 SILICEOUS AGGREGATE. Concrete made with normal-weight aggregates consisting mainly of silica or compounds other than calcium or magnesium carbonate, which contains more than 40-percent quartz, chert or flint.
@@ -743,7 +742,7 @@ The need for more insulation in or on exterior walls has created the need to spe
 
 CONTROL AREA. Spaces within a building
 
-===== Page 0092 =====
+===== Page 0053 =====
 where quantities of hazardous materials not exceeding the maximum allowable quantities per control area are stored, dispensed, used or handled. See the definition of "Outdoor control area" in SBC 801.
 
 Control areas provide an alternative method for the use and storage of hazardous materials without classifying the building or structure as a high-hazard occupancy (Group H). This concept is based on regulating the allowable quantities of hazardous materials per control area, rather than per building area, by giving credit for further compartmentation through the use of fire barriers and horizontal assemblies having a minimum fire-resistance rating of not less than 1 hour. The maximum quantities of hazardous materials within a given control area cannot exceed the amounts for a given material listed in either Table 307.1(1) or Table 307.1(2) (see commentary, Section 414.2). Control areas are not limited to within buildings. A storage area that is exposed to the elements (wind, rain, etc.) also cannot exceed the maximum allowable quantity.
@@ -782,7 +781,7 @@ There are different environments to which building construction materials are ex
 
 CORROSIVE. A chemical that causes visible destruction of, or irreversible alterations in, living tissue by chemical action at the point of contact. A
 
-===== Page 0093 =====
+===== Page 0054 =====
 chemical shall be considered corrosive if, when tested on the intact skin of albino rabbits by the method described in DOTn 49 CFR, Part 173.137, such chemical destroys or changes irreversibly the structure of the tissue at the point of contact following an exposure period of 4 hours. This term does not refer to action on inanimate surfaces.
 
 This definition is derived from DOL 29 CFR, Part 1910.1200. While corrosive materials do not present a fire, explosion or reactivity hazard, they do pose a handling and storage problem. Corrosive materials, therefore, are primarily considered a health hazard and are classified as Group H-4 material. Many corrosive chemicals are also strong oxidizing agents that require classification as a multiple hazard in accordance with Section 307.8.
@@ -813,7 +812,7 @@ CRIPPLE WALL. A framed stud wall extending from the top of the foundation to the
 
 Cripple walls are built on the top of footings or foundation walls. They can typically be found along the top of stepped foundation walls where the grade adjoining the structure changes height. Cripple walls must be properly
 
-===== Page 0094 =====
+===== Page 0055 =====
 braced to resist lateral forces. They are often treated the same as a first-story wall.
 
 CRITICAL CIRCUIT. A circuit that requires continuous operation to ensure safety of the structure and occupants.
@@ -842,7 +841,7 @@ There are three main defining aspects of custodial care that further differentia
 
 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1
 
-===== Page 0095 =====
+===== Page 0056 =====
 preservation," "Medical care," "Nursing homes," and "Personal care service."
 
 DALLE GLASS. A decorative composite glazing material made of individual pieces of glass that are embedded in a cast matrix of concrete or epoxy.
@@ -877,7 +876,7 @@ This definition is needed to understand and properly apply exceptions to the req
 
 DECORATIVE MATERIALS. All materials applied over the building interior finish for
 
-===== Page 0096 =====
+===== Page 0057 =====
 decorative, acoustical or other effect including, but not limited to, curtains, draperies, fabrics and streamers; and all other materials utilized for decorative effect including, but not limited to, bulletin boards, artwork, posters, photographs, batting, cloth, cotton, hay, stalks, straw, vines, leaves, trees, moss and similar items, foam plastics and materials containing foam plastics. Decorative materials do not include wall coverings, ceiling coverings, floor coverings, ordinary window shades, interior finish and materials 0.65 mm or less in thickness applied directly to and adhering tightly to a substrate.
 
 Decorative materials have historically been characterized by easily ignitable materials that burn very rapidly and contribute to fire spread. In order to properly classify decorative materials, it is important to define the term and this definition captures the essential elements. The significance of this definition is that it details items that are not regulated as decorative materials in the application of code requirements. While any dictionary would define floor coverings, window shades and wallpaper as being “decorative” in a building interior, they are not considered decorative materials subject to code-required flame-resistance testing.
@@ -904,7 +903,7 @@ Materials that present a deflagration hazard usually burn very rapidly with the 
 
 DELAYED-ACTION CLOSER. A self-closing
 
-===== Page 0097 =====
+===== Page 0058 =====
 device that incorporates a delay prior to the initiation of closing. Delayed-action closers are mechanical devices with an adjustable delay.
 
 This definition describes a mechanism for self-closing doors that are typically in a closed position, such as school classroom doors, where delayed closing could be beneficial. These types of closers are not permitted where the automatic closing of doors is required.
@@ -947,7 +946,7 @@ DESIGNATED SEISMIC SYSTEM. Those nonstructural components that require design in
 
 Designated seismic systems are those architectural, electrical and mechanical components and systems in the referenced
 
-===== Page 0098 =====
+===== Page 0059 =====
 SBC 301 provisions that are assigned a component importance factor of 1.5. The importance factor is an indication that, compared with nonstructural components with the typical factor of 1.0, there is a higher level of importance placed on the system so that it will remain operational during and after an earthquake. This definition is important in correctly applying the provisions for special inspection and testing for designated seismic systems.
 
 DETACHED BUILDING. A separate single-story building, without a basement or crawl space, used for the storage or use of hazardous materials and located an approved distance from all structures.
@@ -981,7 +980,7 @@ DIAPHRAGM. A horizontal or sloped system acting to transmit lateral forces to ve
 Floor and roof diaphragms act to transfer the lateral forces, such as wind or seismic loads, to the vertical resisting elements (e.g., shear walls, braced frames, moment frames, etc.), supporting them at their perimeter or intermittent locations.
 DIAPHRAGM, BLOCKED. In light-frame
 
-===== Page 0099 =====
+===== Page 0060 =====
 construction, a diaphragm in which all sheathing edges not occurring on a framing member are supported on and fastened to blocking.
 
 Unblocked diaphragms can resist low and moderate in-plane shear forces. Diaphragm sheathing may be applied with the long dimension of the sheathing either perpendicular or parallel to the main framing members. Where there is no blocking under the edge of the sheathing that is not supported by the main framing member, the diaphragm is considered to be unblocked. The ANSI/AWC Special Design Provisions for Wind and Seismic (SDPWS) contains separate tables for nailed diaphragms that are blocked and unblocked.
@@ -1033,7 +1032,7 @@ DORMITORY. A space in a building where group sleeping accommodations are provide
 
 Dormitories typically consist of a large room serving as a community sleeping room or many
 
-===== Page 0100 =====
+===== Page 0061 =====
 smaller rooms grouped together and serving as private or semiprivate sleeping rooms (sleeping units). A typical setting for dormitories is on college campuses. However, sleeping areas of a fire station and similar lodging facilities for occupants not of the same family group are also considered dormitories. Dormitories most often are not the permanent residence of the occupants. They are typically occupied only for a designated period of time, such as a school year. Though limited, the period of occupancy is usually more than 30 days, which provides the occupant with a familiarity of the structure such that the occupancy is not considered transient. A dormitory is classified as Group R-2 (see Section 310.3).
 
 Structures containing a dormitory often have a cafeteria or central eating area and common recreational areas. Where such conditions exist, the structure must comply with the mixed occupancy provisions of the code [see Section 508 and Commentary Figure 202(11)]. See also the definition for “Sleeping unit.”
@@ -1060,7 +1059,7 @@ DWELLING. A building that contains one or two dwelling units used, intended or d
 
 Dwellings are buildings intended to serve as residences for one or two families. Dwellings can be owner occupied or rented. The term "dwelling," which refers to the building itself, is defined to distinguish it from the term "dwelling unit," which is a single living unit within a building. It is important to recognize that the code is not intended to regulate detached one and two-family dwellings and townhouses that
 
-===== Page 0101 =====
+===== Page 0062 =====
 are regulated by SBC 1101/1102 (see Section 101.2). See also the definition for "Townhouse."
 
 DWELLING UNIT. A single unit providing complete, independent living facilities for one or more persons, including permanent provisions for living, sleeping, eating, cooking and sanitation.
@@ -1100,7 +1099,7 @@ EMERGENCY CONTROL STATION. An approved location on the premises where signals fr
 
 This definition identifies the room or area located in the hazardous production materials (HPM) facility that is utilized for the purpose of receiving various alarms and signals. The smoke detectors located in the building's recirculation ventilation ducts, the gas monitoring/ detection system and the telephone/fire protective signaling systems located outside of HPM storage rooms are all required to be connected to the emergency control station. The location of the emergency
 
-===== Page 0102 =====
+===== Page 0063 =====
 control station must be approved by the building official. An approved location should be based on personnel being able to adequately monitor the necessary alarms and signals, and on the fire department being able to gain access quickly when responding to emergency situations. Additionally, the room must be occupied by persons who are trained to respond to the various alarms and signals in the appropriate fashion.
 
 EMERGENCY ESCAPE AND RESCUE OPENING. An operable exterior window, door or other similar device that provides for a means of escape and access for rescue in the event of an emergency.
@@ -1137,7 +1136,7 @@ EMPLOYEE WORK AREA. All or any portion of a space used only by employees and onl
 
 An employee work area is different in an office versus on a factory line. An employee work area will most likely expand past the station or desk where an employee performs his or her
 
-===== Page 0103 =====
+===== Page 0064 =====
 job. An employee work area could include common use spaces, but not public use spaces. Depending on the duties of the employee, it may also include copy areas, stock rooms, filing areas, an assembly line, etc. (see also the commentaries for the definitions of "Common use" and "Public-use areas"). Note that not all employee-only areas are considered part of employee work areas (e.g., bathrooms, corridors, breakrooms).
 
 ENERGY STORAGE SYSTEM, ELECTROCHEMICAL. An energy storage system that stores energy and produces electricity using chemical reactions. It includes, among others, battery ESS and capacitor ESS.
@@ -1166,7 +1165,7 @@ Exhausted enclosures, such as laboratory hoods or exhaust fume hoods, are utiliz
 
 EXISTING BUILDING. A building erected prior to the date of adoption of the appropriate code, or one for which a legal building permit has been issued.
 
-===== Page 0104 =====
+===== Page 0065 =====
 Existing buildings are defined as buildings that were previously built or that have valid permits.
 
 EXISTING STRUCTURE. A structure erected prior to the date of adoption of the appropriate code, or one for which a legal building permit has been issued.
@@ -1202,7 +1201,7 @@ EXIT DISCHARGE, LEVEL OF. The story at the point at which an exit terminates and
 
 This term is intended to describe the story where the transition from exit-to-exit discharge occurs. At this level, the occupant needs only
 
-===== Page 0105 =====
+===== Page 0066 =====
 to move in a substantially horizontal path to move along exit discharge [see Commentary Figure 202(17)]. Since the level is a volume rather than a horizontal plane, exterior exit steps may be part of the exit discharge where they provide access to the level that is closest to grade.
 
 EXIT PASSAGEWAY. An exit component that is separated from other interior spaces of a building or structure by fire resistance rated construction and opening protectives and provides for a protected path of egress travel in a horizontal direction to an exit or to the exit discharge.
@@ -1232,7 +1231,7 @@ MASS-DETONATING EXPLOSIVES. Division 1.1, 1.2 and 1.5 explosives alone or in com
 
 UN/DOTn CLASS 1 EXPLOSIVES. The former classification system used by DOTn included the terms “high” and “low” explosives as defined herein. The following terms further define
 
-===== Page 0106 =====
+===== Page 0067 =====
 explosives under the current system applied by DOTn for all explosive materials defined as hazard Class 1 materials. Compatibility group letters are used in concert with the division to specify further limitations on each division noted (i.e., the letter G identifies the material as a pyrotechnic substance or article containing a pyrotechnic substance and similar materials).
 
 DIVISION 1.1. Explosives that have a mass explosion hazard. A mass explosion is one which affects almost the entire load instantaneously.
@@ -1263,7 +1262,7 @@ Requirements for an exterior exit stairway are different from those for an inter
 
 EXTERIOR INSULATION AND FINISH SYSTEMS (EIFS). EIFS are nonstructural,
 
-===== Page 0107 =====
+===== Page 0068 =====
 explosives under the current system applied by DOTn for all explosive materials defined as hazard Class 1 materials. Compatibility group letters are used in concert with the division to specify further limitations on each division noted (i.e., the letter G identifies the material as a pyrotechnic substance or article containing a pyrotechnic substance and similar materials).
 
 DIVISION 1.1. Explosives that have a mass explosion hazard. A mass explosion is one which affects almost the entire load instantaneously.
@@ -1294,7 +1293,7 @@ Requirements for an exterior exit stairway are different from those for an inter
 
 EXTERIOR INSULATION AND FINISH SYSTEMS (EIFS). EIFS are nonstructural,
 
-===== Page 0108 =====
+===== Page 0069 =====
 defined to clarify the intent of the code (see Section 1704). Common construction items are often fabricated under standards that are referenced in the code and many of these provide for quality assurance by third-party supervision. Since special inspections are analogous to such quality assurance programs, in these cases it is not warranted to also require special inspections.
 
 FABRICATION AREA. An area within a semiconductor fabrication facility and related research and development areas in which there are processes using hazardous production materials. Such areas are allowed to include ancillary rooms or areas such as dressing rooms and offices that are directly related to the fabrication area processes.
@@ -1329,7 +1328,7 @@ This definition enables the code user to apply the correct material requirements
 
 FIBER-REINFORCED POLYMER. A polymeric composite material consisting of reinforcement fibers, such as glass, impregnated with a fiber-binding polymer which is then molded
 
-===== Page 0109 =====
+===== Page 0070 =====
 and hardened. Fiber-reinforced polymers are permitted to contain cores laminated between fiber-reinforced polymer facings.
 
 Fiber-reinforced polymer is used in building construction for purposes such as light-transmitting sheet panels, structural forms for concrete, sandwich panel construction and the replication of historic building ornamentation. The purpose of this definition is to describe the composition of this material in order to properly identify the element that is to comply with Section 2613.
@@ -1361,7 +1360,7 @@ FIRE BARRIER. A fire-resistance-rated wall assembly of materials designed to res
 
 The term represents wall assemblies with a fire-resistance rating that are constructed in accordance with Section 707. Even though the definition applies to walls, horizontal assemblies also can be fire barriers. See the definition of “Horizontal assembly” and the requirements in Section 711 that would apply to floor and roof assemblies designed to restrict the spread of fire. See Commentary Figure 202(18) for examples of fire barriers and
 
-===== Page 0110 =====
+===== Page 0071 =====
 Commentary Figure 202(29) for examples of horizontal assemblies.
 
 FIRE COMMAND CENTER. The principal attended or unattended location where the status of detection, alarm communications and control systems is displayed, and from which the systems can be manually controlled.
@@ -1394,7 +1393,7 @@ FIRE LANE. A road or other passageway developed to allow the passage of fire app
 
 The term “fire lane” is synonymous with the term “fire apparatus access road,” both being a road that provides access from a fire station to a building, or portion thereof. However, it should be noted that the driving surface is not necessarily the same as that provided for a public road. The driving surface must be a surface that can be shown to adequately
 
-===== Page 0111 =====
+===== Page 0072 =====
 support the load of anticipated emergency vehicles.
 
 FIRE PARTITION. A vertical assembly of materials designed to restrict the spread of fire in which openings are protected.
@@ -1433,7 +1432,7 @@ Fire separation distance is the distance from the exterior wall of the building 
 
 The distance can vary with irregular-shaped lots and buildings, as shown in Commentary Figure 202(20) and Figure 202(21). When applying the exterior wall requirements of Table 705.5, the required exterior wall fire-resistance rating might vary along a building.
 
-===== Page 0112 =====
+===== Page 0073 =====
 side; for example, where the lot line is not parallel to the exterior wall.
 
 FIRE WALL. A fire-resistance-rated wall having protected openings, which restricts the spread of fire and extends continuously from the foundation to or through the roof, with sufficient structural stability under fire conditions to allow collapse of construction on either side without collapse of the wall.
@@ -1468,7 +1467,7 @@ The fire-resistance rating is developed using standardized test methods (e.g., A
 
 FIRE-RESISTANT JOINT SYSTEM. An assemblage of specific materials or products that are designed, tested and fire-resistance rated in accordance with either ASTM E1966 or UL 2079 to
 
-===== Page 0113 =====
+===== Page 0074 =====
 resist for a prescribed period of time the passage of fire through joints made in or between fire-resistance-rated assemblies.
 
 In order to maintain the fire-resistant integrity of fire-resistance-rated assemblies, joints that occur within an assembly or between adjacent assemblies must be protected through an installation that has been tested in accordance with ASTM E1966 or UL 2079. Some common examples of applications where a fire-resistant joint system would be required are expansion joints in fire-resistance-rated floors or walls and the junction between fire-resistance-rated floors and walls [see Commentary Figure 202(22) for examples]. The regular joints that occur within a uniform assembly are most often tested as part of fire testing (e.g., in accordance with ASTM E119) for that entire assembly. The required details for these joints are specified in the listings for the underlying assembly. These joints do not need additional testing in accordance with ASTM E1966 or UL 2079. Examples of such joints are the joints between individual sheets of gypsum board in a gypsum-sheathed stud wall. Consequently, other than the joints covering or filling the gaps within an assembly, the need for ASTM E1966 or UL 2079 tested joint systems is usually for the joints between dissimilar assemblies or adjacent assemblies.
@@ -1499,7 +1498,7 @@ FIXED BASE OPERATOR (FBO). A commercial business granted the right by the airpor
 
 Fixed base operator (FBO) is an aviation industry term used to describe a firm that is
 
-===== Page 0114 =====
+===== Page 0075 =====
 permanently based at an airport and provides a variety of aircraft services. It is used in conjunction with Section 412.3.6 in the context of determining the appropriate level of fire suppression required in various aircraft hangars at an airport (see commentary, Section 412.3.6).
 
 FIXED SEATING. Furniture or fixture designed and installed for the use of sitting and secured in place including bench-type seats and seats with or without backs or arm rests.
@@ -1541,7 +1540,7 @@ Many standardized tests, such as those contained in ASTM E136 and NFPA 701, have
 
 FLAMMABLE SOLID. A solid, other than a blasting agent or explosive, that is capable of causing fire through friction, absorption or
 
-===== Page 0115 =====
+===== Page 0076 =====
 moisture, spontaneous chemical change, or retained heat from manufacturing or processing, or which has an ignition temperature below  \( 100^{\circ} \) C or which burns so vigorously and persistently when ignited as to create a serious hazard. A chemical shall be considered a flammable solid as determined in accordance with the test method of CPSC 16 CFR; Part 1500.44, if it ignites and burns with a self-sustained flame at a rate greater than 2.5 mm per second along its major axis.
 
 Flammable solids are combustible materials that ignite easily and burn rapidly. Solids that may cause a fire due to friction are considered flammable solids as are metal powders that can be readily ignited. Examples of flammable solids include nitrocellulose and combustible metals, such as magnesium and titanium. For further discussion of this material definition, see the commentary to it in Chapter 2 of SBC 801.
@@ -1578,7 +1577,7 @@ FLOOD or FLOODING. A general and temporary condition of partial or complete inun
 
 1 The overflow of inland or tidal waters.
 
-===== Page 0116 =====
+===== Page 0077 =====
 2 The unusual and rapid accumulation or runoff of surface waters from any source.
 
 The term “flood” is broadly defined because the condition may occur near all types and sizes of bodies of water and in areas with poor surface drainage. Along streams and riverine areas, flooding results from the accumulation of rainfall runoff that drains from upland watersheds. Along coasts and the shorelines of large lakes, flooding is caused by wind-driven surges and waves that push water onshore, often augmented by tidal influences.
@@ -1606,7 +1605,7 @@ FOAM-EXTINGUISHING SYSTEM. A special system discharging a foam made from concent
 
 Foam-extinguishing systems must be of an approved type and installed and tested to comply with NFPA 11, 11A and 16. All foams are intended to exclude oxygen from the fire, cool the area of the fire and insulate adjoining surfaces from heat caused by fires. Foam systems are commonly used to extinguish flammable or combustible liquid fires (see commentary, Section 904.7). While water applied by an automatic sprinkler system can only act horizontally upon the surface that it reaches, foam-extinguishing agents have the ability to act vertically in addition to horizontally. Further, unlike gaseous extinguishing agents, foam does not dissipate rapidly where there is no confined space. Thus, foam systems are also used where there is a need to fill a nonconfined space with extinguishing material as in the case of certain industrial applications.
 
-===== Page 0117 =====
+===== Page 0078 =====
 ## FOLDING AND TELESCOPIC SEATING.
 
 Tiered seating having an overall shape and size that is capable of being reduced for purposes of moving or storing and is not a building element.
@@ -1645,7 +1644,7 @@ This definition is provided for the application of Section 1205 of SBC 801. Fuel
 
 GABLE. The triangular portion of a wall beneath the end of a dual-slope, pitched, or mono-slope roof or portion thereof and above the top plates of the
 
-===== Page 0118 =====
+===== Page 0079 =====
 story or level of the ceiling below.
 
 This definition contains information relevant to the correct application of sheathing requirements found in Sections 2304 and 2308.
@@ -1680,7 +1679,7 @@ The grade identifies the ability of a particular piece of lumber to resist appli
 
 GRADE FLOOR EMERGENCY ESCAPE AND RESCUE OPENING. An emergency escape and rescue opening located such that the bottom of the clear opening is not more than 1100 mm above or below the finished ground level adjacent to the
 
-===== Page 0119 =====
+===== Page 0080 =====
 ## opening.
 
 Openings used for emergency escape or rescue are clearly easier to use the closer they are to grade. This definition specifies that the maximum sill height above the adjacent exterior grade must be not more than 1100 mm to qualify as a grade floor emergency escape and rescue opening (see Section 1031.3.3).
@@ -1705,7 +1704,7 @@ GREENHOUSE. A structure or thermally isolated area of a building that maintains 
 
 Buildings made for human habitation maintain specific lighting, ventilation, heating and cooling that is suitable for the health and welfare of humans and their property, even though plants can coexist in such environments. The main distinguishing feature between a greenhouse and other structures is that the environment in a greenhouse is designed and maintained for, and is essential for the propagation of plants used by growers for plant production. However, other activities can be conducted in a greenhouse, such as retail business, research by schools and universities, conservation, education, display by botanical institutions holding documented collections of specialty plants, and similar activities. Most importantly, the unique environment must be carefully controlled for the environment specific to the plants in the greenhouse; otherwise, the plants will not survive. For that reason, this proposed definition only addresses greenhouse structures, and not other spaces such as sunrooms, solariums, glass enclosed walkways, atriums or other types of interior spaces that permit ample sunlight and
 
-===== Page 0120 =====
+===== Page 0081 =====
 ventilation so as to prominently feature plants for aesthetic purposes.
 
 GROSS LEASABLE AREA. The total floor area designed for tenant occupancy and exclusive use. The area of tenant occupancy is measured from the centerlines of joint partitions to the outside of the tenant walls. All tenant areas, including areas used for storage, shall be included in calculating gross leasable area.
@@ -1737,7 +1736,7 @@ Gypsum plaster is available in several forms and is designed for a variety of ap
 
 Gypsum plaster provides a hard, smooth finish surface that will readily receive most decorative finishes, such as paint, vinyl wall fabric, wallpaper and textured paint. Various aggregates can be added to the plaster
 
-===== Page 0121 =====
+===== Page 0082 =====
 composition to achieve different surface textures, from a smooth towelled to a heavily textured finish.
 
 However, the code does not permit the use of gypsum plaster at exterior locations or at wet areas on the interior of the building.
@@ -1772,7 +1771,7 @@ Handrails are provided along walking surfaces that lead from one elevation to an
 
 HARDBOARD. A fibrous-felted, homogeneous panel made from lignocellulosic fibers consolidated under heat and pressure in a hot press to a density not less than 500 kg per cubic meter.
 
-===== Page 0122 =====
+===== Page 0083 =====
 Hardboard is used for various interior applications, as well as siding applications. Other ingredients may be added during processing to provide or improve properties, such as strength, water resistance and general utility.
 
 HARDWARE. See “Fire exit hardware” and “Panic hardware.”
@@ -1807,7 +1806,7 @@ This definition also indicates that building height is measured to the highest r
 
 The distance that a building extends above ground also determines the relative hazards of that building. Simply stated, a taller building presents relatively greater safety hazards than a shorter building for several reasons, including
 
-===== Page 0123 =====
+===== Page 0084 =====
 fire service access and time for occupant egress. The code specifically defines how building height is measured to enable various code requirements, such as type of construction and fire suppression, to be consistent with those relative hazards [see Commentary Figure 202(27) for the computation of building height in terms of meters and stories].
 
 The term “height” is also used frequently in the code for other limitations related to, and sometimes not related to, “building height.” For example, Section 1511 limits the height of a penthouse above the top of the roof. Since a “penthouse” is defined as a structure that is built above the roof of a building, it is above the point to which building height is measured. Therefore, a penthouse would not affect the measurement of building height and can be located above the maximum allowed roof height, provided it complies with the limitations of Section 1511. Other provisions, such as Section 1013, specify requirements based on height, but such height is usually measured from a location other than grade plane and is not intended to be building height.
@@ -1841,7 +1840,7 @@ HIGHLY TOXIC. A material which produces a lethal dose or lethal concentration th
 
 Mixtures of these materials with ordinary materials, such as water, might not warrant classification as highly toxic. While this system is basically simple in application, any hazard evaluation that is required for the precise categorization of this type of material shall be performed by experienced,
 
-===== Page 0124 =====
+===== Page 0085 =====
 technically competent persons.
 
 This definition is derived from DOL 29 CFR, Part 1910.1200. These materials are considered dangerous to humans when inhaled, absorbed or injected through the skin, or ingested orally. Highly toxic materials present a health hazard and are subsequently listed as Group H-4 in Section 307.6. Examples of highly toxic materials include gases such as arsenic, fluorine and hydrogen cyanide, liquid acrylic acid and calcium cyanide in solid form. Mixtures of these materials with ordinary materials, such as water, might not warrant a highly toxic classification. While this system is basically simple in application, any hazard evaluation that is required for the precise categorization of this type of material is to be performed by experienced, technically competent persons. For further discussion of this material definition, see the commentary to Chapter 2 of SBC 801.
@@ -1880,7 +1879,7 @@ HORIZONTAL EXIT. An exit component consisting of fire-resistance-rated construct
 
 This term refers to a fire-resistance-rated wall that subdivides a structure into multiple compartments and provides an effective barrier to protect occupants from a fire condition within
 
-===== Page 0125 =====
+===== Page 0086 =====
 one of the compartments. After occupants pass through a horizontal exit, they must be provided not only with sufficient space to gather but also with access to another exit, such as an exterior door or exit stairway, through which they can exit the building. Commentary Figure 202(30) depicts the exits serving a single building that is subdivided with a fire-resistance-rated wall (see Section 1026).
 
 ## HOSPITALS AND
@@ -1913,7 +1912,7 @@ IMPACT LOAD. The load resulting from moving machinery, elevators, craneways, veh
 
 This definition identifies the scope of the type of loading addressed in Section 1607.10. The effect of impact loads on a structure can be significantly higher than the weight of the
 
-===== Page 0126 =====
+===== Page 0087 =====
 impacting elements because of their movement or vibration.
 
 IMPACT PROTECTIVE SYSTEM. Construction that has been shown by testing to withstand the impact of test missiles and that is applied, attached or locked over exterior glazing.
@@ -1948,7 +1947,7 @@ Insulating sheathing has a minimum thermal resistance and is typically used as p
 
 INTENDED TO BE OCCUPIED AS A RESIDENCE. This refers to a dwelling unit or
 
-===== Page 0127 =====
+===== Page 0088 =====
 sleeping unit that can or will be used all or part of the time as the occupant's place of abode.
 
 A unit that is a person's home, rather than a unit used for a more transient nature, is a place of abode. Fair housing regulations do not include a 30-day criterion for transient/nontransient, similar to what has been traditionally used by the building codes (see the commentary to Section 1107 for additional information); therefore, beach homes, timeshares and extended-stay hotels may be included.
@@ -1978,7 +1977,7 @@ Interior surfaces are all surfaces, exposed and unexposed to view, on the inside
 
 INTERIOR WALL AND CEILING FINISH. The exposed interior surfaces of buildings, including but not limited to: fixed or movable walls and partitions; toilet room privacy partitions;
 
-===== Page 0128 =====
+===== Page 0089 =====
 columns; ceilings; and interior wainscoting, paneling or other finish applied structurally or for decoration, acoustical correction, surface insulation, structural fire resistance or similar purposes, but not including trim.
 
 A material that is applied to ceilings as well as walls, columns, partitions (including the privacy partitions in bathrooms that could pose a significant threat in larger bathrooms where unrated) and other vertical interior surfaces whether fixed or movable. The application of this material may be for structural, decorative, acoustical, structural fire resistance and other similar reasons. Trim, such as baseboard, door or window casing, is not considered interior wall and ceiling finish. Interior wall and ceiling finish is regulated by Section 803.
@@ -2018,7 +2017,7 @@ The term is an adjective applied to equipment, materials and products that have 
 
 LABORATORY SUITE. A fire-rated, enclosed laboratory area providing one or more laboratory spaces within a Group B educational occupancy that includes ancillary uses such as offices, bathrooms and corridors that are contiguous with the laboratory area and are constructed in accordance with Section 428.
 
-===== Page 0129 =====
+===== Page 0090 =====
 This concept, detailed in Section 428, is similar to that of control areas, but is specific to the needs of one or more laboratories and related facilities sharing a single control area. Laboratories in such arrangements often easily exceed MAQs. This concept allows such amounts to be broken into several separated and protected spaces.
 
 LEVEL OF EXIT DISCHARGE. See “Exit discharge, level of.”
@@ -2057,7 +2056,7 @@ This definition specifies the criteria to establish when material is considered 
 
 LIQUID STORAGE ROOM. A room classified as a Group H-3 occupancy used for the storage of flammable or combustible liquids in a closed condition.
 
-===== Page 0130 =====
+===== Page 0091 =====
 Liquid storage rooms are utilized exclusively for the storage of flammable and combustible liquids in closed containers in excess of the maximum allowable quantities permitted by Table 307.1(1) and Table 307.1(2). The storage room itself is considered a Group H-3 occupancy in accordance with Section 307.5.
 
 LIQUID USE, DISPENSING AND MIXING ROOM. A room in which Class I, II and IIIA flammable or combustible liquids are used, dispensed or mixed in open containers.
@@ -2089,7 +2088,7 @@ LOAD AND RESISTANCE FACTOR DESIGN (LRFD). A method of proportioning structural m
 
 This definition describes the load and resistance factor design (LRFD) method, which is one of the design approaches recognized under the code in Section 1604.1. It is needed for the proper application of the steel design
 
-===== Page 0131 =====
+===== Page 0092 =====
 requirements in Chapter 22 and the wood design requirements in Chapter 23.
 
 LOAD EFFECTS. Forces and deformations produced in structural members by the applied loads.
@@ -2124,7 +2123,7 @@ Lot lines are legally recorded divisions between two adjacent land parcels or lo
 
 LOW-ENERGY POWER-OPERATED DOOR. A swinging, sliding or folding door that opens automatically upon an action by a pedestrian such as pressing a push plate or waving a hand in front of a sensor. The door closes automatically, and operates with decreased forces and decreased speeds (see "Power-assisted door" and "Power-operated door").
 
-===== Page 0132 =====
+===== Page 0093 =====
 There are basically three different types of doors that provide some type of power assistance for entry and/or exit: low-energy power-operated doors, power-assisted doors and power-operated doors. The low-energy power-operated door is typically a side-swinging door that also operates as a manual door. However, this type of door has the additional feature of low-energy automatic operation when a person pushes on a plate or places a hand or arm near a sensor located on a wall or post near the door [see Commentary Figures 202(32), 202(33) and 202(34)]. The low-energy power-operated door is commonly operated by the user touching something to trigger the door's powered operation. Increasingly, low-energy power-operated doors are triggered by a noncontact sensor mounted nearby on a wall or post.
 
 LOWER FLAMMABLE LIMIT (LFL). The minimum concentration of vapor in air at which propagation of flame will occur in the presence of an ignition source. The LFL is sometimes referred to as “LEL” or “lower explosive limit.”
@@ -2156,7 +2155,7 @@ MARQUEE. A canopy that has a top surface which is sloped less than 25 degrees fr
 
 Marquees, unlike awnings, are fixed, permanent structures that justify sufficiently
 
-===== Page 0133 =====
+===== Page 0094 =====
 different requirements from those for other projections (see Section 3106 for code requirements for marquees). This definition also facilitates application of live loads in Table 1607.1
 
 MASONRY. A built-up construction or combination of building units or materials of clay, shale, concrete, glass, gypsum, stone or other approved units bonded together with or without mortar or grout or other accepted methods of joining.
@@ -2202,7 +2201,7 @@ MASTIC FIRE-RESISTANT COATINGS. Liquid mixture applied to a substrate by brush, 
 
 Section 1705.16 requires special inspections for mastic fire-resistant coatings in accordance
 
-===== Page 0134 =====
+===== Page 0095 =====
 with AWCI 12-B, based on the fire-resistance design. Because AWCI 12-B does not define or describe these materials, this definition facilitates correct application of the special inspections.
 
 MEANS OF EGRESS. A continuous and unobstructed path of vertical and horizontal egress travel from any occupied portion of a building or structure to a public way. A means of egress consists of three separate and distinct parts: the exit access, the exit and the exit discharge.
@@ -2233,7 +2232,7 @@ This term refers to the situation where a penetration is made of a single layer 
 
 Where a penetration is made completely through a fire-resistance-rated wall or
 
-===== Page 0135 =====
+===== Page 0096 =====
 floor/ceiling assembly, it must be protected in accordance with Section 714.4.1 or 714.5.1, as applicable for the assembly penetrated.
 
 ## MEMBRANE-COVERED CABLE
@@ -2275,7 +2274,7 @@ There are two general categories of metal roofing systems: architectural metal r
 
 METAL ROOF SHINGLE. An interlocking metal sheet having an installed weather exposure
 
-===== Page 0136 =====
+===== Page 0097 =====
 less than 0.28 m² per sheet.
 
 See the commentary for the definition of "Metal roof panel."
@@ -2317,7 +2316,7 @@ This definition refers to a combination of similar or different types of alarm d
 
 MULTIPLE-STATION SMOKE ALARM. Two or more single-station alarm devices that are capable of interconnection such that actuation of one causes the appropriate alarm signal to operate in all interconnected alarms.
 
-===== Page 0137 =====
+===== Page 0098 =====
 In occupancies with sleeping areas, occupants must be notified of a fire so that they can promptly evacuate the premises. In accordance with the requirements of NFPA 72, multiple-station smoke alarms are self-contained, smoke-activated alarm devices built in accordance with UL 217 that can be interconnected with other devices so that all integral or separate alarms will operate where any one device is activated.
 
 MULTISTORY UNIT. A dwelling unit or sleeping unit with habitable space located on more than one story.
@@ -2356,7 +2355,7 @@ NOMINAL SIZE (LUMBER). The commercial size designation of width and depth, in st
 
 Unless specifically required by the code, all dimensions listed for wood member sizes are nominal, not actual. U.S. Department of Commerce (DOC) PS 20 specifies the required minimum dimension of lumber for each stated nominal size. The process used to smooth and finish the surface of the lumber and to dry the wood removes a certain thickness of wood on each side of the piece; therefore, a 2 by 4 is approximately 40 mm by 90 mm. The actual
 
-===== Page 0138 =====
+===== Page 0099 =====
 dimension of the lumber, otherwise known as dressed size, is limited to ensure consistency in lumber sizes, which is essential to the satisfactory construction of a wood-frame building.
 
 ## NONCOMBUSTIBLE MEMBRANE
@@ -2393,7 +2392,7 @@ NURSING HOMES. Facilities that provide care, including both intermediate care fa
 
 Persons in nursing homes may be physically incapable of self-preservation or at least extremely limited in their ability to evacuate. In consideration of an occupant's health as well as safety, hospitals and nursing homes at least partially rely on defend-in-place strategies. See the commentary to Sections 308 and 407. Care facilities are used by care recipients of varying acuity seeking a broad spectrum of available support services. These facilities span a wide range of occupancy types, including Groups E, I and R. The level of care provided is based on the condition and capabilities of an occupant, which, in turn, indicate appropriate standards for protection systems, both passive and active. See also the definitions for "24-hour basis," "Care suite,"
 
-===== Page 0139 =====
+===== Page 0100 =====
 “Custodial care,” “Detoxification facilities,” “Hospitals and psychiatric hospitals,” “Incapable of self-preservation” and “Medical care.”
 
 OCCUPANT LOAD. The number of persons for which the means of egress of a building or portion thereof is designed.
@@ -2424,7 +2423,7 @@ OPENING PROTECTIVE. A fire door assembly, fire shutter assembly, fire window ass
 
 An opening protective is an assembly, such as a door or window, that is allowed in a fire-resistance wall or partition. These openings typically are allowed to have a lesser fire-resistance rating than the wall in which they are installed subject to other limitations, such as total aggregate area of openings for a given wall area. Opening protectives include fire door assemblies, fire shutter assemblies, fire window assemblies and glassblock assemblies. These opening protectives may be
 
-===== Page 0140 =====
+===== Page 0101 =====
 allowed in combination within the same fire-resistance-rated walls.
 
 OPERATING BUILDING. A building occupied in conjunction with the manufacture, transportation or use of explosive materials. Operating buildings are separated from one another with the use of intraplant or intraline distances.
@@ -2477,7 +2476,7 @@ OXIDIZER. A material that readily yields oxygen or other oxidizing gas, or that 
 
 CLASS 4. An oxidizer that can undergo an explosive reaction due to contamination or exposure to thermal or physical shock and that causes a severe increase in the burning rate of combustible materials with which it comes into
 
-===== Page 0141 =====
+===== Page 0102 =====
 contact. Additionally, the oxidizer causes a severe increase in the burning rate and can cause spontaneous ignition of combustibles.
 
 CLASS 3. An oxidizer that causes a severe increase in the burning rate of combustible materials with which it comes in contact.
@@ -2516,7 +2515,7 @@ PERFORMANCE CATEGORY. A designation of wood structural panels as related to the 
 
 The term “performance category” reflects the latest versions of the DOC PS 1 and PS 2 standards, which use terminologies of bond classification to reference glue type and performance categories to reference the thicknesses tolerance consistent with nominal panel thicknesses in the code. The performance category value is the “nominal panel thickness” or “panel thickness” (see Section 2303.1.4).
 
-===== Page 0142 =====
+===== Page 0103 =====
 ## PERIMETER FIRE CONTAINMENT
 
 SYSTEM. An assemblage of specific materials or products that is designed to resist for a prescribed period of time the passage of fire through voids created at the intersection of exterior curtain wall assemblies and fire-resistance-rated floor or floor/ceiling assemblies.
@@ -2554,7 +2553,7 @@ PHOTOLUMINESCENT. Having the property of emitting light that continues for a len
 
 Examples of photoluminescent material are paint and tape that are charged by exposure to light. When the lights are turned off, the product will “glow” in the dark. Products utilized to meet the requirements for luminous egress path markings in high-rise buildings (see Sections
 
-===== Page 0143 =====
+===== Page 0104 =====
 403.5.5 and 1025) or exit signs (see Section 1013.5) may be photoluminescent or self-luminous. A variety of materials can comply with the referenced standards for egress path markings, including ASTM E2072 and UL 1994; and for signs, UL 924.
 
 PHOTOVOLTAIC MODULE. A complete, environmentally protected unit consisting of solar cells, optics and other components, exclusive of tracker, designed to generate DC power when exposed to sunlight.
@@ -2584,7 +2583,7 @@ There may be a wide variability reported for some of the more common threshold l
 
 For example, the PEL as established by DOL 29 CFR, Part 1910.1000 is primarily based on data developed by the American Conference of Governmental Industrial Hygienists (ACGIH) called threshold limit values (TLVs), as referenced in the definition of PEL found in Chapter 2 of SBC 801. To substantiate the TLVs (PELs), the ACGIH publishes Documentation of the Threshold Limit Values and Biological Exposure Indices where the user is provided with data used in establishing those limits. The significant commercially
 
-===== Page 0144 =====
+===== Page 0105 =====
 available toxic and highly toxic gases with published TLVs are listed by ACGIH, and perception thresholds are provided.
 
 These warning properties are considered, as evidenced by the documentation, where the TLV and, hence, the PEL is established. It is appropriate that the data used in the base documents be used as the basis for determining the threshold level where such data are available. The use of data from other sources may be used in the absence of data within the system used for the establishment of the PEL, but where such data have been considered in determining the PEL, such data should take precedent.
@@ -2623,7 +2622,7 @@ PORCELAIN TILE. Ceramic tile having an absorption of 0.5 percent or less in acco
 
 Porcelain tile is one of a myriad of types of ceramic tile. Its unique characteristics and
 
-===== Page 0145 =====
+===== Page 0106 =====
 extremely low absorption rate require it to be dealt with differently from other materials, especially where applied as an exterior adhered veneer. These materials fall outside the scope of SBC 305. General installation limitations are found in 1404.10.2.
 
 POSITIVE ROOF DRAINAGE. A design that accounts for deflections from all design loads and has sufficient additional slope to ensure that drainage of the roof occurs within 48 hours of precipitation.
@@ -2650,7 +2649,7 @@ Wood that is exposed to high levels of moisture or heat is susceptible to decay 
 
 The American Wood Protection Association (AWPA) standards are prescribed in Section 2303.1.9. These include waterborne, as well as oil borne, materials for treatment, testing and quality control of various wood and wood-based products. The American Lumber Standard Committee (ALSC) also accredits third-party inspection agencies, in a manner similar to their grading rules certification, for the quality control of preservative-treated wood products. Facsimiles of accredited agencies' quality
 
-===== Page 0146 =====
+===== Page 0107 =====
 marks for treatment are available from ALSC (see definition, "Fire-retardant-treated wood").
 
 PRESTRESSED MASONRY. Masonry in which internal stresses have been introduced to counteract potential tensile stresses in masonry resulting from applied loads.
@@ -2695,7 +2694,7 @@ PUZZLE ROOM. A puzzle room is a type of special amusement area in which occupant
 
 The puzzle room is a relatively new type of special amusement area and sometimes is called an escape room. There is at least the perception that occupants are locked into the room and cannot exit without solving a series of clues. See Section 411.
 
-===== Page 0147 =====
+===== Page 0108 =====
 PYROPHORIC. A chemical with an auto-ignition temperature in air, at or below a temperature of  \( 55^{\circ} \) C.
 
 The definition is derived from DOL 29 CFR, Part 1910.1200. Pyrophoric materials, whether in a gas, liquid or solid form, are capable of spontaneous ignition at low temperatures. Examples of pyrophoric materials include silane and phosphine gas; liquid diethylaluminum chloride; and inert solids, such as cesium, plutonium, potassium and robidium. For further discussion of this material definition, see the commentary to it in Chapter 2 of SBC 801 Commentary.
@@ -2744,7 +2743,7 @@ As required by Section 107.3.4, the owner or owner's authorized agent must desig
 
 3 Phases submittal documents.
 
-===== Page 0148 =====
+===== Page 0109 =====
 ## 4 Special inspection reports.
 
 RELIGIOUS WORSHIP, PLACE OF. A Mosque or a portion of building intended for prayers and/or other religious activities.
@@ -2785,7 +2784,7 @@ RETRACTABLE AWNING. A retractable awning is a cover with a frame that retracts a
 
 The key to this definition is that it provides for an element of building construction that is
 
-===== Page 0149 =====
+===== Page 0110 =====
 popular in residential construction. Retractable awnings are a subcategory of awnings, and therefore are included in the regulations in Section 3105.
 
 RISK CATEGORY. A categorization of buildings and other structures for determination of flood, wind and earthquake loads based on the risk associated with unacceptable performance.
@@ -2838,7 +2837,7 @@ ROOFTOP STRUCTURE. A structure erected on top of the roof deck or on top of any 
 
 This definition includes all appurtenances constructed and located above the surrounding roof surfaces. These items (water tanks or cooling towers) or architectural features (spires
 
-===== Page 0150 =====
+===== Page 0111 =====
 or cupolas) are regulated by specific code provisions.
 
 RUNNING BOND. The placement of masonry units such that head joints in successive courses are horizontally offset at least one-quarter the unit length.
@@ -2886,7 +2885,7 @@ SEISMIC FORCE-RESISTING SYSTEM. That part of the structural system that has been
 
 This definition is needed for the correct application of special inspections of seismic force-resisting systems. Unless classified as Seismic Design Category A, the type of seismic-force-resisting system must be selected to conform to Section 12.2 of SBC.
 
-===== Page 0151 =====
+===== Page 0112 =====
 301. Providing a level of detailing that is appropriate for the selected system is critical to complying with the code's earthquake provisions.
 
 SELF-CLOSING. As applied to a fire door or other opening protective, means equipped with a device that will ensure closing after having been opened.
@@ -2927,7 +2926,7 @@ SHEAR WALL. This definition applies only to Chapter 23. A wall designed to resis
 
 Shear walls are the supporting elements for the lateral forces that are applied to a floor or roof diaphragm. They function structurally to provide a path for these loads to the foundation. Typically in wood framing these walls are framed with studs and have wood structural panel sheathing attached to the outside using specific nailing patterns to provide the necessary strength and stiffness. They also may have a tie-down attached at
 
-===== Page 0152 =====
+===== Page 0113 =====
 either or both ends of the wall to prevent overturning. Guidance for design of wood shear walls can be found in APA Research Report 154.
 
 SHEAR WALL, PERFORATED. A wood structural panel sheathed wall with openings, that has not been specifically designed and detailed for force transfer around openings.
@@ -2958,7 +2957,7 @@ SITE CLASS. A classification assigned to a site based on the types of soils pres
 
 This definition is necessary because the earthquake load on a structure is greatly
 
-===== Page 0153 =====
+===== Page 0114 =====
 affected by the soil at the site. There are six site classes in the provisions that are referenced in Section 1613.2.2.
 
 SITE COEFFICIENTS. The values of  \( F_{a} \)  and  \( F_{v} \)  indicated in Table 1613.2.3(1) and Table 1613.2.3(2), respectively.
@@ -2993,7 +2992,7 @@ This is a general term that applies to both single- and multiple-station smoke a
 
 SMOKE BARRIER. A continuous membrane, either vertical or horizontal, such as a wall, floor or ceiling assembly, that is designed and constructed
 
-===== Page 0154 =====
+===== Page 0115 =====
 to restrict the movement of smoke.
 
 A smoke barrier is a fire-resistance-rated assembly that is different from a fire partition, fire barrier or fire wall. Smoke barriers include walls and floor/ceiling assemblies that are constructed with a 1-hour fire resistance rating and are one of the components in a smoke compartment. In Group I-2 and I-3 occupancies, the smoke barriers are intended to create adjacent smoke compartments to which building occupants can be safely and promptly relocated during a fire, thus preventing the need to have complete and immediate egress from the building. For these occupancies, complete egress from the building would not be practical in most cases, due to restrictions on the mobility of the occupants. To maintain tenability in the adjacent smoke compartment, the smoke barrier is therefore intended to resist the spread of fire and hinder the movement of smoke. Smoke barriers are also used to compartment a building into separate smoke control zones where using the provisions of Section 909. The construction requirements for a smoke barrier provide resistance to the transmission of smoke [see Commentary Figure 202(37) and Section 709].
@@ -3024,7 +3023,7 @@ The ASTM E84 test method of measuring the density of smoke emitted from combusti
 
 SMOKEPROOF ENCLOSURE. An exit stairway or ramp designed and constructed so that the movement of the products of combustion produced by a fire occurring in any part of the building into the enclosure is limited.
 
-===== Page 0155 =====
+===== Page 0116 =====
 A smokeproof enclosure is intended to provide an effective barrier to the entry of smoke into an exit stairway, thereby offering an additional level of protection for occupants of high-rise and underground structures.
 
 ## SMOKE-PROTECTED ASSEMBLY
@@ -3066,7 +3065,7 @@ CONTINUOUS SPECIAL INSPECTION. Special inspection by the special inspector who i
 
 Continuous special inspection is the constant monitoring by a special inspector of specific tasks. These inspections must be carried out continuously over the duration of the particular tasks. "Full-time" should not be construed as
 
-===== Page 0156 =====
+===== Page 0117 =====
 requiring the special inspector to be present when these tasks are not being performed.
 
 PERIODIC SPECIAL INSPECTION. Special inspection by the special inspector who is intermittently present where the work to be inspected has been or is being performed.
@@ -3110,7 +3109,7 @@ STAIRWAY. One or more flights of stairs, either exterior or interior, with the n
 
 It is important to note that this definition characterizes a stairway as connecting one level to another. The term “level” is not to be
 
-===== Page 0157 =====
+===== Page 0118 =====
 confused with "story." Steps that connect two levels, one of which is not considered a "story" of the structure, would be considered a stairway. For example, a set of steps between the basement level in an areaway and the outside ground level would be considered a stairway. A series of steps between the floor of a story and a mezzanine within that story would also be considered a stairway (see definitions for "Flight," "Exit access stairway," "Exterior exit stairway," "Interior exit stairway" and Sections 1011, 1019, 1023 and 1027).
 
 STAIRWAY, EXIT ACCESS. See “Exit access stairway.”
@@ -3149,7 +3148,7 @@ AUTOMATIC WET. A wet standpipe system that has a water supply that is capable of
 
 An automatic wet standpipe system is used in locations where the entire system would remain above  \( 4^{\circ} \) C. Because the system is pressurized with water, an immediate release of water occurs when a hose connection valve is opened. This is the most generally preferred
 
-===== Page 0158 =====
+===== Page 0119 =====
 type of standpipe but it is not necessarily the required type unless so stipulated.
 
 MANUAL DRY. A dry standpipe system that does not have a permanent water supply attached to the system. Manual dry standpipe systems require water from a fire department pumper to be pumped into the system through the fire department connection in order to meet the system demand.
@@ -3182,7 +3181,7 @@ A Class III standpipe system is intended for use by building occupants as well a
 
 STEEL CONSTRUCTION, COLD-FORMED.
 
-===== Page 0159 =====
+===== Page 0120 =====
 That type of construction made up entirely or in part of steel structural members cold formed to shape from sheet or strip steel such as roof deck, floor and wall panels, studs, floor joists, roof joists and other structural elements.
 
 This definition is necessary to distinguish structural members of cold-formed steel from other types of steel elements. A distinguishing characteristic is that the forming operation takes place at room temperature without the addition of heat. Specific references to AISI standards and specifications applicable to cold-formed steel construction are provided in Sections 2210 and 2211.
@@ -3222,7 +3221,7 @@ COMMUNITY STORM SHELTER. A storm shelter not defined as a “Residential storm s
 
 The significance of the definitions is to distinguish between residential shelters and community shelters. Residential shelters are somewhat more basic than community shelters. A residential shelter allows for less floor area per person than that required for a
 
-===== Page 0160 =====
+===== Page 0121 =====
 community shelter because the occupants are presumed to be more familiar with each other. A shelter that serves a group of dwelling units but where the capacity needs to be more than 16 persons would be considered a community storm shelter.
 
 See Section 423 and ICC 500, Standard for the Design and Construction of Storm Shelters.
@@ -3263,7 +3262,7 @@ This definition is needed to apply the structural analysis requirements in Chapt
 
 STRENGTH DESIGN. A method of
 
-===== Page 0161 =====
+===== Page 0122 =====
 proportioning structural members such that the computed forces produced in the members by factored loads do not exceed the member design strength [also called “load and resistance factor design” (LRFD)]. The term “strength design” is used in the design of concrete and masonry structural elements.
 
 This definition describes the strength design method, which is one of the design approaches recognized under the code in Section 1604.1. It is needed to apply the structural analysis requirements in Chapter 16 and the structural material design requirements in Chapter 19 through 23.
@@ -3294,7 +3293,7 @@ PARALLEL STRAND LUMBER (PSL). A composite of wood strand elements with wood fibe
 
 This definition identifies which engineered wood products are considered structural composite lumber. This facilitates the application of the requirements of Section 2303.1.10, which references ASTM D5456 for determination of structural capacities. The four types are: laminated strand lumber (LSL), laminated veneer lumber (LVL), oriented strand lumber (OSL) and parallel strand lumber (PSL). LSL, OSL and PSL are a composite of wood strand elements with wood fibers primarily oriented along the length of the member. What distinguishes between the three is the least dimension of the wood strand elements and their average lengths. Note that in OSL, the limit on the least dimension of the wood strands is the same as LSL. The average
 
-===== Page 0162 =====
+===== Page 0123 =====
 length limit on the wood strand is what distinguishes OSL from LSL. LVL is made of composite wood veneer sheet elements with wood fibers primarily oriented along the length of the member where the thicknesses of the veneers are 6.5 mm or less.
 
 ## STRUCTURAL GLUED-LAMINATED
@@ -3323,7 +3322,7 @@ SUBSTANTIAL IMPROVEMENT. Any repair, reconstruction, rehabilitation, alteration,
 
 Section 105.3 directs the applicant to state the valuation of the proposed work as part of the information submitted to obtain a permit. To make a determination (see Section 104.2.1) as to whether a proposed repair, reconstruction, rehabilitation, addition or improvement constitutes substantial improvement or repair of substantial damage, the building official compares the cost of the proposed work to the market value of the building or structure before the work is started. In order to determine market value, the building official may use the assessed valuation of the building (adjusted as specified by the appropriate appraisal authority) or may require the applicant to
 
-===== Page 0163 =====
+===== Page 0124 =====
 provide such information as allowed under Section 105.3. For additional guidance, refer to FEMA P-758, Substantial Improvement/Substantial Damage Desk Reference, and FEMA P-784, Substantial Damage Estimator (SDE) Tool.
 
 SUNROOM. A one-story structure attached to a building with a glazing area in excess of 40 percent of the gross area of the structure's exterior walls and roof.
@@ -3362,7 +3361,7 @@ Section 3109 provides reference to the International Swimming Pool and Spa Code,
 
 T RATING. The time period that the penetration
 
-===== Page 0164 =====
+===== Page 0125 =====
 firestop system, including the penetrating item, limits the maximum temperature rise to  \( 165^{\circ} \) C above its initial temperature through the penetration on the nonfire side when tested in accordance with ASTM E814 or UL 1479.
 
 See the definition of “Through-penetration firestop system.” Some through penetrations having a high thermal conductivity (e.g., metal pipes, cables) will not be able to achieve a T rating without some method to prevent the heat from being transmitted from the fire side to the nonfire side. For metallic pipes, insulation must be applied to the through penetrant for some distance on one or, more often, both sides of the fire-resistance-rated assembly. Thus, where a T rating is desired, the seemingly unusual situation can arise of needing to insulate items that would normally not need insulation, such as drain pipes or conduit. Some plastic pipes are also unable to achieve a T rating without some insulation, particularly those used and, therefore, tested as “open” systems, where hot gases from the test furnace are able to flow within the plastic pipe once the pipe burns through. The type and thickness of insulation required, as well as the length over which it must be applied, are all indicated in the through-penetration firestop system listings. Some highly intumescent firestop products can close (choke down) a plastic pipe early enough during a fire test to prevent hot gases from heating up the pipe from inside, thus allowing plastic pipe through-penetration firestop systems to be developed that have a T rating without the need for any insulation.
@@ -3387,7 +3386,7 @@ Tents can be temporary or permanent structures. Where permanent, they are consid
 
 TERMINATED STOPS. Factory feature of a door frame where the stops of the door frame are terminated not more than 150 mm from the bottom
 
-===== Page 0165 =====
+===== Page 0126 =====
 of the door frame. Terminated stops are also known as “hospital stops” or “sanitary stops.”
 
 The purpose of terminated stops on a door frame is to make it easier to clean that area of the floor without extra corners to catch debris or pathogens, and to avoid getting movable items caught on the stop. The most common location for terminated stops is on interior door openings in health care facilities, although they are sometimes found in other types of buildings. The bottom of the stop is closed at a 45-degree or 90-degree angle. See Figure 202(39) as an example of a terminated stop.
@@ -3419,7 +3418,7 @@ TIE-DOWN (HOLD-DOWN). A device used to resist uplift of the chords of shear wall
 
 A shear wall resists lateral forces that are typically applied at the top of and parallel to the wall from the floor or roof diaphragm. This load will rack the wall and attempt to turn it over. Where the strength of the sheathing and framing is adequate to resist the load and appropriately attached, the sheathing will resist the tendency to rack the wall. To prevent the wall from overturning, the tension chord must be adequately anchored to the foundation or structure below. Anchor bolts in the sill plate
 
-===== Page 0166 =====
+===== Page 0127 =====
 are not typically designed to resist these overturning loads. Hold-down devices are often necessary at the ends of the shear wall to resist overturning from high lateral loads due to wind loads or seismic ground motion.
 
 TILE, STRUCTURAL CLAY. A hollow masonry unit composed of burned clay, shale, fire clay or mixture thereof, and having parallel cells.
@@ -3456,7 +3455,7 @@ TOXIC. A chemical falling within any of the following categories:
 
 2 A chemical that has a median lethal dose (LD50) of more than 200 milligrams per kilogram, but not more than 1,000 milligrams per kilogram of body weight when administered by continuous contact for 24 hours (or less if death occurs within 24
 
-===== Page 0167 =====
+===== Page 0128 =====
 hours) with the bare skin of albino rabbits weighing between 2 and 3 kilograms each.
 
 3 A chemical that has a median lethal concentration (LC50) in air of more than 200 parts per million, but not more than 2,000 parts per million by volume of gas or vapor, or more than 2 milligrams per liter but not more than 20 milligrams per liter of mist, fume or dust, when administered by continuous inhalation for 1 hour (or less if death occurs within 1 hour) to albino rats weighing between 200 and 300 grams each.
@@ -3487,7 +3486,7 @@ This definition helps to differentiate tubular daylighting devices (TDDs) from u
 
 TYPE A UNIT. A dwelling unit or sleeping unit designed and constructed for accessibility in accordance with this code and the provisions for Type A units in ICC A117.1.
 
-===== Page 0168 =====
+===== Page 0129 =====
 There are three levels of accessibility described in the code pertaining to dwelling units: Accessible units (always spelled with a capital "A"), Type A units and Type B units. A Type A unit has some elements that are constructed for accessibility [e.g., 800 mm clear width doors with maneuvering clearances] and some elements that are constructed as adaptable (e.g., blocking for future installation of grab bars). A Type A dwelling unit is designed and constructed to provide accessibility for wheelchair users throughout the unit, and, as such, is considered more accessible than a Type B dwelling unit. Because some adaptable features are permitted in the standard, the Type A unit is considered less wheelchair-user friendly than an Accessible unit. Type A units are only scoped in large apartment buildings of Group R-2 occupancies. The technical requirements for the interior of Type A units are in Section 1103 of ICC A117.1 (see commentary, Section 1108.2).
 
 TYPE B UNIT. A dwelling unit or sleeping unit designed and constructed for accessibility in accordance with this code and the provisions for Type B units in ICC A117.1.
@@ -3522,7 +3521,7 @@ UNSTABLE (REACTIVE) MATERIAL. A material, other than an explosive, which in the 
 
 Class 1. Materials that in themselves are normally stable but which can become unstable at elevated temperatures and pressure.
 
-===== Page 0169 =====
+===== Page 0130 =====
 Class 2. Materials that in themselves are normally unstable and readily undergo violent chemical change but do not detonate. This class includes materials that can undergo chemical change with rapid release of energy at normal temperatures and pressures, and that can undergo violent chemical change at elevated temperatures and pressures.
 
 Class 3. Materials that in themselves are capable of detonation or of explosive decomposition or explosive reaction but which require a strong initiating source or which must be heated under confinement before initiation. This class includes materials that are sensitive to thermal or mechanical shock at elevated temperatures and pressures.
@@ -3571,7 +3570,7 @@ VEHICULAR GATE. A gate that is intended for use at a vehicular entrance or exit 
 
 This definition provides the scope for the particular type of gates addressed by Section 3110. They are, specifically, those gates associated with vehicles at a building or facility
 
-===== Page 0170 =====
+===== Page 0131 =====
 as a opposed to a parking lot or access road. In addition, it clarifies that these gates are not used by people.
 
 VENEER. A facing attached to a wall for the purpose of providing ornamentation, protection or insulation, but not counted as adding strength to the wall.
@@ -3621,7 +3620,7 @@ WALL, LOAD-BEARING. Any wall meeting either of the following classifications:
 
 This definition is necessary since the structural requirements and fire-resistance-rating
 
-===== Page 0171 =====
+===== Page 0132 =====
 requirements in the code vary for nonload-bearing walls and loadbearing walls. The term "load-bearing walls" is intended to refer to wall elements that support part of the structural framework of a building.
 
 WALL, NONLOAD-BEARING. Any wall that is not a load-bearing wall.
@@ -3656,7 +3655,7 @@ There are isolated surfaces located on the exterior of a building or structure t
 
 WET-CHEMICAL EXTINGUISHING SYSTEM. A solution of water and potassium-carbonate-based chemical, potassium-acetate-based chemical or a combination thereof, forming an
 
-===== Page 0172 =====
+===== Page 0133 =====
 extinguishing agent.
 
 This extinguishing agent is a suitable alternative to the use of a dry chemical, especially when protecting commercial kitchen range hoods. There is less cleanup time after system discharge. Wet chemical solutions are considered to be relatively harmless and normally have no lasting effect on the skin or respiratory system. These solutions may produce temporary irritation, which is usually mild and disappears when contact is eliminated. These systems must be pre-engineered and labeled. NFPA 17A applies to the design, installation, operation, testing and maintenance of wet-chemical extinguishing systems.
@@ -3697,7 +3696,7 @@ WIRELESS PROTECTION SYSTEM. A system or a part of a system that can transmit and
 
 These systems use radio frequency transmitting devices that comply with the
 
-===== Page 0173 =====
+===== Page 0134 =====
 special requirements for supervision of low-power wireless systems in NFPA 72. Wireless devices have the advantage of flexibility in positioning. Consequently, portable wireless notification devices are frequently used in existing facilities where visual devices are not present throughout.
 
 WOOD SHEAR PANEL. A wood floor, roof or wall component sheathed to act as a shear wall or diaphragm.
@@ -3730,7 +3729,7 @@ Workstations further subdivide a fabrication area and provide relatively self-co
 
 WYTHE. Each continuous, vertical section of a wall, one masonry unit in thickness.
 
-===== Page 0174 =====
+===== Page 0135 =====
 Sometimes referred to as a “leaf” or “tier,” each wytte is one thickness of a masonry unit.
 
 YARD. An open space, other than a court, unobstructed from the ground to the sky, except where specifically provided by this code, on the lot on which a building is situated.
@@ -3745,7 +3744,7 @@ ZONE, NOTIFICATION. An area within a building or facility covered by notificatio
 
 This definition is provided to clarify the code by making a clear distinction between fire alarm system initiation device zones required by Section 907.6.4 and the zones that may be designed into occupant notification device systems in a building. The term is used primarily in the exceptions for sprinkler systems found in the manual fire alarm system requirements in Section 907.2 and its subsections. Note that the code does not require audible and visible occupant notification device systems to be zoned. Where such zones are provided, it is a matter of the system design engineer's judgment. The voice paging component in high-rise building emergency voice/alarm communication systems is, however, required to be zoned in accordance with Section 907.5.2.2.
 
-===== Page 0175 =====
+===== Page 0136 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -3796,7 +3795,7 @@ The following resource materials were used in the preparation of the commentary 
 
 23 FEMA P-758-09, Substantial Improvement/Substantial Damage Desk Reference. Washington, DC: Federal Emergency Management Agency, 2009.
 
-===== Page 0176 =====
+===== Page 0137 =====
 24 FEMA P-784-09, Substantial Damage Estimator. Washington, DC: Federal Emergency Management Agency, 2009.
 
 25 ICC A117.1-09, Accessible and Usable Buildings and Facilities. Washington, DC: International Code Council, 2011.
@@ -3844,13 +3843,13 @@ NFPA 13D-13, Standard for the Installation of Sprinkler Systems in One- and Two-
 
 46 UL 2079-04, Tests for Fire Resistance for Building Joint Systems with Revisions through December 2012. Northbrook, IL: Underwriters Laboratories Inc., 2004.
 
-===== Page 0177 =====
+===== Page 0138 =====
 ## FIGURES OF CHAPTER 2
 
 FIGURE 202(2)
 COVERED MALL BUILDING
 
-===== Page 0178 =====
+===== Page 0139 =====
 FIGURE 202(3)
 EXAMPLE OF ANNULAR SPACE
 
@@ -3863,7 +3862,7 @@ HORIZONTAL PROJECTION OF FLOOR ABOVE DEFINES ADDITIONAL BUILDING AREA THAT IS IN
 FIGURE 202(5)
 BUILDING AREA—PROJECTED
 
-===== Page 0179 =====
+===== Page 0140 =====
 FIGURE 202(6)
 BALANCED DOOR
 
@@ -3874,13 +3873,13 @@ BALANCED DOOR
 FIGURE 202(7)
 STORY ABOVE GRADE AND BASEMENTS
 
-===== Page 0180 =====
+===== Page 0141 =====
 FIGURE 202(8)
 MASONRY CONSTRUCTION TERMS
 
 GROUP R-2—BOARDING HOUSE (OCCUPANTS PRIMARILY NON-TRANSIENT)
 
-===== Page 0181 =====
+===== Page 0142 =====
 FIGURE 202(10)
 SPECIFIED AND NOMINAL DIMENSIONS FOR NOMINAL 200 × 200 × 400 CONCRETE MASONY UNITS
 
@@ -3888,22 +3887,22 @@ FIGURE 202(11)
 GROUP R-2—DORMITORY
 (OCCUPANTS PRIMARILY NON-TRANSIENT)
 
-===== Page 0182 =====
+===== Page 0143 =====
 FIGURE 202(12)
 EXAMPLE OF DRAFTSTOPPING
 
 FIGURE 202(13)
 EXAMPLE OF DRAFTSTOPPING
 
-===== Page 0183 =====
+===== Page 0144 =====
 FIGURE 202(15)
 EXIT ACCESS
 
-===== Page 0184 =====
+===== Page 0145 =====
 FIGURE 202(17)
 EXIT DISCHARGE, LEVEL OF
 
-===== Page 0185 =====
+===== Page 0146 =====
 BUILDING AREA = FIRE AREA 1 + FIRE AREA 2
 
 FIGURE 202(18)
@@ -3914,7 +3913,7 @@ WALL ASSEMBLY
 FIGURE 202(19)
 EXAMPLES OF FIRE-RESISTANT JOINT SYSTEMS
 
-===== Page 0186 =====
+===== Page 0147 =====
 FIGURE 202(20)
 
 FIRE SEPARATION DISTANCE MEASURED TO AN INTERIOR LOT LINE
@@ -3923,7 +3922,7 @@ FIGURE 202(21)
 
 FIRE SEPARATION DISTANCE MEASURED TO THE CENTERLINE OF ADJOINING STREET
 
-===== Page 0187 =====
+===== Page 0148 =====
  \( ^{*} \) FSD: FIRE SEPARATION DISTANCE
 
 FIGURE 202(22)
@@ -3933,7 +3932,7 @@ FIGURE 202(23)
 
 DETERMINATION OF GRADE PLANE ELEVATION WHERE GRADE SLOPES UNIFORMLY ALONG THE ENTIRE LENGTH OF THE EXTERIOR WALLS
 
-===== Page 0188 =====
+===== Page 0149 =====
 FIGURE 202(24)
 
 DETERMINATION OF GRADE PLANE ELEVATIONS WHERE GRADE AND EXTERIOR WALLS ARE IRREGULAR
@@ -3942,15 +3941,15 @@ FIGURE 202(25)
 
 DETERMINATION OF GRADE PLANE WHERE GRADE SLOPES AWAY FROM THE EXTERIOR WALL
 
-===== Page 0189 =====
+===== Page 0150 =====
 FIGURE 202(26)
 
 DETERMINATION OF GRADE PLANE ELEVATION WHERE GRADE DOES NOT SLOPE UNIFORMLY ALONG THE LENGTH OF THE EXTERIOR WALLS
 
-===== Page 0190 =====
+===== Page 0151 =====
 
 
-===== Page 0191 =====
+===== Page 0152 =====
 FIGURE 202(29)
 EXAMPLES OF HORIZONTAL ASSEMBLIES
 
@@ -3960,7 +3959,7 @@ HORIZONTAL EXIT
 FIGURE 202(31)
 INDIVIDUAL TRUSS MEMBERS - CHORD AND WEB
 
-===== Page 0192 =====
+===== Page 0153 =====
 FIGURE 202(32)
 LOW-ENERGY POWER-OPERATED DOOR—DUAL ACTION, DOUBLE LEAF SWINGING TYPE
 
@@ -3968,7 +3967,7 @@ FIGURE 202(33)
 
 LOW-ENERGY POWER-OPERATED DOOR—SINGLE LEAF WITH REMOTE PLATE
 
-===== Page 0193 =====
+===== Page 0154 =====
 FIGURE 202(34)
 
 LOW-ENERGY POWER-OPERATED DOOR— DOUBLE LEAF SLIDING TYPE
@@ -3977,7 +3976,7 @@ FIGURE 202(35)
 
 EXAMPLES OF SINGLE MEMBRANE PENETRATION
 
-===== Page 0194 =====
+===== Page 0155 =====
 TYPICAL RUNNING BOND BRICK UNITS
 
 TYPICAL RUNNING BOND CONCRETE MASONRY UNITS
@@ -3987,13 +3986,13 @@ MASONRY THAT IS NOT OVERLAPPED A MINIMUM OF ONE-FOURTH OF THE UNIT LENGTH IS CON
 FIGURE 202(36)
 RUNNING BOND MASONRY
 
-===== Page 0195 =====
+===== Page 0156 =====
 EXAMPLES OF THROUGH-PENETRATION FIRESTOP SYSTEMS
 
-===== Page 0196 =====
+===== Page 0157 =====
 FIGURE 202(39)
 EXAMPLE OF DOOR FRAME WITH TERMINATED STOP
 
-===== Page 0197 =====
+===== Page 0158 =====
 This page left intentionally blank
-
+===== Page 0159 =====

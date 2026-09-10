@@ -1,4 +1,3 @@
-===== Page 1759 =====
 # CHAPTER 24—GLASS AND GLAZING
 
 ## General Comments
@@ -31,7 +30,7 @@ To assist in evaluating the requirements for glass in buildings, properties of t
 
 Annealed glass has been subjected to the annealing process, which consists of controlled cooling in a cooling or annealing oven. Types
 
-===== Page 1760 =====
+===== Page 1721 =====
 of annealed glass include float, plate and sheet.
 
 Float glass is produced by floating a continuous ribbon of molten glass on molten tin. As the glass flows downstream, the temperature of the glass and tin is reduced. When the glass ribbon solidifies, it is lifted from the tin onto rollers and slowly cooled in a controlled cooling oven or annealing lehr. There is no further treatment of the glass. Most clear, gray, bronze and green-tinted glass for architectural use is presently produced by the float process.
@@ -66,7 +65,7 @@ This chapter establishes regulations for glass and glazing used in buildings and
 
 A second concern of this chapter is glass and glazing used in locations where it is likely to be
 
-===== Page 1761 =====
+===== Page 1722 =====
 impacted by building occupants. Requirements for identification of safety glass, human impact loads, identification of hazardous locations and the types of glass that are allowed in railings and walls are included in this chapter.
 
 This chapter details certain prescriptive and performance requirements for glazing used in buildings, including thickness limitations, design of glass supports and allowable sizes based on wind and dead loads. The limitations on glass used in sloped glazing and areas exposed to human impact are also included. For additional information on plastic materials, referenced standards and other code requirements for plastics, refer to Chapter 26.
@@ -94,7 +93,7 @@ Basic marking for identifying type and thickness of glass, as well as requiremen
 
 Glass is a product that is manufactured and fabricated as assemblies at locations other than the building site. Identification of glass and glazing with a mark bearing the type and thickness is needed by the building inspector to perform a visual inspection (see Commentary Figure 2403.1). The inspection is needed to verify that the glazing is installed in the proper location in the building in compliance with this chapter for hazardous locations and structural loads. Other than verifying compliance with wind load requirements for glazing exposed to such loading, the glass thickness itself is not necessarily an indication of code compliance. For example, where a specific performance is required, such as for safety glazing in Section 2406, the manufacturer's mark must identify the standard to which the glass has been tested (see Section 2406.3), which is sufficient to determine compliance with the standard. Note that CPS 16 CFR, Part 1201, does not require the glass thickness to be part of the marking while in accordance with ANSI Z97.1 the glass thickness is an optional marking. The code requires that each light, which is an individual pane of glass, be marked. Only tempered glass is required by the code to be permanently identified. The identification is to be visible after installation. Tempered glass, both heat strengthened and fully tempered, is produced by reheating and rapidly cooling annealed glass. Heat-strengthened glass and fully tempered glass have increased mechanical strength and resistance to thermal stresses. Fully tempered glass is twice as strong as heat-strengthened glass. Fully tempered glass will pulverize into numerous small, cube-like fragments when broken at any point. Heat-strengthened glass breaks similarly to annealed glass. Heat-strengthened and fully tempered glass cannot be altered after fabrication. Tempered glass cannot be cut, drilled, ground or polished without fracture. The manufacturer of tempered glass must furnish the exact size and shape. Laminated, annealed, float and spandrel glass, unlike tempered glass, can be cut and fabricated without fracturing. Laminated glass is stockpiled in standard-size sheets by its manufacturers. It consists of two or more sheets of glass held together by an intervening layer of plastic material. The stock sheets are marked by the manufacturer in one corner, which is cut off in the fabrication process. A permanent mark is therefore impractical, so the building official has to rely on an affidavit from the installer of the glazing. Permanent identification of spandrel glass is not required.
 
-===== Page 1762 =====
+===== Page 1723 =====
 by the code, since a permanent label may alter the performance of the glass and cause breakage. Spandrel glass is an opaque glass that is heat strengthened through the process of fire fusing an opaque ceramic color to the interior surface of the glass. Spandrel glass is used as exterior windows and curtain walls to conceal internal construction and to provide solar control and energy conservation. An exposed permanent mark on tinted and reflective spandrel glass could change the coefficient of expansion of the glass. The label reacts differently to the heating and cooling effects of the atmosphere than the coated glass surface, which can cause increased incidence of glass breakage. The code, therefore, permits a removable paper mark for identification of spandrel glass. The glazing contractor is responsible for the final installation of glass and glazing in the building and, with the approval of the building official, may provide an affidavit as an alternative to marking. The affidavit must certify that each light is glazed under the approved plans and specifications. The affidavit relieves the building inspector of the responsibility for inspecting the glass and glazing for type and thickness; however, it does not relieve the plans examiner from the responsibility of reviewing the plans and specifications for compliance with the code. An affidavit may not be submitted for tempered glass that must be permanently identified in compliance with the requirements of this section.
 
 2403.2 Glass supports. Where one or more sides of any pane of glass are not firmly supported, or are subjected to unusual load conditions, detailed construction documents, detailed shop drawings and analysis or test data ensuring safe performance for the specific installation shall be prepared by a registered design professional.
@@ -113,7 +112,7 @@ This provision addresses the installation of glass panels in interior locations 
 
 The design criteria provided in this section limit the use of glass panels to those that will not deflect more than the thickness of the glass panel itself when the specified force is applied at a height up to 1 m above the walking surface. This limitation protects against the occurrence of gaps between adjacent panels that would otherwise create a pinching hazard. The 1 m dimension represents the height range in which a person's body will likely contact the glass. The load must be assumed to occur at the point anywhere within the 1.0 m range that will cause
 
-===== Page 1763 =====
+===== Page 1724 =====
 the greatest differential deflection between the glass panels.
 
 2403.5 Louvered windows or jalousies. Float wired and patterned glass in louvered windows and jalousies shall be no thinner than nominal 5 mm and no longer than 1.2 m. Exposed glass edges shall be smooth.
@@ -166,7 +165,7 @@ For glass sloped 30 degrees or less from horizontal, D =
 
  \[ \mathrm{t}_{\mathrm{g}}=\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\mathrm{t}_{\mathrm{g}}\end{array}\begin{array}{c}\mathrm{t}_{\mathrm{g}}\\\
 
-===== Page 1764 =====
+===== Page 1725 =====
  \( W_{0}= \)  Outward wind force, (kN/m \( ^{2} \) ) due to basic design wind speed, V as calculated in Section 1609,  \( \theta= \)  Angle of slope from horizontal.
 
 Exception: The performance grade rating of unit skylights and tubular daylighting devices shall be determined in accordance with Section 2405.5. The design of sloped glazing shall be based on Equation 24-5.
@@ -220,7 +219,7 @@ Where:
 
 Wired glass is not within the scope of ASTM E1300 and the requirements for sloped wired glass are therefore specified in the code. As with other sloped glazing, the maximum allowable load must be greater than the
 
-===== Page 1765 =====
+===== Page 1726 =====
 required loads. The required design loads are first determined from the three load combinations listed as Equations 24-2, 24-3 and 24-4. The applicable wind loads from the components and cladding requirements of Section 1609 are used to determine the required design loads from the three load combinations.
 
 After the required design loads are determined, the maximum allowable load resistance of the specified glass is determined in accordance with ASTM E1300. ASTM E1300 provides the method for determining values of short-duration and long-duration load resistance for specific glazing types by taking a nonfactored load from the load chart and adjusting that value for the glass type and load duration. For wired glass, patterned glass or sandblasted glass, the nonfactored load from ASTM E1300 is utilized. The factors in the corresponding code equations adjust the nonfactored load to establish a corresponding resistance value for these glass types. Note that factors of either 0.5 or 0.3 are used with the nonfactored load determined in accordance with ASTM E1300. This equates to a factor of 2 or 3.33 on the loads determined in the corresponding load combination. The resistance for sloped wired glass, patterned glass or sandblasted glass is to be determined using the nonfactored load from ASTM E1300. The code fails to specify which type of glazing is appropriate to establish this resistance, but Section 2404.3.1 uses the values for monolithic glass; therefore, it is likely that the intent is to use the nonfactored load for monolithic glass in this section as well.
@@ -235,7 +234,7 @@ Where:
 
  \( F_{ge} = \frac{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non-factored load charts in ASTM E1300 shall be permitted.}}}{\text{Non-factored load in accordance with ASTM E1300. The value for patterned glass shall be based on the thinnest part of the glass. Interpolation between non
 
-===== Page 1766 =====
+===== Page 1727 =====
 Section 1609 are used to determine the required design loads from the three load combinations.
 
 The allowable load on vertical patterned glass is to be as contained in ASTM E1300 for a thickness less than or equal to the thinnest portion specified for the patterned glass. ASTM E1300 provides the method for determining values of short-duration and long-duration load resistance for specific glazing types by taking a nonfactored load from the load chart and adjusting that value for the glass type as well as the load duration. For wired glass, patterned glass or sandblasted glass, the nonfactored load from ASTM E1300 is utilized. The factors in the corresponding code equations adjust the nonfactored load to establish a corresponding resistance value for these glass types. Note that a factor of 0.5 is used with the nonfactored load determined in accordance with ASTM E1300. This equates to a factor of 2 on the wind loads determined in Section 1609. The resistance for sloped wired glass, patterned glass or sandblasted glass is to be determined using the nonfactored load from ASTM E1300. The code fails to specify which type of glazing is appropriate to establish this resistance, but Section 2404.3.1 uses the values for monolithic glass in this section as well.
@@ -264,7 +263,7 @@ This section covers all applications of glazing and light-transmitting plastics 
 
 “Sloped glazing” is defined as any glazing system or material installed from vertical. Where glass is installed within 15 degrees of vertical, the component of the weight (dead load) that acts normal to the plane of the glass is relatively small and does not contribute materially to the total load. From an
 
-===== Page 1767 =====
+===== Page 1728 =====
 engineering standpoint, glass within 15 degrees of vertical will perform essentially the same as glass installed vertically.
 
 Sloped glazing is not intended to specifically exclude any type of glass or glazing system from the requirements of Chapter 24. Opaque glass such as spandrel glass; transparent and translucent glass; opaque and light-transmitting plastics; decorative glass and glazing; and any other glazing-type material contained in the chapter are subject to the design and structural requirements of this chapter, Chapter 16 and related chapters elsewhere in the code.
@@ -305,7 +304,7 @@ Exception: In monolithic and multiple layer sloped glazing systems, the followin
 
 5. Screens shall not be required for laminated glass with a 0.4 mm polyvinyl butyral (or equivalent) interlayer used in individual dwelling units in Groups R-2, R-3 and R-4 within the following limits:
 
-===== Page 1768 =====
+===== Page 1729 =====
 5.1. Each pane of glass is 1.5 m² or less in area.
 
 5.2. The highest point of the glass is 3.5 m or less above a walking surface or other accessible area.
@@ -332,7 +331,7 @@ This exception is permitted because of the protection afforded by the polyvinyl 
 
 2405.4 Framing. In Types I and II construction, sloped glazing and skylight frames shall be constructed of noncombustible materials. In structures where acid fumes deleterious to metal are incidental to the use of the buildings, approved pressure-treated wood or other approved noncorrosive materials are permitted to be used for sash and frames. Framing supporting sloped glazing and skylights shall be designed to resist the tributary roof loads in Chapter 16. Skylights set at an angle of less than 45 degrees from the horizontal plane shall be mounted not less than 100 mm above the plane of the roof on a curb constructed as required for the frame. Skylights shall not be installed in the plane of the roof where the roof pitch is less than 45 degrees from the horizontal.
 
-===== Page 1769 =====
+===== Page 1730 =====
 Exception: Installation of a skylight without a curb shall be permitted on roofs with a minimum slope of 14 degrees (three units vertical in 12 units horizontal) in Group R-3 occupancies. Unit skylights installed in a roof with a pitch flatter than 14 degrees shall be mounted not less than 100 mm above the plane of the roof on a curb constructed as required for the frame unless otherwise specified in the manufacturer's installation instructions.
 
 The requirement for noncombustible (metal) framing for glazing systems in Types I and II construction must be consistent with the requirements for the remainder of the structure. In cases where acidic fumes harmful to metal framing may occur, pressure-treated wood or noncorrosive material may be used.
@@ -357,7 +356,7 @@ PG = Performance grade rating of the skylight.
 
 For skylights that are not rated separately for positive and negative design pressure, this section requires that the minimum performance grade rating of the skylight must not be exceeded by any of the load combinations given in Section 2404.2.
 
-===== Page 1770 =====
+===== Page 1731 =====
 2405.5.2 Skylights rated for separate performance grades for positive and negative design pressure. The design of skylights rated for performance grade for both positive and negative design pressures shall be based on Equations 24-14 and 24-15.
 
  \[ \begin{aligned}&F_{gi}\leq P G_{Po}\\ &\\ &F_{go}\leq P G_{Ne}\\ \end{aligned} \quad (24-14) \quad (24-15) \]
@@ -408,7 +407,7 @@ While glass mirrors are included within the scope of glazing, mirrors with a con
 
 2406.1.1 Impact test. Except as provided in Sections 2406.1.2 through 2406.1.4, all glazing shall pass the impact test requirements of Section 2406.2.
 
-===== Page 1771 =====
+===== Page 1732 =====
 Sections 2406.1.2 through 2406.1.4 are essentially exceptions to the performance standards for safety glazing that are given in Section 2406.2.
 
 2406.1.2 Plastic glazing. Plastic glazing shall meet the weathering requirements of ANSI Z97.1.
@@ -443,7 +442,7 @@ Exceptions:
 
 1. For other than tempered glass, manufacturer's designations are not required, provided that the building official approves the use of a certificate, affidavit or other evidence confirming compliance with this code.
 
-===== Page 1772 =====
+===== Page 1733 =====
 2. Tempered spandrel glass is permitted to be identified by the manufacturer with a removable paper designation.
 
 This section requires that each individual piece of safety glazing must be permanently marked with the manufacturer's or installer's designation. The designation is applied directly to the glass by the manufacturer or installer and states that the product or material complies with the specified standards or requirements as defined in Section 2406.2.
@@ -484,7 +483,7 @@ Several factors must be considered when classifying revolving doors. The first t
 
 4 This exception is based on CPSC 16 CFR, Part 1201. Technically, glass in doors of refrigerator cabinets should comply with the standard when the door is open. The intent, however, was not to cover doors a person would not ordinarily use for egress. Refrigerated cabinets in food markets would be in this category and are, therefore, exempt. There are also no records of injuries from glass in this application.
 
-===== Page 1773 =====
+===== Page 1734 =====
 2406.4.2 Glazing adjacent to doors. Glazing in an individual fixed or operable panel adjacent to a door where the nearest vertical edge of the glazing is within a 600 mm arc of either vertical edge of the door in a closed position and where the bottom exposed edge of the glazing is less than 1.5 m above the walking surface shall be considered to be a hazardous location.
 
 Exceptions:
@@ -516,7 +515,7 @@ Individual dwelling units within Group R-2 occupancies are allowed the same exem
 
 1 The exposed area of an individual pane is greater than  \( 0.85 \, m^{2} \) .
 
-===== Page 1774 =====
+===== Page 1735 =====
 2 The bottom edge of the glazing is less than 450 mm above the floor.
 
 3 The top edge of the glazing is greater than 900 mm above the floor.
@@ -549,7 +548,7 @@ Decorative glass window assemblies are readily visible and easily identified, so
 
 3 The outboard pane of insulating glass as described in this exception is well outside the area that any person could possibly come
 
-===== Page 1775 =====
+===== Page 1736 =====
 into contact with and certainly would not be mistaken for a passageway or clear opening. It should be noted that this exception applies only to the outboard pane. The criteria for requiring the inboard pane to be safety glass would be as prescribed in this section as well as elsewhere in this chapter [see Commentary Figure 2406.4.3(3)].
 
 2406.4.4 Glazing in guards and railings. Glazing in guards and railings, including structural baluster panels and nonstructural in-fill panels, regardless of area or height above a walking surface shall be considered a hazardous location.
@@ -578,7 +577,7 @@ Exceptions:
 
 Stairways and ramps pose a greater risk for injury caused by falling than a flat surface. Further, when using a stairway, the injuries are potentially more severe. Unlike falling on a flat surface where the floor will, for the most part, break a person's fall, there is nothing to stop someone from continuing to fall until he or she reaches the bottom of the stairway. The increased risks inherent in stairways, as well as attempting to be consistent with other chapters
 
-===== Page 1776 =====
+===== Page 1737 =====
 in the code that mandate more restrictive requirements when addressing safety issues involving stairways and ramps, account for the more restrictive requirements for glazing adjacent to stairways or ramps.
 
 Exception 1 relieves the requirement for safety glazing because the risk of a cutting or piercing injury caused by broken glass upon human contact is effectively eliminated. Guards and railings that comply with the means of egress requirements prescribed in Chapter 10 as well as the structural requirements of Chapter 16 will effectively serve to prevent someone from impacting glazed walls or glazed openings in walls located in close vertical proximity to stairways or ramps, provided the glazing is more than 450 mm from the guards or railings. Exception 2 excludes any glazing that is at least 900 mm horizontally from any walking surface. The walking surface in question would be part of a stairway or ramp itself, including top, bottom and intermediate landings. It does not include adjacent floors or other walking surfaces.
@@ -607,7 +606,7 @@ Glass guard in-fill panels, unlike guards with structural glass balusters addres
 
 Whether a glass in-fill panel supports the railing above it or not, only glass with a minimum nominal thickness of 6.4mm that meets the requirements of Category II of CPSC 16 CFR 1201 or Class A of ANSI Z97.1 may be used in these assemblies. If there is a walkway beneath, only laminated tempered or laminated heat-strengthened glass may be used. If there
 
-===== Page 1777 =====
+===== Page 1738 =====
 is no walkway, or the walkway is permanently protected from the risk of falling glass, single (monolithic) tempered glass may be used.
 
 2407.1.1 Loads. Glass handrails and guards and their support systems shall be designed to withstand the loads specified in Section 1607.9. Glass handrails and guards shall be designed using a factor of safety of four.
@@ -640,7 +639,7 @@ In windborne debris regions, to prevent glass handrails from becoming missile-li
 
 In most applications of safety glazing materials, human impact into glass is an unexpected and infrequent occurrence. Safety glazing is required to minimize injury associated with the unintentional impact and subsequent breakage of fixed glass or glazing. Glass in walls or doors of enclosures for athletic activity can be exposed to frequent and intentional impact. For proper performance, the glass not only must break in a relatively safe manner, but must also resist breakage under normal use. A further requirement is that the glass be sufficiently rigid to provide a resilient playing surface. Therefore, safety glazing must be used in any athletic facility, as well as similar areas where the glass is subject to frequent human impact in the opinion of the building official. This
 
-===== Page 1778 =====
+===== Page 1739 =====
 section includes the performance requirements for glass in these specialized applications.
 
 2408.2 Racquetball and squash courts.
@@ -683,7 +682,7 @@ Because ASTM E2751 addresses load-bearing glass walkways constructed of laminate
 
 The purpose of this section is to provide requirements for glass in elevator cars and elevator hoistways comparable to those in ASME A17.1. This section provides a level of protection to building occupants from the hazards associated with broken glass as it relates to glass in elevator enclosures. This glazing is susceptible to impact from
 
-===== Page 1779 =====
+===== Page 1740 =====
 components during elevator operation or servicing.
 
 2409.2.1 Fire-resistance-rated hoistways. Glass installed in hoistways and hoistway doors where the hoistway is required to have a fire-resistance rating shall also comply with Section 716.
@@ -718,7 +717,7 @@ The requirement for laminated glass is consistent with the requirements of ASME 
 
 This section establishes a minimum area threshold for glass doors in elevator cars
 
-===== Page 1780 =====
+===== Page 1741 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -733,7 +732,7 @@ The following resource materials were used in the preparation of the commentary 
 
 5 Glass Design for Sloped Glazing. Des Plaines, IL: American Architectural Manufacturers Association, 1987.
 
-===== Page 1781 =====
+===== Page 1742 =====
 ## TABLES AND FIGURES OF CHAPTER 24
 
 TABLE 2406.2(1)
@@ -759,7 +758,7 @@ c. Numbers or letters for date coding and plant identification may also be inclu
 FIGURE 2403.1
 EXAMPLE IDENTIFYING MARK
 
-===== Page 1782 =====
+===== Page 1743 =====
 FIGURE 2405.3(1)
 
 FULLY TEMPERED GLAZING – 30° MAXIMUM SLOPE
@@ -768,7 +767,7 @@ FIGURE 2405.3(2)
 
 INACCESSIBLE AREA UNDER SLOPED GLAZING
 
-===== Page 1783 =====
+===== Page 1744 =====
 HE UNDERSIGNED MANUFACTURER HEREBY CERTIFIES that the products
 
 identified below and on attached sheets are marked with the Collective Mark of the AMERICAN INSTITUTE OF TIMBER CONSTRUCTION (AITC) and were manufactured in conformance with applicable provisions of the latest revision of American National Standard for wood products – Structural Glued Laminated Timber, ANSI/AITC A190.1, and that such manufacture occurred at our plant in ___, which plant has a quality control system approved by the INSPECTION BUREAU OF THE AMERICAN INSTITUTE OF TIMBER CONSTRUCTION, and is audited periodically by such Bureau.
@@ -797,41 +796,41 @@ AMERICAN INSTITUTE OF TIMBER CONSTRUCTION
 FIGURE 2306.1
 CERTIFICATE OF CONFORMANCE
 
-===== Page 1784 =====
+===== Page 1745 =====
 FIGURE 2406.4.1
 EXAMPLES OF DOORS REQUIRING SAFETY GLAZING
 
-===== Page 1785 =====
+===== Page 1746 =====
 FIGURE 2406.4.2(1)
 SAFETY GLAZING IN CLOSE PROXIMITY TO DOORS
 
-===== Page 1786 =====
+===== Page 1747 =====
 ① SAFETY GLAZING REQUIRED
 FIGURE 2406.4.2(2)
 SAFETY GLAZING AT FULL-HEIGHT INTERVENING WALL
 
-===== Page 1787 =====
+===== Page 1748 =====
 FIGURE 2406.4.2(3)
 SAFETY GLAZING AT INTERMEDIATE-HEIGHT INTERVENING WALL
 
-===== Page 1788 =====
+===== Page 1749 =====
 FIGURE 2406.4.3(1)
 FIXED OR OPERABLE GLAZED OPENING
 
 FIGURE 2406.4.3(2)
 HORIZONTAL RAIL AT GLAZED OPENINGS
 
-===== Page 1789 =====
+===== Page 1750 =====
 FIGURE 2406.4.3(3)
 ELEVATED GLAZED OPENINGS
 
-===== Page 1790 =====
+===== Page 1751 =====
 FIGURE 2406.4.5(1)
 SAFETY GLAZING AT WET SURFACES
 
 FIGURE 2406.4.5(2)
 GLAZING IN POOL ENCLOSURE
 
-===== Page 1791 =====
+===== Page 1752 =====
 This page left intentionally blank
-
+===== Page 1753 =====

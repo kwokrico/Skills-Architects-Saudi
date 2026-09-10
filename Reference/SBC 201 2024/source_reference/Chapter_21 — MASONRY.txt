@@ -1,4 +1,3 @@
-===== Page 1630 =====
 # CHAPTER 21—MASONRY
 
 ## General Comments
@@ -37,7 +36,7 @@ Section 2101 prescribes general requirements for masonry designed in accordance 
 
 Chapter 21 contains the minimum code requirements for acceptance of masonry design and construction by the building official.
 
-===== Page 1631 =====
+===== Page 1592 =====
 Compliance with these requirements is intended to result in masonry construction with the minimum required structural adequacy and durability. Requirements more stringent than these are appropriate where mandated by sound engineering and judgment. Less restrictive requirements, however, are not permitted.
 
 2101.2 Design methods. Masonry shall comply with the provisions of SBC 305 as well as applicable requirements of this chapter.
@@ -88,7 +87,7 @@ P = The applied load at failure, N.
 
 Explanations of the notations used in Chapter 21 that are listed here clarify the meaning of these terms and the appropriate units, if any, that apply to them.
 
-===== Page 1632 =====
+===== Page 1593 =====
 ## SECTION 2103 MASONRY
 CONSTRUCTION MATERIALS
 
@@ -114,7 +113,7 @@ Facing requirements of that standard address resistance to chemicals; failure of
 
 The MSJC specification that is referenced in this section requires conformance to ASTM standards for masonry units manufactured from clay or shale. The various standards also include requirements for materials; manufacture; physical properties; minimum dimensions and permissible variations; inspections; and testing.
 
-===== Page 1633 =====
+===== Page 1594 =====
 Clay or shale masonry units are manufactured from clay and shale, which are compounds of silica or alumina. Shale is simply a hardened clay. The raw materials are formed into the desired shape by extrusion and cutting, molding or pressing while in the plastic state. The units are then fired in a kiln. The raw materials and the manufacturing process influence the physical properties of the manufactured unit.
 
 Clay or shale masonry units are selected for their intended use from a variety of shapes, sizes and strengths. Units are specified based on grades and type.
@@ -137,7 +136,7 @@ Exterior-grade units are for exposure to weather; interior-grade units are not. 
 
 ASTM C34 is referenced for the manufacture of structural clay load-bearing wall tile. This type of tile has two grades: Grade LBX and LB.
 
-===== Page 1634 =====
+===== Page 1595 =====
 Grade LBX is suitable for general use in masonry construction and can be used in masonry exposed to weathering, provided that the units meet durability requirements for Grade SW of ASTM C216. This tile grade is also suit- able for the direct application of stucco.
 
 Grade LB is suitable for general use in masonry not exposed to freeze-thaw action, or for exposed masonry where protected with a minimum 75 mm facing of stone, brick or other masonry materials.
@@ -163,7 +162,7 @@ This section requires conformance to the following ASTM standards for natural st
 
 Most second-hand masonry units come from the demolition of old buildings. Masonry units manufactured in the past do not generally
 
-===== Page 1635 =====
+===== Page 1596 =====
 compare with the quality of masonry made by modern manufacturing methods under controlled conditions. Therefore, designers should expect salvaged masonry units to have lower strength and durability than new units. Generally, the difference between walls laid up with new masonry units and second-hand units of the same type is the adhesion of the mortar to the masonry surfaces. When new masonry units are laid in fresh mortar, water and fine cementitious particles are absorbed into the masonry, thereby improving bond strength. In contrast, pores in the bed faces of second-hand masonry units, regardless of cleaning, are filled with particles of cement, lime and deleterious substances that impede adequate absorption, thereby adversely affecting bond between the mortar and the masonry.
 
 2103.2 Mortar. Mortar for masonry construction shall com- ply with Section 2103.2.1, 2103.2.2, 2103.2.3, 2103.2.4.
@@ -194,7 +193,7 @@ The types of mortar recommended for use in various types of masonry construction
 
 Glass-block units are required to be laid in Type S or N mortar. Admixtures containing set
 
-===== Page 1636 =====
+===== Page 1597 =====
 accelerators or antifreeze compounds are not permitted in mortars for glass-block masonry.
 
 2103.2.2 Surface-bonding mortar. Surface-bonding mortar shall comply with ASTM C887. Surface bonding of concrete masonry units shall comply with ASTM C946.
@@ -225,7 +224,7 @@ Shear bond strength (of tile set in mortar) is required to be tested in accordan
 
 Latex-modified Portland cement mortar is a mixture of Portland cement, sand and special
 
-===== Page 1637 =====
+===== Page 1598 =====
 latex admixtures. It is applied as a thin-bed material, like dry-set Portland cement mortar (see commentary section 2103.2.3.2). Since the latex used in these mortars varies among manufacturers, instructions for mixing and use must be followed carefully. Applicable material and installation standards are ANSI A108.5 and A118.4.
 
 2103.2.3.3 Epoxy mortar. Ceramic tile set and grouted with chemical-resistant epoxy shall comply with ANSI A118.3. Tile set and grouted with epoxy shall be installed in accordance with ANSI A108.6.
@@ -260,7 +259,7 @@ Organic adhesive does not permit the soaking of tiles and is not suitable for ex
 
 Portland cement grouts are the most commonly used grouts for tile walls. The mixture of Portland cement and other ingredients is water resistant and uniform in color. The water in the grout is essential to promote a good bond and to develop full grout strength. This type of grout is required to
 
-===== Page 1638 =====
+===== Page 1599 =====
 comply with ANSI A118.6 and to be installed in accordance with ANSI A108.10.
 
 2103.2.4 Mortar for adhered masonry veneer. Mortar for use with adhered masonry veneer shall conform to ASTM C270 for Type N or S or shall comply with ANSI A118.4 for latex-modified Portland cement mortar.
@@ -289,7 +288,7 @@ Workmanship is of primary importance in providing strong and durable masonry con
 
 SBC 305 also covers masonry construction in hot or cold weather. When masonry construction is conducted in temperatures below  \( 4^{\circ} \) C, both the masonry components and the structure are required to be protected. One of the main concerns of these provisions is to prevent fresh mortar from freezing. During cold-weather construction, particularly in temperatures below freezing, the curing and subsequent performance of masonry are influenced by the temperature and properties of the mortar and the masonry units, as well as the severity of the exposure (temperature and wind). During hot-weather conditions, special precautions must be taken for adequate strength gain of the masonry. Temperature, solar radiation, humidity and wind affect the rate of absorption of masonry units and the rate of mortar set.
 
-===== Page 1639 =====
+===== Page 1600 =====
 2104.1.1 Support on wood. Masonry shall not be supported on wood girders or other forms of wood construction except as permitted in Section 2304.13.
 
 Masonry is only permitted to be supported on wood construction in accordance with Section 2304.13 because of the serviceability considerations noted here.
@@ -323,7 +322,7 @@ Section 2106 references Chapter 7 of SBC 305 for minimum seismic design requirem
 
 To comply with the provisions in Section 2106, the seismic design category must be determined for the building or structure under consideration. Section 1613 contains criteria for determining a structure's seismic design category and references SBC 301 for calculating seismic load effects. The requirements for seismic resistance (for example, design forces and detailing) remain applicable and are discussed in the commentary for Chapter 16. Compliance with
 
-===== Page 1640 =====
+===== Page 1601 =====
 Chapter 21 is not a substitute for compliance with the seismic provisions required by Section 1613. More information on seismic design is contained in the commentaries to SBC 301 and the 2009 National Earthquake Hazards Reduction Program (NEHRP) Recommended Provisions for Seismic Regulations for New Buildings and Other Structures (FEMA P-750). The reader is also referred to the commentary to SBC 305 for additional background on seismic design requirements for masonry structures.
 
 ## SECTION 2107 ALLOWABLE STRESS DESIGN
@@ -365,7 +364,7 @@ Like ASD, this section also invokes the minimum seismic requirements of Section 
 
 The required development length of reinforcement shall be determined by Equation (6-1) but shall not
 
-===== Page 1641 =====
+===== Page 1602 =====
 be less than 300 mm and need not be greater than 72 db.
 
 This section modifies SBC 305 by placing a limit on the calculated development length, which in turn limits the maximum required splice length. The limit is based on historical limits used in the UBC. It is intended to address concerns that at times, SBC 305 requires excessive lap splice lengths.
@@ -394,7 +393,7 @@ This section permits empirical design of adobe masonry utilizing Appendix A of S
 
 This empirical design method is based on several premises: gravity loads are reasonably
 
-===== Page 1642 =====
+===== Page 1603 =====
 centered on bearing walls; effects of reinforcement are neglected; buildings have limited height, seismic risk and wind loading. The requirements of and limitations regarding the use of empirical design reflect these assumptions.
 
 2109.1.1 Limitations. The use of empirical design of adobe masonry shall be limited as noted in Section A.1.2 of SBC 305. In buildings that exceed one or more of the limitations of Section A.1.2 of SBC 305, masonry shall be designed in accordance with the engineered design provisions of Section 2101.2 or the foundation wall provisions of Section 6.5 of SBC 303.
@@ -434,7 +433,7 @@ These required support conditions are typical for modulus of rupture tests.
 
 Loading through a hydraulic cylinder at midspan is common for these tests.
 
-===== Page 1643 =====
+===== Page 1604 =====
 2109.2.1.2.3 Testing procedure. A vertical load shall be applied to the cylinder at the rate of 37 N/s until failure occurs.
 
 The required application of vertical load is easily controlled in testing laboratories.
@@ -507,7 +506,7 @@ A variety of mortars are acceptable for stabilized adobe, as noted in Section 21
 
 A variety of mortars are acceptable for stabilized adobe as noted; however, Portland
 
-===== Page 1644 =====
+===== Page 1605 =====
 cement-lime mortars are required for unstabilized adobe. Selection of a relatively weak mortar that is compatible with the units is appropriate.
 
 2109.2.4.2.2 Mortar joints. Adobe units shall be laid with full head and bed joints and in full running bond.
@@ -558,7 +557,7 @@ Even more than wood frame or conventional masonry structures, adobe walls requir
 
 Where required, adobe is to be coated with a weather-protective exterior finish to increase its durability.
 
-===== Page 1645 =====
+===== Page 1606 =====
 2109.2.4.8.2 Vapor permeance. Plaster and finish assemblies shall have a vapor permeance of not less than 5 perms.
 
 Exception: Insulation products applied to the exterior of stabilized adobe masonry walls in Climate Zones 2, 3, 4 and 5 shall not have a vapor permeance requirement.
@@ -605,7 +604,7 @@ Some types of clay are not suitable for use in clay plasters as they are too exp
 
 When directly exposed to weather, clay plasters are susceptible to erosion. This section provides protection requirements for clay plasters exposed to water from direct or wind-driven rain. Adobe parapet walls are more susceptible to weather damage than other building surfaces due to their exposed location, more complicated detailing. Lime and linseed oil-treated clay plasters do not provide sufficient protection for these conditions; as
 
-===== Page 1646 =====
+===== Page 1607 =====
 such, use of clay plasters in these locations is prohibited.
 
 2109.2.4.8.9.4 Prohibited finish coat. Plaster containing Portland cement shall not be permitted as a finish over clay plaster.
@@ -646,7 +645,7 @@ The provisions of this section apply to the design and construction of concrete 
 
 This section requires the submission of construction documents for all fireplaces so that compliance with appropriate code sections can be properly determined during plan review. The type of information and its format for plan review are established in this section. Construction documents, showing relationships of components and details related to the specific characteristics of the materials and techniques to be used when erecting the
 
-===== Page 1647 =====
+===== Page 1608 =====
 fireplace and chimney system, are required. Details are to include the type of brick or stone; refractory brick; concrete masonry; mortar requirements; wall thicknesses; clearances; dimensions of openings; and dimensions of the firebox and hearth extension.
 
 2111.3 Footings and foundations. Footings for masonry fireplaces and their chimneys shall be constructed of concrete or solid masonry not less than 300 mm thick and shall extend not less than 150 mm beyond the face of the fireplace or foundation wall on all sides. Footings shall be founded on natural undisturbed earth or engineered fill. In areas not subjected to freezing, footings shall be not less than 300 mm below finished grade.
@@ -679,7 +678,7 @@ Exception: Seismic anchorage is not required for the following:
 
 Fireplace chimneys can fail by overturning during earthquakes. This section duplicates the chimney anchorage requirements in Section F4. The prescriptive requirements in this section are traditional for typical chimney construction. More substantial anchorage may be required in structures having an elevated seismic risk or for chimneys where the distance between floor and roof diaphragms is large. Seismic anchorage to floors and roof diaphragms is required for exterior chimneys in order to prevent detachment from the structure. While it is not required for a chimney that is enclosed within the exterior walls, anchorage could be utilized to minimize the risk of damage.
 
-===== Page 1648 =====
+===== Page 1609 =====
 to floor or roof framing caused by pounding on the framing from the effects of a seismic event. 2111.6 Firebox walls Masonry fireboxes shall be constructed of solid masonry units, hollow masonry units grouted solid, stone or concrete. Where a lining of firebrick not less than 50 mm in thickness or other approved lining is provided, the minimum thickness of back and sidewalls shall each be 200 mm of solid masonry, including the lining. The width of joints between firebricks shall be not greater than 6 mm. Where a lining is not provided, the total minimum thickness of back and sidewalls shall be 250 mm of solid masonry. Firebrick shall conform to ASTM C27 or ASTM C1261 and shall be laid with medium-duty refractory mortar conforming to ASTM C199.
 
 This section specifies the minimum thicknesses of refractory brick or solid masonry necessary to contain the generated heat.
@@ -706,7 +705,7 @@ The code reference to the depth of the fireplace is interpreted as the depth of 
 
 2111.8 Lintel and throat Masonry over a fireplace opening shall be supported by a lintel of noncombustible material. The minimum required bearing length on each end of the fireplace opening shall be 100 mm. The fireplace throat or damper
 
-===== Page 1649 =====
+===== Page 1610 =====
 shall be located not less than 200 mm above the top of the fireplace opening.
 
 Permanent support for the masonry above the fireplace opening is provided by noncombustible lintels of steel, masonry or concrete. Combustible lintels (for example, those made from wood) are not appropriate because of the risk of fire damage and the probable collapse of the masonry above the opening.
@@ -738,7 +737,7 @@ Combustible forms and centers could ignite from exposure to heat from the adjace
 
 The required minimum thickness of 100 mm is an empirical requirement that has historically been successful.
 
-===== Page 1650 =====
+===== Page 1611 =====
 2111.10.2 Hearth extension thickness. The minimum thickness of hearth extensions shall be 50 mm.
 
 Exception: When the bottom of the firebox opening is raised not less than 200 mm above the top of the hearth extension, a hearth extension of not less than 10 mm brick, concrete, stone, tile or other approved noncombustible material is permitted.
@@ -772,7 +771,7 @@ Commentary Figure 2111.12 depicts the provisions of Exception 3 to Section 2111.
 
 2111.13 Fireplace fire blocking All spaces between fireplaces and floors and ceilings through which fireplaces pass shall be fire blocked with
 
-===== Page 1651 =====
+===== Page 1612 =====
 noncombustible material securely fastened in place. The fire blocking of spaces between wood joists, beams or headers shall be to a depth of 25 mm and shall only be placed on strips of metal or metal lath laid across the spaces between combustible material and the chimney.
 
 Fireblocking is required to prevent the travel of flames, smoke or hot gases to other areas of the building through gaps between the chimney and the floor or ceiling assemblies. The 25 mm depth requirement is intended to be both a minimum and a maximum.
@@ -813,7 +812,7 @@ The requirements for the location of the outlet in the firebox chamber are neede
 
 Masonry heaters are appliances designed to absorb and store heat from a relatively small fire and to radiate that heat into the building interior. They are thermally more efficient than traditional fireplaces because of their design. Interior passageways through the heater allow hot exhaust gases from the fire to transfer heat
 
-===== Page 1652 =====
+===== Page 1613 =====
 into the masonry, which then radiates into the building.
 
 2112.2 Installation Masonry heaters shall be installed in accordance with this section and comply with one of the following:
@@ -854,7 +853,7 @@ A masonry chimney is a field-constructed assembly that can consist of masonry un
 
 * Masonry chimneys must be supported on adequate foundations due to their weight and the forces imposed on them by wind, earthquakes and other effects. This section
 
-===== Page 1653 =====
+===== Page 1614 =====
 prescribes minimum foundation requirements that are typically adequate for standard chimneys.
 
 Extremely large, tall or heavy chimneys, however, may need more substantial foundations. Also, a chimney foundation probably will support a larger load than the adjacent building foundations. For this reason, chimney footings and foundations are often separated from the building foundation. A chimney foundation monolithic with the building foundation is permitted, provided the soil pressure and anticipated settlement are approximately uniform.
@@ -886,7 +885,7 @@ A corbel is formed by projecting courses of masonry with the first or lowest cou
 
 Commentary Figure 2113.5 illustrates the limitations of corbeling in an eccentrically loaded masonry chimney. The total corbeled
 
-===== Page 1654 =====
+===== Page 1615 =====
 projection cannot exceed 150 mm. Where corbeling projects from the wall on one side only, the minimum allowable thickness of the wall is 300 mm. The maximum allowable horizontal projection of an individual course of brick cannot exceed one-half the height and one-third the thickness of the masonry unit.
 
 A chimney that projects equally on each side of the wall loads the wall concentrically. The requirement for a minimum wall thickness of 300 mm does not apply to this chimney configuration.
@@ -914,7 +913,7 @@ Chimneys must be terminated well above adjacent portions of the building so that
 
 The section requires masonry chimneys to have caps and references ASTM C1283, which covers the minimum requirements for installing a clay flue lining for residential concrete or masonry chimneys. A chimney cap protects the top of the masonry surrounding the flue. Although masonry chimneys typically have some type of weatherproof cap, this section specifically requires a chimney cap and prescribes the minimum criteria for its construction. The cap must be sloped to the outside, overhang the face of the masonry chimney and provide a drip edge. The prescribed caulking of the joint between the masonry and the flue serves as both a sealant and a bond break for any differential movement. The requirements for chimney caps are
 
-===== Page 1655 =====
+===== Page 1616 =====
 consistent with the referenced standard ASTM C1283, Standard Practice for Installing Clay Flue Lining, and consistent with ASTM C315, Standard Specification for Clay Flue Liners and Chimney Pots (see Commentary Figure 2113.9.1). See also Section 2113.9.3 for requirements for rain caps.
 
 2113.9.2 Spark arrestors. Where a spark arrestor is installed on a masonry chimney, the spark arrestor shall meet all of the following requirements:
@@ -957,7 +956,7 @@ This section requires that the lining systems for residential-type appliances co
 
 2113.11.1.1 Flue linings for specific appliances. Flue linings other than those covered in Section 2113.11.1 intended for use with specific appliances
 
-===== Page 1656 =====
+===== Page 1617 =====
 shall comply with Sections 2113.11.1.2 through 2113.11.1.4, 2113.11.2 and 2113.11.3.
 
 This section identifies flue lining materials to be used for specific appliances.
@@ -993,7 +992,7 @@ Commentary Figure 2113.11.2.3 depicts a masonry chimney serving a medium-heat ap
 
 A chimney liner is required in all portions of the chimney that are exposed to flue gases. The liner is required to extend below the lowest inlet to provide protection to the masonry from flue gases, which can deteriorate the masonry and the mortar joints.
 
-===== Page 1657 =====
+===== Page 1618 =====
 2113.11.2.3 Multiple passageway. Concrete and masonry chimneys containing more than one passageway shall have the liners separated by a minimum 100 mm concrete or solid masonry wall.
 
 When a chimney requires multiple passageways, a 100 mm partition of solid masonry is required between them to act as a barrier and to enhance structural integrity.
@@ -1033,7 +1032,7 @@ Clay flue liners shall be installed in accordance with ASTM C 1283 and extend fr
 
 Clay flue liners shall be laid in medium-duty non
 
-===== Page 1658 =====
+===== Page 1619 =====
 water-soluble refractory mortar conforming to ASTM C 199 with tight mortar joints left smooth on the inside and installed to maintain an airspace or insulation not to exceed the thickness of the flue liner separating the flue liners from the interior face of the chimney masonry walls. Flue lining shall be supported on all sides. Only enough mortar shall be placed to make the joint and hold the liners in position.
 
 Section 2113.11.1 lists clay flue liners as an acceptable flue-lining system for masonry chimneys serving residential-type appliances, as well as masonry fireplaces. This section provides the installation requirements for clay flue liners. The liner forms the flue passageway and is the actual conduit of all products of combustion. It must withstand exposure to high temperatures and corrosive chemicals from the flue gases. The chimney lining protects the masonry construction of the chimney walls and allows the chimney to be constructed gas tight. Installation must comply with ASTM C1283. The liner is required to extend below the lowest inlet to provide protection to the masonry from flue gases, which can deteriorate the masonry and mortar joints.
@@ -1078,7 +1077,7 @@ This rule does not apply to certified appliances regulated by NFPA 31 or gas-fil
 
 This section provides requirements for the net cross-sectional area of the flue and throat between the firebox and the smoke chamber. Airflow through the fireplace is affected by the dimensions of the firebox opening, the shape and cross-sectional area of the flue and the height of the chimney (see Figure 2113.16). For
 
-===== Page 1659 =====
+===== Page 1620 =====
 proper fireplace operation, the required cross-sectional area is about one-tenth that of the fireplace opening. This ratio may vary somewhat with the height of the chimney and the configuration (round or rectangular) of the chimney flue.
 
 This section states that either of the two options may be used to determine the flue area. Section 2113.16.1 prescribes the minimum flue area based on the fireplace opening alone, while Section 2113.16.2 prescribes it based on the height of the fireplace, the fireplace opening area and flue type.
@@ -1108,7 +1107,7 @@ This section requires a clean out to be installed in a chimney to facilitate cle
 
 2113.19 Chimney clearances Any portion of a masonry chimney located in the interior of the building or within the exterior wall of the building shall have a minimum airspace clearance to combustibles of 50 mm. Chimneys located entirely outside the exterior walls of the building, including chimneys that pass through the soffit or cornice, shall have a minimum airspace clearance of 25 mm.
 
-===== Page 1660 =====
+===== Page 1621 =====
 The airspace shall not be filled, except to provide fire blocking in accordance with Section 2113.20.
 
 ## Exceptions:
@@ -1140,7 +1139,7 @@ Dry-stacked masonry walls consist of courses of concrete masonry units without m
 
 2114.2 Limitations. Dry-stack masonry shall be prohibited in Risk Category IV structures.
 
-===== Page 1661 =====
+===== Page 1622 =====
 Dry-stack masonry is permitted for structures in Risk Categories, I, II and III. Risk Category IV includes essential facilities such as hospital emergency rooms, police stations and fire stations. These structures are designed for higher stresses to enable them to survive an extreme seismic event or high winds and be operational in the aftermath. Dry-stack masonry cannot be designed to perform as required for Risk Category IV structures.
 
 2114.3 Materials. Concrete masonry units complying with ASTM C90 shall be used.
@@ -1167,7 +1166,7 @@ The values for allowable stresses based on the gross cross-sectional area of mas
 
 The flexural strength of surface-bonded walls is about the same as conventional masonry with mortar joints. In the vertical direction, where walls are supported top and bottom, Table 2114.4 allows a maximum flexural tensile stress of 0.12 MPa based on the gross area. In the horizontal direction, where walls span laterally between supports, a maximum flexural stress of 0.21 MPa is permitted based on the gross area where units are dry stacked in running bond. The shear strength of surface-bonded walls is less than that of conventional, mortar-jointed walls. This table allows a shear strength of 0.069 MPa based on the gross area.
 
-===== Page 1662 =====
+===== Page 1623 =====
 ## Bibliography
 
 1 ANSI A41.1-53, American Standard Building Code Requirements for Masonry. New York: American National Standards Institute, 1953.
@@ -1222,7 +1221,7 @@ The flexural strength of surface-bonded walls is about the same as conventional 
 
 26 ASTM C616 / C616M-15, Standard Specification for Quartz-Based Dimension Stone, ASTM International, West Conshohocken, PA, 2015.
 
-===== Page 1663 =====
+===== Page 1624 =====
 27 ASTM C629 / C629M-15, Standard Specification for Slate Dimension Stone, ASTM International, West Conshohocken, PA, 2015.
 
 28 ASTM C652-17a, Standard Specification for Hollow Brick (Hollow Masonry Units Made from Clay or Shale), ASTM International, West Conshohocken, PA, 2017.
@@ -1261,7 +1260,7 @@ The flexural strength of surface-bonded walls is about the same as conventional 
 
 45 UBC-97, Uniform Building Code. Whittier, CA: International Conference of Building Officials, 1997.
 
-===== Page 1664 =====
+===== Page 1625 =====
 ## TABLES AND FIGURES OF CHAPTER 21
 
 TABLE 2103.2.3
@@ -1284,7 +1283,7 @@ Net cross-sectional area of round flue sizes \( ^{a} \)
 
  \( ^{a} \)  Flue sizes are based on ASTM C 315.
 
-===== Page 1665 =====
+===== Page 1626 =====
 Table 2113.16 (2)
 
 Net cross-sectional area of square and rectangular flue sizes
@@ -1297,29 +1296,29 @@ GROSS CROSS-SECTIONAL AREA ALLOWABLE STRESS FOR DRY-STACK MASONRY
 
 <table>DESCRIPTIONMAXIMUM ALLOWABLE STRESS (MPa)Compression0.31Flexural tensionHorizontal span0.21Vertical span0.12Shear0.07</table>
 
-===== Page 1666 =====
+===== Page 1627 =====
 FIGURE 2111.1
 SECTION THROUGH FIREPLACE
 
-===== Page 1667 =====
+===== Page 1628 =====
 FIGURE 2111.11
 HEARTH EXTENSION
 
-===== Page 1668 =====
+===== Page 1629 =====
 FIGURE 2111.12
 ILLUSTRATION OF EXCEPTION TO FIREPLACE CLEARANCE PROVISION
 
 FIGURE 2111.12(1)
 COMBUSTIBLE MATERIALS PROJECTION ABOVE FIREPLACE OPENING
 
-===== Page 1669 =====
+===== Page 1630 =====
 FIGURE 2111.14.1
 FACTORY-BUILT FIREPLACE EXTERIOR COMBUSTION AIR DUCT
 
 FIGURE 2113.16
 FLUE SIZES FOR MASONRY CHIMNEYS
 
-===== Page 1670 =====
+===== Page 1631 =====
 FIGURE 2113.19
 
 ILLUSTRATION OF EXCEPTION THREE CHIMNEY CLEARANCE PROVISION
@@ -1327,22 +1326,22 @@ ILLUSTRATION OF EXCEPTION THREE CHIMNEY CLEARANCE PROVISION
 FIGURE 2113.5
 CORBELING LIMITATIONS
 
-===== Page 1671 =====
+===== Page 1632 =====
 FIGURE 2113.6
 MASONRY CHIMNEY CHANGE IN SHAPE (OFFSET)
 
-===== Page 1672 =====
+===== Page 1633 =====
 FIGURE 2113.9
 MINIMUM TERMINATION OF CHIMNEYS
 
-===== Page 1673 =====
+===== Page 1634 =====
 FIGURE 2113.9.1
 MASONRY CHIMNEY CAP AND RAIN CAP
 
 FIGURE 2113.11.2.3
 MASONRY CHIMNEY FOR MEDIUM-HEAT APPLIANCE
 
-===== Page 1674 =====
+===== Page 1635 =====
 PLAN
 
 STAGGER JOINTS OF ADJOINING FLUE LINERS A MIN. OF 100 MM
@@ -1353,10 +1352,10 @@ LOW-HEAT CHIMNEY WITH MORE THAN TWO FLUES
 FIGURE 2113.20(1)
 FIREBLOCKING
 
-===== Page 1675 =====
+===== Page 1636 =====
 FIGURE 2113.20(2)
 FIREBLOCKING (SECTION)
 
-===== Page 1676 =====
+===== Page 1637 =====
 This page left intentionally blank
-
+===== Page 1638 =====

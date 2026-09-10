@@ -1,4 +1,3 @@
-===== Page 1387 =====
 # CHAPTER 12—INTERIOR ENVIRONMENT
 
 ## General Comments
@@ -33,7 +32,7 @@ The other purpose of regulating the interior environment is psychological. Merel
 
 Finally, adequate lighting from natural sources also meets the physical and psychological needs of the occupants and contributes directly to their overall safety. Safe use of any building under ordinary and emergency conditions depends greatly on proper illumination of the space. This chapter references SBC 501 as the performance standard to which ventilation must be compared and the installation standard for mechanical systems used in buildings regulated by the code.
 
-===== Page 1388 =====
+===== Page 1349 =====
 ## SECTION 1201 GENERAL
 
 1201.1 Scope. The provisions of this chapter shall govern ventilation, temperature control, lighting, yards and courts, sound transmission, room dimensions, surrounding materials and rodent proofing associated with the interior spaces of buildings.
@@ -58,7 +57,7 @@ ASHRAE 136 was developed to enable calculation of natural air changes per hour a
 
 As a second point of reference, Chapter 6 of California's 2010 Title 24 requires that "Continuous mechanical ventilation (either exhaust or supply ventilation) must be installed when the target specific leakage area (SLA) is below 3.0." California's SLA of 3.0 is roughly equivalent to 6 ACH 50. As a third point of reference, National Association of Home Builders (NAHB) National Green Building Standard requires whole-house mechanical ventilation when the infiltration rate falls below 5.0 ACH 50. This requirement provides clear recognition from a consensus standard that
 
-===== Page 1389 =====
+===== Page 1350 =====
 whole-house mechanical ventilation should be provided for all homes that meet this threshold. Based on the previous references, there is broad consensus across states and within consensus standards that whole-house mechanical ventilation should be required when a dwelling's infiltration falls below 5.0 ACH 50.
 
 The section also specifies that Group I-2 and Ambulatory Care facilities be ventilated in accordance with Section 407 of SBC 501. Section 407 of SBC 501 essentially references ASHRAE 170, which is a standard specific to the ventilation needs of health care facilities. Previously SBC 501 contained requirements for ventilation of certain spaces in healthcare facilities. A reference to a more specific standard was preferred. See the commentary to Section 407 of SBC 501.
@@ -91,7 +90,7 @@ The amount of area needed for ventilating a roof space is also established in th
 
 The following example illustrates the calculation of required ventilation areas for an attic space [see Commentary Figure 1202.2(1)]:
 
-===== Page 1390 =====
+===== Page 1351 =====
 Note: The area of the attic must include the area of the eave or soffit. The area of the attic must include the area = 100 m \( ^{2} \)
 
 Attic ventilation area= 1/150 of area
@@ -133,7 +132,7 @@ Combustion air is air supplied to the room where a fuel-burning appliance is loc
 
 2 No interior Class I vapor retarders are installed on the ceiling side (attic floor) of the unvented attic assembly or on the ceiling side of the unvented enclosed roof framing assembly.
 
-===== Page 1391 =====
+===== Page 1352 =====
 3 Where wood shingles or shakes are used, not less than a 6.4 mm vented airspace separates the shingles or shakes and the roofing underlayment above the structural sheathing.
 
 4 In Climate Zones 5, 6, 7 and 8, any air-impermeable insulation shall be a Class II vapor retarder or shall have a Class II vapor retarder coating or covering in direct contact with the underside of the insulation.
@@ -170,7 +169,7 @@ Combustion air is air supplied to the room where a fuel-burning appliance is loc
 
 5.2.9 Where only air-permeable insulation is used and is installed directly below the structural roof sheathing, air shall be supplied at a flow rate greater than or equal to 23.6 Liters per second per 100 m \( ^{2} \)  of ceiling.
 
-===== Page 1392 =====
+===== Page 1353 =====
 5.3 The air shall be supplied from ductwork providing supply air to the occupiable space when the conditioning system is operating. Alternatively, the air shall be supplied by a supply fan when the conditioning system is operating. Where preformed insulation board is used as the air-impermeable insulation layer, it shall be sealed at the perimeter of each individual sheet interior surface to form a continuous layer.
 
 Exceptions:
@@ -192,7 +191,7 @@ Item 3 applies to all climate zones and contains special requirements that apply
 
 Item 5 requires sufficient insulation to keep moisture from condensing on the “condensing surface” inside the attic in “average conditions.” The insulation works to prevent condensation by keeping the condensing surface above the temperature where condensation will occur. Small amounts of condensation may occasionally occur at more extreme conditions; however, this is not a concern. The condensing surface is the interior side of the roof deck for air-permeable insulation and the interior of the insulation for air-impermeable insulation. The condensing surfaces differ because attic air can circulate through air-permeable insulation to contact the roof deck but can get only to the interior of air-impermeable insulation. The requirement for “airimpermeable” insulation will ensure that air and the moisture it can contain will not pass through the insulation to reach a point where it could condense because of the temperature. Item 5.1 specifies that air-impermeable insulation be in direct contact with the interior side of the roof deck. Air-impermeable insulation prevents the movement
 
-===== Page 1393 =====
+===== Page 1354 =====
 of moist air that comes in as infiltration through the roof into the interior of the attic. Air-impermeable insulation is defined as having an air permanence of 0.02 L/s-m2 (at 75 Pa pressure) or less. Expanding spray foams and insulated sheathing (hard-foam sheathing board) are common types of air-impermeable insulation. Fiberglass and cellulose are common types of air-permeable insulation. Because the insulation typically used with this provision is some type of foam plastic, the requirements of Section 2603 must be applied. The provisions of Section 1202.3 do not in any way modify or eliminate the requirements for a thermal barrier (Section 2603.4). Ducts in this unintended attic construction would be considered as being inside the building thermal envelope and would not require insulation. Item 5.2 allows the use of air-permeable insulation such as blown cellulose, fiberglass bats, and blown fiberglass to construct unintended attic assemblies using a vapor diffusion port/vent in Climate Zones 1, 2 and 3. These provisions are consistent with those allowed in the IRC. These allowances are based on research and historic experience over the past decade. The port acts as a moisture control measure, allowing moisture in the attic to be removed by vapor diffusion rather than by air change. This allows the attic assembly to remain airtight while providing a path for vapor moisture via vapor diffusion. This also allows alternatives to rigid board and spray polyurethane foam.
 
 Item 5.2 also allows insulation to be above the ceiling or on the attic floor. With air-permeable insulation the insulation can be installed directly to the underside of the roof deck or at the floor or ceiling level of an attic assembly, as moisture laden air is more buoyant than dry air and therefore the moisture will accumulate at the ridge and exit via the vapor diffusion port.
@@ -224,7 +223,7 @@ The intent of Sections 1202.4 through 1202.4.4 is to create an adequate flow of 
 
 6 Corrosion-resistant wire mesh, with the least dimension not greater than 3.2 mm.
 
-===== Page 1394 =====
+===== Page 1355 =====
 7 Operable louvres, where ventilation is provided in accordance with Section 1202.4.1.2.
 
 Crawl spaces that are intended to be naturally ventilated to the outdoors must comply with this Section and Section 1202.4.1.1, where the crawl space has open earth floors, or with this Section and Section 1202.4.1.2, where the crawl space has covered floors.
@@ -263,7 +262,7 @@ Where a crawl space is provided with a Class I vapor retarder on the ground surf
 
 1202.4.4 Flood hazard areas. For buildings in flood hazard areas the openings for under-floor ventilation shall be deemed as meeting the flood opening requirements of ASCE 24 provided that the ventilation
 
-===== Page 1395 =====
+===== Page 1356 =====
 openings are designed and installed in accordance with ASCE 24.
 
 This section allows the openings used to ventilate crawl spaces to also serve as flood openings, where the openings also comply with ASCE 24. Section 1612 of the code requires buildings located in flood hazard areas to be constructed in accordance with ASCE 24. This section is necessary to coordinate the requirements for openings in ASCE 24 with requirements for crawl space ventilation. In most cases, the ventilation requirements of Section 1202.4 are not satisfied by installation of the flood openings because the requirements in ASCE 24 specify that flood openings are to be no more than 300 mm above the adjacent grade, while most airflow vents that meet the requirements of Section 1202.4 are installed immediately below the elevated floor. If there is a sufficient number of airflow vents located within 300 mm of the adjacent grade, both requirements may be satisfied. In either case, both airflow ventilation and flood opening requirements must be met for buildings and structures located in flood hazard areas. For further guidance, refer to FEMA FIA-TB-1, Openings in Foundation Walls for Buildings Located in Special Flood Hazard Areas.
@@ -284,7 +283,7 @@ Adjacent spaces with large connecting openings may share sources of light and ve
 
 Commentary Figure 1202.5.1.1 shows a cutaway of an interior room (Space A) adjacent to a room with openings to the exterior (Space B). The openable area of exterior openings in Space B is required to be equal to or greater than 0.04 times the area of the entire space.
 
-===== Page 1396 =====
+===== Page 1357 =====
 (floor area of Space A plus floor area of interior Space B). The opening in the wall between adjacent spaces must be a minimum of 2.3 m², but not less than 0.08 times the floor area of interior Space A. Since the opening between the adjacent spaces must be unobstructed in accordance with this section, a door cannot be installed in the opening.
 
 The exception deals with a very common circumstance, especially in residential construction. As long as the sunroom is large enough and is thermally isolated, the building owner need not move ventilation openings when installing an addition that falls within the definition of "Sunroom." Sunrooms can be part of initial construction.
@@ -333,7 +332,7 @@ Heating facilities are required for comfort in all new construction. The systems
 
 The outdoor design temperatures are taken from the ASHRAE Handbook of Fundamentals
 
-===== Page 1397 =====
+===== Page 1358 =====
 and are listed in Appendix D of SBC 701. Outdoor design temperatures provide a baseline from which heat load calculations are made. Heating system capacity is dependent on the predicted outdoor temperatures during the heating season. As the outdoor temperature falls, the heat input to a building must increase to offset the increasing heat losses through the building envelope. Heating systems are designed to have the capacity to maintain the desired indoor temperature when the outdoor temperature is at or above the outdoor design temperature. When the outdoor temperatures are below the outdoor design temperature, the heating system will not be able to maintain a desired indoor temperature. It would be impractical, for example, to design a heating system based on the assumption that someday it might be -29°C outdoors if the outdoor temperature in that region rarely, if ever, dropped that low. In such a case, the heating system would be oversized and, thereby, less efficient and economical.
 
 The winter outdoor design temperature is defined as follows: for 97.5 percent of the total hours in the northern hemisphere heating season, from December through February, the predicted outdoor temperatures will be at or above the values given in Appendix D of SBC 701. It would be unreasonable to expect any heating system to maintain a desired indoor temperature when the outdoor temperature is below the design temperature. When the 97.5-percent column in Appendix D of SBC 701 is used, it can be assumed that the actual outdoor temperature will be at or below the design temperature for roughly 54 hours of the total of 2,160 hours in the months of December through February (2.5 percent of 2,160 hours = 54).
@@ -360,7 +359,7 @@ Exception: Openings required for natural light shall be permitted to open into a
 
 In a case where a space (or room) has no glazed area open to the required courts or yards but is adjacent to one that does, it may “borrow” natural lighting from the adjacent space if:
 
-===== Page 1398 =====
+===== Page 1359 =====
 1. The wall between the adjoining spaces is at least one-half open and unobstructed.
 
 2. The opening equals at least 10 percent of the floor area of the interior space.
@@ -412,7 +411,7 @@ Means of egress illumination is required in all buildings to allow occupants eno
 
 These provisions are intended to regulate those exterior areas of a building or structure that are supposed to supply required natural
 
-===== Page 1399 =====
+===== Page 1360 =====
 light or ventilation to interior spaces. These requirements are intended to increase the likelihood that the exterior walls are provided with enough adjacent open space to allow the required light and ventilating air to freely enter the exterior wall openings. These exterior areas are defined as "Courts" and "Yards." Courts and yards must be open, uncovered and on the same lot as the building. They may be either partly or wholly enclosed by the building. Requirements are provided in Section 1205, which regulates the minimum width, area, air intake and drainage of courts and yards. The requirements of Sections 1205.2 through 1205.3.3 do not apply if artificial ventilation or lighting is provided for the spaces opening onto the court or yard in accordance with Section 1202.1 or 1204.1. See Commentary Figure 1205.1 for examples of courts and yards.
 
 1205.2 Yards. Yards shall be not less than 900 mm in width for buildings two stories or less above grade plane. For buildings more than two stories above grade plane, the minimum width of the yard shall be increased at the rate of 300 mm for each additional story. For buildings exceeding 14 stories above grade plane, the required width of the yard shall be computed on the basis of 14 stories above grade plane.
@@ -433,7 +432,7 @@ Courts must be accessed for maintenance. Clearly, a court intended to be a sourc
 
 This Section is applicable only to courts that are bounded on all four sides by walls or other construction. A fully bounded court takes on characteristics similar to a chimney during summer weather when the building mass is
 
-===== Page 1400 =====
+===== Page 1361 =====
 heated from the daytime sun. In order for a fully bounded court to function as an efficient source of natural ventilation, the bottom of the court must have a source of fresh air (similar to a chimney). This source of fresh air is supplied through the required opening of  \( 1.0 \, m^{2} \)  connected directly to a street or yard. The requirements of this Section are not applicable if artificial lighting and ventilation are provided for spaces facing the court in accordance with Sections 1202.1 and 1205.1.
 
 1205.3.3 Court drainage. The bottom of every court shall be properly graded and drained to a public sewer or other approved disposal system complying with SBC 701.
@@ -466,7 +465,7 @@ The STC values found in the referenced standard TMS 0302 are derived from labora
 
 1206.3 Structure-borne sound. Floor-ceiling assemblies between dwelling units and sleeping units or between a dwelling unit or sleeping unit and a public or service area within the structure shall
 
-===== Page 1401 =====
+===== Page 1362 =====
 have an impact insulation class rating of not less than 50 where tested in accordance with ASTM E492, or have a Normalized Impact Sound Rating (NISR) of not less than 45 if field tested in accordance with ASTM E1007. Alternatively, the impact insulation class of floor-ceiling assemblies shall be established by engineering analysis based on a comparison of floor-ceiling assemblies having impact insulation class ratings as determined by the test procedures in ASTM E492.
 
 The impact insulation class (IIC) is a measure of an assembly's ability to resist sound transmission. The higher the number (rating), the higher the resistance (less sound transmission). Floors between dwelling units and sleeping units and those floors between dwelling units and sleeping units and public areas are required to have a minimum IIC rating based on which test is applied. There are two test methods permitted: a laboratory test, ASTM E492; and a field test, ASTM E1007. A minimum impact insulation class rating of 50 is required where tested in accordance with ASTM E492. A Normalized Impact Sound Rating (NISR) of not less than 45 is required when tested in accordance with ASTM E1007. There are various resource documents containing STC ratings and IIC ratings, including the following: GA 600, Fire Resistance Design Manual, by the Gypsum Association; NCMA TEK 69A, New Data on Sound Reduction with Concrete Masonry Walls, by the National Concrete Masonry Association; and BIA TN 5A, Sound Insulation—Clay Masonry Walls, by the Brick Institute of America.
@@ -490,7 +489,7 @@ The technical criteria for classroom acoustics in ICC A117.1 are limited to clas
 
 Technical criteria include a maximum reverberation time—achieved through either a performance or prescriptive method. The criteria also consider other sound sources such as ambient sound and sound sources inside and outside the classrooms.
 
-===== Page 1402 =====
+===== Page 1363 =====
 ## SECTION 1208 INTERIOR
 DIMENSIONS
 
@@ -530,7 +529,7 @@ Exception: Kitchens are not required to be of a minimum floor area.
 
 This section applies only to dwelling units. A minimum area of 11.2 m² for at least one room of each dwelling unit and a minimum of 6.5 m² for all other habitable rooms, except kitchens, are the minimum standards for habitable rooms. These minimums reflect the physiological requirements of light and ventilation and also preserve the individual's perception of space and the elements necessary for a psychological sense of well-being. The code does not regulate the
 
-===== Page 1403 =====
+===== Page 1364 =====
 minimum area of rooms and spaces in other than residential occupancies.
 
 The exception permits smaller kitchens in dwelling units built under the code. There is no minimum area or dimension required for kitchens.
@@ -575,7 +574,7 @@ The minimum number of plumbing fixtures depends on the occupant load and use of 
 
 1210.2 Finish materials. Walls, floors and partitions in toilet and bathrooms shall comply with Sections 1210.2.1 through 1210.2.4.
 
-===== Page 1404 =====
+===== Page 1365 =====
 See commentary to Sections 1210.2.1 through 1210.2.4.
 
 1210.2.1 Floors and wall bases. In other than dwelling units, toilet, bathing and shower room floor finish materials shall have a smooth, hard, non-absorbent surface. The intersections of such floors with walls shall have a smooth, hard, non-absorbent vertical base that extends upward onto the walls not less than 100 mm.
@@ -620,7 +619,7 @@ Exceptions:
 
 Psychological studies have proven that lack of privacy places a burden on an individual's physical ability to use bathroom facilities. This is caused by uneasiness, inhibition or indignation. A partitioned compartment can provide the necessary privacy. Also, a single-occupant toilet room with a lockable door can
 
-===== Page 1405 =====
+===== Page 1366 =====
 provide the required privacy as stated in Exception 1. Exception 2, allowing an unenclosed water closet in a childcare facility, recognizes the need for people to be able to assist children. Exception 3 was added to allow for security personal to better monitor for illicit activities of inmates in Group I-3 occupancies.
 
 1210.3.2 Urinal partitions. Each urinal utilized by the public or employees shall occupy a separate area with walls or partitions to provide privacy. The walls or partitions shall begin at a height not more than 300 mm from and extend not less than 1500 mm above the finished floor surface. The walls or partitions shall extend from the wall surface at each side of the urinal not less than 450 mm or to a point not less than 150 mm beyond the outermost front lip of the urinal measured from the finished backwall surface, whichever is greater.
@@ -633,7 +632,7 @@ Exceptions:
 
 Users of urinals in a public toilet room need to be afforded a level of privacy for the reasons stated in the commentary for Section 1210.3.1. In addition, partitions aid in protecting adjacent users from splash. Because of the likelihood of splashing, the partition surfaces must be designed so that they can be easily cleaned and sanitized during normal restroom maintenance. Exception 1 assumes that in a single-occupant toilet room or a family/assisted-use toilet room privacy is afforded by locking the door. Exception 2 allows day care and childcare centers to have one urinal out of two or more urinals in a toilet room to be without partitions. This affords care providers the ability to assist or supervise certain children with use of the urinal (e.g., those just learning to use a urinal or those with difficult clothing arrangements). Where urinal partitions are provided, occupants are more inclined to use a urinal rather than a water closet for urination. This will result in less soiling of water closet seats and surrounding surfaces. Note that where partitions are used, the distance from the center of the urinal to the face of the partition must be at least 375 mm. The thickness of partitions cannot encroach into the required spaces for fixtures.
 
-===== Page 1406 =====
+===== Page 1367 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -646,7 +645,7 @@ The following resource materials were used in the preparation of the commentary 
 
 4 NCMA TEK 69A-92, New Data on Sound Reduction with Concrete Masonry Walls. Herndon, VA: National Concrete Masonry Association, 1992.
 
-===== Page 1407 =====
+===== Page 1368 =====
 ## TABLES AND FIGURES OF CHAPTER 12
 
 TABLE 1202.3
@@ -661,7 +660,7 @@ FIGURE 1202.2(1)
 
 COMBINATION OF SOFFIT AND RIDGE VENTS
 
-===== Page 1408 =====
+===== Page 1369 =====
 FIGURE 1202.2(2)
 VENTILATION OF RAFTER SPACE
 
@@ -671,14 +670,14 @@ NATURAL LIGHT AND VENTILATION WINDOWS
 FIGURE 1202.5.1.1
 NATURAL VENTILATION FROM ADJOINING SPACE
 
-===== Page 1409 =====
+===== Page 1370 =====
 FIGURE 1202.5.1.2
 VENTILATION OPENINGS BELOW GRADE
 
 FIGURE 1204.2.1
 NATURAL LIGHT FROM ADJACENT SPACE
 
-===== Page 1410 =====
+===== Page 1371 =====
 FIGURE 1204.3
 ARTIFICIAL LIGHTING IN A ROOM
 
@@ -687,16 +686,16 @@ ARTIFICIAL LIGHTING IN A ROOM
 FIGURE 1205.1
 YARDS AND COURTS
 
-===== Page 1411 =====
+===== Page 1372 =====
 FIGURE 1208.2(1)
 MINIMUM CEILING HEIGHT— ALLOWABLE PROJECTIONS IN ONE- AND TWO-FAMILY DWELLINGS
 
-===== Page 1412 =====
+===== Page 1373 =====
  \( \frac{1}{2}(A_{1}+A_{2}) \)  MUST HAVE A MINIMUM CEILING HEIGHT IN ACCORDANCE WITH SECTION 1207.2
 
 FIGURE 1208.2(2)
 SLOPED CEILING HEIGHTS
 
-===== Page 1413 =====
+===== Page 1374 =====
 This page left intentionally blank
-
+===== Page 1375 =====

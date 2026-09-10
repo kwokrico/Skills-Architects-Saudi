@@ -1,4 +1,3 @@
-===== Page 1581 =====
 # CHAPTER 17—SPECIAL INSPECTIONS AND TESTS
 
 ## General Comments
@@ -38,7 +37,7 @@ This chapter gives provisions for quality, workmanship, testing and labeling of 
 
 Testing is required to be performed on materials that are not specifically provided for in this code. For example, suppose a manufacturer of a sandwich panel consisting of aluminum skins and a foam plastic core wishes to use this panel as an exterior weather covering. The material does not conform to any of the standards referenced in Chapter 14, so an appropriate test protocol must be developed. The same provision for acceptance of alternative materials is already given in Section 104.11. That section provides a strong, definitive statement for performance requirements for alternative materials, requiring the proposed alternative to be equivalent to that prescribed by the code in quality, strength, effectiveness, durability and safety. Section 1702.1 simply reasserts that
 
-===== Page 1582 =====
+===== Page 1543 =====
 alternative materials (new materials) may be used, as long as the performance characteristics and quality can be established.
 
 ## SECTION 1703 APPROVALS
@@ -75,7 +74,7 @@ Written approvals must be kept on file by the building official, and be availabl
 
 When conformance to the code is predicated on the performance and quality of products,
 
-===== Page 1583 =====
+===== Page 1544 =====
 materials or assemblies, the building official must require the submittal of testing reports from an approved agency.
 
 1703.4.1 Research and investigation. Sufficient technical data shall be submitted to the building official to substantiate the proposed use of any product, material or assembly. If it is determined that the evidence submitted is satisfactory proof of performance for the use intended, the building official shall approve the use of the product, material or assembly subject to the requirements of this code. The costs, reports and investigations required under these provisions shall be paid by the owner or the owner's authorized agent.
@@ -105,7 +104,7 @@ This section lists the information that is required on a label. The purpose is t
 
 1703.5.4 Method of labeling. Information required to be permanently identified on the
 
-===== Page 1584 =====
+===== Page 1545 =====
 product, material or assembly shall be acid etched, sand blasted, ceramic fired, laser etched, embossed or of a type that, once applied, cannot be removed without being destroyed.
 
 The section requires that permanent labeling be of a nature that cannot be removed and specifies acceptable methods of permanent labeling.
@@ -142,7 +141,7 @@ Exceptions:
 
 Special inspections provide a means of quality assurance. Structural properties of concrete or steel are not usually discernible by a mere visual inspection. Typically, construction materials must be tested and their installation must be monitored in order to provide a finished structure that performs in accordance with the design professional's intent. Trained specialists performing these inspections give the building official and engineer an indication that the intended structural performance will be achieved. According to Section 105.1, the permit applicant may be the owner or
 
-===== Page 1585 =====
+===== Page 1546 =====
 authorized agent in connection with the project (see Section 105.1 for further details).
 
 Neither special inspections nor observations by the design professional replace inspections performed by the jurisdiction. Rather, they are intended as an enhancement to those inspections. Similarly, observations by the design professional do not replace special inspections, though the building official may accept inspections by the design professional if the design professional is sufficiently competent to perform the inspections.
@@ -168,7 +167,7 @@ This section is similar to Section 110.1 in requiring that work remain accessibl
 
 Exception: A statement of special inspections is not required for portions of structures designed and constructed in accordance with the cold-formed steel light frame construction provisions of Section 2211.1.2 or the conventional
 
-===== Page 1586 =====
+===== Page 1547 =====
 light-frame construction provisions of Section 2308.
 
 The applicant must submit for approval a list showing what special inspections are required, in addition to other construction documents, before issuance of the building permit. This section refers to Section 1704.3 for specific details, while Section 1704.3.1 identifies the materials, components and work to be covered in the statement of special inspections. The list of required special inspections may be included on the design drawings.
@@ -185,7 +184,7 @@ Inspection of in-plant fabrications and the requirements for special inspections
 
 1704.2.5.1 Fabricator approval. Special inspections during fabrication are not required where the work is done on the premises of a fabricator approved to perform such work without special inspection. Approval shall be based on review of the fabricator's written fabrication procedures and quality control manuals that provide a basis for control of materials and workmanship, with periodic auditing of fabrication and quality control practices by an approved agency or the building official. At completion of fabrication, the approved fabricator shall submit a certificate of compliance to the owner or the owner's authorized agent for submittal to the building official as specified in Section 1704.5 stating that the work was performed in accordance with the approved construction documents.
 
-===== Page 1587 =====
+===== Page 1548 =====
 “Approved fabricator” is defined in Section 202, and this section provides the basis for such approval by the building official. If the fabricator is approved by the building official, then its internal quality control procedures are deemed to be sufficient without the need for a special inspection. A certificate of compliance provides the building official with evidence on each project that the work has been performed in accordance with the code and construction documents.
 
 1704.3 Statement of special inspections. Where special inspections or tests are required by Section 1705, the registered design professional in responsible charge shall prepare a statement of special inspections in accordance with Section 1704.3.1 for submittal by the applicant in accordance with Section 1704.2.3.
@@ -220,7 +219,7 @@ Where special inspection for wind resistance is required, the statement of speci
 
 The statement of contractor responsibility is required wherever the statement of special inspections includes additional wind or seismic-resistance inspections. This statement
 
-===== Page 1588 =====
+===== Page 1549 =====
 by the contractor is separate from the statement of special inspections. It is the contractor's acknowledgment of the special inspections or testing that are beyond what is typically required.
 
 1704.5 Submittals to the building official. In addition to the submittal of reports of special inspections and tests in accordance with Section 1704.2.4, reports and certificates shall be submitted by the owner or the owner's authorized agent to the building official for each of the following:
@@ -247,7 +246,7 @@ This section requires that a registered design professional such as an engineer 
 
 This section provides guidance on the frequency of observations. It requires submittal of a written statement by the structural observer to the building official prior to the commencement of observations identifying the
 
-===== Page 1589 =====
+===== Page 1550 =====
 frequency and extent of structural observations. The determination of the frequency of structural observations should be by the structural observer and the owner in consultation with the building official. The structural observer must also submit a written statement to the building official at the conclusion of the work included in the permit.
 
 1704.6.1 Structural observations for structures. Structural observations shall be provided for those structures where one or more of the following conditions exist:
@@ -285,7 +284,7 @@ Exception: Special inspections of the steel fabrication process shall not be req
 
 The required special inspections and testing for steel construction are covered in this section. The exception is allowed if the fabrication plant does not utilize any facilities or methods that may alter the physical characteristics or properties of the steel members or components, such as welding, thermal cutting or heating operations. The fabricator must, in any case, provide evidence that procedures are used to verify that the proper material specification and grade for the main stress-
 
-===== Page 1590 =====
+===== Page 1551 =====
 carrying elements are met in accordance with the job specifications and shop drawings.
 
 1705.2.1 Structural steel. Special inspections and nondestructive testing of structural steel elements in buildings, structures and portions thereof shall be in accordance with the quality assurance inspection requirements of SBC 306.
@@ -330,7 +329,7 @@ Exception: Special inspections and tests shall not be required for:
 
 This section establishes criteria for special inspections of concrete construction elements in buildings and structures. Exceptions to the requirements of this section address concrete components that have little or no load-carrying requirements, such as nonstructural slabs on grade, driveways, patios or footings and foundations that require little or no reinforcement and carry relatively low loads.
 
-===== Page 1591 =====
+===== Page 1552 =====
 Required verifications and inspections during concrete construction operations are listed in Table 1705.3. This table provides a complete list of the types of inspections required, whether the inspection is continuous or periodic, and the applicable referenced standards for the placing, curing, prestressing and erection of concrete construction. Note a of the table references Section 1705.12 for any additional special inspections related to seismic resistance.
 
 1705.3.1 Welding of reinforcing bars. Special inspections of welding and qualifications of special inspectors for reinforcing bars shall be in accordance with the requirements of AWS D1.4 for special inspection and of AWS D1.4 for special inspection.
@@ -371,7 +370,7 @@ The fabrication process of wood structural elements and assemblies (such as wood
 
 1705.5.1 High-load diaphragms. High-load diaphragms designed in accordance with Section 2306.2 shall be installed with special
 
-===== Page 1592 =====
+===== Page 1553 =====
 inspections as indicated in Section 1704.2. The special inspector shall inspect the wood structural panel sheathing to ascertain whether it is of the grade and thickness shown on the approved construction documents. Additionally, the special inspector must verify the nominal size of framing members at adjoining panel edges, the nail or staple diameter and length, the number of fastener lines and that the spacing between fasteners in each line and at edge margins agrees with the approved construction documents.
 
 This section requires special inspection of specific portions of high-load diaphragms with multiple rows of fasteners that are designed in accordance with Section 2306.2. These “high-load” diaphragms have multiple rows of fasteners and are designed to carry higher wind or seismic loads, making it necessary to have a special inspector verify the installation details.
@@ -403,7 +402,7 @@ The Table 1705.7 provides a concise list of requirements for inspection and veri
 
 1705.8 Cast-in-place deep foundations. Special inspections and tests shall be performed during installation of cast-in-place deep foundation elements as specified in Table 1705.8. The approved geotechnical report and the construction documents prepared by the registered design
 
-===== Page 1593 =====
+===== Page 1554 =====
 professionals shall be used to determine compliance.
 
 Table 1705.8 lists the special inspections that are required for cast-in-place elements of deep foundations. A geotechnical investigation is required by SBC 303. This section establishes specific criteria that the geotechnical report should include, which would also serve as the basis for field verifications by a special inspector.
@@ -437,7 +436,7 @@ Exception: Special inspections are not required for wood shear walls, shear pane
 
 The risk of damage in buildings having main wind-force-resisting systems that are constructed of wood warrants additional special inspections. The exception relaxes the special inspection requirement where demands are low, which is reflected by the lateral resistance provided by structural sheathing and the sheathing fastener spacing of more than 100 mm on center.
 
-===== Page 1594 =====
+===== Page 1555 =====
 1705.12.2 Cold-formed steel light-frame construction. Periodic special inspection is required for welding operations of elements of the main wind force-resisting system. Periodic special inspection is required for screw attachment, bolting, anchoring and other fastening of elements of the main wind force-resisting system, including shear walls, braces, diaphragms, collectors (drag struts) and hold-downs.
 
 Exception: Special inspections are not required for cold-formed steel light-frame shear walls and diaphragms, including screwing, bolting, anchoring and other fastening to components of the wind force resisting system, where either of the following applies:
@@ -475,7 +474,7 @@ Exception: The special inspections specified in Sections 1705.13.1 through 1705.
 
 The added special inspection requirements for seismic resistance in this section are an important consideration in carrying out the intent of the seismic provisions of the code. A certain amount of inelastic behavior is inherent in a building's response to the design earthquake. Strong ground shaking caused by earthquakes tends to expose any underlying flaws in a building's construction or design. Thus, the code specifies additional special inspections of various structural and nonstructural components for seismic resistance in order to provide further verification that these portions of the finished structure are constructed in accordance with the construction documents. It is imperative that the registered design professional who designs systems that are critical to earthquake
 
-===== Page 1595 =====
+===== Page 1556 =====
 performance also identifies them and specifies the necessary inspection and testing.
 
 Items 1 and 2 of the exception apply to light-frame structures with a height no greater than 10.5 m and concrete or masonry structures not more than 7.5 m in height that have a relatively low seismic risk (where SDS does not exceed 0.50g).
@@ -511,7 +510,7 @@ Exceptions:
 
 2. In structures assigned to Seismic Design Category D, E, or F, special inspections of structural steel elements are not required for seismic force-resisting systems where design and detailing other than AISC 341 is permitted by SBC 301, Table 15.4-1. Special inspection shall be in accordance
 
-===== Page 1596 =====
+===== Page 1557 =====
 with the applicable referenced standard listed in SBC 301, Table 15.4-1.
 
 This section covers structural steel elements such as struts, collectors, chords and foundation elements that provide resistance to seismic forces. These structural steel elements should be inspected in accordance with the quality assurance requirements of AISC 341 if they are used in a seismic force-resisting system that relies heavily on non-elastic energy dissipation.
@@ -543,7 +542,7 @@ Exception: Special inspections are not required for cold-formed steel light-fram
 
 Periodic special inspection is required for cold-formed steel framing and its fastening. The exception relaxes the special inspection requirement where demands are low, which is reflected by the specified sheathing fastener spacing at the panel or sheet edge of more than 100 mm on center, or where gypsum board or fiberboard sheathing is used.
 
-===== Page 1597 =====
+===== Page 1558 =====
 1705.13.4 Designated seismic systems. For structures assigned to Seismic Design Category C, D, E or F, the special inspector shall examine designated seismic systems requiring seismic qualification in accordance with Section 13.2.2 of SBC 301 and verify that the label, anchorage and mounting conform to the certificate of compliance.
 
 For elements of the designated seismic system as defined in Section 202, the special inspector is required to verify that the component label, anchorage and mounting conforms to the certificate of compliance.
@@ -577,7 +576,7 @@ Access floors consist of a system of panels and supports that create a raised fl
 
 5 Installation and anchorage of vibration isolation systems in structures assigned to
 
-===== Page 1598 =====
+===== Page 1559 =====
 Seismic Design Category C, D, E or F where the approved construction documents require a nominal clearance of 7 mm or less between the equipment support frame and restraint.
 
 6 Installation of mechanical and electrical equipment, including duct work, piping systems and their structural supports, where automatic fire sprinkler systems are installed in structures assigned to Seismic Design Category C, D, E or F to verify one of the following:
@@ -610,7 +609,7 @@ This section requires special inspections for the installation of cold-formed st
 
 This section specifies when material seismic-resistance tests for seismic force-resisting systems and designated seismic systems are required. These requirements supplement the
 
-===== Page 1599 =====
+===== Page 1560 =====
 test requirements contained in the referenced standards given in other sections of the code. The seismic provisions of the code are frequently based on assumed material behavior. Material tests are key to verifying the quality of material that is used for certain seismic-resistant construction.
 
 Some inelastic behavior can be anticipated in a building's response to the design earthquake. Strong ground shaking caused by earthquakes tends to expose any underlying flaws in a building's construction or design. Thus, the code specifies testing of some structural and nonstructural components as additional verification that the seismic resistance provided in the finished structure meets the intent of the design. It is imperative that the professional who designs systems that are critical to the earthquake performance also identifies them and specifies the necessary testing in the statement of special inspections.
@@ -644,7 +643,7 @@ Exception 2 recognizes the inherent ductility of structures that are permitted t
 
 Testing for these structural steel elements should be provided in accordance with the quality assurance requirements of AISC 341 if they are used in a seismic force-resisting
 
-===== Page 1600 =====
+===== Page 1561 =====
 system that relies heavily on non-elastic energy dissipation.
 
 Exception 1 provides that requirements for nondestructive testing of structural steel elements is now governed by AISC 341. Testing is not required for Seismic Design Categories B and C where relatively low inelastic demands are expected (i.e., where the response modification coefficient, R, is 3 or less). Because of their low redundancy, cantilever column systems are not exempted from testing.
@@ -663,7 +662,7 @@ The referenced section of SBC 301 contains detailed provisions for isolation sys
 
 Sprayed fire-resistant materials. Special inspections and tests of sprayed fire-resistant materials applied to floor, roof and wall assemblies and structural members shall be performed in accordance with Sections 1705.15.1 through 1705.15.6. Special inspections shall be based on the fire-resistance design as designated in the approved construction documents. The tests set forth in this section shall be based on samplings from specific floor, roof and wall assemblies and structural members. Special inspections and tests shall be performed during construction with an additional visual inspection after the rough installation of electrical, automatic sprinkler, mechanical and plumbing systems and suspension.
 
-===== Page 1601 =====
+===== Page 1562 =====
 systems for ceilings, and before concealment where applicable. The required sample size shall not exceed 110 percent of that specified by the referenced standards in Sections 1705.15.4.1 through 1705.15.4.9.
 
 Section 704.13 contains code requirements for the application of sprayed fire-resistant materials (SFRM). The application must be in accordance with the terms and conditions of the listing and the manufacturer's instructions. The special inspection of SFRM verifies that the requirements for thickness, density and bond strength specified in the design have been satisfied by the actual installation. These inspections are to be performed during construction with an additional visual inspection after the rough installation of mechanical, electrical, plumbing, automatic sprinkler and ceiling suspension systems and before concealment. The required sample size shall not exceed 110 percent of that specified by the referenced standards in the noted sections.
@@ -698,7 +697,7 @@ For the system to provide the required design fire-resistance rating, it must be
 
 This requirement prevents the combination of very thin readings with thicker readings in order to show compliance. The required sampling provided for floor, roof and wall assemblies in Section 1705.15.4.2 and structural members in Section 1705.15.4.3 is based on ASTM E605.
 
-===== Page 1602 =====
+===== Page 1563 =====
 with some modifications. This standard also provides testing methods that are commonly used by the industry.
 
 1705.15.4.2 Floor, roof and wall assemblies. The thickness of the sprayed fire-resistant material applied to floor, roof and wall assemblies shall be determined in accordance with ASTM E605, making not less than four measurements for each 93 m² of the sprayed area, or portion thereof, in each story.
@@ -744,7 +743,7 @@ The density of an SFRM will have an impact on the fire-resistance rating of the 
 
 The adhesion of a sprayed-on material is critical to its performance. This is the key factor in minimizing the chances of the material becoming dislodged. A minimum
 
-===== Page 1603 =====
+===== Page 1564 =====
 cohesive/adhesive bond strength of  \( 7.2 \, kN/m^{2} \)  is required in this section based on the American Institute of Architects (AIA) Master Specification and the recommendations of the General Services Administration (GSA) for durability and serviceability of the material. While this minimum bond strength may be generally suitable, note that Section 403.2.3 provides more stringent requirements that apply to high-rise buildings, where the consequences of dislodged materials can be much greater.
 
 1705.15.6.1 Floor, roof and wall assemblies. The test samples for determining the cohesive/adhesive bond strength of the sprayed fire-resistant materials shall be selected from each floor, roof and wall assembly at the rate of not less than one sample for every  \( 230 \, m^{2} \)  of the sprayed area, or portion thereof, in each story.
@@ -776,7 +775,7 @@ Exception 2 recognizes that concrete and masonry substrates are relatively durab
 
 1705.17.1 Water-resistive barrier coating. A water-resistive barrier coating complying with ASTM E2570 requires special inspection of the
 
-===== Page 1604 =====
+===== Page 1565 =====
 water-resistive barrier coating when installed over a sheathing substrate.
 
 Where an EIFS is utilized in residential occupancies of Type V construction, an EIFS with drainage is required by Chapter 14. This specific type of system incorporates a means of drainage applied over a water-resistive barrier, and Chapter 14 allows a water-resistive barrier coating complying with ASTM E2570 as an option. This section requires special inspection of that barrier coating.
@@ -800,7 +799,7 @@ A “joint” is defined as a “linear opening in or between adjacent fire-resi
 
 Although regulated under the provisions for fire resistant joint systems, a second type of system is technically not a joint but rather an extension of protection afforded by a horizontal assembly. The void created at the intersection of an exterior curtain wall assembly and a fire-resistance-rated floor or floor/ceiling assembly must be filled in a manner that maintains the integrity of the horizontal assembly. The system utilized to fill the void must be in compliance with ASTM E2307 and able to resist the passage of flame for a time period equal to that of the floor assembly. Special inspection is necessary to verify that the
 
-===== Page 1605 =====
+===== Page 1566 =====
 appropriate joint system is chosen and installed.
 
 1705.19 Testing for smoke control. Smoke control systems shall be tested by a special inspector.
@@ -839,7 +838,7 @@ Materials that are not explicitly covered by the code are allowed when subjected
 
 Test reports from approved agencies may be used as a basis for approval of materials that are not within the purview of any approved rules (i.e., "new materials" as mentioned in Section 1702.1). This section directly references Section 104.11. It is within the power of the building official to accept reports from an approved agency. In determining the approval, the building official should check that the agency is an independent third-party agency with no financial or fiduciary affiliations with the applicant or material supplier. The capability and competency of the agency must also be examined.
 
-===== Page 1606 =====
+===== Page 1567 =====
 ## SECTION 1708 IN-SITU LOAD TESTS
 
 1708.1 General. Whenever there is a reasonable doubt as to the stability or load-bearing capacity of a completed building, structure or portion thereof for the expected loads, an engineering assessment shall be required. The engineering assessment shall involve either a structural analysis or an in-situ load test, or both. The structural analysis shall be based on actual material properties and other as-built conditions that affect stability or load bearing capacity and shall be conducted in accordance with the applicable design standard. The In-situ, load tests shall be conducted in accordance with Section 1708.2. If the building, structure or portion thereof is found to have inadequate stability or load-bearing capacity for the expected loads, modifications to ensure structural adequacy or the removal of the inadequate construction shall be required.
@@ -868,7 +867,7 @@ If the applicable standards do not specify load factor or testing criteria accep
 
 1709.1 General. Where proposed construction is not capable of being designed by approved
 
-===== Page 1607 =====
+===== Page 1568 =====
 engineering analysis, or where proposed construction design method does not comply with the applicable material design standard, the system of construction or the structural unit and the connections shall be subjected to the tests prescribed in Section 1709. The building official shall accept certified reports of such tests conducted by an approved testing agency, provided that such tests meet the requirements of this code and approved procedures.
 
 This section establishes requirements for load testing structural assemblies that cannot be designed via conventional methods or do not comply with the applicable material design standards. This section does not govern the load testing of existing buildings or components of existing buildings, which is governed by Section 1708.
@@ -900,7 +899,7 @@ Acceptance criteria for deflection of structural systems when subjected to the a
 
 1709.4 Wall and partition assemblies. Load bearing wall and partition assemblies shall sustain the test load both with and without window
 
-===== Page 1608 =====
+===== Page 1569 =====
 framing. The test load shall include all design load components. Wall and partition assemblies shall be tested both with and without door and window framing.
 
 * Load-bearing wall and partition assemblies must sustain loads with and without window framing. It is not appropriate to assume that a wall will sustain loads better if window framing is involved in the test. Each individual design must be evaluated separately based on the construction of that assembly. All design loads, such as vertical and lateral forces, must be included in the test.
@@ -923,7 +922,7 @@ This section requires exterior windows and doors complying with AAMA/WDMA/CSA 10
 
 This section allows an alternative to the provisions of Section 1709.5.1. This procedure is to be used to verify the integrity of door and window assemblies as a whole, and its results do not supersede, but rather complement, the requirements of Chapter 24. Glass thickness must be determined in accordance with the provisions of Chapter 24. The assemblies must comply with Section 2403 and the design pressure for testing is determined from Chapter 16. Each assembly is required to be tested for 10 seconds at a load equal to 1.5 times the design pressure. When testing a product line that has a variety of sizes, the most critical size
 
-===== Page 1609 =====
+===== Page 1570 =====
 can usually be tested, and the results used to qualify other similar products within its family. In general, the larger size and most heavily loaded of each particular design, type, construction or configuration should be tested. The code does not specify how many specimens are to be tested. ASTM E330 states that if only one sample is tested, it should be selected by the specifying authority.
 
 1709.5.2.1 Garage doors and rolling doors. Garage doors and rolling doors shall be tested in accordance with either ASTM E330 or ANSI/DASMA 108 and shall meet the pass/fail criteria of ANSI/DASMA 108. Garage doors and rolling doors shall be labeled with a permanent label identifying the door manufacturer, the door model/series number, the positive and negative design wind pressure rating, the installation instruction drawing reference number, and the applicable test standard.
@@ -946,7 +945,7 @@ A tubular daylighting device (TDD) is typically field assembled from a manufactu
 
 The test specimen must resemble and simulate as much as possible the design being tested, using materials and workmanship that could be expected in the actual construction or fabrication. The test itself must be witnessed or conducted by an agency acceptable to and approved by the building official.
 
-===== Page 1610 =====
+===== Page 1571 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -969,7 +968,7 @@ The following resource materials were used in the preparation of the commentary 
 
 9 ICC-ES AC 156, Acceptance Criteria for Seismic Qualification Testing of Nonstructural Components. Whittier, CA: International Code Council Evaluation Service, 2000.
 
-===== Page 1611 =====
+===== Page 1572 =====
 ## TABLES OF CHAPTER 17
 
 TABLE 1705.2.3
@@ -986,7 +985,7 @@ REQUIRED SPECIAL INSPECTIONS OF MASS TIMBER CONSTRUCTION
 
 <table><td colspan="3">TYPECONTINUOUS SPECIAL INSPECTIONPERIODIC SPECIAL INSPECTION1.Inspection of anchorage and connections of mass timber construction to timber deep foundation systems.——X2.Inspect erection of mass timber construction.——X3.Inspection of connections where installation methods are required to meet design loads.<td rowspan="4">Threaded fastenersVerify use of proper installation equipment.——XVerify use of pre-drilled holes where required.——XInspect screws, including diameter, length, head type, spacing, installation angle and depth.——XAdhesive anchors installed in horizontal or upwardly inclined orientation to resist sustained tension loads.X—Adhesive anchors not defined in preceding cell.——XBolted connections.——XConcealed connections.——X</table>
 
-===== Page 1612 =====
+===== Page 1573 =====
 TABLE 1705.3
 
 REQUIRED SPECIAL INSPECTIONS AND TESTS OF CONCRETE CONSTRUCTION
@@ -997,7 +996,7 @@ a. Where applicable, see also Section 1705.13, Special inspections for seismic r
 
 b. Specific requirements for special inspection shall be included in the research report for the anchor issued by an approved source in accordance with 17.8.2 in SBC 304, or other qualification procedures. Where specific requirements are not provided, special inspection requirements shall be specified by the registered design professional and shall be approved by the building official prior to the commencement of the work.
 
-===== Page 1613 =====
+===== Page 1574 =====
 TABLE 1705.6
 
 REQUIRED SPECIAL INSPECTIONS AND TESTS OF SOILS
@@ -1016,13 +1015,13 @@ REQUIRED SPECIAL INSPECTIONS AND TESTS OF CAST-IN-PLACE DEEP FOUNDATION
 
 <table>TYPECONTINUOUS SPECIAL INSPECTIONPERIODIC SPECIAL INSPECTION1. Inspect drilling operations and maintain complete and accurate records for each element.X—2. Verify placement locations and plumbness, confirm element diameters, bell diameters (if applicable), lengths, embedment into bedrock (if applicable) and adequate end-bearing strata capacity. Record concrete or grout volumes.X—3. For concrete elements, perform tests and additional special inspections in accordance with Section 1705.3.<td colspan="2">In accordance with Section 1705.3</table>
 
-===== Page 1614 =====
+===== Page 1575 =====
 TABLE 1705.13.7
 
 REQUIRED INSPECTIONS OF STORAGE RACK SYSTEMS
 
 <table>TYPECONTINUOUS INSPECTIONPERIODIC INSPECTIONREFERENCED STANDARDSBC 201 REFERENCE1. Materials used, to verify compliance with one or more of the material test reports in accordance with the approved construction documents.—X——2. Fabricated storage rack elements.—X—Section 1704.2.53. Storage rack anchorage installation.—XANSI/MH16.1 Section 7.3.2—4. Completed storage rack system, to indicate compliance with the approved construction documents.—X——</table>
 
-===== Page 1615 =====
+===== Page 1576 =====
 This page left intentionally blank
-
+===== Page 1577 =====

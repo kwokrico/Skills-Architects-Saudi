@@ -1,4 +1,3 @@
-===== Page 0434 =====
 # CHAPTER 5—GENERAL BUILDING HEIGHTS AND AREAS
 
 ## General Comments
@@ -38,7 +37,7 @@ Following occupancy classification of uses based on Chapter 3, the code review f
 
 Chapter 5 is applicable to all new buildings as well as any existing structures that are to be enlarged. Allowable building height and building area are evaluated on the basis of
 
-===== Page 0435 =====
+===== Page 0396 =====
 occupancy classification, type of construction, location on the property relative to lot lines and other structures on the same lot, and the presence of an automatic sprinkler system throughout the building.
 
 In the case of additions to existing buildings that are not separated by fire walls, for purposes of determining allowable building area and height, the designer and plan reviewer must evaluate the entire building, including the addition, as if it were a new structure. For instance, if an existing Type IIB building is to have an addition, the aggregate area of the modified building (existing plus the addition) must be within the limits established by Table 506.2 for the allowable area. Table 504.3 for the allowable height in meter, and Table 504.4 for the allowable number of stories above grade of a Type IIB building. The tables take into account area and height limitations for nonsprinklered or sprinklered buildings.
@@ -61,7 +60,7 @@ Section 507 allows certain buildings to be unlimited in area due to lack of expo
 
 Where more than one occupancy is present within one building, the provisions of Section 508 must be used in conjunction with Sections 504 and 506 to determine the appropriate construction type for the occupancies involved.
 
-===== Page 0436 =====
+===== Page 0397 =====
 Table 601 is used in conjunction with this chapter to determine acceptable risk and fire safety levels for a building. Classification by occupancy, in accordance with the descriptions in Chapter 3, can be considered as establishing the level of "risk" associated with the use of a building. The various construction types, described in Chapter 6 and Table 601, can be thought of as various levels of safety with regard to fire resistance. Table 504.3, Table 504.4 and Table 506.2 become a set of risk/safety matrices that sets a minimum level of safety (construction type) in accordance with the risk (the occupancy classification).
 
 Fire walls are useful where a single building exceeds the allowable area limitation of Table 504.3, Table 504.4 and Table 506.2. When fire walls (see Section 706) are used in a structure, multiple buildings are created. Each building created by the fire walls would be permitted to have its own occupancy classification and type of construction. Since multiple buildings would be created, each building would be evaluated separately in accordance with the height and area limitations of this Chapter (see commentary, Section 706 and the definition for "Area, building" and "Height, building" in Section 202).
@@ -79,7 +78,7 @@ For example, in Commentary Figure 503.1.2(1), Buildings A and B are being constr
 
 Under this section, however, if they are considered to be one building for minimum type of construction purposes, then there is no need for protection of the exterior walls that face each other and the code requirements for exterior wall and openings do not apply to those walls. The facing walls would have to meet exterior wall requirements for the type of construction specified in Table 601 for exterior bearing walls only. If they were nonbearing walls, then the required fire-resistance rating would be zero.
 
-===== Page 0437 =====
+===== Page 0398 =====
 Although facing exterior walls between two buildings on the same lot are not subject to fire-resistance rating and opening size limitations by using this provision (except as previously indicated for bearing walls), the remainder of the exterior walls in both buildings must comply with any applicable exterior wall and opening provisions, including Table 601, Table 705.5, Table 705.8, Table 716.1(2) and Table 716.1(3). Three of the walls in Building A and three of the walls in Building B, therefore, would still be required to meet the applicable requirements, and the exemption would only apply to the two walls (one from each building) that face each other.
 
 A special circumstance occurs where a large structure is divided by fire walls into two or more buildings. In such a case, the exception provided by Section 503.1.2 would not be applicable because it is likely that a fire wall has been established because the overall structure exceeds the allowable area for a single building. If the configuration of the buildings results in a court, an imaginary line should be established between the two buildings in order to determine exterior wall and opening protection requirements [see Commentary Figure 503.1.2(2)].
@@ -103,7 +102,7 @@ There is an increasing use of the roofs of buildings, both seasonally and year-r
 
 The code defines a story as “that portion of a building included between the upper surface of a floor and the upper surface of the floor or roof next above.” An uncovered roof deck is clearly not a story, because there is no floor or roof above.
 
-===== Page 0438 =====
+===== Page 0399 =====
 This section also exempts the area of an occupied roof from being part of the area of the building. Building area is also a function of story. No story, no building area.
 
 Occupancy is established in accordance with Section 302.1. It requires that the use of a roof be classified in the use group category it most nearly resembles. The code relies on occupancy classification to determine requirements. As an example, if a roof is used for gathering of people, it would be classified as Group A-3. If the roof is where patrons are drinking and dining, it would be classified as Group A-2. An occupied roof outside a private office would be classified as Group B. It is based on the use and the relative hazard of the use just as spaces in a building are classified.
@@ -131,7 +130,7 @@ Exception: The building height of one-story aircraft hangars, aircraft paint han
 
 This Section is a fairly straightforward statement regarding those attributes of a building that impact the allowable height of a building. These attributes are: the type of
 
-===== Page 0439 =====
+===== Page 0400 =====
 construction, as described in Chapter 6; the occupancy classification of the building, as described in Chapter 3; and the presence, or lack thereof, of an automatic sprinkler system for the entire building. This Section is simply a charging statement for what is to come. The actual limitations on numbers of stories and meter come later in Sections 504.3 and 504.4. The exception permits fully suppressed aircraft hangars to exceed the height limits of Tables 504.3 and 504.4 as long as they have the specified open area surrounding the building. The exception is necessary to accommodate the size of large aircraft within the building, and the hazard is mitigated by the requirement for suppression and the very large open space provided by the yards and public ways. While the code refers to fire-extinguishing requirements in Chapter 9, the detailed suppression requirements for aircraft hangars are specified in Section 412.3.6. Aircraft paint hangars (see Section 412.5) that are Group H-2 may be unlimited in area as well, under certain conditions (see commentary, Section 507.10).
 
 504.1.1 Unlimited area buildings. The height of unlimited area buildings shall be designed in accordance with Section 507.
@@ -157,7 +156,7 @@ Example: An architect is planning an office building to be constructed of Type V
 
 Answer: The building can be constructed to a maximum height above grade plane of 12 m.
 
-===== Page 0440 =====
+===== Page 0401 =====
 The building is Occupancy Classification B. Therefore, to find this number, one would go to the row with Occupancy Classifications A, B, E, F, M, S, and U and find the row aligned with "NS." Following to the right on that row, the number 40 can be found under the column TYPE V and B. If a taller building is desired, the options to increase the allowable building height would be to either sprinkler the building or choose a higher type of construction.
 
 The exception relates to certain roof structures that may exceed the height limitations of Table 504.3 in accordance with this section and Chapter 15. Structures that are used for habitation or storage must be considered to be an additional story and must be included when considering the height limitations in stories in Table 504.4 as well as the height limits in meter in Table 504.3. Please note that Section 1511, Roof-top Structures, contains additional restrictions for structures of a certain size or use. Roof structures must be consistent with the type of construction for the supporting building and, in some cases, must have ratings equivalent to those required for exterior walls. Section 1511.2.4 contains exceptions for penthouse-type structures, mechanical equipment enclosures and screens when not in proximity to a property line. The height for noncombustible roof structures is unlimited. Combustible roof structures are permitted to extend up to 6 m above the allowable height set in Table 504.3.
@@ -178,7 +177,7 @@ In Table 504.3, "UL" indicates where the building height in meter is unlimited; 
 
 Therefore, a residential building with a sprinkler system installed in accordance with Section 903.3.1.1 (NFPA 13) has a higher limitation for
 
-===== Page 0441 =====
+===== Page 0402 =====
 height than a residential building with sprinklers installed in accordance with Section 903.3.1.2 (NFPA 13R).
 
 S13D (NFPA 13D) applies to Group R-3 and R-4. Condition 1 and townhouse occupancies only. There are differences in allowed height in between buildings protected by a 13D system versus a 13R system.
@@ -208,7 +207,7 @@ While there were comparisons made between Type IV-A and Type I-A construction, t
 
 A strong correlation was determined to exist between Type I-B construction and the new Type IV-B construction. As such, the new heights for Type IV-B construction are based on those that exist for Type I-B construction with some exceptions for occupancies such as F-1, some H, I-1 and S-1, where the proposed
 
-===== Page 0442 =====
+===== Page 0403 =====
 height for Type IV-B construction is less than that allowed for Type I-B construction. Also, due to the emphasis on fire sprinkler protection for these new construction types, the height of nonsprinklered occupancies is unchanged from that which exists for Type IV-HT construction.
 
 For IV-C construction, while the height in meter is the same as for Type IV-HT construction, the 2-hour fire-resistance rating requirement for Type IV-C construction, compared to no rating requirement for Type IV-HT, allows for more stories of Type IV-C than permitted in Type IV-HT for several occupancies. The determination is that the increased level of compartmentation provided by Type IV-C fire-resistance rating requirements is sufficient to permit the increased building fuel load expected from the additional stories.
@@ -237,7 +236,7 @@ Mezzanines are required to have a ceiling height of not less than 2.1 m, and the
 
 3. The aggregate area of a mezzanine within a dwelling unit that is located in a building equipped throughout with an approved automatic sprinkler system in accordance with Section 903.3.1.1 or 903.3.1.2 shall
 
-===== Page 0443 =====
+===== Page 0404 =====
 not be greater than one-half of the floor area of the room, provided that:
 
 4. Except for enclosed closets and bathrooms, the mezzanine shall be open to the room in which such mezzanine is located;
@@ -257,7 +256,7 @@ Exception 2 provides additional allowable area for mezzanines in Type I or II co
 
 Equipment platforms, as defined in Section 202, are not considered mezzanines (see Section 505.3 for provisions addressing equipment platforms). Where one or more mezzanines and one or more equipment platforms are located within the same room, the aggregate area of such elevated spaces cannot exceed more than two-thirds of the floor area of the room in which they are located. In addition, the maximum floor area for any portion determined to be a mezzanine is limited based on the provisions of this section.
 
-===== Page 0444 =====
+===== Page 0405 =====
 505.2.2 Means of egress. The means of egress for mezzanines shall comply with the applicable provisions of Chapter 10.
 
 A mezzanine can be likened to a room or space when considering means of egress (see Section 1006.2). As with rooms, if the occupant load of the mezzanine exceeds the limitation of Table 1006.2.1 for the specific use of the space, at least two independent means of egress must be provided for the mezzanine. For example, if a mezzanine containing office areas (Group B) has an occupant load exceeding 49, a second means of egress from the mezzanine is required. Additionally, if a mezzanine has one means of egress and it is by means of an exit access stairway to the floor below, the common path of egress travel distance from the most remote point on the mezzanine to the bottom of the stairway may not exceed 23 m in accordance with Section 1006.2.1 [where the occupant load is 30 or less, a common path of egress travel is allowed to increase to 30 m]. If the travel distance to the bottom of the exit access stairway exceeds the limits of Table 1006.2.1, then a second means of egress must be provided from the mezzanine. This assumes that at the bottom of the stairway there are at least two separate travel paths available that lead to at least two exits. If the room below has only one exit, the travel distance from the most remote point on the mezzanine is measured to the exit access door of the room or other point where two separate paths become available.
@@ -286,7 +285,7 @@ Exceptions:
 
 5. In occupancies other than Groups H and I, which are no more than two stories above grade plane and equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1, a mezzanine having two or more exits or
 
-===== Page 0445 =====
+===== Page 0406 =====
 access to exits shall not be required to be open to the room in which the mezzanine is located.
 
 A mezzanine presents a unique fire threat to the occupant. If a mezzanine is closed off from the larger room, an undetected fire could develop such that it would jeopardize or eliminate the opportunity for occupant escape. The initial requirement is for the mezzanine to be open to the room below so that the mezzanine will be in the same atmosphere as the room below. This should make fire recognition quicker. The 1 m height for the perimeter walls is to allow walls that meet the height requirements for guards (see Section 1015.3). The columns and posts should be limited to those that support the roof or floor above the mezzanine.
@@ -311,7 +310,7 @@ The definition of “Equipment platform” includes the associated elevated walk
 
 In determining the allowable area of an equipment platform, neither the enclosed spaces of the room in which the equipment platform is located nor the area of the equipment platform itself is to be included in calculating the room size. Whereas mezzanines are limited to one-third of the area of the room in which they are located, equipment platforms are permitted to be two-thirds of the area of the room. Whereas the area of mezzanines is included in the calculation of the fire area (see Section 505.1), the area of equipment platforms is not included as part of the fire area. The area of mezzanines and equipment platforms, however, is summed when they are in the same room, and the aggregate area is limited to two-thirds of the area of the room.
 
-===== Page 0446 =====
+===== Page 0407 =====
 505.3.2 Automatic sprinkler system. Where located in a building that is required to be protected by an automatic sprinkler system, equipment platforms shall be fully protected by sprinklers above and below the platform, where required by the standards referenced in Section 903.3.
 
 In buildings or spaces that are required to be protected with an automatic fire sprinkler system, sprinkler protection above and below the equipment platform is needed so the equipment platform will not obstruct sprinkler coverage or delay sprinkler activation if a fire develops below the platform. This section should not be construed to require sprinkler protection for equipment platforms where such a system is not otherwise required.
@@ -344,7 +343,7 @@ Assuming the basement is the same footprint as the building, the area of a singl
 
 The process for determining the allowable area of a building is provided in Sections 506.2.1.
 
-===== Page 0447 =====
+===== Page 0408 =====
 506.2.2 and 506.3. At the core of the requirements is Table 506.2, which provides tabular area values that are plugged into the applicable equations in Sections 506.2.1 and 506.2.2. The tabular values are established based on the type of construction, the occupancy classification and whether the building is equipped throughout with an automatic sprinkler system. The allowable area values are then determined based on these tabular values, the number of stories and the amount of frontage the building has on open space or a public way.
 
 See Table 506.2
@@ -386,7 +385,7 @@ Example 1: A one-story motel, planned to be Type IIIB construction. As required 
 
 Answer: The allowable area for this building is 1485 m².
 
-===== Page 0448 =====
+===== Page 0409 =====
 Explanation: The occupancy classification for a motel is R-1. Under the column Type III, Column B, in the row for R-1, S13R, the value for At is 1485 m², and NS = 1485 m².
 
 In Equation 5-1, If = 0. (See commentary on Section 506.3 for a detailed explanation of If) Therefore, in Equation 5-1:  \( A_{a} = 1485 + (1485 \times 0) = 1485 \, m^{2} \) .
@@ -428,7 +427,7 @@ For buildings with more than three stories above grade plane, the total building
 
 NS = Tabular allowable area factor in accordance with Table 506.2 for a nonsprinklered building, regardless of whether the building is sprinklered.
 
-===== Page 0449 =====
+===== Page 0410 =====
 If = Area factor increase due to frontage (percent) as calculated in accordance with Section 506.3.
 
 Exception: For buildings designed as separated occupancies under Section 508.4 and equipped throughout with an automatic sprinkler system installed in accordance with Section 903.3.1.2, the total building area shall be such that the aggregate sum of the ratios of the actual area of each story divided by the allowable area of such stories determined in accordance with Equation 5-3 based on the applicable provisions of Section 508.1, shall not exceed four.
@@ -470,7 +469,7 @@ Example 3: Sprinklered, four-story above grade Type IIB building, no frontage in
 
 Group M occupancy:
 
-===== Page 0450 =====
+===== Page 0411 =====
 2323 m²
 Second story: Group A-3 occupancy:
 372 m²
@@ -524,7 +523,7 @@ Solving this equation for the actual area of Group F-1, it is determined that th
 
 The allowable area of a building is allowed to be increased where it has a certain amount of frontage on streets (public ways) or open spaces, since this provides access to the structure by fire service personnel, a temporary refuge area for occupants as they leave the
 
-===== Page 0451 =====
+===== Page 0412 =====
 building in a fire emergency and a reduced exposure to and from adjacent structures. Sections 506.3.1 through 506.3.3 describe how this increase for frontage is determined.
 
 506.3.1 Minimum percentage of perimeter. To qualify for an area factor increase based on frontage, a building shall have not less than 25 percent of its perimeter on a public way or open space. Such open space shall be either on the same lot or dedicated for public use and shall be accessed from a street or approved fire lane.
@@ -548,7 +547,7 @@ Section 503 of SBC 801 specifies that access roads extend to within 46 m of all 
 
 SBC 801 also stipulates that the access roads must be at least 6 m in unobstructed width, although it also gives the building official authority to require greater widths if necessary for effective firefighting operations. The type of surface necessary for the approved fire lane is determined by the building official with input from the fire department, but the road must be capable of supporting the imposed loads of fire
 
-===== Page 0452 =====
+===== Page 0413 =====
 apparatus and be surfaced so as to provide all-weather driving capabilities.
 
 506.3.2 Minimum frontage distance. To qualify for an area factor increase based on frontage, the public way or open space adjacent to the building perimeter shall have a minimum distance of 6 m measured at right angles from the building face to any of the following:
@@ -594,7 +593,7 @@ See the commentary to Section 506.3.3.1 for application of this table.
 
 507.1 General. The area of buildings of the occupancies and configurations specified in Sections 507.1 through 507.13 shall not be limited.
 
-===== Page 0453 =====
+===== Page 0414 =====
 Basements not more than one story below grade plane shall be permitted.
 
 This Section addresses circumstances under which a building would be allowed to be constructed with unlimited building area. Depending on the height (in stories) of the structure and the occupancy classification, the code presents different circumstances that would allow an unlimited area building. There is a common thread among the requirements for these facilities:
@@ -627,7 +626,7 @@ The open areas serve two key roles: separation of these buildings from other bui
 
 Please note that Section 507.2.1 permits a reduction in the open space in exchange for increased wall and opening protection for those unlimited area buildings allowed by Sections 507.3, 507.4, 507.5, 507.6 and 507.12.
 
-===== Page 0454 =====
+===== Page 0415 =====
 507.2.1 Reduced open space. The public ways or yards of 18 m in width required in Sections 507.3, 507.4, 507.5, 507.6 and 507.12 shall be permitted to be reduced to not less than 12 m in width provided that the following requirements are met:
 
 1 The reduced width shall not be allowed for more than 75 percent of the perimeter of the building.
@@ -658,7 +657,7 @@ Exceptions:
 
 Because of their excellent record in controlling fires, the installation of a sprinkler system throughout single-story buildings of the specified groups, individually or in combination, permits such buildings to be unlimited in area (IBC Interpretation No. 44-06). This also applies to two-story, above-grade-plane buildings of these groups, with the exception of Group A-4 (see Section 507.5). See the commentary in Section 507.2 regarding the required open space. Section 507.2.1 can be applied to buildings built under Section 507.4. The life safety hazards in buildings of these occupancies, because of the typical activities of the occupants and their level of awareness, are considered low enough that larger building areas and increased fire loads can be tolerated. For Groups B, F, M and S, this Section may be applied to buildings of all
 
-===== Page 0455 =====
+===== Page 0416 =====
 construction types and is not limited to noncombustible construction. For indoor arenas and other Group A-4 buildings, the unlimited area provision can be applied to buildings of Types I, II, III and IV construction only. This reflects the size of the occupant load in these types of facilities. The sprinkler system is required to be designed and installed in accordance with NFPA 13 (see Section 903.3.1.1). The height in meter of the unlimited area building cannot exceed the limits established in Section 504.3 for the occupancy and type of construction. See Section 507.9 for similar buildings that include Group H-5 facilities.
 
 Exception 1 specifically permits Type I and II buildings with rack storage to be single-story, but unlimited in the height in meter, if they are surrounded by 18 m of open space, do not permit access by the public, have an NFPA 13 sprinkler system and comply with SBC 801 Chapter 32. These standards contain provisions for storage configuration, in-rack sprinkler coverage and system requirements that offset the hazard introduced by increased height.
@@ -677,7 +676,7 @@ Omission of sprinkler coverage is permitted in the unlimited area building for t
 
 This section allows Group A-1 and A-2 occupancies in mixed occupancy, single-story unlimited area buildings under limited conditions. These are considered as additional primary use occupancies allowed in buildings regulated by Section 507.4. For accessory uses, see the commentary for Section 507.1.1. A typical example of a practical application of this would be the construction of a strip mall that is mainly for retail stores, but might contain a restaurant or a movie theater, or both. Group A-1 or A-2 buildings would not be permitted as stand-alone unlimited area buildings. Similar to the requirement in Section 507.4 for Group A-4 buildings, unlimited area buildings that contain a Group A-1 or A-2 occupancy are not permitted to be built of Type V construction.
 
-===== Page 0456 =====
+===== Page 0417 =====
 507.5 Two-story buildings. The area of a Group B, F, M or S building not more than two stories above grade plane shall not be limited where the building is equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1 and is surrounded and adjoined by public ways or yards not less than 18 m in width.
 
 The rationale for allowing unlimited area two-story buildings in these four occupancy groups is the same as for one-story structures of these uses. The type of construction is not restricted. The number of stories are those above grade plane. Group A is not included in the occupancies that can be located within a two-story, unlimited area building because of the hazards associated with higher occupant loads. Even though limited Group A occupancies can be located in one story unlimited area buildings, such occupancies cannot be located on either story of a two-story, unlimited area building unless they are accessory occupancies (see Section 507.1.1). The provisions of Section 507.4.1 do not apply to two-story buildings. See the commentary to Section 507.2 regarding the required open space. Section 507.2.1 can be applied to buildings built under Section 507.5.
@@ -706,7 +705,7 @@ The Group A-3 buildings listed in this section must have 18 m of open space surr
 
 The requirements for Group A-3 buildings of Type III or IV construction are similar to the provisions for buildings of Type II construction. Due to the permitted use of combustible materials in Group A-3 buildings of Type III and IV construction, these buildings are further restricted in that the assembly floor level of the building must not be higher than 525 mm above street or grade level. These requirements aid in the exiting of the building occupants in an emergency. In order to further assist in the evacuation of the building in an emergency, assembly floors that are not at grade level must be provided with ramps (i.e., no stairs) that lead
 
-===== Page 0457 =====
+===== Page 0418 =====
 to grade level. Note that the 525 mm height limitation for the assembly floor would prohibit the installation of a mezzanine, a balcony or most raised-floor surfaces in the building. See the commentary to Section 507.2 regarding the required open space. Please note that Section 507.2.1 cannot be applied to buildings built under Section 507.7.
 
 507.8 Group H-2, H-3 and H-4 occupancies. Group H-2, H-3 and H-4 occupancies shall be permitted in unlimited area buildings containing Group F or S occupancies in accordance with Sections 507.4 and 507.5 and the provisions of Sections 507.8.1 through 507.8.4.
@@ -732,7 +731,7 @@ Liquid storage rooms and rooms for flammable or combustible liquid use in closed
 
 Spray paint booths are regulated independently by SBC 801 and NFPA 33. There is no requirement that they be located on a building's perimeter. This language is also provided in Exception 3 of Section 415.6. It should be noted that an approved spray booth is not typically classified as a Group H occupancy, but rather simply regulated as an appliance (see definition of "Spray booth" in Section 202) located within the general building occupancy. Therefore, the allowable floor area for one or more spray booths in an unlimited
 
-===== Page 0458 =====
+===== Page 0419 =====
 area building would be regulated by the provisions of SBC 801 Section 2404, not by this section. In addition, the floor area of the spray booths would not be included in the aggregate floor area of the Group H occupancies in the unlimited area building for the purposes of applying the allowable area limitations of Sections 507.8.1 and 507.8.1.1.
 
 507.8.2 Located on building perimeter. Except as provided for in Section 507.8.1.1, Group H occupancies shall be located on the perimeter of the building. In Group H-2 and H-3 occupancies, not less than 25 percent of the perimeter of such occupancies shall be an exterior wall.
@@ -764,7 +763,7 @@ Exception: Where the Group H-5 occupancy exceeds the maximum allowable area, the
 
 Group H-5 occupancy has a relative hazard based on allowable area per Table 506.2 that is equal to or better than B, F, M, and S occupancies. Adding H-5 occupancy to the occupancies that are allowed to have unlimited area in accordance with Section 507.5 would be consistent with the permitted level of hazard and mitigation established by this section. The code required mitigating features of H-5 occupancy have been demonstrated to be
 
-===== Page 0459 =====
+===== Page 0420 =====
 effective since the introduction of the semiconductor fabrication facility occupancy in the model codes.
 
 The exception permits larger H-5 facilities than under previous codes, where 2-hour fire barriers are provided, separating areas of the building.
@@ -796,7 +795,7 @@ Motion picture theaters located in buildings of Type II construction that are no
 
 This Section is simply included as a reference to Section 402 for covered malls. The definition of “Covered mall” includes open malls as well. An open mall is very similar to a covered mall but the central pedestrian mall area is open to
 
-===== Page 0460 =====
+===== Page 0421 =====
 the sky. If an open mall complies with the provisions for covered malls under Section 402, it is allowed to be of unlimited area. See the commentary to Section 507.2 regarding the required open space. While Section 507.2.1 does not include Section 507.13, Section 402.1.1 permits a similar reduction in open space.
 
 ## SECTION 508 MIXED USE AND OCCUPANCY
@@ -833,7 +832,7 @@ Note that Section 509 regulates incidental uses that, where they occur as part o
 
 508.2 Accessory occupancies. Accessory occupancies are those occupancies that are ancillary
 
-===== Page 0461 =====
+===== Page 0422 =====
 to the main occupancy of the building or portion thereof. Accessory occupancies shall comply with the provisions of Sections 508.2.1 through 508.2.4
 
 Buildings often have rooms or spaces with an occupancy classification that is different from, but accessory to, the principal occupancy classification of the building. Where such accessory areas are limited in size, they will not ordinarily represent a significantly different life safety hazard. This principle does not apply where otherwise indicated in Section 508.2.4 for areas classified as Group H, I-1 or R.
@@ -855,7 +854,7 @@ The story location of an accessory occupancy is controlled by the main occupancy
 
 508.2.3 Allowable building area. The allowable area of the building shall be based on the applicable provisions of Section 506 for the main occupancy of the building. Aggregate accessory occupancies shall not occupy more than 10 percent of the floor area of the story in which they are located and shall
 
-===== Page 0462 =====
+===== Page 0423 =====
 not exceed the tabular values for nonsprinklered buildings in Table 506.2 for each such accessory occupancy.
 
 The area of the building containing the accessory occupancy is limited in size based on the area of the main occupancy. The code imposes those limits on the assumption that with limited size the accessory occupancies pose a limited increase in the degree of hazard over the primary occupancy. The aggregate area within a story devoted to the accessory occupancies must not be greater than 10 percent of the area of that story [see Commentary Figure 508.2.3(1)].
@@ -887,7 +886,7 @@ The principle behind Nonseparated occupancies is that the different occupancies 
 
 There are four basic steps to follow when applying the Nonseparated occupancies concept:
 
-===== Page 0463 =====
+===== Page 0424 =====
 Step 1: Determine which occupancy group classifications are present in the building.
 
 Step 2: Determine the minimum type of construction based on the height and area of the building for each occupancy in accordance with Section 503 as if each occupancy occurred throughout the building. Compare the requirements for each occupancy and then apply the requirement for the highest type of construction to the entire building (see Section 508.3.2).
@@ -912,7 +911,7 @@ For example, if the business occupancy as described in Commentary Figure 508.3 r
 
 Where a high-rise building is designed under the nonseparated occupancy approach, there are a few provisions in Section 403 that are specific to occupancy groups. If Section 403 has a specific requirement or limitation that is applicable to one of the occupancies in the high-rise building, then such requirement or limitation applies to the complete high-rise building regardless of the occupancy of other spaces.
 
-===== Page 0464 =====
+===== Page 0425 =====
 508.3.1.2 Group I-2, Condition 2 occupancies. Where one of the nonseparated occupancies is Group I-2, Condition 2, the most restrictive requirements of Sections 407, 509 and 709 shall apply throughout the fire area containing the Group I-2 occupancy. The most restrictive requirements of Chapter 10 shall apply to the path of egress from the Group I-2, Condition 2 occupancy up to and including the exit discharge.
 
 Section 508.3.1 already states that the requirements of this code apply to each portion of the building based on the occupancy classification of that space. Therefore, applying I-2 requirements outside of the Group I-2 designated areas isn't required. This Section allows a design where a fire area can be established that includes both a Group I-2, Condition 2 occupancy and other occupancies such as Group B offices, Group B clinics, Group M gift shops or Group A cafeteria. Within that fire area, the provisions of Sections 407, 509 and 712 applicable to Group I-2 would prevail. Outside that fire area, Section 508.3.1 will set the use parameters. Creating the fire area does not override the requirement for smoke barriers to establish minimum smoke compartments. Where constructed to also meet the requirements of smoke barriers, the fire barriers establishing the fire area can also provide a boundary for the smoke compartments. If the areas that contain other uses are utilized for the movement of care recipients in bed or refuge areas, the Group I-2 exiting provisions would also apply to those areas.
@@ -937,7 +936,7 @@ When one or more of the occupancies is a Group H-2, H-3, H-4 or H-5 high-hazard 
 
 Exception 2 states that the horizontal assemblies and walls required to separate dwelling units and sleeping units from each other and from other occupancies must comply with Section 420 even if the nonseparated occupancies provisions are applied.
 
-===== Page 0465 =====
+===== Page 0426 =====
 Example: A building contains a 4278 m \( ^{2} \)  general warehouse and an accompanying 2700 m \( ^{2} \)  regional dispatch office for a total area of 6978 m \( ^{2} \) . The building is a one-story, metal building. Assume that there is no allowable area increase for frontage. In applying the four-step procedure for nonseparated uses (see commentary, Section 508.3), the following holds true:
 
 Step 1: The warehouse is classified in Group S-1 and the offices are classified in Group B.
@@ -970,7 +969,7 @@ The determination of the minimum type of construction is based on both the heigh
 
 3 Allowable building area is determined based on the occupancies on each story through a comparison of the allowed area for each occupancy category and the actual floor area proposed for each occupancy.
 
-===== Page 0466 =====
+===== Page 0427 =====
 4 In comparison to the Nonseparated occupancies provisions in Section 508.3 where the most restrictive of the requirements of Chapter 9 apply throughout the building, under separated occupancies, requirements for such systems as sprinkler systems, alarms and standpipes are determined based on the areas containing each occupancy. It must be noted that the determination of sprinkler requirements in Section 903 is based on the occupancies present. The threshold for providing a sprinkler system is often based on the size of a fire area. In the cases where Table 508.4 does not require a separation, the result is that certain fire areas will contain more than one occupancy. Therefore, when determining where sprinklers are required, the total size of the fire area needs to be considered, not just the portion containing each occupancy.
 
 For example, a proposed building is 1486 m², there is 743 m² of Group M occupancy and 743 m² of Group B. According to Table 508.4, there does not need to be a separation between these two occupancies. Individually, neither is large enough to require a sprinkler system. However, if no separation is provided, the fire area is 1486 m². In accordance with Section 903.2.7 a fire area containing a Group M occupancy and exceeding 1115 m² must be sprinkler protected. [Fire areas (defined in Section 202) are used in Section 903.2 to determine if sprinklers are required. Fire areas are a distinct requirement from separation of occupancies. The separation of occupancies by a fire-resistance-rated wall may not always create a separate fire area. Fire areas can be delineated by fire walls, fire barriers and horizontal assemblies, per Chapter 7.]
@@ -1005,7 +1004,7 @@ Note e: See Section 422.2 for specific requirements for ambulatory care faciliti
 
 Note f: This note reminds users of the distinct fire wall requirements found in Section 707. A
 
-===== Page 0467 =====
+===== Page 0428 =====
 fire barrier provided for occupancy separation in accordance with this Table would also have to meet the minimum rating found in Table 707.3.10 in order for it to also delineate the boundary of a fire area.
 
 508.4.1 Occupancy classification. Separated occupancies shall be individually classified in accordance with Section 302.1. Each separated space shall comply with this code based on the occupancy classification of that portion of the building. The most restrictive provisions of Chapter 9 that apply to the separate occupancies shall apply to the total non-fire-barrier-separated occupancy areas. Occupancy separations that serve to define fire area limits established in Chapter 9 for requiring a fire protection system shall also comply with Section 901.7.
@@ -1028,7 +1027,7 @@ Table 508.4 provides the required separation between areas containing separated 
 
 For example, a completely sprinklered building of Type VB construction contains areas devoted to business and assembly occupancies. The designer has chosen the separated occupancies option and has completely separated the areas containing the two different occupancies by fire barriers.
 
-===== Page 0468 =====
+===== Page 0429 =====
 (complying with Section 707) and horizontal assemblies (complying with Section 711) having a minimum 1-hour fire-resistance rating in accordance with Table 508.4. This is found by consulting the box at the interSection of the "A, E" row and the "B, F-1, M, S-1" column. Because the entire building is sprinkled, the fire-resistance rating of the fire barrier walls and horizontal assemblies is required to be 1 hour, as indicated in the column designated "S." Had the building not been sprinkled, the required rating would have been 2 hours, as indicated in the column designated "NS."
 
 Please note that Table 508.4 contains groupings of some of the occupancies, including:
@@ -1073,7 +1072,7 @@ Since the story containing the Group M occupancy is also a fire area that is les
 
 The story containing the Group A-3 occupancy is also a fire area that is less than 1115 m², but it is located on the second story and above the level of exit discharge. According to Section 903.2.1.3, a Group A-3 occupancy fire area in this location must be provided with a sprinkler system. In addition, this would mean that the Group M occupancy would be required to be
 
-===== Page 0469 =====
+===== Page 0430 =====
 sprinklered in accordance with Section 903.2.1, which requires that all stories between the Group A-3 occupancy and the level of exit discharge be sprinklered.
 
 The third and fourth stories containing the Group B occupancy do not require sprinklers because neither the size nor height of these stories triggers any threshold in Section 903. Additionally, provisions in other parts of the code for each occupancy area (e.g., means of egress, exterior wall requirements, interior finishes) should be used based on the occupancy located on each story. For example, the design occupant load of the area containing the Group M occupancy is based on the mercantile occupant load factor found in Table 1004.5 while the area containing the Group A-3 occupancy is based on the number of fixed seats in the lecture hall in accordance with Section 1004.6.
@@ -1100,7 +1099,7 @@ Step 2: A 2-hour fire barrier is required in accordance with Table 508.4 for non
 
 Step 3: The separation required by Table 508.4 also creates two fire areas since it requires the same level of fire separation as Table 707.3.10 which is used to determine the minimum required fire area separation. The Group B area is one story and 2700 m². A sprinkler system is not required by the code for a one-story Group B fire area (unless it is an ambulatory care center). The Group S-2 fire area is 4155 m², which is also not required to have a sprinkler system. However, the designer wants to be able to utilize Type IIB construction. The tabular area for nonsprinklered buildings from Table 506.2 for Group S-2 occupancies within a Type IIB building is only 2420 m²; therefore, a sprinkler system will need to be provided to allow an increase in allowable area. For a single-story building, the allowable area for a Group S-2 building in Type IIB would then be 9670 m². To allow this increase, the entire building including
 
-===== Page 0470 =====
+===== Page 0431 =====
 both occupancies would need to be protected throughout with an NFPA 13 sprinkler system. Further, evaluate each occupancy area in the same manner for compliance with all provisions of the code.
 
 Step 4:
@@ -1150,7 +1149,7 @@ Note that, in this case, the separated use option requires no separation between
 
 Since Section 508.3 (Nonseparated occupancies) makes a reference to applying the most restrictive requirements of Section 403 and Chapter 9, there may be the assumption that under the separated occupancies option, requirements can be applied separately to each occupancy in all cases. This is not completely true. There are sections of Chapter 9, such as Section 903.2.6, 903.2.8 or 903.2.9, that require sprinklers throughout the entire building when a particular occupancy is present. Some sections in Chapter 9, however, do permit separate application of requirements, even though the term "fire area" is not used. For example, a warehouse building with an office would be categorized as Groups B (office) and S-1 (warehouse). If the separated occupancies option is selected and the office has an occupant load of at least 500 people, then a fire alarm system is only required in the Group B area and not the Group S-1 area (see Section 907.2). It should be noted that alarm requirements must address the path of egress for occupants and may require notification appliances along those paths.
 
-===== Page 0471 =====
+===== Page 0432 =====
 With respect to the high-rise provisions of Section 403, the requirements generally apply throughout the building and are not specific to fire areas. There are limited provisions in Section 403 that are specific to one occupancy or another. Regardless of the option selection in a mixed occupancy building, requirements in Section 403 that are based on occupancy will need to be applied throughout the building. Another approach available to the designer of structures that contain more than one occupancy requires that the occupancies are completely separated by fire walls (see Section 706), thus creating separate buildings for each use. This is the simplest option to apply and analyze. When a fire wall is utilized, for code application purposes, two or more separate and independent buildings (see the definition of "Area, building" in Section 202) are created, and each building is reviewed individually.
 
 508.5 Live/work units. A live/work unit shall comply with Sections 508.5 through 508.5.11.
@@ -1178,7 +1177,7 @@ Section 508.5 allows mixed use within the dwelling unit or sleeping unit without
 
 These provisions were meant to apply strictly to small businesses associated with dwelling and sleeping units. In fact, the intent is that the main occupancy of the building is residential, with some business activity within the building. The code limits the nonresidential aspect to a maximum of 50 percent of the area of each unit. In addition, the total area of the live/work unit is limited to 280 m². Therefore, the total area of the work unit would be a maximum of 140 m². Since a nonresidential use is being located in a dwelling unit or sleeping unit, the nonresidential area is limited to the first or main floor. Therefore, those coming to the place of business do not need to enter the residential portion of the building. Finally, in keeping with the intent that these are small occupancies and that such occupancies could not create unnecessary life safety concerns, the number of nonresidential workers (employees) is
 
-===== Page 0472 =====
+===== Page 0433 =====
 limited to five. This limit of five is not the limit on the number of occupants that can be located within the work area, but simply the number of workers from outside the household that can be there on a regular basis. The 140 m \( ^{2} \)  limit on area would limit the number of occupants based on the occupant load factors.
 
 508.5.2 Occupancies. Live/work units shall be classified as a Group R-2 occupancy. Separation requirements found in Sections 420 and 508 shall not apply within the live/work unit where the live/work unit is in compliance with Section 508.5. Nonresidential uses that would otherwise be classified as either a Group H or S occupancy shall not be permitted in a live/work unit.
@@ -1211,7 +1210,7 @@ Within a multistory unit, openings through one or more floors created by stairwa
 
 Since the unit is considered as Group R-2, the entire building would be required to be sprinkled in accordance with Section 903.3.1.1 (NFPA 13) or 903.3.1.2 (NFPA 13R). This Section requires the installation of a fire alarm system as required for a Group R-2 occupancy. Section 907.2.9 would only require a fire alarm system in certain cases. The
 
-===== Page 0473 =====
+===== Page 0434 =====
 requirements for a manual fire alarm are based on the location of the Group R-2 dwelling unit (three or more stories above the lowest level of exit discharge or one story below the highest level of exit discharge) and the number of units (more than 16). Where a building has a sprinkler system and would require a manual system, the manual aspect is no longer required. Instead, the sprinkler system is required to be tied to the notification appliances and activate the system upon water flow.
 
 508.5.8 Structural. Floors within a live/work unit shall be designed for the live loads in Table 1607.1, based on the function within the space.
@@ -1243,7 +1242,7 @@ In a manner consistent with the application of means of egress provisions to liv
 
 Exception: Incidental uses within and serving a dwelling unit are not required to comply with this section.
 
-===== Page 0474 =====
+===== Page 0435 =====
 Incidental uses constitute special hazards or risks to life safety. Such uses or systems often pose risks that are not typically addressed by the provisions for the general occupancy groups under consideration. However, such uses and systems may functionally be an extension of the primary use. Only those uses and systems found in Table 509 are to be regulated as incidental uses. Incidental uses can be located within both single-occupancy and mixed-occupancy buildings. The concern is that those uses and systems designated as incidental uses pose a risk to the remainder of the building, and as such, some degree of protection is required. However, the protection requirements are not applicable to incidental uses that are located within and serve a dwelling unit. Incidental uses are not required to also comply with the accessory use provisions of Section 508.2.
 
 Table 509.1 identifies incidental uses and systems and the required separation or other protection to be provided. Where a fire-resistance-rated separation is required, the incidental use or system must be in a room or space separated from other portions of the building with fire barriers that comply with Section 707 and horizontal assemblies complying with Section 711. Where Table 509.1 permits protection by an automatic sprinkler system without fire barriers, the walls enclosing the incidental use must comply with Section 509.4.2. Stationary storage battery systems were removed in the 2021 code cycle due to added protection features in SBC 801, making it unnecessary to limit such areas as an incidental use.
@@ -1264,7 +1263,7 @@ In addition to identifying those uses and systems that warrant regulation as inc
 
 Where a fire-resistance rated separation is required, the incidental use or system must be in a room or space separated from other portions of the building with fire barriers that comply with Section 707, horizontal assemblies complying with Section 711, or both. Where Table 509.1 permits protection by an automatic sprinkler system without fire barriers, the construction enclosing the incidental use must resist the passage of smoke in accordance with Section 509.4.2. Where the construction surrounding an incidental use is only required to be 1 hour, and the building is of nonrated construction (Type IIB, IIIB or VB), the rated construction does not
 
-===== Page 0475 =====
+===== Page 0436 =====
 need to be supported by 1-hour fire-resistance-rated construction. In all other instances, the construction supporting incidental use separations must be supported by construction with at least the same rating as the separations.
 
 509.4.1.1 Type IV-B and IV-C construction. Where Table 509.1 specifies a fire-resistance-rated separation, mass timber elements serving as fire barriers or horizontal assemblies in Type IV-B or IV-C construction shall be separated from the interior of the incidental use with an approved thermal barrier consisting of gypsum board that is not less than 12.5 mm in thickness or a material that is tested in accordance with and meets the acceptance criteria of both the Temperature Transmission Fire Test and the Integrity Fire Test of NFPA 275.
@@ -1290,7 +1289,7 @@ The subsections of Section 510 are exceptions to the general height and area lim
 
 1 The buildings are separated with a horizontal assembly having a fire-resistance rating of not less than 3 hours. Where vertical offsets are provided as part of a horizontal assembly, the vertical offset and the structure
 
-===== Page 0476 =====
+===== Page 0437 =====
 supporting the vertical offset shall have a fire-resistance rating of not less than 3 hours.
 
 2 The building below, including the horizontal assembly, is of Type IA construction.
@@ -1324,7 +1323,7 @@ There are seven conditions that set the limits of this design:
 
 2 The building below the horizontal assembly is of Type IA construction. As such it is allowed to be of unlimited area in accordance with Section 506. The three-hour assembly required between the lower and upper buildings is also to be of Type IA construction.
 
-===== Page 0477 =====
+===== Page 0438 =====
 3 All openings through the 3-hour fire-resistance-rated horizontal assembly are to be protected by a 2-hour shaft [the shaft openings having 11/2-hour protectives, see Table 716.1(2)].
 
 4 The construction of interior exit stairways may be of combustible materials within the Type IA building only if the upper building is of Type III, IV or V construction and is protected by 3-hour fire-rated assemblies with protected openings within the Type IA building. It was reasoned to be impractical to require a transition from combustible to noncombustible materials in the enclosure where the stairways go from the building above to the Type IA noncombustible building below.
@@ -1351,7 +1350,7 @@ A common example of a building constructed under the provisions of Section 510.2
 
 3 The height and the number of tiers of the Group S-2 open parking garage shall be limited as specified in Table 406.5.4.
 
-===== Page 0478 =====
+===== Page 0439 =====
 4 The floor assembly separating the Group S-2 enclosed parking garage and Group S-2 open parking garage shall be protected as required for the floor assembly of the Group S-2 enclosed parking garage. Openings between the Group S-2 enclosed parking garage and Group S-2 open parking garage, except exit openings, shall not be required to be protected.
 
 5 The Group S-2 enclosed parking garage is used exclusively for the parking or storage of private motor vehicles, but shall be permitted to contain an office, waiting room and toilet room having a total area of not more than 100 m² and mechanical equipment rooms associated with the operation of the building.
@@ -1378,7 +1377,7 @@ This Section permits an extra story (above the limits of Table 504.4), based on 
 
 For instance, a fully sprinkled Group R-2 building of Type VB construction would normally be permitted to be three stories above grade plane (Table 504.4 for R-2, "S"). If it meets the conditions of this Section for parking on the first story above grade plane, then the allowed third story of the Group R-2 building would actually be four stories above grade plane. However, the building height in meter cannot exceed 18 m above grade plane in
 
-===== Page 0479 =====
+===== Page 0440 =====
 accordance with Table 504.3 for Type VB construction. Commentary Figure 510.4 provides an example of a Group R-1 building over enclosed parking.
 
 510.5 Group R-1 and R-2 buildings of Type IIIA construction. For buildings of Type IIIA construction in Groups R-1 and R-2, the maximum allowable height in Table 504.3 shall be increased by 3 m and the maximum allowable number of stories in Table 504.4 shall be increased by one where the first-floor assembly above the basement has a fire-resistance rating of not less than 3 hours and the floor area is subdivided by 2-hour fire-resistance-rated fire walls into areas of not more than 279 m².
@@ -1405,7 +1404,7 @@ This Section addresses a special mixed-use condition and is another circumstance
 In the application of Section 510.7, there are two criteria that must be met for code compliance (see Commentary Figure 510.7):
 1 The height (measured both in meter and stories) and area of the open parking structure comprising a part of a mixed-use group building must not exceed the limitations for open parking structures
 
-===== Page 0480 =====
+===== Page 0441 =====
 permitted in Section 406.5.4 and Table 406.5.4.
 
 2 The allowable height of the occupancy located above the open parking structure is to be determined in accordance with Section 504. The height is the vertical distance (measured both in meter and stories) from the grade plane to the top of the average height of the highest roof surface, in accordance with the definition of "Height, building" in Section 202.
@@ -1430,7 +1429,7 @@ Example: Consider a building where the upper occupancy is of Type IB protected c
 
 5 Means of egress facilities within and from the open parking structure are to conform to
 
-===== Page 0481 =====
+===== Page 0442 =====
 Section 406.5.7, which also references Chapter 10.
 
 510.8 Group B or M buildings with Group S-2 open parking garage above. Group B or M occupancies located below a Group S-2 open parking garage of a lesser type of construction shall be considered as a separate and distinct building from the Group S-2 open parking garage for the purpose of determining the type of construction where the following conditions are met:
@@ -1476,12 +1475,12 @@ See Commentary Figure 510.8 for an application of this section. See also Section
 
 510.9 Multiple buildings above a horizontal assembly. Where two or more buildings are provided above the horizontal assembly separating a Group S-2 parking garage or building below from the buildings above in accordance with the special provisions in Section 510.2, 510.3 or 510.8, the buildings above the horizontal assembly shall be regarded as separate and distinct buildings from each other and shall comply with all other provisions of this code as applicable to each separate and distinct building.
 
-===== Page 0482 =====
+===== Page 0443 =====
 A very common practice where applying alternatives such as those found in Sections 510.2 and 510.3 is to have multiple buildings above the horizontal assemblies. Specifically, the concept in Section 510.2 is often called a "pedestal" building. In other words, the building below and including the horizontal assembly creates a "pedestal" on top of which many buildings, which are considered separate from one another, can be located. This section is simply clarifying that the multiple buildings located on top of the pedestal are considered separate from one another. This can be realized by there being multiple and distinct structures separated by yards or courts between different structures or can be the result of the use of fire walls dividing a single structure into multiple buildings.
 
 Similar to distinct buildings sitting on the ground, multiple buildings above the horizontal assemblies can be of different construction types from the pedestal building and of different construction types from each other (see Commentary Figure 510.9). This allowance is also applicable where Section 510.8 is utilized.
 
-===== Page 0483 =====
+===== Page 0444 =====
 ## TABLES AND FIGURES OF CHAPTER 5
 
 TABLE 504.3
@@ -1508,14 +1507,14 @@ g. For new Group I-4 occupancies, see Exceptions 2 and 3 of Section 903.2.6.
 
 h. New Group R occupancies are required to be protected by an automatic sprinkler system in accordance with Section 903.2.8.
 
-===== Page 0484 =====
+===== Page 0445 =====
 TABLE 504.4
 
 ALLOWABLE NUMBER OF STORIES ABOVE GRADE PLANE \( ^{a,b} \)
 
 <table><td rowspan="3">OCCUPANCY CLASSIFICATION<td colspan="13">TYPE OF CONSTRUCTION<td rowspan="2">SEE FOOTNOTES<td colspan="4">TYPE I<td colspan="3">TYPE II<td colspan="5">TYPE IIIABABABABCHTABA-1NSUL53232333321SUL64343964432
 
-===== Page 0485 =====
+===== Page 0446 =====
 a. See Chapter 4 and 5 for specific exceptions to the allowable height in this chapter.
 
 b. See Section 903.2 for the minimum thresholds for protection by an automatic sprinkler system for specific occupancies.
@@ -1531,14 +1530,14 @@ g. For new Group I-4 occupancies, see Exceptions 2 and 3 of Section 903.2.6.
 
 h. New Group R occupancies are required to be protected by an automatic sprinkler system in accordance with Section 903.2.8.
 
-===== Page 0486 =====
+===== Page 0447 =====
 TABLE 506.2 a,b
 
 ALLOWABLE AREA FACTOR ( \( A_{T} = NS, S1, S13R, OR SM, AS APPLICABLE) \)  IN SQUARE METERS
 
 <table><td rowspan="3">OCCUPANCY CLASSIFICATION<td rowspan="3">SEE FOOTNOTES<td colspan="12">TYPE OF CONSTRUCTION<td colspan="2">TYPE I<td colspan="2">TYPE II<td colspan="2">TYPE III<td colspan="2">TYPE IV<td colspan="4">TYPE VABABABABCHTAB<td rowspan="3">A-1NSULUL1,4407901,3007904,1802,7861,7401,3901,070510S1ULUL5,7603,1605,2003,16016,72011,1506,9705,5804,2802,040SMULUL4,3202,3703,9002,37012,5408,3605,2254,1803,2101,530<td rowspan="3">A-2NSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,9705,5804,2802,230SMULUL4,3202,6503,9002,65012,5408,3605,2254,1803,2101,670<td rowspan="3">A-3NSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,9705,5804,2802,230SMULUL4,3202,6503,9002,65012,5408,3605,2254,1803,2101,670<td rowspan="3">A-4NSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,9705,5804,2802,230SMULUL4,3202,6503,9002,65012,5408,3605,2254,1803,2101,670<td rowspan="3">A-5NSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,9705,5804,2802,230SMULUL4,3202,6503,9002,65012,5408,3605,2254,1803,2101,670<td rowspan="3">A-5NSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,9705,5804,2802,230SMULUL4,3202,6503,9002,65012,5408,3605,2254,1803,2101,670<td rowspan="3">BNSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,9705,5804,2802,230SMULUL4,3202,6503,9002,65012,5408,3605,2254,1803,2101,670<td rowspan="3">ENSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,9705,5804,2802,230SMULUL4,3202,6503,9002,65012,5408,3605,2254,1803,2101,670<td rowspan="3">F-1NSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,9705,5804,2802,230SMULUL4,3202,6503,9002,65012,5408,3605,2254,1803,2101,670<td rowspan="3">F-2NSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,9705,5804,2802,230SMULUL4,3202,6503,9002,65012,5408,3605,2254,1803,2101,670<td rowspan="3">F-2NSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,9705,5804,2802,230SMULUL4,3202,6503,9002,65012,5408,3605,2254,1803,2101,670<td rowspan="3">H-1NSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,9705,5804,2802,230SMULUL4,3202,6503,9002,65012,5408,3605,2254,1803,2101,670<td rowspan="3">H-2NSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,9705,5804,2802,230SMULUL4,3202,6503,9002,65012,5408,3605,2254,1803,2101,670<td rowspan="3">H-3NSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,9705,5804,2802,230SMULUL4,3202,6503,9002,65012,5408,3605,2254,1803,2101,670<td rowspan="3">H-4NSULUL1,4408801,3008804,1802,7861,7401,3901,070560S1ULUL5,7603,5305,2003,53016,72011,1506,970
 
-===== Page 0487 =====
+===== Page 0448 =====
 TABLE 506.2 a,b
 
 ALLOWABLE AREA FACTOR (AT = NS, S1, S13R, OR SM, AS APPLICABLE) IN SQUARE METERS (CONTINUED)
@@ -1565,7 +1564,7 @@ h. New Group R occupancies are required to be protected by an automatic sprinkle
 
 i. The maximum allowable area for a single story non-sprinklered Group U greenhouse is permitted to be  \( 435 \, m^{2} \)  or shall be permitted to comply with Table C102.1 of Appendix C in this code.
 
-===== Page 0488 =====
+===== Page 0449 =====
 TABLE 506.3.3
 
 FRONTAGE INCREASE FACTOR \( ^{a} \)
@@ -1597,7 +1596,7 @@ e. See Section 422.2 for ambulatory care facilities.
 
 f. Occupancy separations that serve to define fire area limits established in Chapter 9 for requiring fire protection systems shall also comply with Section 707.3.10 and Table 707.3.10 in accordance with Section 901.7.
 
-===== Page 0489 =====
+===== Page 0450 =====
 TABLE 509.1
 
 INCIDENTAL USES
@@ -1610,29 +1609,29 @@ FIGURE 503.1.2(1)
 
 BUILDINGS ON SAME LOT
 
-===== Page 0490 =====
+===== Page 0451 =====
 FIGURE 503.1.2(2)
 TWO BUILDINGS ON SAME LOT CREATED BY FIRE WALL
 
 FIGURE 506.3.1(1)
 FRONTAGE INCREASE—FIRE WALL
 
-===== Page 0491 =====
+===== Page 0452 =====
 FIGURE 506.3.1(2)
 ACCESS TO OPEN SPACE
 
-===== Page 0492 =====
+===== Page 0453 =====
 FIGURE 506.3.1(3)
 ACCESS TO OPEN SPACE
 
-===== Page 0493 =====
+===== Page 0454 =====
 FIGURE 506.3.2
 FRONTAGE INCREASE—THREE SIDES
 
 FIGURE 507.2
 REQUIRED SEPARATION FOR UNLIMITED AREA BUILDINGS
 
-===== Page 0494 =====
+===== Page 0455 =====
 FIGURE 507.2.1
 REDUCED OPEN SPACE—BUILDING CORNERS
 
@@ -1640,7 +1639,7 @@ FIGURE 507.8.1.1
 
 USE GROUP H-2 NOT LOCATED AT THE PERIMETER OF AN UNLIMITED AREA BUILDING
 
-===== Page 0495 =====
+===== Page 0456 =====
 FIGURE 507.8.2(1)
 
 GROUP H-2 AT THE CORNER OF AN UNLIMITED AREA BUILDING
@@ -1649,7 +1648,7 @@ FIGURE 507.8.2(2)
 
 GROUP H-2 AT THE CORNER OF AN UNLIMITED AREA BUILDING
 
-===== Page 0496 =====
+===== Page 0457 =====
 • TOTAL AREA OF FLOOR = 1000m²
 
 • ACCESSORY USE AREAS (AGGREGATE) = 110m²
@@ -1666,11 +1665,11 @@ ACCESSORY USES LIMITED BY FLOOR AREA
 FIGURE 508.2.3(2)
 ACCESSORY USES LIMITED BY TABULAR AREA
 
-===== Page 0497 =====
+===== Page 0458 =====
 FIGURE 508.3
 NONSEPARATED USES
 
-===== Page 0498 =====
+===== Page 0459 =====
 FIGURE 508.4.4.1(2)
 SEPARATED OCCUPANCIES—EXAMPLE 1: LOCATION ON STORIES
 
@@ -1683,7 +1682,7 @@ B FIRE AREA = 2700 m²
 FIGURE 508.4.4.1(3)
 SEPARATED OCCUPANCIES—EXAMPLE 2
 
-===== Page 0499 =====
+===== Page 0460 =====
 * WALL RATED IN ACCORDANCE WITH TABLE 508.4(4).
 
 BUILDING AREA = 6855 m²
@@ -1698,28 +1697,28 @@ CONSTRUCTION TYPE AND NUMBER OF STORIES IN ACCORDANCE WITH SECTION 503
 FIGURE 510.2
 HORIZONTAL BUILDING SEPARATION
 
-===== Page 0500 =====
+===== Page 0461 =====
 FIGURE 510.4
 EXAMPLE R-1 OVER ENCLOSED PARKING
 
-===== Page 0501 =====
+===== Page 0462 =====
 
 
-===== Page 0502 =====
+===== Page 0463 =====
 FIGURE 510.6
 EXAMPLE TYPE IIA, GROUP R-2 HEIGHT INCREASE
 
-===== Page 0503 =====
+===== Page 0464 =====
 FIGURE 510.7
 OPEN PARKING BELOW OTHER GROUPS
 
 FIGURE 510.8
 EXAMPLE OF S-2 PARKING OVER GROUP B AND M OCCUPANCIES
 
-===== Page 0504 =====
+===== Page 0465 =====
 FIGURE 510.9
 MULTIPLE SEPARATE BUILDINGS
 
-===== Page 0505 =====
+===== Page 0466 =====
 This page left intentionally blank
-
+===== Page 0467 =====

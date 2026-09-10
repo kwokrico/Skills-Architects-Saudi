@@ -1,4 +1,3 @@
-===== Page 1938 =====
 # CHAPTER 31—SPECIAL CONSTRUCTION
 
 ## General Comments
@@ -54,7 +53,7 @@ This section makes it clear that the requirements of this chapter are to be used
 
 This section applies to membrane structures that are erected for a period of 180 days or longer or, in the case of membrane structures erected on buildings, balconies, decks or
 
-===== Page 1939 =====
+===== Page 1900 =====
 similar structures, for any amount of time. Some membrane structures are of the inflated type, where the air pressure is within a series of tubes, which then form the structure and keep it upright. In other structures, the interior atmosphere is pressurized and cables may be used to restrain the fabric membrane. Other types include cable-supported membrane structures in which the roof element is supported by cables and air pressure may or may not be provided. These are commonly used in sports stadiums. Membrane structures may also be framework-type structures in which the membrane is stretched over the frame to form the enclosing walls and the roof. Finally, membrane structures may consist of a membrane tensioned to provide weather protection without enclosing walls. These structures are termed tensile membrane structures and are defined in Chapter 2.
 
 The history of regulating membrane structures dates back to 1944, when efforts were first made to control circus tent flammability after a circus fire in Hartford, Connecticut, claimed 168 lives. Early regulations required that the tent fabric be flame resistant, that adequate exiting from both the grandstands and the tent be provided and that sufficient clear space around the tent be provided to control potential ignition sources and to permit rapid emergency exiting.
@@ -75,7 +74,7 @@ In addition to the scope and definitions, ASCE 55 includes chapters on membrane 
 
 3102.3 Type of construction. Noncombustible membrane structures shall be classified as Type IIB
 
-===== Page 1940 =====
+===== Page 1901 =====
 construction. Noncombustible frame or cable-supported structures covered by an approved membrane in accordance with Section 3102.3.1 shall be classified as Type IIB construction. Heavy timber frame-supported structures covered by an approved membrane in accordance with Section 3102.3.1 shall be classified as Type IV-HT construction. Other membrane structures shall be classified as Type V construction.
 
 Exception: Plastic less than 9.1 m above any floor used in greenhouses, where occupancy by the general public is not authorized, and for aquaculture pond covers is not required to meet the fire propagation performance criteria of Test Method 1 or Test Method 2, as appropriate, of NFPA 701.
@@ -104,7 +103,7 @@ Materials that are not noncombustible are required to be flame resistant. Flame 
 
 Although typically not applicable to membrane structures, it should be noted that recent tests have indicated a problem with combining two fabrics that individually passed the test procedure, but in combination would not be acceptable. Therefore, if multiple layers are
 
-===== Page 1941 =====
+===== Page 1902 =====
 used, testing should demonstrate acceptable performance for the combination of materials. Both greenhouses that are not open to the public with a membrane less than 20 mil thickness and aquaculture pond covers are not required to demonstrate compliance with NFPA 701. The provision for greenhouses is based on decreased life safety risks owing to the limited number of occupants. See also commentary to Section 3102.3 for a similar exception.
 
 3102.4 Allowable floor areas. The area of a membrane structure shall not exceed the limitations specified in Section 506.
@@ -139,7 +138,7 @@ The structure must be designed and constructed to sustain all dead loads, loads 
 
 This section is a result of a study of the collapse of the Dallas Cowboys' indoor practice facility on May 2, 2009, conducted by the National
 
-===== Page 1942 =====
+===== Page 1903 =====
 Institute of Standards and Technology (NIST) (Gross et al., 2010).
 
 In its study of the collapse of the facility, a membrane-covered frame structure, NIST found that the facility was designed assuming that the tensioned exterior membrane provided lateral bracing for the frames. Had the building been designed assuming that the membrane would not provide lateral restraint, the design capacity for some frame members would have been 46 percent of the capacity required based on the assumption that the membrane provides full lateral restraint (see Table 5-5 of Gross et al., 2010).
@@ -176,7 +175,7 @@ Safety features of the blower system for the purposes of reliability, prevention
 
 - Inlet screens, belt guards and other protective devices;
 
-===== Page 1943 =====
+===== Page 1904 =====
 • Weather-protected housing for blowers;
 
 • Backdraft check dampers to minimize air loss.
@@ -209,7 +208,7 @@ Section 107 addresses permitting of such structures. In particular it does give 
 
 3103.1.1 Conformance. Temporary structures and uses shall conform to the structural strength, fire safety, means of egress, accessibility, light, ventilation and sanitary requirements of this code as necessary to ensure public health, safety and general welfare.
 
-===== Page 1944 =====
+===== Page 1905 =====
 This section prescribes those categories of the code that must be complied with, despite the fact that the structure will be removed or the use discontinued. These criteria are essential for measuring the safety of any structure or use, temporary or permanent; therefore, the application of these criteria to a temporary structure cannot be waived.
 
 “Structural strength” refers to the ability of the temporary structure to resist anticipated live, environmental and dead loads (see Chapter 16). It also applies to anticipated live and dead loads imposed by a temporary use in an existing structure.
@@ -247,7 +246,7 @@ With respect to exposure hazards, temporary structures are no different from per
 
 The means of egress in temporary structures is to comply with the requirements of Chapter 10, except the maximum exit access travel
 
-===== Page 1945 =====
+===== Page 1906 =====
 distance is limited to 30 m. The reduced travel distance applies to all temporary uses and is based on concerns associated with the nature of temporary structure construction, which may accelerate fire spread or rapidly decrease the stability of the structure during a fire.
 
 ## SECTION 3104 PEDESTRIAN
@@ -289,7 +288,7 @@ The walkway must be of noncombustible construction, unless all of the buildings 
 
 This restriction on the use of the floor area is similar to the restriction on the use of the floor
 
-===== Page 1946 =====
+===== Page 1907 =====
 of an atrium, except there is no relaxation of requirements if an automatic sprinkler system is installed. The limitations on materials that the building official makes will likely be related to combustibility and also affects the width of the means of egress.
 
 3104.5 Connections of pedestrian walkways to buildings. The connection of a pedestrian walkway to a building shall comply with Section 3104.5.1, 3104.5.2, 3104.5.3 or 3104.5.4.
@@ -333,7 +332,7 @@ Fire-resistance-rated construction is not required. However, the construction of
 
 3104.5.2.2 Glass. The wall shall be constructed of a tempered, wired or laminated glass and doors separating the interior of the building from the pedestrian walkway. The glass shall be protected by an automatic sprinkler system in
 
-===== Page 1947 =====
+===== Page 1908 =====
 accordance with Section 903.3.1.1 that, when actuated, shall completely wet the entire surface of interior sides of the wall or glass. Obstructions shall not be installed between the sprinkler heads and the wall or glass. The glass shall be in a gasketed frame and installed in such a manner that the framing system will deflect without breaking (loading) the glass before the sprinkler operates.
 
 This section gives specific details on the design of the wall between the pedestrian walkway and building. Part of this detailing is the protection of the wall with a sprinkler system designed to wet the entire surface of the glass when activated. This involves designing the wall so that prior to sprinkler activation it will not deflect such that it breaks.
@@ -366,7 +365,7 @@ Pedestrian walkways and tunnels that are over or under public ways and connect b
 
 Pedestrian walkways may be used to provide a portion of the means of egress for one or both of the buildings at either end of the walkway. If the walkway is at grade, it may be that the door from the building is an exterior exit door and the walkway (if just a covering but with open walls) can be treated as exit discharge. Elevated pedestrian walkways can be used as an exit from one building to the other. In this case, one end of the walkway must comply with the standards for horizontal exits found in Section 1026. If the two buildings are being treated as one building, the pedestrian walkway might be part of the exit access portion of the means of egress. As such, its length must be included in determining travel distance for areas served by
 
-===== Page 1948 =====
+===== Page 1909 =====
 the walkway. Where a walkway is included in the means of egress, must be to be available at all times the building is occupied. It cannot be locked off if one building is closed and the other still open. Finally, any doors included in the pedestrian walkway must meet the appropriate requirements of Section 1010, including the direction of swing and the use of appropriate hardware that will allow the doors to function as required by the code.
 
 3104.8 Width. The unobstructed width of pedestrian walkways shall be not less than 0.9 m. The total width shall be not greater than 9 mm.
@@ -402,7 +401,7 @@ Commentary Figure 3105.1(1) shows a typical canopy supported by posts to the gro
 
 3105.2 Design and construction. Awnings and canopies shall be designed and constructed to withstand wind or other lateral loads and live loads as required by Chapter 16 with due allowance for shape, open construction and similar features that relieve the pressures or loads. Structural members shall be protected to prevent deterioration. Awnings shall have frames of noncombustible material, fire-retardant treated wood, heavy timber complying with Section 2304.11, or 1-hour construction with
 
-===== Page 1949 =====
+===== Page 1910 =====
 combustible or noncombustible covers and shall be either fixed, retractable, folding or collapsible.
 
 * Any of the structures addressed in Section 3105 are subject to wind and live load considerations under the provisions of Chapter 16. When Chapter 16 is applied, care should be taken to consider the shape of the awning or canopy in question with regard to wind effects.
@@ -461,7 +460,7 @@ The purpose of this section is to require proper drainage to prevent buildup on 
 
 A marquee is an acceptable building feature, but it must not interfere with or obstruct fire
 
-===== Page 1950 =====
+===== Page 1911 =====
 protection features and egress. In addition, a marquee must also be placed such that street lights can be maintained.
 
 3106.5 Construction. A marquee shall be supported entirely from the building and constructed of noncombustible materials. Marquees shall be designed as required in Chapter 16. Structural members shall be protected to prevent deterioration.
@@ -498,7 +497,7 @@ Guy wires are to be arranged so as not to present a hazard to the public, and, t
 
 3109.1 General. The design and construction of swimming pools, spas and hot tubs shall comply with SBC 1401
 
-===== Page 1951 =====
+===== Page 1912 =====
 This section simply refers to the code that addresses swimming pools and all related enclosures and safety devices. The reference is more comprehensive than what was provided in the code through 2012.
 
 ## SECTION 3110 AUTOMATIC VEHICULAR GATES
@@ -541,7 +540,7 @@ Solar thermal panels and modules must be listed and labeled by an approved agenc
 
 3111.3 Photovoltaic solar energy systems. Photovoltaic solar energy systems shall be designed and installed in accordance with this section, SBC 801, NFPA 70 (or its equivalent in SBC 401) and the manufacturer's installation instructions.
 
-===== Page 1952 =====
+===== Page 1913 =====
 The ever-increasing demand for alternative power sources brings with it new hazards to confront emergency responders. Among the most popular of these alternative energy sources are solar photovoltaic (PV) power systems.
 
 Photovoltaic arrays, which cannot be shut down and retain electrical charges, pose unique hazards to fire fighters operating on roofs with arrays or nearby circuits. As such, this section references SBC 801, which provides general requirements to allow for increased safety of fire fighters working near the arrays, as well as NFPA 70 (or its equivalent in SBC 401). Note that SBC 1101/1102 also addresses these concerns in Section 324 for one- and two-family dwellings.
@@ -564,7 +563,7 @@ This section references Sections 1505.8 and 1505.9. Section 1505.8 requires that
 
 BIPV products are defined in Chapter 2 as building products that are part of the building envelope and incorporate photovoltaic modules. Building-integrated photovoltaic roof panels (BIPV roof panels) are defined in Chapter 2 as components of the building envelope that also serve as photovoltaic panels. In addition to complying with Section 3111.3, building integrated photovoltaic systems must be designed and installed in accordance with Section 1507. Note that section 1507.16 has provisions specific to photovoltaic shingles and Section 1507.17 has
 
-===== Page 1953 =====
+===== Page 1914 =====
 provisions specific to BIPV roof panels. However, there are provisions elsewhere in Section 1507 that apply to photovoltaic products as well as other types of roof coverings.
 
 3111.3.4 Access and pathways. Roof access, pathways and spacing requirements shall be provided in accordance with Section 1205 of SBC 801.
@@ -634,7 +633,7 @@ As noted in the commentary to Section 3112.1, there are a number of specific all
 
 3112.4 Glass and glazing. Glass and glazing used in greenhouses shall comply with Section 2405.
 
-===== Page 1954 =====
+===== Page 1915 =====
 Section 2405.3, Exception 3, as noted in the commentary to Section 3112.1, addresses greenhouses. Essentially, it is an exception to the use of screening for retention of broken glass. See the commentary to Section 2405.3 for more discussion.
 
 3112.5 Light-transmitting plastics. Light-transmitting plastics shall be permitted in lieu of plain glass in greenhouses and shall comply with Section 2606.
@@ -684,7 +683,7 @@ New relocatable buildings must comply with this code. For existing relocatable b
 
 The information required in Sections 3113.2 and 3113.3 provide information to building
 
-===== Page 1955 =====
+===== Page 1916 =====
 officials that is useful when determining whether a relocated modular building is compliant with the code’s requirements in a new location or jurisdiction.
 
 3113.3 Manufacturer's data plate. Each relocatable module shall have a data plate that is permanently attached on or adjacent to the electrical panel, and shall include the following information:
@@ -750,7 +749,7 @@ Prior to these provisions several jurisdictions created their own regulations or
 
 - References to other sections of this code concerning foundations, decay, termite
 
-===== Page 1956 =====
+===== Page 1917 =====
 control, crawl space ventilation, roof assemblies, interior finishes and joints/intersections.
 
 - Introduction of structural provisions that are unique to intermodal shipping containers, do not duplicate the existing structural requirements and provide a reference to appropriate ISO standards on the topic.
@@ -805,7 +804,7 @@ Exception: Single-unit, stand-alone intermodal shipping containers not attached 
 
 This section is merely a pointer to Chapter 15 for roofing requirements. Unless the intermodal
 
-===== Page 1957 =====
+===== Page 1918 =====
 shipping container is a single, stand-alone unit, the roofing requirements of the intermodal shipping container buildings are required to be consistent with all other building types.
 
 3115.7 Joints and voids. Joints and voids that create concealed spaces between connected or stacked intermodal shipping containers at fire-resistance-rated walls, floor or floor/ceiling assemblies and roofs or roof/ceiling assemblies shall be protected by an approved fire-resistant joint system in accordance with Section 715.
@@ -845,7 +844,7 @@ The detailed analysis engineering approach represents the general engineering pr
 
 In order to understand the structural performance of the container, the material properties of the steel must be determined. If this information is not provided by the manufacturer's designation, the materials must
 
-===== Page 1958 =====
+===== Page 1919 =====
 be tested in order to ascertain the properties of the steel.
 
 3115.8.4.2 Seismic design parameters. The seismic force-resisting system shall be designed and detailed in accordance with one of the following:
@@ -882,7 +881,7 @@ The provisions include a strict listing of limitations for use of these provisio
 
 This section scopes the applicability of the simplified structural design method for standalone single intermodal shipping container structures. The intermodal shipping container can have no connections to other intermodal shipping containers or structures. Additionally, single shipping containers must be located on
 
-===== Page 1959 =====
+===== Page 1920 =====
 a foundation, retain the structural integrity of the container by leaving many aspects such as bottom rails and columns as manufactured, and be in an upright position as it was designed to be used. This method cannot be used within Seismic Design Category F. If these limitations cannot be met, then the detail design analysis as specified in Section 3115.8.4 must be used.
 
 3115.8.5.2 Simplified structural design. Where permitted by Section 3115.8.5.1, single-unit, stand-alone intermodal shipping containers shall be designed using the following assumptions for the corrugated steel shear walls:
@@ -926,7 +925,7 @@ Figure 3115.8.5.3(2) is focused on how the openings can be broken up along the s
 
 Section 3115.8.5.3, Item 3 requires that all boundary elements form continuous load paths.
 
-===== Page 1960 =====
+===== Page 1921 =====
 Figure 3115.8.5.3(3) figure sets out where these boundary elements are required to be located.
 
 Item 5 of Section 3115.8.5.3 limits the opening for one penetration for every 2.4 m length of walls providing lateral strength. Figure 3115.8.5.3(4) shows where these limits are applied. It also points out an existing vent that is permitted to remain.
@@ -937,7 +936,7 @@ This section covers communication circuits and equipment in buildings
 
 3116.1 Telecommunication circuit The access point junction and pull-box conduit ducts trays pathways electromechanical elements of a telecommunication circuit are recommended to be designed and constructed as per the reference guide (CST-GUIDE-101.3-24).
 
-===== Page 1961 =====
+===== Page 1922 =====
 ## TABLES AND FIGURES OF CHAPTER 31
 
 TABLE 3115.8.5.3
@@ -960,64 +959,64 @@ FIGURE 3102.6.1
 
 NONCOMBUSTIBLE AND FLAME-RESISTANT MEMBRANE CONSTRUCTION
 
-===== Page 1962 =====
+===== Page 1923 =====
 FIGURE 3104.1
 EXAMPLE – PEDESTRIAN WALKWAY
 
-===== Page 1963 =====
+===== Page 1924 =====
 FIGURE 3104.5.1
 PEDESTRIAN WALKWAY – BUILDING INTERFACE
 
-===== Page 1964 =====
+===== Page 1925 =====
 FIGURE 3104.5.2
 ALTERNATIVE SEPARATION
 
-===== Page 1965 =====
+===== Page 1926 =====
 FIGURE 3104.5.3(1)
 OPEN SIDES ON PEDESTRIAN WALKWAY (NONSPRINKLERED)
 
-===== Page 1966 =====
+===== Page 1927 =====
 FIGURE 3104.5.3(2)
 OPEN SIDES ON PEDESTRIAN WALKWAY (SPRINKLERED)
 
-===== Page 1967 =====
+===== Page 1928 =====
 FIGURE 3104.5.4
 EXTERIOR WALLS GREATER THAN 2 HOURS
 
-===== Page 1968 =====
+===== Page 1929 =====
 FIGURE 3104.10
 TUNNELED WALKWAY
 
-===== Page 1969 =====
+===== Page 1930 =====
 FIGURE 3105.1(1)
 EXAMPLE – CANOPY
 
-===== Page 1970 =====
+===== Page 1931 =====
 FIGURE 3105.1(3)
 EXAMPLE - AWNINGS
 (PHOTO COURTESY OF EDIED INDUSTRIES INC.)
 
-===== Page 1971 =====
+===== Page 1932 =====
 FIGURE 3106.1(1)
 EXAMPLE – MARQUEE
 
-===== Page 1972 =====
+===== Page 1933 =====
 FIGURE 3106.1(2)
 EXAMPLE – MARQUEE
 
-===== Page 1973 =====
+===== Page 1934 =====
 FIGURE 3106.2
 
 PERMISSIBLE PROJECTION, HEIGHT AND CLEARANCES FOR MARQUES
 
-===== Page 1974 =====
+===== Page 1935 =====
 FIGURE 3114.1
 PUBLIC RESTROOM FLOOD ELEVATION COMPLIANT
 
 FIGURE 3114.2
 PUBLIC RESTROOM DESIGNED FOR FLOOD RESISTANCE
 
-===== Page 1975 =====
+===== Page 1936 =====
 FIGURE 3115.1(1)
 
 EXAMPLE OF SHIPPING CONTAINER STRUCTURE WITH MULTIPLE SHIPPING CONTAINERS
@@ -1026,7 +1025,7 @@ FIGURE 3115.1(2)
 
 EXAMPLE OF SHIPPING CONTAINER STRUCTURE WITH MULTIPLE SHIPPING CONTAINERS
 
-===== Page 1976 =====
+===== Page 1937 =====
 FIGURE 3115.1(3)
 EXAMPLE OF SINGLE SHIPPING CONTAINER STRUCTURE
 
@@ -1034,20 +1033,20 @@ FIGURE 3115.3
 
 EXAMPLE OF SHIPPING CONTAINER STRUCTURE DATAPLATE
 
-===== Page 1977 =====
+===== Page 1938 =====
 FIGURE 3115.8.5.3(1)
 BRACING UNIT DISTRIBUTION—MAXIMUM LINEAR LENGTH
 
 FIGURE 3115.8.5.3(2)
 BRACING UNIT DISTRIBUTION—MINIMUM LINEAR LENGTH
 
-===== Page 1978 =====
+===== Page 1939 =====
 FIGURE 3115.8.5.3(3)
 BRACING UNIT DISTRIBUTION—BOUNDARY ELEMENTS
 
 FIGURE 3115.8.5.3(4)
 BRACING UNIT DISTRIBUTION—PENETRATION LIMITATIONS
 
-===== Page 1979 =====
+===== Page 1940 =====
 This page left intentionally blank
-
+===== Page 1941 =====

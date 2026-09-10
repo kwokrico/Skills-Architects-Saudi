@@ -1,4 +1,3 @@
-===== Page 1821 =====
 # CHAPTER 26—PLASTICS
 
 ## * General Comments
@@ -38,7 +37,7 @@ Specific examples of commonly used acceptable applications would be included in 
 
 Finally, the code would include a statement that “diversified tests” would be necessary for approval of any application or material not meeting the prescriptive requirements of the code. The reason for including diversified tests was because it was clear that it would not be possible or even desirable to include all applications specifically in the code. Diversified tests were intended to mean tests related to the end use, and usually were full-scale
 
-===== Page 1822 =====
+===== Page 1783 =====
 assemblies exposed to fire conditions representative of actual fires that might be expected to occur.
 
 ## Purpose
@@ -78,7 +77,7 @@ This section covers the performance requirements for spray-applied foam plastic 
 
 2603.2 Labeling and identification. Packages and containers of foam plastic insulation and foam plastic insulation components delivered to the job site shall bear the label of an approved agency showing the manufacturer's name, product listing,
 
-===== Page 1823 =====
+===== Page 1784 =====
 product identification and information sufficient to determine that the end use will comply with the code requirements.
 
 All foam plastics or packages of foam plastics delivered to the construction site must be labeled. Also, labels are required on containers [usually two components in 208 Liters drums of ingredients delivered for the production of foam plastic at the construction site. The label must include identification of the approved testing agency and detailed product identification or information describing the performance characteristics required of the product. It is intended that labeling printed on board stock or on packaging be acceptable. It is also intended that the label information include the name of the manufacturer or distributor and the type of foam plastic.
@@ -109,7 +108,7 @@ Five exceptions relate to whether the limitations — flame spread index of 75 a
 
 4 Foam plastic insulation thicker than 100 mm is allowed if tested in accordance with Section 2603.9. This provision would require the full as-installed thickness of the foam plastic to be tested. The tests referenced in Section 2603.9 are generally full-scale room-
 
-===== Page 1824 =====
+===== Page 1785 =====
 corner tests. Such material would also still be required to be tested to ASTM E84 or UL 723 at a 100 mm thickness and result in a flame spread index not greater than 75 and a smoke-developed index of 450.
 
 5 Use as interior signs in covered and open mall buildings is required to comply with Section 402.6.4. Section 402.6.4 requires compliance with UL 1975, which measures the rate of heat release of burning materials used in the manufacture of such signs. Section 402.6.4 sets the pass/fail criteria at a maximum heat release rate of 150 kW. Although this test method assesses heat release rate rather than surface-burning characteristics, the testing and criteria specified provide material characteristics that address the goal of limiting the spread of fire.
@@ -130,7 +129,7 @@ Furthermore, installations of foam plastics in accordance with these sections do
 
 No thermal barrier is required where 25 mm or more of masonry or concrete is placed between the foam plastic and interior of the building. The intent is to accept 25 mm of masonry or concrete as equal to (or better than) 12.5 mm gypsum wallboard. This condition can arise where foam plastics are installed either within a wall or on the exterior side of a masonry wall. Some common examples of where foam plastics are installed:
 
-===== Page 1825 =====
+===== Page 1786 =====
 • In the cavity of a hollow masonry wall.
 
 • As the core of a concrete-faced panel.
@@ -181,7 +180,7 @@ This provision is intended to permit the use of metal-faced panels, primarily in
 
 No thermal barrier is required when foam plastic is used in a Class A, B or C roof assembly over wood structural panel sheathing, if the wood product is:
 
-===== Page 1826 =====
+===== Page 1787 =====
 • At least 12.5 mm thick.
 
 • Manufactured utilizing exterior-grade glue.
@@ -218,7 +217,7 @@ The foam plastic material covered with the ignition barrier can be on the floor,
 
 A thermal barrier is not required when foam plastic is used as a core material for doors.
 
-===== Page 1827 =====
+===== Page 1788 =====
 provided that a specified metal facing is used and the door is not required to have a fire-resistance rating. The intent is that doors required to have a fire protection rating must be tested with the foam plastic cores in place in order to qualify. This section recognizes the limited area of doors compared to the walls in which they are located and regulates foam plastics similar to other materials used in doors.
 
 2603.4.1.8 Exterior doors in buildings of Group R-2 or R-3. In occupancies classified as Group R-2 or R-3, foam-filled exterior entrance doors to individual dwelling units that do not require a fire-resistance rating shall be faced with aluminum, steel, fiberglass, wood or other approved materials.
@@ -241,7 +240,7 @@ As noted within the section, such doors are not intended for installation in fir
 
 Foam plastic is frequently used in residing applications to provide a leveling surface for new siding, while also bringing additional insulation value to the wall assembly. Also available in the marketplace are products that combine exterior siding material and foam plastic. If these siding/redising products are used on the exterior of a wall and the requirements of Sections 2603.3 and 2603.4 are met, this section of the code does not apply. If a thermal barrier is not used on the interior of the building, then there are limitations placed on the products and their use. In addition to the flame spread index limitations of Section 2603.3, other property limitations of the foam plastic or foam plastic portion of the product include a maximum thickness of 12.5 mm and potential heat of less than 22 mJ/m \( ^{2} \)  when tested using NFPA 259. Limitations in foam and siding/foam combination product use include separation from the interior of the building by 50 mm of mineral fiber insulation, installation over an existing wall finish as part of residing or where
 
-===== Page 1828 =====
+===== Page 1789 =====
 the foam plastic insulation is tested in accordance with Section 2603.9. The removal of the thermal barrier requirement in this section is reasonable considering the separation provided by the existing construction and limitation of the potential heat of the foam plastic imposed by the code. Also, the code requires fire-resistance ratings from the exterior side of walls only when the fire separation distance is 3000 mm or less (see Section 705.5).
 
 2603.4.1.11 Interior trim. Foam plastic used as interior trim in accordance with Section 2604 shall be permitted without a thermal barrier.
@@ -286,7 +285,7 @@ If the floor is used in multistory construction, then the underside of the floor
 
 The exception addresses items such as carpet padding, etc., that have not and do not need to be covered by a thermal barrier.
 
-===== Page 1829 =====
+===== Page 1790 =====
 2603.5 Exterior walls of buildings of any height. Exterior walls of buildings of Type I, II, III or IV construction of any height shall comply with Sections 2603.5.1 through 2603.5.7. Exterior walls of cold storage buildings required to be constructed of noncombustible materials, where the building is more than one story in height, shall comply with the provisions of Sections 2603.5.1 through 2603.5.7. Exterior walls of buildings of Type V construction shall comply with Sections 2603.2, 2603.3 and 2603.4. Fireblocking shall be in accordance with Section 718.2.
 
 All foam plastics used on exterior walls of all types of buildings, except wood frame, are to be installed in accordance with Sections 2603.5.1 through 2603.5.7. Installations on one-story, noncombustible walls of cold storage buildings are required to also comply with the provisions of Sections 2603.5.1 through 2603.5.7. Foam plastics used on exterior walls of Type V buildings are required to comply with Sections 2603.3, 2603.3 and 2603.4. The intent is to regulate the use of an insulating envelope over the exterior of a structure when the envelope provides no structural support other than the transfer of wind loads. It is recognized that some envelopes will be constructed in place by installing a rigid foam plastic and covering it with an exterior finish while others will be installed as prefabricated panels complete with exterior finish.
@@ -314,7 +313,7 @@ Each component, including the foam plastic core, must be tested and have a maxim
 
 2603.5.5 Vertical and lateral fire propagation. The exterior wall assembly shall be
 
-===== Page 1830 =====
+===== Page 1791 =====
 tested in accordance with and comply with the acceptance criteria of NFPA 285.
 
 Exceptions:
@@ -357,7 +356,7 @@ The foam plastic is not to support continued flaming when tested in accordance w
 
 * Foam plastic insulation that meets the labeling and identification, surface-burning characteristics and thermal barrier criteria are permitted as part of a Class A, B or C roof-
 
-===== Page 1831 =====
+===== Page 1792 =====
 covering assembly that has been tested in accordance with ASTM E108 or UL 790. Both ASTM E108 and UL 790 cover exterior spread of flame.
 
 2603.7 Foam plastic in plenums as interior finish or interior trim. Foam plastic in plenums used as interior wall or ceiling finish, or interior trim, shall exhibit a flame spread index of 25 or less and a smoke-developed index of 50 or less when tested in accordance with ASTM E84 or UL 723 at the maximum thickness and density intended for use, and shall be tested in accordance with NFPA 286 and meet the acceptance criteria of Section 803.1.1. As an alternative to testing to NFPA 286, the foam plastic shall be approved based on tests conducted in accordance with Section 2603.9.
@@ -386,7 +385,7 @@ Exceptions 1, 2 and 3 each offer an alternative that requires the foam plastic m
 
 This section of the code addresses the use of foam plastics in areas of “very heavy” termite infestation. Termites have been reported to cause damage to foam insulation in very heavy termite infestation areas. Foam plastic used in the “very heavy” infestation area is prohibited on the exterior face of below-grade foundation walls or slab foundations; under exterior or interior foundation walls; or under slab foundations below grade or where located within 150 mm of exposed earth, unless the requirement of one of the three specific exceptions is met. Foam plastics are permitted on the interior side of basement walls, where the structural members of the building are either noncombustible or pressure-preservative-treated wood or where the foam plastic is adequately protected from subterranean termite damage.
 
-===== Page 1832 =====
+===== Page 1793 =====
 2603.9 Special approval. Foam plastic shall not be required to comply with the requirements of Section 2603.4 or those of Section 2603.6 where specifically approved based on large-scale tests such as, but not limited to, NFPA 286 (with the acceptance criteria of Section 803.1.1.1), FM 4880, UL 1040 or UL 1715. Such testing shall be related to the actual end-use configuration and be performed on the finished manufactured foam plastic assembly in the maximum thickness intended for use. Foam plastics that are used as interior finish on the basis of special tests shall also conform to the flame spread and smoke-developed requirements of Chapter 8. Assemblies tested shall include seams, joints and other typical details used in the installation of the assembly and shall be tested in the manner intended for use.
 
 Foam plastic does not have to comply with the installation and use requirements of Sections 2603.4 and 2603.6 where specific approval is obtained in accordance with this section. This section lists examples of specific large-scale tests, such as FM 4880, NFPA 286, UL 1040 or UL 1715. Also, other large-scale fire tests related to actual end-use configurations can be used. The intent is to require testing based on the proposed end-use configuration of the foam plastic assembly with a fire exposure that is appropriate in size and location for the proposed application. These tests are to be performed on full-scale assemblies. The tested assemblies must include typical seams, joints and other details that will occur in the finished installation. The foam plastic must be tested in the maximum thickness and density intended for use.
@@ -408,7 +407,7 @@ The ANSI standard (FS 100-12) referenced in this section addresses the use of fo
 
 This section addresses attachment of cladding through foam sheathing to masonry and concrete wall construction. Guidance for attachment of cladding to masonry/concrete walls through foam sheathing is needed as it is
 
-===== Page 1833 =====
+===== Page 1794 =====
 becoming a standard practice to install foam sheathing on the exterior side of the building's exterior envelope. Research is not yet available to justify prescriptive "off-the-shelf" solutions with standardized types of concrete/masonry fasteners. Also, many fasteners best suited for this application are proprietary and approved data and design is the best approach. Therefore, this section requires engineered design of cladding connections through foam sheathing to masonry/concrete. The exceptions recognize cases where appropriate attachment solutions may already exist.
 
 2603.12 Cladding attachment over foam sheathing to cold-formed steel framing. Cladding shall be specified and installed in accordance with Chapter 14 and the cladding manufacturer's approved installation instructions, including any limitations for use over foam plastic sheathing, or an approved design. Where used, furring and furring attachments shall be designed to resist design loads determined in accordance with Chapter 16. In addition, the cladding or furring attachments through foam sheathing to cold-formed steel framing shall meet or exceed the minimum fastening requirements of Sections 2603.12.1 and 2603.12.2, or an approved design for support of cladding weight.
@@ -435,7 +434,7 @@ Furring minimum fastening requirements for application over foam plastic sheathi
 
 2603.13 Cladding attachment over foam sheathing to wood framing. Cladding shall be specified and installed in accordance with Chapter 14 and the cladding manufacturer's installation instructions. Where used, furring and furring
 
-===== Page 1834 =====
+===== Page 1795 =====
 attachments shall be designed to resist design loads determined in accordance with Chapter 16. In addition, the cladding or furring attachments through foam sheathing to framing shall meet or exceed the minimum fastening requirements of Section 2603.13.1 or 2603.13.2, or an approved design for support of cladding weight.
 
 ## Exceptions:
@@ -468,7 +467,7 @@ Plastic materials used as interior finish that are neither light transmitting, n
 
 2604.1.1 Plenums. Foam plastics installed in plenums as interior wall or ceiling finish shall comply with Section 2603.7. Foam plastics installed in plenums as interior trim shall comply with Sections 2604.2 and 2603.7.
 
-===== Page 1835 =====
+===== Page 1796 =====
 This section serves as a reference to Section 2603.7 for limitations on foam plastic used as interior finish in plenums and provides additional requirements for interior trim as provided in Section 2604.2.
 
 2604.2 Interior trim. Foam plastic used as interior trim shall comply with Sections 2604.2.1 through 2604.2.4.
@@ -511,7 +510,7 @@ Exterior plastic veneer, not including plastic siding, must be an approved Class
 
 2605.3 Plastic siding. Plastic siding shall comply with the requirements of Sections 1403 and 1404.
 
-===== Page 1836 =====
+===== Page 1797 =====
 Plastic siding is used as an exterior veneer finish material. The purpose of this section is to refer the code user back to Chapter 14, specifically Sections 1403 and 1404, for the requirements related to plastic siding used on the exterior side of exterior walls.
 
 ## SECTION 2606 LIGHT-TRANSMITTING PLASTICS
@@ -546,7 +545,7 @@ Thermosetting materials are those plastics that cure with heat and may generate 
 
 Light-transmitting plastic applications must meet the necessary structural load requirements. For example, glazing assemblies must be able to withstand the imposed wind loads. It is the intent of this
 
-===== Page 1837 =====
+===== Page 1798 =====
 section that durability includes weatherability for those applications subjected to outdoor exposure. Technical information to support the structural integrity is to be submitted to the building official as he or she deems necessary.
 
 2606.6 Fastening. Fastening shall be adequate to withstand the loads in Chapter 16. Proper allowance shall be made for expansion and contraction of light-transmitting plastic materials in accordance with accepted data on the coefficient of expansion of the material and other material in conjunction with which it is employed.
@@ -584,7 +583,7 @@ This section states the maximum length [3 m] and area 2.8 m \( ^{2} \)  of any s
 
 When buildings are required to have approved automatic sprinkler systems throughout, sprinkler protection must be provided both above and below the light-diffusing system. A sprinkler system is permitted to be installed above the light-diffusing system when the assembly is designed for this use and specifically approved by the building official. In
 
-===== Page 1838 =====
+===== Page 1799 =====
 2021, the code was updated to allow drop-out light-diffusing systems in accordance with UL 723S, Drop-Out Ceilings Installed Beneath Automatic Sprinklers. The intent is that when specific approval is granted, it is based on appropriate test results related to end use. When sprinkler protection is provided, the area of the light-diffusing system is not subject to the area limitations of Section 2606.7.3 since the likelihood of such panels dropping is decreased.
 
 2606.7.5 Electrical luminaires. Light-transmitting plastic panels and light-diffuser panels that are installed in approved electrical luminaires shall comply with the requirements of Chapter 8 unless the light-transmitting plastic panels conform to the requirements of Section 2606.7.2. The area of approved light-transmitting plastic materials that is used in required exits or corridors shall not exceed 30 percent of the aggregate area of the ceiling in which such panels are installed, unless the building is equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1.
@@ -616,7 +615,7 @@ Approved light-transmitting plastics can be used for solar collector covers that
 
 2607.1 General. Light-transmitting plastics shall not be used as wall panels in exterior walls in occupancies in Groups A-1, A-2, H, I-2 and I-3. In other groups, light-transmitting plastics shall be
 
-===== Page 1839 =====
+===== Page 1800 =====
 permitted to be used as wall panels in exterior walls, provided that the walls are not required to have a fire resistance rating and the installation conforms to the requirements of this section. Such panels shall be erected and anchored on a foundation, waterproofed or otherwise protected from moisture absorption and sealed with a coat of mastic or other approved waterproof coating. Light-transmitting plastic wall panels shall comply with Section 2606.
 
 Section 2607 establishes requirements for the use of plastic panels as exterior walls. Plastic wall panels are permitted to be used in most occupancies except those with dense occupant loads or where the occupants are confined or otherwise impaired. The size and quantity of plastic wall panels are also regulated by this section. These panels must also comply with the applicable provisions of Section 2606, which governs all light-transmitting plastics.
@@ -651,7 +650,7 @@ At all times, the most restrictive requirement prevails. Vertical separation of 
 
 Under most conditions, this flame barrier will delay or prevent vertical fire spread from one story to the next. This horizontal barrier is seen as protection equivalent to the vertical separation typically required by Table 2607.4 (see Commentary Figure 2607.4). Veneers of approved exterior light-transmitting plastic siding, installed in compliance with Section 1405, of Type V construction are exempt from the area limitations and separation requirements. Greenhouse walls can have an
 
-===== Page 1840 =====
+===== Page 1801 =====
 unlimited area of approved light-transmitting wall panels, unless limited by the unprotected opening requirements of Section 705.8.
 
 Table 2607.4 establishes size and separation limitations for exterior plastic wall panels. The requirements of this table are not applicable to plastic exterior siding meeting the exceptions to Section 2607.4. The requirements are determined by the type of plastic material (Class CC1 or CC2) and fire separation distance. Plastic wall panels are permitted only where a minimum fire separation distance of 1.8 m is provided. The vertical separation requirements can be modified by Section 2607.4 (see Table 2607.4, Note b). The maximum area limitations of a single panel and the maximum percentage area of an exterior wall can be doubled where the structure is completely sprinkled in accordance with NFPA 13 (see Section 2607.5).
@@ -680,7 +679,7 @@ Exception: Where an automatic sprinkler system is provided throughout in accorda
 
 Exception: Buildings equipped throughout with an automatic sprinkler
 
-===== Page 1841 =====
+===== Page 1802 =====
 system in accordance with Section 903.3.1.1.
 
 3 Light-transmitting plastics shall not be installed more than 23 m above grade level.
@@ -717,7 +716,7 @@ The 1.2 m minimum separation distance required between each individual roof pane
 
 There are two exceptions in the code pertaining to the separation requirements. Any structure that is equipped with an automatic sprinkler system installed in accordance with NFPA 13, or low-hazard occupancy buildings complying with Exception 2 or 3 of Section
 
-===== Page 1842 =====
+===== Page 1803 =====
 2609.4, are exempt from the separation requirements.
 
 2609.3 Location. Where exterior wall openings are required to be protected by Section 705.8, a roof panel shall not be installed within 1.8 m of such exterior wall.
@@ -745,7 +744,7 @@ The area limitations, which are based on the class of plastic roof panels, are d
 
 The maximum area limitations for both individual panels and aggregate areas are based on the class of plastic. These limitations are needed to restrict the use of light-transmitting plastic in roofs and roof coverings of buildings and structures. Section 2609.4 provides text that describes when these limitations are to be used. Table 2609.4 contains three different headings and only two lines of entry. The first heading is labeled "Class of plastic" and is to be used in conjunction with Section 2606.4 for determining whether the plastic used in roof panels is either Class CC1 such as a polycarbonate or CC2 such as an acrylic. Once the class of plastic of the roof panels in question has been determined, the table is to be used to determine the area limitations for such panels. The second heading in the table is identified as "Maximum area of individual roof panels (square meters)." These values
 
-===== Page 1843 =====
+===== Page 1804 =====
 provide the maximum area limitations for each individual roof panel based on the class of plastic used to manufacture the panel. These limitations are given in units of square meters. The last heading, labeled "Maximum aggregate area of roof panels (percent of floor area)," provides the aggregate amount of area that can be occupied by plastic panels located in a roof. This limitation is based on a percentage of the floor area of the room or space that is sheltered by the roof in question. The floor area in units of square meters is multiplied by the appropriate percentage for the class of plastic used. This product provides the maximum area for all plastic panels used in the roof.
 
 ## SECTION 2610 LIGHT-TRANSMITTING
@@ -778,7 +777,7 @@ Exception 1 is based on general field experience with plastic skylights used in 
 
 2610.3 Slope. Flat or corrugated light-transmitting plastic skylights shall slope not less than four units vertical in 12 units horizontal (4:12). Dome-shaped skylights shall rise above the mounting flange a minimum distance equal to 10 percent of the maximum width of the dome but not less than 75 mm.
 
-===== Page 1844 =====
+===== Page 1805 =====
 Exception: Skylights that pass the Class B Burning Brand Test specified in ASTM E108 or UL 790.
 
 As are most of the restrictions for plastic skylights, the minimum slope requirements are based on limiting the risks involved with combustible roof components. Both the slope for flat and corrugated plastic skylights and the rise for domed skylights are selected to shed flying brands. Consistent with other sections, the slope requirements are not applicable when the skylight complies with the specified requirements of ASTM E108 or UL 790.
@@ -819,7 +818,7 @@ This is a precautionary statement to clarify that skylights and roof panels must
 
 Exception: Light-transmitting plastic interior wall signs in covered and open
 
-===== Page 1845 =====
+===== Page 1806 =====
 mall buildings shall comply with Section 402.6.4.
 
 This section contains the scoping statement that requires all light-transmitting plastic materials used for interior wall signage applications to comply with the requirements of Sections 2611.2, 2611.3 and 2611.4. These requirements include the maximum allowable aggregate area of signs, maximum individual area of signs and encasement requirements. The only exceptions to these requirements are light-transmitting plastics that are used for interior wall signage in covered mall buildings, since they are regulated by Section 402.6.4. These provisions help clarify the requirements for plastic signs in all occupancies other than covered mall buildings and exterior applications. One of the most common uses of light-transmitting plastic in interior signage applications is as the facing of internally illuminated or non-illuminated wall signs (sometimes referred to as "box" or "can" signs). Typical interior applications include tenant signage, building directories, promotional or advertising sign boxes and directional signage (other than exit signage).
@@ -851,7 +850,7 @@ Numerous plastic lumber decks are used throughout the country. The ICC Evaluatio
 
 2612.2 Labeling. Plastic composite deck boards and stair treads, or their packaging, shall bear a label that indicates compliance with ASTM D7032 and includes the allowable load and maximum allowable span determined in accordance with ASTM D7032. Plastic composite handrails and
 
-===== Page 1846 =====
+===== Page 1807 =====
 guards, or their packaging, shall bear a label that indicates compliance with ASTM D7032 and includes the maximum allowable span determined in accordance with ASTM D7032.
 
 The requirement for a label on the product or packaging leverages the definition of "label" in Chapter 2. Such labels, applied on the product by the manufacturer, must contain the name of the manufacturer, the function and performance characteristics of the product or material, the name and identification of an approved agency and an indication that the representative sample of the product or material has been tested and evaluated by an approved agency. See also "Manufacturer's designation" and "Mark." This requirement helps to ensure that plastic composite decking and guards will meet the performance requirements of the code.
@@ -890,7 +889,7 @@ The result of these tests determines an allowable load and span rating for deck 
 
 * Fiber-reinforced polymer (FRP) composites are materials consisting of reinforcing fibers (natural or manmade) impregnated with a polymer (thermoset or thermoplastic) and are then molded and hardened into the intended shape. The reinforcement fibers (such as boron, glass, carbon, aramid) impart strength and stiffness to the composite, while the
 
-===== Page 1847 =====
+===== Page 1808 =====
 polymer resin matrix binds the fibers, providing bulk stiffness and protecting them from environmental exposure. Common terms associated with FRP composites include fiberglass or fiber-reinforced plastic, GFRP (glass fiber) or CFRP (carbon fiber).
 
 Since the mid-1950s, FRP has been adapted to building and construction uses as opaque and translucent (light-transmitting) sheet panels; space frame skin structures; structural forms for concrete; sandwich panel structures; and, most recently, a variety of load-bearing and non-load-bearing components. Since the early 1990s, FRP composites have been used to externally strengthen concrete and masonry buildings, as well as to provide seismic strengthening to beams, columns, slabs and walls.
@@ -924,7 +923,7 @@ Exceptions:
 
 1.3. Fireblocking complying with Section 718.2.6 shall be installed.
 
-===== Page 1848 =====
+===== Page 1809 =====
 1.4. The fiber-reinforced polymer shall be installed directly to a noncombustible substrate or be separated from the exterior wall by one of the following materials: corrosion-resistant steel having a minimum base metal thickness of 0.4 mm at any point, aluminum having a minimum thickness of 0.5 mm or other approved noncombustible material.
 
 2. Compliance with Section 2603.5 is not required where the fiber-reinforced polymer is installed on buildings that are 12 m or less above grade and the following conditions are met:
@@ -954,7 +953,7 @@ The definition of “Reflective plastic core insulation” is given in Section 2
 
 There are a number of reflective insulation materials made using "bubble pack" plastic as the core. This is the same material that is used as a packing material for fragile items. The current definition of "Foam plastic" does not
 
-===== Page 1849 =====
+===== Page 1810 =====
 include bubble pack type materials because the "bubbles" in the materials are not formed with a foaming agent, but are mechanically formed using a stamping process. From a fire performance standpoint, these materials are predominantly plastic containing voids filled with air that support combustion.
 
 2614.2 Identification. Packages and containers of reflective plastic core insulation delivered to the job site shall show the manufacturer's or supplier's name, product identification and information sufficient to determine that the end use will comply with the code requirements.
@@ -969,7 +968,7 @@ As with other plastic materials, reflective plastic core insulation is required 
 
 To properly evaluate the flaming, flashover, heat release rate and smoke release characteristics of the reflective plastic core insulation, testing in accordance with NFPA 286 or UL 1715 is required.
 
-===== Page 1850 =====
+===== Page 1811 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -990,27 +989,27 @@ The following resource materials were used in the preparation of the commentary 
 
 8 UL 790-04, Standard Test Methods for Fire Tests of Roof Coverings. Northbrook, IL: Underwriters Laboratories, Inc., 2004.
 
-===== Page 1851 =====
+===== Page 1812 =====
 TABLE 26.03.12.1
 TABLE 26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26-26
 
-===== Page 1852 =====
+===== Page 1813 =====
 FURBING MINIMUM FASTENING REQUIREMENTS FOR AERIAL OVER ROAM PLASTIC SHEATHING TO SUPPORT
 
 <table><td rowspan="2">FURBING MATERIAL<td rowspan="2">FRAINING MEMBER<td rowspan="2">FASTENER TYPE AND MINIMUM SIZE<td rowspan="2">MINIMUM PENETRATION TO WALL FRAINING (mm)<td rowspan="2">FASTENER SPACING FURBING (mm)<td colspan="3">MAXIMUM THICKNESS OF ROAM0.1 cm (0.04 in) weight0.04 cm (0.02 in) weight0.04 cm (0.02 in) weightMinimum 0.84 mm steel string of minimum 1 wood flange#8 screwSteel thickness plus 3 threads300750.030.120.141.1 mm or thicker cold-formed steel stud#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#8 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#8 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads400750.250.120.14#10 screw#10 screwSteel thickness plus 3 threads300750.250.120.14#10 screw#10
 
-===== Page 1853 =====
+===== Page 1814 =====
 CHAPTER 26 - PLASTICS
 
 <table><td colspan="12">CLADDING FASTENER THROOTING FLOW SHEATHING INTO:CLADDING FASTENER THROOTING FLOW SHEATHING INTO:CLADDING FASTENER TYPE, AND SIZECLADDING FASTENER TYPE, AND SIZECLADDING FASTENER TYPE, AND SIZECLADDING FASTENER TYPE, AND SIZECLADDING FASTENER TYPE, AND SIZECLADDING FASTENER TYPE, AND SIZECLADDING FASTENER TYPE, AND SIZECLADDING FASTENER TYPE, AND SIZECLADDING FASTENER TYPE, AND SIZECLADDING FASTENER TYPE, AND SIZECLADDING FASTENER TYPE, AND SIZE2.825 m (4.0 m)1505026.2518.70.140.140.140.140.140.140.143.0 mm (0.12 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)2005013.7517.50.140.140.140.140.140.140.143.275 mm (1.21 in)1505013.
 
-===== Page 1854 =====
+===== Page 1815 =====
 TABLE 26-013.12
 FURBING MINIMUM FASTENING REQUIREMENTS FOR APPLICATION OVER ROAM FASTENING TO SUPPORT
 
 <table><td rowspan="2">FURBING MATERIAL<td rowspan="2">FRAMING MEMBER<td rowspan="2">FASTENER TYPE, AND MINIMUM SIZE<td rowspan="2">MINIMUM PENTELATION TOTOWALL FRAMING (mm)<td rowspan="2">FASTENER SPACING INTERFACING (mm)<td colspan="2">MAXIMUM THICKNESS OF ROAMSHEATHING (mm)SHEATHING (mm)3.275 mm aluminum 2x Wood Stud4.05 mm aluminum31.252000.140.14Minimum 1x Wood FramingNo. 10 wood 4 screw31.253000.140.14
 
-===== Page 1855 =====
+===== Page 1816 =====
 TABLE 2607.4
 
 AREA LIMITATION AND SEPARATION REQUIREMENTS FOR LIGHT-TRANSMITTING PLASTIC WALL PANELS \( ^{a} \)
@@ -1027,31 +1026,31 @@ AREA LIMITATIONS FOR LIGHT-TRANSMITTING PLASTIC ROOF PANELS
 
 <table>CLASS OF PLASTICMAXIMUM AREA OF INDIVIDUAL ROOF PANELS (square meters)MAXIMUM AGGREGATE AREA OF ROOF PANELS (percent of floor area)CC12830CC29.325</table>
 
-===== Page 1856 =====
+===== Page 1817 =====
 FIGURE 2603.1
 FOAM PLASTIC COMPLIANCE
 
-===== Page 1857 =====
+===== Page 1818 =====
 FIGURE 2603.4.1.6
 FOAM PLASTIC, ATTIC AND CRAWL SPACES
 
 FIGURE 2603.4.1.13
 FOAM PLASTIC SPRAY APPLIED TO SILL PLATE AND HEADER
 
-===== Page 1858 =====
+===== Page 1819 =====
 NO VERTICAL SEPARATION IS REQUIRED BETWEEN ADJACENT PANELS
 
 FIGURE 2607.4
 FLAME BARRIER—EXCEPTION 1 SECTION 2607.4
 
-===== Page 1859 =====
+===== Page 1820 =====
 FIGURE 2609.2
 PLASTIC ROOF PANEL SEPARATION FROM OTHER PANELS
 
 FIGURE 2609.3
 PLASTIC ROOF PANEL SEPARATION FROM EXTERIOR WALL
 
-===== Page 1860 =====
+===== Page 1821 =====
 Area of Sign #1 = 2.2 m² (Max. area per section 2611.3)
 Aggregate Area = 2.2 m²
 
@@ -1076,6 +1075,6 @@ FIGURE 2611.3(2)
 
 MAXIMUM AREA OF LIGHT-TRANSMITTING PLASTIC SIGNS—EXAMPLE 2
 
-===== Page 1861 =====
+===== Page 1822 =====
 This page left intentionally blank
-
+===== Page 1823 =====

@@ -1,4 +1,3 @@
-===== Page 1873 =====
 # CHAPTER 29—PLUMBING SYSTEMS
 
 ## General Comments
@@ -25,7 +24,7 @@ This section contains the scoping requirements for Chapter 29. Compliance with t
 
 This section requires that plumbing fixtures be based on the actual use of an occupancy and the occupant load as determined for the means of egress for a building or space. Occupancy loads are from SBC 201. Table 2902.1 has ratios for the maximum number of occupants that can be served by one fixture of each type. For example, “1 per 75” means one fixture will serve up to 75 occupants. These “ratios” are applied to the occupant load of the building or
 
-===== Page 1874 =====
+===== Page 1835 =====
 space in order to determine the total number of each required fixture type.
 
 The “description” of plumbing fixture use determines which set of fixture ratios is used for calculating plumbing fixture requirements. In most cases, the description of plumbing fixture use will match SBC occupancy classification. However, there are situations where a description of fixture use is different than SBC occupancy classification.
@@ -48,7 +47,7 @@ In Table 2902.1, the brief wording in the "description" column is not intended t
 
 Some use description rows have a different ratio for male and female water closets, and in some cases, for lavatories. The smaller ratio for female fixtures provides an “equality of fixture
 
-===== Page 1875 =====
+===== Page 1836 =====
 availability" in those particular use descriptions. The buildings or spaces having these use descriptions have historically had numerous situations where there were long lines (queue) of females waiting to use toilet facilities while male facilities had very short or no lines. The reasons for this include the following:
 
 For a variety of social and physical reasons, women generally take a longer period of time to use the facilities.
@@ -67,7 +66,7 @@ Table Note d, concerning outdoor seating and entertainment areas, is intended to
 
 Choosing the proper description for a restaurant serving food can be challenging. Some restaurant operations evolve into a dance hall in the late evening. Bars with dance floors often have kitchens for preparing food to serve to patrons at the bar. The code is silent on how to determine which description (restaurant) is the best "fit" for the demand on the toilet facilities. The answer to this question lies in determining what use is primary. Is the bar's main purpose to support the restaurant operation? Or is the serving of food in support of the bar operation? In situations where there is no clear answer, perhaps considering the occupancy as a mixed-use arrangement is a practical answer.
 
-===== Page 1876 =====
+===== Page 1837 =====
 The drinking fountain ratio indicated for a description does not necessarily imply that every tenant space must have a drinking fountain within that building. Just as toilet facilities are only required to be provided when a building or space is in use, the provision of a drinking fountain follows similar logic. For example, consider a strip center with multiple-tenant spaces, each tenant space having the required number of plumbing fixtures for and within each space. The drinking fountain for that space (and all the adjacent spaces) could be located exterior to all the tenant spaces in a common area. The calculation for the required number of drinking fountains to be used by multiple occupancies is performed in the same manner as for other plumbing fixtures. See the Sample Problems in this commentary section. The "service sinks" required by Table 2902.1 are intended to be of a type suitable for janitorial and building maintenance purposes. Service sinks include mop sinks/basins, utility tub/sinks, janitor sinks, slop sinks and laundry trays. Only one service sink is required for the entire building, except that hospitals are required to have a service sink on each floor. The one service sink per building should be in a location that can be accessed from all portions of the building. For example, in a building that has multiple tenant spaces, locating the service sink for the entire building in a tenant space that cannot be accessed by janitors for a different tenant would be inappropriate. Persons responsible for janitorial and building maintenance must have access to the required sink without the need to enter one tenant space in order to service a different tenant space. This does not mean that the service sink must be in an open area of the building for use by any occupant, such as visitors. The service sink can be located in a locked janitor's closet for which all persons responsible for maintenance have access by key or door lock code. Note to the table allows business and mercantile occupancies of 15 or fewer persons to not require a service sink. Service sinks in these small occupancies are rarely used.
 
 Although Chapter 3 classifies parking garages as Group S occupancies, there is no indication in the description column for parking lot use. Furthermore, the exception in Section 2902.3 exempts “no attendant” parking garages from having public toilet facilities. A parking garage is similar to a parking lot in that it is not normally the final destination of a person parking a car. The only reason a person is in a parking garage is to park their car and then leave. A parking lot, having no enclosing structure, is not required to provide toilet facilities for the occupants who are parking their vehicles, so it stands to reason that a parking garage would not be required to provide toilet facilities. When people drive into a parking garage, their normal expectation is that the toilet facilities will be located in the building or buildings served by the parking garage. If public toilet facilities were provided in a parking garage, significant maintenance, vandalism and security issues would probably result in the eventual closure of such facilities. However, not requiring public toilet facilities in a parking garage does not provide justification for not providing toilet facilities for parking garage employees (such as ticket kiosk attendants). These employees must be provided with toilet facilities in accordance with Section 2902.3. However, these facilities are not required to be located in the parking garage but only within the travel limitations of Section 2902.3.4.
@@ -88,7 +87,7 @@ Exceptions:
 
 3. Distribution of the sexes is not required where single-user water closets and bathing room fixtures are provided in accordance with Section 2902.1.2.
 
-===== Page 1877 =====
+===== Page 1838 =====
 This section requires that the occupant be divided by 2 in order to determine the quantities of males and females. This is known as a 50-50 gender distribution, meaning that 50 percent of the occupants are male, and 50 percent of occupants are female. While a 50-50 gender distribution is used most of the time, there might be situations where this assumption is inaccurate. The exception to this section allows for a different gender distribution if statistical data are submitted and approved by the building official for a building or space. An example that might require a modified distribution would be an all-women's health club, a males-only boarding school.
 
 Once the appropriate use description row in Table 2902.1 is chosen, the ratios for each fixture type and for each gender are used to determine the minimum number of plumbing fixtures for a building or space.
@@ -156,7 +155,7 @@ Solution—Part II
 
 For the library-use spaces, find the required ratios in Table 2902.1, Section 1. Because a gender distribution was not specified, the number of occupants must be divided by 2 to
 
-===== Page 1878 =====
+===== Page 1839 =====
 obtain the number of occupants for each gender (refer to Section 2902.1.1). Therefore, in this library-use space, there will be:
 
 115/2 = 57.5 occupants of each gender
@@ -263,7 +262,7 @@ The required number of lavatories for males is:
 
 Because the gender distribution is equal and the lavatory ratio for females is the same as for
 
-===== Page 1879 =====
+===== Page 1840 =====
 males, the number of lavatories for females is also 6.88.
 
 3. Calculate the number of drinking fountains for 940 occupants:
@@ -326,7 +325,7 @@ Check Section 2902.2 for applicability. If not applicable, proceed with calculat
 
 Apply the gender distribution, calculate the number of fixtures required by each gender, total those numbers for each type of fixture and round up the number of each type of fixture for each gender to a whole number. Apply the urinal substitution (Section 424.2) to reduce the number of male water closets.
 
-===== Page 1880 =====
+===== Page 1841 =====
 ## Solution
 
 For the stadium-use occupancy, find the required ratios in Table 2902.1, Row 8. Because a gender distribution was not specified, the number of occupants must be divided by 2 to obtain the number of occupants for each gender (refer to Section 2902.1.1). Therefore, in this stadium-use building, there will be:
@@ -397,7 +396,7 @@ The code does not require that the water closets and lavatories for each sex be 
 
 A family or assisted-use toilet room is required by the code in assembly or mercantile occupancies where an aggregate total of six or more male and female water closets is required. The term “aggregate total” means the combined number of required male and female
 
-===== Page 1881 =====
+===== Page 1842 =====
 water closets before any urinal substitutions. A family or assisted-use bathing room is required by the code in recreational facilities having separate-sex bathing rooms except where the separate-sex bathing rooms only have one shower or bathing fixture. Family or assisted-use toilet (and bathing room) facilities are intended for use by individuals who need the assistance of a family member or care provider to properly use plumbing fixtures in a private and dignified manner.
 
 Sample Problem 4: A theater has an occupant load of 520. Urinals are to be substituted for male water closets to the maximum extent allowed. Determine the total number of plumbing fixtures that will be in the building. Problem Approach
@@ -418,7 +417,7 @@ The provision of the required number of plumbing fixtures in single-occupant toi
 
 Note that where multiple single-occupancy toilet rooms are provided, Chapter 11 requires that at least 50 percent of the single-occupancy toilet rooms within a cluster of toilet rooms must be of accessible design. If the single-occupant toilet rooms are not clustered but are located individually throughout a building or tenant space, all toilet rooms are required to be of accessible design. For example, four single-occupant toilet rooms, two labeled "men" and two labeled "women" are clustered together. Only one of each gender of those toilet rooms must be of accessible design. However, if the single-occupant toilet rooms are not grouped together in the building, all of those single-
 
-===== Page 1882 =====
+===== Page 1843 =====
 occupant toilet rooms must be of accessible design.
 
 2902.1.3 Lavatory distribution. Where two or more toilet rooms are provided for each sex, the required number of lavatories shall be distributed proportionately to the required number of water closets.
@@ -452,7 +451,7 @@ Exception: Public toilet facilities shall not be required for:
 
 Toilet facilities must be available for all structures and tenant spaces that are used by persons (customers, patrons and visitors) engaged in the activities involved with the purpose of those structures and tenant spaces. SBC 701 Chapter 2 definition of "public" (and "public utilization") offers a sample list of the typical structures and tenant spaces that are required to have public plumbing fixtures. Customers, patrons and visitors could be, for example, buyers of merchandise, food or drink; recipients of services; viewers of displays or sporting events; receivers of information or training passengers of transportation systems; visitors to persons in detention centers or
 
-===== Page 1883 =====
+===== Page 1844 =====
 hospitals; and persons in attendance with those persons engaging in such activities.
 
 The code is not especially clear about whether the public plumbing fixtures in structures and tenant spaces are for use by persons not engaged in the activities involved with the purpose of the structure or tenant space. For example, are the public plumbing fixtures in a structure or tenant space intended to be used by passersby, street maintenance workers, nearby construction site workers, or vagrants where such persons have no other reason for entering the structure or tenant space other than to use the toilet facilities? Does this code section require that all building owners and lessees allow use of their public plumbing fixtures to serve the needs of the community at large (and not just their customers, patrons or visitors)? Because the number of plumbing fixtures for structure or tenant space is based on the intended use of the structure or tenant space, it is the author's opinion that the code is intended to provide public plumbing fixtures for serving only the persons involved with the description of use of the structure or tenant space. The photo of the front door of a restaurant shown in Commentary Figure 2902.3 captures this concept. For further discussion concerning access, see Section 2902.3.1.
@@ -467,7 +466,7 @@ Exception 2 allows for small public access areas in buildings and tenant spaces 
 
 There is not a definition for quick transaction. This provides some flexibility for the building official to review the circumstances of the intended operation of the establishment and the layout of the public access area to make the determination as to whether only quick transactions will occur. The customer should not spend any appreciable time in the area waiting, such as might be necessary for waiting for orders to be prepared (food ordered upon walking in), filling out extensive forms, waiting on an order to be pulled or loaded (such as for parts and materials at supply houses), waiting for a fuel tank to be filled, waiting for items to be repaired ("while-u-wait" services), waiting on estimates for repairs to be determined or shopping for merchandise on racks or shelves within the public access area. These small public access areas typically would not have chairs, stools, benches, bars, merchandise shelving, catalog viewing/ordering desks or racks for products. The presence of these items might cause the customer to be inclined to spend more time than needed to make a simple and quick transaction. However, this is not to say that just because the area has, for example, a rack for merchandise, that it can't be considered a quick transaction area. The rack
 
-===== Page 1884 =====
+===== Page 1845 =====
 might have newspapers, candy, and other similar merchandise that are usually chosen and paid for very quickly as opposed to a rack of clothing where choices are not as quickly made.
 
 2902.3.1 Access. The route to the public toilet facilities required by Section 2902.3 shall not pass through kitchens, storage rooms or closets. Access to the required facilities shall be from within the building or from the exterior of the building. The public shall have access to the required toilet facilities at all times that the building is occupied.
@@ -482,7 +481,7 @@ Variations of such service window applications are dry cleaners, pizza pickups, 
 
 This section provides a safeguard against a toilet room being used for food preparation functions, such as dumping of waste liquids and food scraps in a water closet.
 
-===== Page 1885 =====
+===== Page 1846 =====
 2902.3.3 Location of toilet facilities in occupancies other than malls. In occupancies other than covered and open mall buildings, the required public and employee toilet facilities shall be located not more than one story above or below the space required to be provided with toilet facilities, and the path of travel to such facilities shall not exceed a distance of 150 m.
 
 Exception: The location and maximum distances of travel to required employee facilities in factory and industrial occupancies are permitted to exceed that required by this section, provided that the location and maximum distance of travel are approved.
@@ -510,7 +509,7 @@ Some multiple-occupant toilet rooms have a locking door to facilitate closure of
 
 Public facilities must be designated by a legible sign for each sex and located at the entrance to such facilities. The code is silent on the specifics of how gender designation is displayed or stated. Where a toilet or bathing room is accessible, the signage must comply with Section 1111 of the code, which requires
 
-===== Page 1886 =====
+===== Page 1847 =====
 the International Symbol of Accessibility to be displayed at any accessible toilet or bathing room, including a family/assisted-use toilet or bathing room. In addition, Section 1111.2 requires directional signage (with the International Symbol of Accessibility) at inaccessible toilet and bathing rooms indicating the direction of accessible toilet or bathing facilities, and at separate sex toilet and bathing facilities indicating the direction of family or assisted-use toilet and bathing facilities, if provided.
 
 2902.4.1 Directional signage. Directional signage indicating the route to the required public toilet facilities shall be posted in a lobby, corridor, aisle or similar space, such that the sign can be readily seen from the main entrance to the building or tenant space.
@@ -536,7 +535,7 @@ This section allows for individual tenant spaces in a covered mall to utilize se
 
 The operational design of plumbing fixtures and the connections to those fixtures requires that the fixture be installed with certain
 
-===== Page 1887 =====
+===== Page 1848 =====
 surfaces either level or plumb. This level fixture setting is required regardless of any out-of-level or out-of-plumb condition of the building structure that the fixture attaches to or rests upon. For example, a floor surface around a water closet connection may be out of level, but when the water closet is installed, the base of the water closet must be either shimmed or grouted such that the fixture is in level condition. Where a water closet is in an out-of-level condition, the integral trap may not provide the required water seal depth and the flushing action within the fixture may be compromised. Where a wall-mounted lavatory is mounted to an out-of-plumb wall, water in the basin may not completely drain and the trap below may not have the required water seal depth due to also being in an out-of-plumb condition. The lavatory must be installed so as to be level, regardless of the wall condition.
 
 Proper alignment to adjacent walls is a subjective requirement, but the intent is that the installed fixture appear to be "square" and "in alignment" with the walls that are in close proximity to the fixture. An example would be the clearance from the back of a water closet flush tank to the wall behind it. The gap should appear to be even. Another example is a one-piece lavatory countertop with bowl on a vanity. The backsplash of the countertop should appear to be even against the wall so as to prevent large gaps that are difficult to caulk and maintain a seal against possible splashing. While the code is not specific on the precision of the alignments, the intent is to ensure that fixtures are installed with attention to details that could affect the operation and future sanitary condition of the fixture.
@@ -552,7 +551,7 @@ Even though the code section is silent on exactly how the dimensions indicated i
 
 The centers of the fixtures discussed in this section are not specific points on the fixtures, but a point that is “derived.” For example, a centerline of a lavatory bowl is typically ascertained by calculating the “halfway” dimension between the widest outside dimensions of the bowl. Given the difficulty in
 
-===== Page 1888 =====
+===== Page 1849 =====
 locating an exact center of a fixture and a lack of coordination between trades, establishing an inspection tolerance for the spacing and clearance dimensions required by this code section is next to impossible. However, building officials will necessarily impart their own acceptance criteria (i.e., tolerances) during an inspection in order to accept or reject a required clearance dimension. Therefore, designers of toilet facilities are cautioned against creating layouts, which require building to the exact minimum clearance dimensions. A fixture layout having greater-than-the-minimum clearance dimensions is inherently easier to build and results in far fewer inspection difficulties.
 
 Note that all of the minimum dimensions stated in this code section might be overridden by the accessibility requirements of Chapter 11. See the commentary to Section 404 of SBC 701 for more information.
@@ -571,7 +570,7 @@ If there are two fixtures facing each other, the 525 mm clearance in front of ea
 
 The 375 mm minimum clearance dimension from the center of a fixture to any sidewall, partition, vanity or other obstruction only applies to water closets, urinals, lavatories and biddets. Note that the requirement does not include "to any fixture" as the 750 mm minimum center to center for fixtures, as discussed below, controls the spacing between fixtures. Fixtures that are required to be accessible require greater
 
-===== Page 1889 =====
+===== Page 1850 =====
 clearances from centerline to sidewall, partition, vanity or other obstructions (see commentary, Section 404 of SBC 701).
 
 The 750 mm minimum center-to-center dimension is only between the centers of water closets, urinals, lavatories and bidets. Public restrooms, having the requirement for partitions and compartments separating fixtures, cannot have fixtures located at the minimum of 750 mm center to center. The controlling aspect is the 375 mm minimum dimension from the center of the fixture to the required partition or compartment wall, not the center of the adjacent fixture. In other words, the thicknesses of partitions must be considered, thereby necessitating dimensions greater than 750 mm center to center.
@@ -590,7 +589,7 @@ In employee and public toilet rooms, the required lavatory must be located in th
 
 Fixtures and piping located in washrooms or toilet rooms cannot adversely affect the operation of building components such as windows and doors. The location of the fixtures
 
-===== Page 1890 =====
+===== Page 1851 =====
 and piping should not interfere with or block an occupant's egress to or from that space. See Commentary Figure 2903.1.3. Obstructions caused by fixtures or piping can seriously hamper egress in an emergency condition or cause injury to the occupants.
 
 ## 2903.1.4 Water closet compartment.
@@ -617,41 +616,41 @@ Exceptions:
 
 Users of urinals in a public toilet room need to be afforded a level of privacy for the reasons stated in the commentary to Section 2903.1.4. In addition, partitions aid in protecting adjacent users from splashing. Because of the likelihood of splashing, the partition surfaces must be designed so that they can be easily cleaned and sanitized during normal restroom maintenance. Exception 1 assumes that in a single-occupant toilet room or a family/assisted-use toilet room, privacy is afforded by locking the door. Exception 2 allows day care and childcare centers to have one urinal out of two or more urinals in a toilet room to be without partitions. This affords care providers the ability to assist or supervise certain children with the use of the urinal (e.g., those just learning to use a urinal or those with difficult clothing arrangements). Where urinal partitions are provided, occupants are more inclined to use a urinal rather than using a water closet for urination. This will result in less soiling of water closet seats and surrounding surfaces. See Commentary Figure 2903.1.5(1) and Figure 2903.1.5(2). Note that where partitions are used, the distance from the center of the urinal to the face of the partition must be at least 375 mm to be in compliance with Section 2903.1.1. The thickness of partitions cannot encroach into the required spaces for fixtures.
 
-===== Page 1891 =====
+===== Page 1852 =====
 TABLE 29.21 PLUMBING SYSTEMS
 
 TABLE 29.21 PLUMBING SYSTEMS AND FIGURES OF CHAPTER 29
 
 <table><td rowspan="2">No.<td rowspan="2">CLASSIFICATION<td rowspan="2">DESCRIPTION<td colspan="4">TABLE 29.21<td rowspan="2">OTHERWATER CLOSES (SEE SECTION 29.21.1 AND 29.20.2) (SEE SECTION 29.20.1 AND 29.20.2)LATATOREES SHOWERSBATHTUBS (SEE SECTION 29.20.1 AND 29.20.2)DRINKING FOOTLANDS (SEE SECTION 29.20.1 AND 29.20.2)1</table>
 
-===== Page 1892 =====
+===== Page 1853 =====
 CHAPTER 29—PLUMBING SYSTEMS
 
 <table><td colspan="11">TABLE 29.01.1. CONTINUEDNo.CLASSIFICATIONDESCRIPTIONLAVA TATURESLAVA TATURESLAVA TATURESLAVA TATURESLAVA TATURESLAVA TATURESLAVA TATURESLAVA TATURES2BusinessBuildings for the transportation of business professional services, other non-engineering and engineering related building facilities, light industrial and small businessMALEMALEMALEMALEMALEMALEMALEMALE3Educational facilitiesEducational facilitiesMALEMALEMALEMALEMALEMALEMALEMALE4Factory and IndustrialStructural and non-structural components of work facilities, assembly or processingMALEMALEMALEMALEMALEMALEMALEMALE5InstitutionalIndustrial careMALEMALEMALEMALEMALEMALEMALEMALE</table>
 
-===== Page 1893 =====
+===== Page 1854 =====
 CHAPTER 29—PILUMBING SYSTEMS
 
 <table>No.CLASSIFICATIONDESCRIPTIONWATER CLOSETS (ORINHASSES) EET (410 or 8BC ton)LAVATORIES SHOWERSBATHROWS SHOWERSFOOTWALTS (SEE SECTION 10.10 OF SBC 10)OTHER6MerchantsRetail stores, service stations, gas stations, markets and shopping centers1 per 3001 per 750—1 per 1001 service sinkModels, boarding houses, hotels, (hotels), restaurants, and boarding houses1 per 101 per 101 per 81 per 1001 service sinkApartment houses1 per 101 per 101 per 8—1 service sinkOne- and two-family dwellings1 per dwelling unit1 per dwelling unit1 per dwelling unit—1 service sinkSingle-family dwellings with five or fewer rooms1 per 101 per 101 per 81 per 1001 service sinkTwo-family dwellings with five or fewer rooms1 per 101 per 101 per 81 per 1001 service sinkCouple dwellings, families living together1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sinkSingle-family homes and other single family dwellings1 per 101 per 101 per 81 per 1001 service sink
 
-===== Page 1894 =====
+===== Page 1855 =====
 SOUTHERN SYMPHONY SUMMIT FOR SAHPLE PROBLEM 1
 
 CHAPTER 29 - PLUMBING SYSTEMS
 
 <table><td rowspan="2">SPACE<td colspan="4">WATER COSTS<td colspan="4">LATATORS<td colspan="4">DRINKING POINT LAPS<td colspan="4">SERVICE SKYLOADRATIORATIORATIORATIORATIORATIORATIORATIORATIORATIORATIORATIORATIORATIOBusiness5381 per 25 for the first 50 and 1 per 50 for the remainder exceeding 506.381 per 25 for the first 50 and 1 per 50 for the remainder exceeding 506.381 per 25 for the first 50 and 1 per 50 for the remainder exceeding 504.361 per 40 for the first 50 and 1 per 40 for the remainder exceeding 504.361 per 40 for the first 50 and 1 per 40 for the remainder exceeding 504.361 per 40 for the first 50 and 1 per 40 for the remainder exceeding 504.361 per 40 for the first 50 and 1 per 40 for the remainder exceeding 504.36Industrial, public, menaces, etc.1151.12%1.650.381.20%0.290.290.290.290.290.290.290.290.290.29Storage821.10%0.411.10%0.411.10%0.411.10%0.411.10%0.411.10%0.411.10%0.41Subtotal
 
-===== Page 1895 =====
+===== Page 1856 =====
 CHAPTER 29—PLUMBING SYSTEMS
 
 <table>STATEL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0ADL0AD
 
-===== Page 1896 =====
+===== Page 1857 =====
 CHAPTER 29 - PLUMBING SYSTEMS
 
 <table><td rowspan="2">OCCUPANCY<td colspan="3">WATER COSTS<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="3">TATURES<td colspan="
 
-===== Page 1897 =====
+===== Page 1858 =====
 # PROHIBITED INSTALLATION
 
 FIGURE 2903.1.3
@@ -661,31 +660,31 @@ FIGURE 2903.1.5(1)
 URINAL PARTITIONS
 (PHOTO COURTESY OF FALCON WATER FREE TECHNOLOGIES)
 
-===== Page 1898 =====
+===== Page 1859 =====
 450 mm MINIMUM OR 150 mm BEYOND LIP, WHICHEVER IS GREATER
 
 FIGURE 2903.1.5(2)
 URINAL PARTITIONS
 
-===== Page 1899 =====
+===== Page 1860 =====
 FIGURE 2902.3
 RESTAURANT ENTRY SIGN
 
 FIGURE 2902.3.1(1)
 CUSTOMER TOILET ACCESS
 
-===== Page 1900 =====
+===== Page 1861 =====
 FIGURE 2902.3.1(2)
 WALK-UP ICE CREAM SHOP WITH OUTDOOR SEATING
 
-===== Page 1901 =====
+===== Page 1862 =====
 FIGURE 2903.1.1(1)
 MINIMUM CLEARANCE BETWEEN FIXTURES
 
-===== Page 1902 =====
+===== Page 1863 =====
 FIGURE 2903.1.1(2)
 CORNER SINK USER CLEARANCE
 
-===== Page 1903 =====
+===== Page 1864 =====
 This page left intentionally blank
-
+===== Page 1865 =====

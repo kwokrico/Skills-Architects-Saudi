@@ -1,4 +1,3 @@
-===== Page 1506 =====
 # CHAPTER 16—STRUCTURAL DESIGN
 
 ## * General Comments
@@ -57,7 +56,7 @@ For example, when this expression is used in the alternative allowable stress de
 
 See Equation 16-6
 
-===== Page 1507 =====
+===== Page 1468 =====
  \[ 0.9D+\frac{E}{1.4}=(0.9-0.143S_{DS})D+\frac{\rho Q_{e}}{1.4} \]
 
 Earthquake design criteria are provided in Section 1613, which, in turn, references the relevant SBC 301 provisions for computation of the earthquake load effects. While these loads are necessary for establishing the required strength, the computed forces approximate the expected deformations under the design earthquake ground motions and are not applied to a structure in an actual earthquake.
@@ -92,7 +91,7 @@ Construction documents are required to contain sufficient detail for the buildin
 
 1603.1.1 Floor live load. The uniformly distributed, concentrated and impact floor live load used in the design shall be indicated for floor areas. Use of live load reduction in accordance with
 
-===== Page 1508 =====
+===== Page 1469 =====
 Section 1607.12 shall be indicated for each type of live load used in the design.
 
 This section provides information for the building official to facilitate the plan review process. The floor live loads, which are indicated on the construction documents by the design professional, are required to meet or exceed the loads in Section 1607. Any live load reductions taken are also to be indicated.
@@ -159,7 +158,7 @@ The flood hazard elevation information to be shown on the construction documents
 
 1603.1.8 Special loads. Special loads that are applicable to the design of the building, structure or portions thereof, including but not
 
-===== Page 1509 =====
+===== Page 1470 =====
 limited to the loads of machinery or equipment, and that are greater than specified floor and roof loads shall be specified by their descriptions and locations.
 
 Indication of special loads on the construction documents facilitates the plan review process. The design professional is expected to identify any special loads that the occupancy will impose on the structure. These could include the operating weight of specialty equipment, for instance. There are also instances outside of Chapter 16 where the code specifies loading criteria that the structural design must address. For example, Section 415.9.2 requires that liquid petroleum gas facilities be in accordance with NFPA58. In that document, a room housing a liquefied petroleum gas distribution facility must be separated from an adjacent use with ceilings and walls that are designed for a static pressure of  \( 5 \, kN/m^{2} \) .
@@ -194,7 +193,7 @@ See Table 1604.3.
 
 The deflection limits in this table apply where they are more restrictive than those in the structural design standards that are indicated
 
-===== Page 1510 =====
+===== Page 1471 =====
 in Sections 1604.3.2 through 1604.3.5. Note that the deflection limits for exterior walls and interior partitions vary depending on the type of finish (i.e., flexible, plaster or stucco, or other brittle finishes). A flexible finish is intended to be one that has been designed to accommodate the higher deflection indicated and remain serviceable. A brittle finish is any finish that has not been designed to accommodate the deflection allowed for a flexible finish. The more restrictive limit for plaster or stucco is based on ASTM C926. The deflection limit for a roof member supporting a plaster ceiling is intended to apply only for a plaster ceiling. The limit for a roof member supporting a gypsum board ceiling is that listed in the table for "supporting a nonplaster ceiling."
 
 The answers to the following frequently asked questions provide further guidance on applying the deflection limits of the code.
@@ -228,7 +227,7 @@ The deflection limits for masonry beams and lintels is specified in SBC 305.
 
 1604.3.5 Aluminum. The deflection of aluminum structural members shall not exceed that permitted by AA ADM.
 
-===== Page 1511 =====
+===== Page 1472 =====
 The deflection of aluminum structural members is limited to that in AA ADM for aluminum or that permitted by Table 1604.3 of the code.
 
 1604.3.6 Limits. The deflection limits of Section 1604.3.1 shall be used unless more restrictive deflection limits are required by a referenced standard for the element or finish material.
@@ -257,7 +256,7 @@ This section includes the general requirements for structural analysis. The prin
 
 The definition of 'Diaphragm' in Section 202.1 includes definitions that distinguish a rigid diaphragm from a flexible diaphragm. The distribution of forces in buildings with flexible diaphragms differs from those having rigid diaphragms. Where the diaphragm is determined to be flexible, the effect of torsion on the distribution of lateral forces is considered to be negligible and can therefore be neglected in the structural analysis. Otherwise, for structures having rigid diaphragms, this section requires the engineer to distribute lateral forces to the vertical supporting elements in proportion to their rigidities, and to include the effect of the increased forces induced on the vertical supporting elements resulting from torsion due
 
-===== Page 1512 =====
+===== Page 1473 =====
 to eccentricity between the center of mass and the center of rigidity.
 
 This section requires that all elements of the structure be designed to resist the required earthquake and wind effects. The required level of resistance will be based on the appropriate load combinations of Section 1605. The term “counteracting” used in the section title refers to so-called counteracting load combinations, as opposed to those in which the load effects are additive. The effects of overturning, uplift and sliding are most pronounced in these counteractive load combinations.
@@ -277,7 +276,7 @@ Risk Category IV: These are buildings that are considered to be essential in tha
 
 - Power-generating stations and other public utility facilities required as emergency backup facilities for Risk Category IV structures. A power-generating station or other utility (such as a natural gas facility) is to be classified as Risk Category IV only if the facility serves an emergency backup function for a Risk Category IV building, such as a fire station or police station. Otherwise, the power-generating station or utility should be classified as Risk Category III.
 
-===== Page 1513 =====
+===== Page 1474 =====
 Buildings and other structures containing quantities of highly toxic materials that exceed maximum allowable quantities per control area as given in Table 307.1(2) or per outdoor control area in accordance with SBC 801 and are sufficient to pose a threat to the public if released. This applies only to “Highly toxic materials” (see definition, Section 202), which are covered in the second row of Table 307.1(2). That table lists the maximum allowable quantities per control area of materials posing a health hazard. Since the use of control areas is permitted by Table 307.1(2), it is reasonable to recognize the control area for the purpose of making this risk category determination. In other words, this applies to occupancies that are classified as Group H-4 based on the quantities of highly toxic material exceeding the permitted quantity within a control area. However, recognizing control areas means that both the risk category as well as the occupancy classification could be lowered by adding either fire-resistance-rated walls or floor/ceiling assemblies in order to divide the building into a number of smaller control areas. The additional wording “… sufficient to pose a threat to the public if released,” places a further qualification on the material quantity, but it is subjective since the threat to the public could be difficult to determine. Also note that a Group H-4 occupancy classification could be based on exceeding the quantities permitted for toxics or corrosives [see Table 307.1(2)], but the presence of those materials would not affect the assessment of the facility as Risk Category IV.
 
 Risk Category III: Risk Category III buildings include those occupancies that have relatively large numbers of occupants because of the overall size of the building. They also include uses that pose an elevated life-safety hazard to the occupants, such as public assembly, schools or colleges. In addition, Risk Category III includes uses where the occupants' ability to respond to an emergency is restricted, such as jails, or otherwise impaired, such as nursing homes, which house care recipients who require skilled nursing care. A discussion of some of the specific table listings follows:
@@ -290,7 +289,7 @@ Buildings and other structures containing one or more public assembly spaces, ea
 
 • Any other occupancy with an occupant load greater than 5,000. Uses that pose elevated life-safety concerns, such as public assembly uses, schools and health care facilities, are covered elsewhere and have a much lower threshold based on the number of occupants. This table entry covers buildings that are large enough to have more than 5,000 occupants, providing added protection for the occupants of larger structures whatever the use happens to be. In order to determine occupant load, the methods outlined in Section 1004 are normally used. Chapter 10 sets forth standards that provide a reasonably conservative number of occupants for all spaces, and while actual loads are commonly less than the design amount, it is not unusual in the life of a space in a building to have periods when high actual occupant loads exist. Because there is no clear rationale that connects the occupant load used to calculate minimum means of egress requirements to the risks associated with structural design, Note a provides some reasonable adjustment to this determination by permitting the use of net floor area. It provides a more reasonable approach for occupancies, such as office, mercantile and residential, that are required to base occupant load on gross area—an area that includes corridors, stairways, elevators.
 
-===== Page 1514 =====
+===== Page 1475 =====
 closets, accessory areas, structural walls and columns, etc.
 
 Power-generating stations, treatment facilities for potable water, wastewater treatment and other public utilities not included in Risk Category IV. A failure and subsequent shutdown of these types of facilities would not pose an immediate threat to life safety. These infrastructure items are considered Risk Category III because of the impact an extended disruption in service can have on the public.
@@ -310,7 +309,7 @@ The exception addresses ICC 500-compliant storm shelters that are designed and c
 
 ICC 500 Section 104.1, Storm shelters within host buildings, states: "Where designated
 
-===== Page 1515 =====
+===== Page 1476 =====
 storm shelters are constructed as a room or space within a host building that will normally be occupied for other purposes, the requirements of the applicable code for the occupancy of the building, or the individual rooms or spaces thereof, shall apply unless otherwise required by ICC 500.
 
 Further, the storm shelter is a self-contained and defined space within the building that does not rely on other portions of the building for life-safety protection from high winds, floods, or structural collapse. Hardening the other portions of the building that are outside the storm shelter or increasing the risk category for portions of the building that may be used to egress the space is not necessitated. The statements in Section 1604.5.1 regarding egress are to be applied when a building or portion thereof is being used to provide long-term, post-disaster response capabilities that would have considerable consequences to the community outside the occupied building and does not apply to ICC 500-compliant storm shelters.
@@ -336,7 +335,7 @@ This section specifies load path requirements for anchorage already required in 
 
 This section refers to SBC 301 technical provisions for the minimum strength design
 
-===== Page 1516 =====
+===== Page 1477 =====
 load on anchorages of walls to the horizontal diaphragms that provide lateral support. The connection requirements apply to both bearing walls and walls that resist lateral loads. The wall anchorage must be a positive connection that does not rely on friction for load transfer. Earthquake detailing provisions may result in higher anchorage design forces based on the seismic design category of the building, as well as the mass of the wall.
 
 1604.8.3 Decks. Where supported by attachment to an exterior wall, decks shall be positively anchored to the primary structure and designed for both vertical and lateral loads as applicable. Such attachment shall not be accomplished by the use of toenails or nails subject to withdrawal. Where positive connection to the primary building structure cannot be verified during inspection, decks shall be self-supporting. Connections of decks with cantilevered framing members to exterior walls or other framing members shall be designed for both of the following:
@@ -370,7 +369,7 @@ Since this chapter does not include any other requirements for storm shelter win
 
 3 Where the Allowable Stress Design Load Combinations of SBC 301 Section 2.4 are used, crane hook loads need not be combined
 
-===== Page 1517 =====
+===== Page 1478 =====
 with roof live loads or one-half of the wind loads.
 
 Generally, there are two types of load combinations specified in the code: those to be used with a strength design [or load and resistance factor design (LRFD)] and those to be used with allowable stress design or alternative allowable stress design. Where additional load combinations are specified in the structural material chapters, they apply also. Note that this section also requires that for a given load combination engineers also consider additional load cases where one or more variable loads are not acting concurrently with other variable loads. It is necessary to explore such possibilities since they can at times result in the most critical load effect for some elements of a structure. According to the definition of "Loads," loads that are not considered permanent are variable loads.
@@ -399,7 +398,7 @@ Exception 1 for crane hook loads has been a longstanding allowance under the leg
 
 The nominal dead load, D, is determined in accordance with Section 1606. Similar to the general section on live loads (see Section 1607.1), this section provides a reminder that the term "Dead load" is defined, establishing exactly what should be considered a dead load. It also states that dead loads are considered permanent. Whether a load is permanent, or variable is a necessary distinction to make when applying the provisions for load combinations. When determining the design dead loads, the actual weights of all materials, equipment, construction, etc., are to be used for the structural design. Often the exact materials and equipment to be installed have not yet been determined by the design team at the time the structural design is initiated. Where the actual weights are not known, it is common to use an estimate of the anticipated materials and equipment. While the actual dead load itself does not vary, the estimate of the dead load that is used in structural computations can vary. Such estimates of dead loads are
 
-===== Page 1518 =====
+===== Page 1479 =====
 typically greater than the actual dead loads so that the computations are conservative, and a redesign of the structure will not be necessary when the actual weights become known. This section clarifies that the building official must approve these estimated dead loads.
 
 Overestimating the actual dead load, so that the design computations are conservative, is acceptable when considering load combinations in Section 1605 that are additive. But the same cannot be said when using counteracting load combinations. In determining the anchorage required to resist the overturning or uplift effects of wind or seismic loads, some resistance is typically provided by the dead load. For example, wind uplift forces cause tension to develop in hold-down connections. If the dead load used to resist the wind uplift is overestimated, the resulting resistance to overturning or uplift will be less than intended.
@@ -437,7 +436,7 @@ See the commentary to Section 1606.1.
 
 Nominal live loads are determined in accordance with Section 1607. The live load requirements for the design of buildings and structures are based on the type of occupancy. Live loads are transient loads that vary with time. Generally, the design live load is that
 
-===== Page 1519 =====
+===== Page 1480 =====
 which is believed to be near the maximum transient load that is reasonably expected to occur for a given occupancy.
 
 The design values of live loads for both uniform and concentrated loads are shown in the Table 1607.1 as a function of occupancy. The values given are conservative and include both the sustained and variable portions of the live load. Section 1607.3 directs the designer to utilize the greater live loads produced by the intended occupancy, but not less than the minimum uniformly distributed live loads listed in Table 1607.1.
@@ -454,7 +453,7 @@ Studies have shown that building live loads consist of a sustained portion based
 
 Typically, a building or portion thereof is subjected to concentrated floor loads commensurate with the use of the facility. For example, in Group B, a law office may have stacks of books and files that impose large concentrations of loads on the supporting structural elements. An industrial facility may have a tank full of liquid material on a mezzanine that feeds a machine on the floor below. The structural floor of a stockroom may support heavy bins containing metal parts and so on. The exact locations or nature of such concentrated loadings is not usually known at the time of the design of the building. Further, new sources of concentrated loadings will be added during the life of the structure, while some or all of the existing sources will be relocated; therefore, because of the uncertainties of the sources of concentrated loads, as well as their weights and locations, the code provides typical loads to be used in the design of structural floors consistent with the type of use of the facility. The minimum concentrated loads to be used for design are contained in Table 1607.1. Concentrated loads are not required to be applied simultaneously with the uniform live loads also specified in Table 1607.1. Concentrated loads are to be
 
-===== Page 1520 =====
+===== Page 1481 =====
 applied as an independent load condition at the location on the floor that produces the greatest stress in the structural members being designed. The single concentrated load is to be placed at any location on the floor. For example, in an office use area, the floor system is to be designed for either a 9 kN concentrated load (unless the anticipated actual concentrated load is higher) applied at any location in the office area, or the 2.50 kN/m \( ^{2} \)  uniform load specified in Table 1607.1, whichever results in the greater stress in the supporting structural member.
 
 1607.5 Partition loads. In office buildings and in other buildings where partition locations are subject to change, provisions for partition weight shall be made, whether or not partitions are shown on the construction documents, unless the specified live load is  \( 4  kN/m^{2} \)  or greater. The partition load shall be not less than a uniformly distributed live load of  \( 0.75  kN/m^{2} \) .
@@ -485,7 +484,7 @@ Items 1 and 2 specify the uniform live load based on the threshold weight of 13.
 
 1 For garages restricted to passenger vehicles accommodating not more than nine passengers, 13.5 kN acting on an area of 115 mm by 115 mm.
 
-===== Page 1521 =====
+===== Page 1482 =====
 2 For mechanical parking structures without slab or deck that are used for storing passenger vehicles only, 10 kN per wheel.
 
 This section establishes two criteria for addressing the concentrated live load requirements for passenger vehicle garages. See the commentary to Section 1607.1 and Table 1607.1.
@@ -526,7 +525,7 @@ Posting the maximum allowed weight of vehicles allows vehicle operators to asses
 
 1607.9 Loads on handrails, guards, grab bars and seats. Handrails and guards shall be designed and constructed for the structural loading conditions set forth in Section 1607.9.1. Grab bars, shower seats and accessible benches shall be designed and
 
-===== Page 1522 =====
+===== Page 1483 =====
 constructed for the structural loading conditions set forth in Section 1607.9.2.
 
 The requirements of this section are intended to provide an adequate degree of structural strength and stability to handrails, guards, grab bars and accessible seats and benches.
@@ -564,7 +563,7 @@ In cases where “unusual” live loads occur in a building and impose impact or
 
 The static load of an elevator must be increased to account for the effect of the elevator's motion. For example, when an elevator comes to a stop, the load on the
 
-===== Page 1523 =====
+===== Page 1484 =====
 elevator's supports is significantly higher than the weight of the elevator and the occupants. This effect varies with the acceleration and deceleration rate of the elevator. This section clarifies that the impact load from elevators applies specifically to members, elements and components subject to dynamic loading from the elevator mechanism and directs the code user to the elevator standard to determine the increases.
 
 1607.11.2 Machinery. For the purpose of design, the weight of machinery and moving loads shall be increased as follows to allow for impact:
@@ -591,7 +590,7 @@ Small floor areas are more likely to be subjected to the full uniform load than 
 
 1607.12.1 Basic uniform live load reduction. Subject to the limitations of Sections 1607.12.1.1 through 1607.12.1.3 and Table 1607.1, members for which a value of  \( K_{LL} A_{T} \)  is  \( 37 m^{2} \)  or more are permitted to be designed for a reduced
 
-===== Page 1524 =====
+===== Page 1485 =====
 uniformly distributed live load, L, in accordance with the following equation:
 
  \[ L=L_{o}\left(0.25+\frac{4.57}{\sqrt{K_{LL}A_{T}}}\right) \quad (16-6) \]
@@ -651,7 +650,7 @@ Recognizing that there are circumstances under which live loads exceed  \( 5 \, 
 1607.12.1.3 Passenger vehicle garages. The live loads shall not be reduced in passenger vehicle garages.
 Exception: The live loads for members supporting two or more floors are permitted to be reduced by a maximum of 20 percent, but the live load shall not be
 
-===== Page 1525 =====
+===== Page 1486 =====
 less than L as calculated in Section 1607.12.1.
 
 This section limits the live load reduction for passenger vehicle garages to only those members that support more than two floors. Thus, floor framing members that support only a part of one floor do not warrant a reduction to the live load of  \( 2 \, kN/m^{2} \)  that is specified in Table 1607.1. The rationale for allowing some live load reduction for members supporting multiple floors is similar to that given under the exception in Section 1607.12.1.2.
@@ -719,7 +718,7 @@ For example, Commentary Figure 1607.14.1 shows a continuous multispan girder wit
 
 • Maximum negative moments at the centers of the unloaded spans (B-C, D-E, F-G).
 
-===== Page 1526 =====
+===== Page 1487 =====
 The Type II live load distribution which contains two loaded adjacent spans with alternate spans loaded thereafter, produces:
 
 • Maximum negative moment at Support D.
@@ -771,7 +770,7 @@ The reduction factors  \( R_{1} \)  and  \( R_{2} \)  shall be determined as fol
 
  \[ R_{1}=0.6for A_{T}\geq54m^{2} \quad (16-12) \]
 
-===== Page 1527 =====
+===== Page 1488 =====
 where:
 
  \( A_{T} \)  = Tributary area (span length multiplied by effective width) in  \( m^{2} \)  supported by the member, and
@@ -814,7 +813,7 @@ PV panels can affect where live loads occur or are placed on the roof. The inten
 
 1607.14.4.2 Photovoltaic panels or modules. The structure of a roof that supports solar photovoltaic panels or modules shall be designed to accommodate the full solar photovoltaic panels or modules and ballast dead load, including
 
-===== Page 1528 =====
+===== Page 1489 =====
 concentrated loads from support frames in combination with the loads from Section 1607.14.4.1 and other applicable loads.
 
 The effects of concentrated loads from the support frames, including ballast, must be considered.
@@ -855,7 +854,7 @@ It is necessary to account for the effects of vertical impact or vibration from 
 
 This section is necessary to define the design lateral force on the crane supports. Lateral
 
-===== Page 1529 =====
+===== Page 1490 =====
 force, or force applied at a right angle, to the crane rail is caused by the lateral movement of the lifted load and from the frame action of the crane.
 
 1607.15.4 Longitudinal force. The longitudinal force on crane runway beams, except for bridge cranes with hand-geared bridges, shall be calculated as 10 percent of the maximum wheel loads of the crane. The longitudinal force shall be assumed to act horizontally at the traction surface of a run-way beam, in either direction parallel to the beam.
@@ -894,7 +893,7 @@ For a library stack room, if the limitations noted are exceeded, then the design
 
 1607.19 Seating for assembly uses. Bleachers, folding and telescopic seating and grandstands shall be designed for the loads specified in ICC 300. Stadiums and arenas with fixed seats shall be designed for the horizontal sway loads in Section 1607.19.1.
 
-===== Page 1530 =====
+===== Page 1491 =====
 The reference to ICC 300 addresses the design of bleachers, folding and telescopic seating and grandstands. Section 1607.19.1 provides for the horizontal sway forces to be applied to each row of seats for the design of stadiums and arenas with fixed seats. See the commentary to Section 1607.1.
 
 1607.19.1 Horizontal sway loads. The design of stadiums and arenas with fixed seats shall include horizontal swaying forces applied to each row of seats as follows:
@@ -934,7 +933,7 @@ Historically, a minimum load of 0.50 kN/m² has been viewed as appropriate where
 See the commentary to Section 1607.22.
 1607.22.2 Uninhabitable attics with storage. In residential occupancies, uninhabitable attic areas with storage are those where the maximum clear height between the joist and rafter is 1050 mm or greater, or where there are two or more adjacent trusses with web configurations capable of accommodating an assumed rectangle 1050 mm in height by 600 mm in width, or greater,
 
-===== Page 1531 =====
+===== Page 1492 =====
 within the plane of the trusses. The live load in Table 1607.1 need only be applied to those portions of the joists or truss bottom chords where both of the following conditions are met:
 
 1 The attic area is accessed from an opening not less than 500 mm in width by 750 mm in length that is located where the clear height in the attic is not less than 750 mm.
@@ -964,7 +963,7 @@ Openings in the building envelope can impact the magnitude of wind pressure on a
 
 The definition of “Openings” is worth noting, since in the nonstructural code provisions the term “openings” typically refers to doors, ducts or windows. The definition of “Openings” that is relevant to wind load is in Section 26.2 of SBC 301. They are all described as “apertures or holes in the building envelope that allow air to
 
-===== Page 1532 =====
+===== Page 1493 =====
 flow through the building envelope and that are designed as 'open' during design wind loads.' Such openings are then considered in classifying the building as enclosed, partially enclosed or open. The wind load considerations will differ based on that classification.
 
 1609.1.1 Determination of wind loads. Wind loads on every building or structure shall be determined in accordance with Chapters 26 to 30 of SBC 301. The type of opening protection required, the basic design wind speed, V, and the exposure category for a site is permitted to be determined in accordance with Section 1609 or SBC 301. Wind shall be assumed to come from any horizontal direction and wind pressures shall be assumed to act normal to the surface considered.
@@ -1003,7 +1002,7 @@ The modification changes “8 times the height” in the standard to “16 times
 
 Category 2. Structures located at or near the crest of an escarpment. Wind speed-up shall
 
-===== Page 1533 =====
+===== Page 1494 =====
 be considered to occur in all directions. Structures located vertically on the lower half of an escarpment or horizontally beyond 16 times the height of the escarpment from its crest, shall be permitted to be considered as Topographic Category 1.
 
 1609.1.1.1 Applicability. The provisions of ICC 600 are applicable only to buildings located within Exposure B or C as defined in Section 1609.4. The provisions of ICC 600, AWC WFCM and AISI S230 shall not apply to buildings sited on the upper half of an isolated hill, ridge or escarpment meeting the following conditions:
@@ -1036,7 +1035,7 @@ Where wind-borne debris protection is provided, the section specifies two types 
 
 Impact-resistant coverings or glazing must meet the test requirements of an approved impact standard or ASTM E1886 and ASTM E1996. ASTM E1886 and ASTM E1996 work together with the standard test method (E1886) and the test specification (E1996), including scoping, technical requirements and pass/fail criteria.
 
-===== Page 1534 =====
+===== Page 1495 =====
 Exception 1 exempts low-hazard (Risk Category I) buildings from this requirement for protecting openings against wind-borne debris. Exception 2 exempts openings in buildings that are classified in Risk Category II, III or IV where the opening locations meet the stated conditions.
 
 1609.2.1 Louvers. Louvers protecting intake and exhaust ventilation ducts not assumed to be open that are located within 9 m of grade shall meet the requirements of AMCA 540.
@@ -1065,7 +1064,7 @@ V = Basic design wind speeds determined from Figure 1609.3(1) through Figure 160
 
 Because many code provisions are driven by wind speed, it is necessary to include a mechanism that provides a comparable wind speed so that the provisions triggered by wind speed are not affected. The terms “basic
 
-===== Page 1535 =====
+===== Page 1496 =====
 design wind speed" and "allowable stress design wind speed" have been incorporated in numerous locations to help the code user distinguish between them.
 
 See Table 1609.3.1
@@ -1100,7 +1099,7 @@ A significant philosophical change in determination of exposure categories occur
 
 Exposure B. For buildings with a mean roof height of less than or equal to 9 m, Exposure B shall apply
 
-===== Page 1536 =====
+===== Page 1497 =====
 where the ground surface roughness, as defined by Surface Roughness B, prevails in the upwind direction for a distance of at least 450 m. For buildings with a mean roof height greater than 9 m, Exposure B shall apply where Surface Roughness B prevails in the upwind direction for a distance of not less than 780 m or 20 times the height of the building, whichever is greater.
 
 Exposure C. Exposure C shall apply for all cases where Exposure B or D does not apply.
@@ -1147,7 +1146,7 @@ L = Length, in mm of the roof tile.
 
 Concrete and clay roof tiles complying with the following limitations shall be designed to withstand the aerodynamic uplift moment as determined by this section.
 
-===== Page 1537 =====
+===== Page 1498 =====
 1 The roof tiles shall be either loose laid on battens, mechanically fastened, mortar set or adhesive set.
 
 2 The roof tiles shall be installed on solid sheathing that has been designed as components and cladding.
@@ -1186,7 +1185,7 @@ The hydrostatic pressure provision includes the requirement to determine the loa
 
 1611.1 Design rain loads. Each portion of a roof shall be designed to sustain the load of rainwater as per the requirements of Chapter 8 of SBC 301. The design rainfall shall be based on the 100-year 15-
 
-===== Page 1538 =====
+===== Page 1499 =====
 minute duration event, or on other rainfall rates determined from approved local weather data. Alternatively, a design rainfall of twice the 100-year hourly rainfall rate indicated in Figure 1611.1 shall be permitted.
 
  \[ R=0.0098(d_{s}+d_{h}) \quad (16-18) \]
@@ -1209,7 +1208,7 @@ Primary roof drain and overflow scupper shown in Commentary Figure 1611.1(5).
 Static head,  \( d_{s} = 180mm \)
 Tributary area,  \( A = 502m^{2} \)
 
-===== Page 1539 =====
+===== Page 1500 =====
 Rainfall rate, i = 0.064 m/hr
 
 Determine:
@@ -1264,7 +1263,7 @@ Exceptions:
 
 3. Structures that require special consideration of their response characteristics and environment that are not addressed by this code or SBC 301 and for which other regulations provide seismic criteria, such as vehicular bridges, electrical transmission towers, hydraulic structures, buried utility lines and their appurtenances and nuclear reactors.
 
-===== Page 1540 =====
+===== Page 1501 =====
 4. References within SBC 301 to Chapter 14 shall not apply, except as specifically required herein.
 
 These code provisions provide the requirements essential to determining a building's seismic design category. The balance of the earthquake load provisions are contained in SBC 301 load standard. The chapters that are noted as excluded from SBC 301 referenced standard are those that can create conflicts with Chapters 17 through 23. The balance of SBC 301 earthquake load provisions are as follows:
@@ -1312,7 +1311,7 @@ The design earthquake ground motion levels determined in this section may result
 
 The mapped maximum considered earthquake spectral response accelerations at 0.2-second period  \( (S_{s}) \)  and 1-second period  \( (S_{1}) \)  for a particular site are to be determined from Figure 1613.2.1(1) and Figure 1613.2.1(2). Where a site is between contours, as would usually be the case, straight-line interpolation or the value of the higher contour may be used. Areas that
 
-===== Page 1541 =====
+===== Page 1502 =====
 are considered to have a low seismic risk based solely on the mapped ground motions are placed directly into Seismic Design Category A.
 
 The code Figure 1613.2.1(1) and Figure 1613.2.1(2) provide the 5-percent damped spectral response accelerations at 0.2-second period  \( (S_{s}) \) , as well as at 1-second period  \( (S_{1}) \)  for Site Class B soil profiles.
@@ -1352,7 +1351,7 @@ Table 1613.2.3(1) defines an acceleration-related or short-period site coefficie
 
 As one would expect, both the short-period site coefficient,  \( F_{a} \) , and the long-period site coefficient,  \( F_{v} \) , are equal to unity for the benchmark Site Class B, irrespective of seismicity of the site. For Site Class A, both coefficients are smaller than unity, indicating reduction of benchmark Site Class B ground motion caused by the stiffer soils. For Site
 
-===== Page 1542 =====
+===== Page 1503 =====
 Classes C through E, both site coefficients, with the exception of  \( F_{a} \)  for Site Class E where  \( S_{s} \geq 1.00 \) , are larger than 1, indicating amplification of benchmark Site Class B ground motion on softer soils. For the same site class, each site coefficient is typically larger in areas of low seismicity than in areas of high seismicity. The basis of this lies in observations that low-magnitude subsurface rock motion is amplified to a larger extent by overlying softer soils than is high-magnitude rock motion. The site coefficients typically become larger for progressively softer soils. The only exception is provided by the short-period site coefficient in areas of high seismicity ( \( S_{s} \geq 0.75 \) ), which remain unchanged or even decrease as the site class changes from D to E. The basis for this also lies in observations that very soft soils are not capable of amplifying the short-period components of subsurface rock motion.
 
  \( F_{a} \) , the acceleration-related or short-period site coefficient, is defined in the Table 1613.2.3(1) as a function of site class and the seismicity at the site in the form of the mapped spectral response acceleration at 0.2-second period,  \( S_{s} \) , the velocity-related or long-period site coefficient, is defined in the Table 1613.2.3(2) as a function of site class and the seismicity at the site in the form of the mapped spectral response acceleration at 1-second period,  \( S_{1} \) .
@@ -1378,7 +1377,7 @@ There are two conditions that allow the seismic design category to be determined
 
 The seismic design category classification is a key criterion in using and understanding the seismic requirements because that classification, at least in part, determines the
 
-===== Page 1543 =====
+===== Page 1504 =====
 analysis method, general design, structural material detailing and the structure's component and system design requirements. Some of the Chapter 17 special inspection requirements and structural observation requirements are dependent on the seismic design category classification.
 
 The Table 1613.3.5(1) defines seismic design category as a function of risk category and the short-period (0.2 second) spectral response acceleration at the site of a structure. As the value of SDs increases, the structure is assigned a higher seismic design category and the earthquake design requirements become more stringent.
@@ -1414,7 +1413,7 @@ In general, nonstructural rooftop elements that have significant mass or sail ar
 
 There are many coastal communities in Alaska, Washington, Oregon, California, and Hawaii where there is a need for tsunami-resistant design of critical infrastructure and essential facilities that provide vital services necessary for post-disaster response and recovery and enable the continued functioning of the community. The public safety risk has
 
-===== Page 1544 =====
+===== Page 1505 =====
 been only partially mitigated through warning and preparedness of evacuation; there are many areas in these five states where complete evacuation prior to tsunami arrival cannot be ensured. Accordingly, some communities also have a need for a standard for designated tsunami vertical evacuation refuge structures as an alternative to high ground.
 
 ## SECTION 1616 STRUCTURAL INTEGRITY
@@ -1443,7 +1442,7 @@ The additional requirement for the tensile strength of column splices enhances t
 
 1616.2.2.2 Beams. End connections of all beams and girders shall have a minimum nominal axial tensile strength equal to the required vertical shear strength for allowable stress design (ASD) or two-thirds of the required shear strength for load and resistance factor design (LRFD) but not less than 45 kN. For the purpose of this section, the
 
-===== Page 1545 =====
+===== Page 1506 =====
 shear force and the axial tensile force need not be considered to act simultaneously.
 
 Exception: Where beams, girders, open web joist and joist girders support a concrete slab or concrete slab on metal deck that is attached to the beam or girder with not less than 10 mm-diameter headed shear studs, at a spacing of not more than 300 mm on center, averaged over the length of the member, or other attachment having equivalent shear strength, and the slab contains continuous distributed reinforcement in each of two orthogonal directions with an area not less than 0.0015 times the concrete area, the nominal axial tension strength of the end connection shall be permitted to be taken as half the required vertical shear strength for ASD or one-third of the required shear strength for LRFD, but not less than 45 kN.
@@ -1483,7 +1482,7 @@ Requirements for tying together horizontal elements in the longitudinal directio
 
 Requirements for ties in the transverse direction at bearing walls (noted as "T" in Commentary Figure 1616.3) provide for transfer and/or redistribution of loads in the event there is loss of support.
 
-===== Page 1546 =====
+===== Page 1507 =====
 1616.3.2.3 Perimeter ties. Perimeter ties shall consist of continuous reinforcement in slabs; continuous or spliced decks or sheathing; continuous or spliced members framing to, within or across walls; or connections of continuous framing members to walls. Ties around the perimeter of each floor and roof shall be located within 1.2 m of the edge and shall provide a nominal strength in tension not less than  \( T_{p} \) , given by Equation 16-24. For ASD the minimum nominal tensile strength shall be permitted to be taken as 1.5 times the allowable tensile stress times the area of the tie.
 
  \[ T_{p}=90.7w\leq\beta_{T} \quad (16-24) \]
@@ -1498,7 +1497,7 @@ Requirements for tying together horizontal elements at the perimeter in both the
 
 The additional requirement for continuous vertical ties enhances the performance of bearing walls in unforeseen events (noted as "V" in Commentary Figure 1616.3).
 
-===== Page 1547 =====
+===== Page 1508 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -1547,7 +1546,7 @@ The following resource materials were used in the preparation of the commentary 
 
 22 SEAW's Handbook of a Rapid-solutions Methodology for Wind Design. Redwood City, CA: Structural Engineers Association of Washington, Applied Technology Council, 2004.
 
-===== Page 1548 =====
+===== Page 1509 =====
 23 SEAW/ATC 60, SEAW Commentary on Wind Code Provisions, Volume 1. Redwood City, CA: Applied Technology Council, 2004.
 
 24 SEAW/ATC 60, SEAW Commentary on Wind Code Provisions, Volume 2—Example Problems. Redwood City, CA: Applied Technology Council, 2004.
@@ -1558,7 +1557,7 @@ The following resource materials were used in the preparation of the commentary 
 
 27 Williams, Alan. Seismic- and Wind-forces Structural Design Examples, Second Edition. Washington, DC: International Code Council, 2005.
 
-===== Page 1549 =====
+===== Page 1510 =====
 ## TABLES AND FIGURES OF CHAPTER 16
 
 TABLE 1604.3
@@ -1585,7 +1584,7 @@ h. For aluminum structural members or aluminum panels used in skylights and slop
 
 i. l = Length of the member between supports. For cantilever members, l shall be taken as twice the length of the cantilever.
 
-===== Page 1550 =====
+===== Page 1511 =====
 TABLE 1604.5
 
 RISK CATEGORY OF BUILDINGS AND OTHER STRUCTURES
@@ -1596,27 +1595,27 @@ a. For purposes of occupant load calculation, occupancies required by Table 1004
 
 b. Where approved by the building official, the classification of buildings and other structures as Risk Category III or IV based on their quantities of toxic, highly toxic or explosive materials is permitted to be reduced to Risk Category II, provided it can be demonstrated by a hazard assessment in accordance with Section 1.6.3 of SBC 301 that a release of the toxic, highly toxic or explosive materials is not sufficient to pose a threat to the public.
 
-===== Page 1551 =====
+===== Page 1512 =====
 TABLE 1607.1
 
 MINIMUM UNIFORMLY DISTRIBUTED LIVE LOADS,  \( L_{0} \) , AND MINIMUM CONCENTRATED LIVE LOADS
 
 <table><td colspan="3">CCUPANCY OR USEUNIFORM (kN/m²)CONCENTRATED (kN)ALSO SEE SECTION1.<td colspan="2">Apartments (see residential)———<td rowspan="2">2.<td rowspan="2">Access systemsOffice use2.59—Computer use59—3.<td colspan="2">Armories and drill rooms7.5b——<td rowspan="9">4.<td rowspan="9">Assembly areasFixed seats (fastened to floor)3a<td rowspan="9">—<td rowspan="9">—Follow spot, projections and control rooms2.5Lobbies5aMovable seats5aStage floors7.5bPlatforms (assembly)5aBleachers, folding and telescopic seating and grandstands5a (See Section 1607.19)Stadiums and arenas with fixed seats (fastened to the floor)3a (See Section 1607.19)Other assembly areas5a5.<td colspan="2">Balconies and decks1.5 times the live load for the area served, not required to exceed 100——6.<td colspan="2">Catwalks for maintenance and service access21.5—7.<td colspan="2">Cornices3——<td rowspan="2">8.<td rowspan="2">CorridorsFirst floor5<td rowspan="2">—<td rowspan="2">—Other floorsSame as occupancy served except as indicated9.<td colspan="2">Dining rooms and restaurants5a——10.<td colspan="2">Dwellings (see residential)———11.<td colspan="2">Elevator machine room and control room grating (on area of 50 mm by 50 mm)—1.5—12.<td colspan="2">Finish light floor plate construction (on area of 25 mm by 25 mm)—1—<td rowspan="2">13.<td rowspan="2" colspan="2">Fire escapes5<td rowspan="2">—<td rowspan="2">—On single-family dwellings only14.<td colspan="2">Fixed ladders<td colspan="2">See Section 1607.17—<td rowspan="2">15.<td rowspan="2">GaragesPassenger vehicles only2cSee Section 1607.7<td rowspan="2">—Trucks and busesSee Section 1607.8</table>
 
-===== Page 1552 =====
+===== Page 1513 =====
 TABLE 1607.1
 
 MINIMUM UNIFORMLY DISTRIBUTED LIVE LOADS, L0, AND MINIMUM CONCENTRATED LIVE LOADS
 
 <table><td colspan="2">CCUPANCY OR USEUNIFORM (kN/m²)CONCENTRATED (kN)ALSO SEE SECTION16.Handrails, guards and grab bars<td colspan="2">See Section 1607.9—17.Helipads<td colspan="2">See Section 1607.6—<td rowspan="3">18.<td rowspan="3">HospitalsCorridors above first floor44.5Operating rooms, laboratories34.5Patient rooms24.519.Hotels (see residential)———<td rowspan="3">20.<td rowspan="3">LibrariesCorridors above first floor44.5Reading rooms34.5Stack rooms7.5b4.5<td rowspan="2">21.<td rowspan="2">ManufacturingHeavy12b13.5Light3.5b922.Marquees, except one- and two-family dwellings4——23Mosques5b<td rowspan="4">24.<td rowspan="4">Office buildingsCorridors above first floor49File and computer rooms shall be designed for heavier loads based on anticipated occupancy——Lobbies and first-floor corridors59Offices2.59<td rowspan="2">25.<td rowspan="2">Penal institutionsCell blocks2<td rowspan="2">—Corridors5<td rowspan="5">26.<td rowspan="5">Recreational usesBowling alleys, poolrooms and similar uses4a<td rowspan="5">—Dance halls and ballrooms5aGymnasiums5aIce skating rinks12bRoller skating rinks5a<td rowspan="8">27.<td rowspan="8">ResidentialOne- and two-family dwellings:<td rowspan="8">—<td rowspan="8">—Uninhabitable attics without storage0.5Uninhabitable attics with storage1Habitable attics and sleeping areas1.5All other areas2Hotels and multifamily dwellings:Private rooms and corridors serving them2Public rooms and corridors serving them5</table>
 
-===== Page 1553 =====
+===== Page 1514 =====
 TABLE 1607.1
 MINIMUM UNIFORMLY DISTRIBUTED LIVE LOADS, L0, AND MINIMUM CONCENTRATED LIVE LOADS
 
 <table><td colspan="3">CCUPANCY OR USEUNIFORM (kN/m²)CONCENTRATED (kN)ALSO SEE SECTION<td rowspan="16">28.<td rowspan="16">RoofsOrdinary flat, pitched, and curved roofs (that are not occupiable)1—<td rowspan="16">Section 1607.14.2Roof areas used for assembly purposes5a—Roof areas used for occupancies other than assemblySame occupancy served—Vegetative and landscaped roofs:—Roof areas not intended for occupancy1—Roof areas used for assembly purposes5a—Roof areas used for other occupanciesSame occupancy served—Awnings and canopies:—Fabric construction supported by a skeleton structure0.25a—All other construction, except one- and two-family dwellings1—Primary roof members exposed to a work floor:Single panel point of lower chord of roof trusses or any point along primary structural members supporting roofs over manufacturing, storage warehouses, and repair garages—9All other primary roof members—1.5All roof surfaces subject to maintenance workers—1.5<td rowspan="3">29.<td rowspan="3">SchoolsClassrooms24.5<td rowspan="3">—Corridors above first floor44.5First-floor corridors54.530.Scuttles, skylight ribs and accessible ceilings—1—31.Sidewalks, vehicular driveways and yards, subject to trucking12b40Section 1607.20<td rowspan="2">32.<td rowspan="2">Stairs and exitsOne- and two-family dwellings21.5Section 1607.21All other51.5Section 1607.2133.<td colspan="2">Storage areas above ceilings1——<td rowspan="2">34.<td rowspan="2">Storage warehouses (shall be designed for heavier loads if required for anticipated storage)Heavy12b<td rowspan="2">—<td rowspan="2">—Light6.5b</table>
 
-===== Page 1554 =====
+===== Page 1515 =====
 TABLE 1607.1
 
 MINIMUM UNIFORMLY DISTRIBUTED LIVE LOADS, L0, AND MINIMUM CONCENTRATED LIVE LOADS
@@ -1647,7 +1646,7 @@ b.  \( V_{asd} \)  = Allowable stress design wind speed applicable to methods sp
 
 c. V= Basic design wind speeds determined from Figure 1609.3(1) through Figure 1609.3(4).
 
-===== Page 1555 =====
+===== Page 1516 =====
 TABLE 1610.1
 
 LATERAL SOIL LOAD
@@ -1679,7 +1678,7 @@ b. Values shall be determined in accordance with Section 11.4.8 of SBC 301.
 
 c. See requirements for site-specific ground motions in Section 11.4.8 of SBC 301.
 
-===== Page 1556 =====
+===== Page 1517 =====
 TABLE 1613.3.5(1)
 
 SEISMIC DESIGN CATEGORY BASED ON SHORT-PERIOD (0.2 SECOND) RESPONSE ACCELERATION
@@ -1699,14 +1698,14 @@ a. No deflection limit specified in SBC 304.
 FIGURE 1604.3.6.
 CONCRETE ROOF MEMBER DEFLECTION CRITERIA
 
-===== Page 1557 =====
+===== Page 1518 =====
 FIGURE 1605.1(1)
 EXAMPLES OF DISCONTINUOUS SHEAR WALLS
 
 FIGURE 1605.1(2)
 COLLECTORS
 
-===== Page 1558 =====
+===== Page 1519 =====
 <table>DescriptionUniform LoadWithout storage0.5 kN/m²With storage1 kN/m²Served by a stairway1.5 kN/m²</table>
 
 FIGURE 1607.1(1)
@@ -1719,21 +1718,21 @@ DETERMINATION OF ATIC LIVE LOAD IN ACCORDANCE WITH TABLE 1607.1 FOOTNOTES I, J A
 
 FIGURE 1607.9.1 HANDRAIL DESIGN LOAD
 
-===== Page 1559 =====
+===== Page 1520 =====
 FIGURE 1607.9.1.2
 COMPONENT DESIGN LOAD
 
 FIGURE 1607.10
 VEHICLE BARRIER REQUIREMENTS
 
-===== Page 1560 =====
+===== Page 1521 =====
 FIGURE 1607.12.1
 LIVE LOAD REDUCTION EXAMPLE
 
 FIGURE 1607.14.1
 PARTIAL LOADING
 
-===== Page 1561 =====
+===== Page 1522 =====
 FIGURE 1607.14.2.1
 
 MINIMUM ROOF LIVE LOAD IN ACCORDANCE WITH EQUATION 16-9
@@ -1748,25 +1747,25 @@ FIGURE 1607.22
 
 SUMMARY OF MINIMUM LIVE LOAD REQUIRED IN RESIDENTIAL ATTICS
 
-===== Page 1562 =====
+===== Page 1523 =====
 FIGURE 1609.1(1)
 WIND PRESSURES CAUSED BY EXTERNAL WIND FLOW
 
-===== Page 1563 =====
+===== Page 1524 =====
 FIGURE 1609.1(2)
 OPENING IN EXTERIOR WALL OF BUILDING
 
-===== Page 1564 =====
+===== Page 1525 =====
 FIGURE 1609.1.1.1
 WIND SPEED-UP EFFECT
 
 FIGURE 1609.2
 EFFECTS OF OPENINGS IN THE BUILDING ENVELOPE
 
-===== Page 1565 =====
+===== Page 1526 =====
 BASIC DESIGN WIND SPEEDS, V. FOR RISK CATEGORY II BUILDINGS, AND OTHER STRUCTURES
 
-===== Page 1566 =====
+===== Page 1527 =====
 BASIC DESIGN WIND SHELDS, Y, FOR RISKS CATCHER IN AND IN BUILDINGS AND OTHER STRUCTURES
 
 1. 700-yr wind sheltered (pts. 3-sec) gulls
@@ -1925,12 +1924,12 @@ BASIC DESIGN WIND SHELDS, Y, FOR RISKS CATCHER IN AND IN BUILDINGS AND OTHER STR
 
 1. 700-yr wind sheltered (pts. 3-sec) gulls
 
-===== Page 1567 =====
+===== Page 1528 =====
 BASIC DESIGN WIND SPEEDS: 3-6 M/S (3-6 M/S) AND OTHER STRICTURES
 
 2.00° Full Wind Speed (m/s) 3-6 M/S (3-6 M/S)
 
-===== Page 1568 =====
+===== Page 1529 =====
 BASIC DESIGN WITH SPEEDS, Y FOR RISK CATEGORY 1 BUILDINGS, AND OTHER STRUCTURES
 
 BASIC DESIGN WITH SPEEDS (M3, 3-sec. girth)
@@ -2095,7 +2094,7 @@ BASIC DESIGN WITH SPEEDS (M3, 3-sec. girth)
 
 300-yr. Wild Speed
 
-===== Page 1569 =====
+===== Page 1530 =====
 FIGURE 1611.1(1)
 SECONDARY ROOF DRAINAGE NOT REQUIRED
 
@@ -2109,46 +2108,46 @@ FIGURE 1611.1(2)
 
 FLOW RATE, IN LITER PER SECOND, OF VARIOUS ROOF DRAINS AT VARIOUS WATER DEPTHS AT DRAIN INLETS (mm)
 
-===== Page 1570 =====
+===== Page 1531 =====
 FIGURE 1611.1(3)
 SEPARATE PRIMARY AND SECONDARY ROOF DRAINS
 
 FIGURE 1611.1(4)
 EQUATION 16-18 COEFFICIENT
 
-===== Page 1571 =====
+===== Page 1532 =====
 FIGURE 1611.1(5)
 RAIN LOAD EXAMPLE
 
-===== Page 1572 =====
+===== Page 1533 =====
 S. RISK-TARGETED MAXIMUM CONSUMED EARTHQUAKE GROUND MOTION PARAMETER (% FOR 0.2 S SPECTRAL
 
 RESPONSE ACCELERATION (5% OF CRITICAL DAMPLING), SITE CLASS B
 
 © SBC 2011-CC-2024
 
-===== Page 1573 =====
+===== Page 1534 =====
 S.S. RISK-TARGETED MAXIMUM CONDITIONED EARTHQUAKE (MCR) GROUND MOTION PARAMETER (% FOR 0.2 S SPECTRAL RESPONSE ACCELERATION (5% OF CRITICAL DAMPLING), SITE CLASS B, NORTHERN SALTAR ABAL.
 
-===== Page 1574 =====
+===== Page 1535 =====
 S5 RISK TARGETED MAXIMUM CONSUMED EARTHQUAKE GROUND MOTION PARAMETER (% OF CRITICAL DAMPING), SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT DRILLABLE, RESPONSE ACCELERATION (5%) OF CRITICAL DAMPING, SITE CLASS B, SOUTHERN SALT D
 
-===== Page 1575 =====
+===== Page 1536 =====
 SIRSK: TARGETED MAXIMUM CONSECUTED EARTHQUAKE (MCEK) GROUND MOTION PATTERN (% OF CRITICAL DAMPLING), SITE CLASS B.
 
-===== Page 1576 =====
+===== Page 1537 =====
 SIRSK TARGETED MAXIMUM CONSUMERED EARTHQUAKE GROUND MOTION PARAMETER ( % ) FOR 1.5 SPECIRAL RESPONSE ACCELERATION ( % ) OF CRITICAL DAMPNG), SITE CLASS B, NORMAL SALT DAMAGE.
 
-===== Page 1577 =====
+===== Page 1538 =====
 S. RISK - TARGETED MAXIMUM CONSUMERED EARTHQUAKE (MCE) GROUND MOTION PARAMETER (% OF FOR 1.5 SPECIFICATIONAL ARRIVAL, RESPONSE ACCELERATION % OF CRITICAL DAMPNG), SITE CLASS, SOUTHEAST SALTAR ARABIA.
 
-===== Page 1578 =====
+===== Page 1539 =====
 100-YEAR, 1-HOUR RAINFALL (mm) OF SAUDI ARABIA
 
-===== Page 1579 =====
+===== Page 1540 =====
 FIGURE 1616.3
 LONGITUDINAL, PERIMETER, TRANSVERSE AND VERTICAL TIES
 
-===== Page 1580 =====
+===== Page 1541 =====
 This page left intentionally blank
-
+===== Page 1542 =====

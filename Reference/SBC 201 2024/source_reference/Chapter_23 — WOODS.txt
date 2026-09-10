@@ -1,4 +1,3 @@
-===== Page 1688 =====
 # CHAPTER 23—WOODS
 
 ## General Comments
@@ -21,7 +20,7 @@ Because the ANSI/AWC NDS and SDPWS are dual format standards permitting both ASD
 
 Although fairly limited in application, Section 2308 contains the prescriptive provisions for conventional construction that may be used to construct certain wood frame structures that conform to the restrictions and limitations.
 
-===== Page 1689 =====
+===== Page 1650 =====
 Limitations on the use of the conventional construction provisions in this section are provided in Section 2308.2 for a quick determination. Note that structures of otherwise conventional construction are allowed to contain portions or elements that are designed by the engineering provisions of Chapter 23 (see commentaries, Sections 2308.1.1 and 2308.8).
 
 Section 2309 permits designs utilizing the AWC Wood Frame Construction Manual (WFCM) for buildings that fit within the WFCM's applicability limits for building size, configuration and loads as set out in that standard.
@@ -65,7 +64,7 @@ This chapter includes three methods of designing with wood or wood-based product
 
 Where the components of a wood structure comply with the various standards listed in Section 2303, a building or structure is deemed to comply with the minimum standards of quality prescribed by the code. Together, this section, the construction requirements of Section 2304 and the design standards referenced in Sections 2305 and 2306 contain most of the information needed to adequately design a structure. For engineered structures, it is necessary for the designer to have a working knowledge of engineering principles and experience with construction to properly
 
-===== Page 1690 =====
+===== Page 1651 =====
 interpret the recommendations and meet the provisions of other applicable sections of the code. For conventional wood-frame structures, the standards in Section 2303 combined with the construction requirements of Section 2304 and the prescriptive construction provisions in Section 2308 can be used to construct code-compliny wood-frame buildings.
 
 Section 2303.1 lists the various materials that have production and quality control standards. The section covers minimum standards of quality for sawn lumber; end-jointed lumber; wood I-joists; glued-laminated timber; wood structural panels; fiberboard sheathing; hardboard siding; particleboard; preservative-treated wood; log members; composite lumber; round timber poles and piles; fire-retardant-treated wood; hardwood plywood; wood trusses; joist hangers; and nails and staples. The use of these standards is fundamental for manufacturers in producing products and maintaining quality control procedures. Designers, owners and building officials must understand these standards and the methods prescribed in them to be able to properly identify products that have been produced in accordance with their criteria. Without the knowledge that the various products and components meet the applicable standards, there is little assurance that a safe and efficient building or structure will be constructed.
@@ -83,7 +82,7 @@ If defects exceeding those permitted for the allegedly installed grade are visib
 
 2303.1.1.2 End-jointed lumber. Approved end-jointed lumber is permitted to be used interchangeably with solid-sawn members of the same species and grade. End-jointed lumber used in an assembly required to have a fire-resistance rating shall have the designation “Heat Resistant Adhesive” or “HRA” included in its grade mark.
 
-===== Page 1691 =====
+===== Page 1652 =====
 End-joined or edge-glued lumber is acceptable when identified by an appropriate grade mark. Section 4.1.6 of the ANSI/AWC NDS permits the use of such lumber for light framing, studs, joists, planks and decking. Where finger-jointed lumber is marked "Stud Use Only," then it is limited to applications where bending or tension stresses are subjected to short-term loading only. Where end-jointed lumber is used in fire-resistant-rated assemblies, it must be joined with heat-resistant adhesive and must be indicated on the grade stamp.
 
 2303.1.2 Prefabricated wood I-joists. Structural capacities and design provisions for prefabricated wood I-joists shall be established and monitored in accordance with ASTM D5055.
@@ -104,7 +103,7 @@ Cross-laminated timber was first developed in Europe, where it has been used ext
 
 Plywood is manufactured with an odd number of layers that have their grain direction placed perpendicular to each other and are bonded together with a strong adhesive. Each individual layer may consist of an assembly of several different plies laminated together with their grains running in the same direction. Alternating the grain direction in successive layers gives a plywood panel dimensional stability across its width. Stamped on top of most panels is a span rating that indicates the maximum roof and floor joint spacings that can be accommodated. Additionally, an exposure rating is assigned as Exterior (designed for applications subject to permanent exposure to the weather or moisture), Exposure 1 (designed for applications where long construction delays may be expected prior to providing protection against moisture or
 
-===== Page 1692 =====
+===== Page 1653 =====
 weather extremes) or Exposure 2 (intended solely for protected construction applications where only moderate delays in providing protection from moisture are expected).
 
 APA-rated Stud-I-floor panels are commonly used for thicker sheathing applications where added stiffness is desired. This type of panel has a single span rating, indicating that it is specifically engineered for floors, as the name would suggest. Adjoining panel edges may be blocked or may be ordered as tongue and groove, which provides added stability in an unblocked diaphragm. If a diaphragm has the necessary load capacity without the addition of blocking at all panel edges, such a specification can lower installation costs and decrease framing mistakes.
@@ -135,7 +134,7 @@ Hardboard siding that is to be used structurally must be manufactured in accorda
 
 Prefinished hardboard is required to be manufactured to the CPA/ANSI A135.5 standard and must be marked to indicate the standard and to identify the producer, flame spread index, finish class, type of gloss and
 
-===== Page 1693 =====
+===== Page 1654 =====
 type of substrate, or must be accompanied by written certification of the same information.
 
 2303.1.8 Particleboard. Particleboard shall conform to ANSI A208.1. Particleboard shall be identified by the grade mark or certificate of inspection issued by an approved agency. Particleboard shall not be utilized for applications other than indicated in this section unless the particleboard complies with the provisions of Section 2306.3.
@@ -162,7 +161,7 @@ There are several variations of this basic process, all of which must provide th
 
 2303.1.9.1 Identification. Wood required by Section 2304.12 to be preservative treated shall bear the quality mark of an inspection agency that maintains continuing supervision, testing and inspection over the quality of the preservative-treated wood. Inspection agencies for preservative treated wood shall be listed by an accreditation body that complies with the requirements of the American Lumber Standards Treated Wood Program, or equivalent. The quality mark shall be on a stamp or label affixed to the preservative
 
-===== Page 1694 =====
+===== Page 1655 =====
 treated wood, and shall include the following information:
 
 1 Identification of treating manufacturer.
@@ -201,7 +200,7 @@ This section provides references to the appropriate material standards for round
 
 Engineered rim board serves as a key structural element in wood floor construction where structural load path through the perimeter member and dimensional change compatibility are design considerations. Both ANSI/APA PRR 410 and ASTM D7672 address the fundamental requirements for the testing and evaluation of engineered rim board. PRR 410 also includes performance categories for engineered wood products used in engineered rim board applications. Under PRR 410, products are assigned a grade based on performance category (i.e., categories based on structural capacity) and will bear a mark in accordance with the grade. In contrast, ASTM D7672 is applicable for determination of product-specific rim board performance (i.e., structural capacities) for engineered wood products that may be recognized in
 
-===== Page 1695 =====
+===== Page 1656 =====
 manufacturer's literature or product evaluation reports.
 
 2303.2 Fire-retardant-treated wood. Fire-retardant-treated wood is any wood product that, when impregnated with chemicals by a pressure process or other means during manufacture, shall have, when tested in accordance with ASTM E84 or UL 723, a listed flame spread index of 25 or less. Additionally, the ASTM E84 or UL 723 test shall be continued for a 20-minute period and the flame front shall not progress more than 3.2 m beyond the centerline of the burners at any time during the test.
@@ -243,7 +242,7 @@ For continued quality, each piece of fire-retardant-treated wood must be identif
 
 2303.2.5 Strength adjustments. Design values for untreated lumber and wood structural panels, as specified in Section 2303.1, shall be
 
-===== Page 1696 =====
+===== Page 1657 =====
 adjusted for fire-retardant-treated wood. Adjustments to design values shall be based on an approved method of investigation that takes into consideration the effects of the anticipated temperature and humidity to which the fire-retardant-treated wood will be subjected, the type of treatment and re-drying procedures.
 
 Experience has shown that certain factors can affect the physical properties of fire-retardant-treated wood. Among these factors are the pressure treatment and redrying process and the extremes of temperature and humidity that the fire-retardant-treated wood will be subjected to once it is installed. The design values for all fire-retardant-treated wood must be adjusted for the effects of the treatment and environmental conditions, such as high temperature and humidity in attic installations. This section requires the determination of these design adjustment values, based on an investigation procedure that includes subjecting the fire-retardant-treated wood to similar temperatures and humidities and approval by the building official. The tested fire-retardant-treated wood must be identical to that which is produced. Items to be considered by the building official reviewing the test procedure include species and grade of the untreated wood and conditioning of wood, such as drying before the fire-retardant treatment process. A fireretardant wood treater may choose to have its treatment process evaluated by model code evaluation services. The fire-retardant-treated wood is required by Section 2303.2.1 to be labeled with the design adjustment values. These can take the form of factors that are multiplied by the original design values of the untreated wood to determine its allowable stresses, or new allowable stresses can be used that have already been factored down in consideration of the fire-retardant treatment.
@@ -260,7 +259,7 @@ This section references the test standard developed to determine the necessary a
 
 Some fire-retardant treatments are soluble when exposed to the weather or used under high-humidity conditions. Note that the humidity threshold established for interior applications in Section 2303.2.7 is 92 percent. Therefore, fire-retardant-treated wood used in an interior location that will exceed this threshold should comply with this section. When a fire-retardant-treated wood product is to be exposed to any of the conditions noted in this section, it must be further tested in accordance with ASTM D2898. Testing requires the material to meet the performance criteria listed in Section 2303.2. The material is then subjected to the ASTM weathering test and retested after drying. There must not be
 
-===== Page 1697 =====
+===== Page 1658 =====
 any significant differences in the performance recorded before and after the weathering test.
 
 2303.2.7 Interior applications. Interior fire-retardant treated wood shall have moisture content of not over 28 percent when tested in accordance with ASTM D3201 procedures at 92-percent relative humidity. Interior fire-retardant treated wood shall be tested in accordance with Section 2303.2.5.1 or 2303.2.5.2. Interior fire-retardant-treated wood designated as Type A shall be tested in accordance with the provisions of this section.
@@ -287,7 +286,7 @@ Trusses are engineered components. They can also be incorporated into a building
 
 Trusses generally consist of a top chord, web members and bottom chord. Under normal loading conditions the top chord is in compression and bending, the bottom chord is in tension and bending and the web members are in tension or compression. The complete design of trusses can be a complex process involving a variety of load combinations. The truss designer must keep the entire system in mind, as trusses do not typically exist as single members, but rather components that must work together to form a complete structural system. Truss designs should address required connections such as truss-to-truss (see Item 1 of Table 2304.10.2) and truss-to-wall plate (see Item 6 of Table 2304.10.2) since they are not covered in the fastening schedule provided by Table 2304.10.2. A variety of references are available to assist in the design of wood trusses, including the American Institute of Timber Construction (AITC) Timber Construction Manual and Structural Design in Wood. Helpful design resources are also available from industry associations such as the Structural Building Components.
 
-===== Page 1698 =====
+===== Page 1659 =====
 Association/Wood Truss Council of America (WTCA) and truss manufacturers, such as Mitek Industries and Alpine Engineered Products.
 
 2303.4.1.1 Truss design drawings. The written, graphic and pictorial depiction of each individual truss shall be provided to the building official for approval prior to installation. Truss design drawings shall be provided with the shipment of trusses delivered to the job site. Truss design drawings shall include, at a minimum, the following information:
@@ -342,7 +341,7 @@ The majority of the items listed in this section are readily available from any 
 
 2 Individual truss member reinforcement in place of the specified lateral restraints (i.e., buckling reinforcement such as T-reinforcement, L-reinforcement, proprietary reinforcement, etc.) such that the buckling of any individual truss member is resisted internally by the individual truss. The buckling reinforcement of individual truss members shall be installed as shown on the truss design drawing, on supplemental truss member buckling reinforcement details provided by the truss designer or in accordance with Figure 2303.4.1.2(2), Figure 2303.4.1.2(3) and Figure 2303.4.1.2(4).
 
-===== Page 1699 =====
+===== Page 1660 =====
 3 A project specific PITMR and PITMDB design provided by any registered design professional.
 
 This section emphasizes the need for permanent truss bracing to be installed and lists the options for permanent truss member bracing. All forms of lateral bracing are critical and are well described within common truss publications, such as SBCA/BCSI 2018, Guide to Good Practice for Handling, Installing, Restraining & Bracing of Metal Plate Connected Wood Trusses.
@@ -376,7 +375,7 @@ Exceptions:
 
 In some cases, the truss drawings must be stamped by the registered design professional. The requirement for signing and sealing each truss design drawing, versus signing and sealing only a cover sheet or index sheet, is the recognized approach since it is often used in current construction practice.
 
-===== Page 1700 =====
+===== Page 1661 =====
 2303.4.2 Truss placement diagram. The truss manufacturer shall provide a truss placement diagram that identifies the proposed location for each individually designated truss and references the corresponding truss design drawing. The truss placement diagram shall be provided as part of the truss submittal package, and with the shipment of trusses delivered to the job site. Truss placement diagrams that serve only as a guide for installation and do not deviate from the permit submittal drawings shall not be required to bear the seal or signature of the truss designer.
 
 This section describes and defines the term “truss placement diagram.” It is intended to minimize the confusion that exists in the construction industry between a variety of terms that are often used interchangeably, such as “installation documents,” “construction documents,” “shop drawings,” etc. The term “truss placement diagram” is preferred by the truss industry and is very specific. The section requires a truss placement diagram to identify the location of each truss and references the corresponding truss design drawing to facilitate inspection and proper installation.
@@ -403,7 +402,7 @@ The section also requires a truss manufacturer to have an agency review its oper
 
 ✿ Trusses fabricated under the TPI 1 standard are subject to third-party supervision for quality assurance purposes. Likewise, trusses fabricated under other standards that are referenced in the code are generally subject to quality assurance by third-party supervision.
 
-===== Page 1701 =====
+===== Page 1662 =====
 Trusses that are not manufactured under such quality assurance processes require special inspection as required by Chapter 17. In this case, the section references Section 1704.2.5 for the inspection of fabricators and Section 1705.5 for special inspection of wood fabrication processes.
 
 2303.5 Test standard for joist hangers. Joist hangers shall be in accordance with ASTM D7147.
@@ -431,7 +430,7 @@ Wood-framed construction has not changed much over the years, which is beneficia
 
 ASD and LRFD methods require the use of the actual lumber dimensions that occur after the wood has been surfaced and dried. Typically, dimension lumber will shrink 12.5 mm in thickness and 12.5 mm to 19 mm in face width as noted in the American Softwood Lumber (ASL) standard DOC PS 20. This provision is an attempt to make sure that if design principles are applied to a specific element, the designer uses values consistent with the actual net section properties and load-carrying
 
-===== Page 1702 =====
+===== Page 1663 =====
 capacity of the member, as reflected in the referenced design standards. Nominal sizes, standard dressed dimensions and section properties of (S4S) lumber and glued-laminated timber are given in the ANSI/AWC NDS Supplement.
 
 2304.3 Wall framing. The framing of exterior and interior walls shall be in accordance with the provisions specified in Section 2308 unless a specific design is furnished.
@@ -450,7 +449,7 @@ Stress in stud-framed walls needs to be continuous in order to carry the imposed
 
 The adverse effects of wood shrinkage are greatest in multistory buildings having nonstructural components and supported equipment that may not be able to tolerate significant differential movements caused by shrinkage. This section states conditions under which shrinkage of the wood framing must be considered in the construction of wood-framed wall systems. An analysis of this phenomenon is required in order to determine the effect of shrinkage on the building system that is supported by the wall below. A typical wood-framed building will be constructed of mostly dry lumber, which has a moisture content of 19 percent or less. When the supply of dry lumber is limited, the contractor may need to use green lumber, which has a moisture content greater than 19 percent. The overall effect of lumber shrinkage on a multistory wood-framed building is described in AWC, Allowable Stress Design Manual for Wood Construction Design of Wood Structures—ASD. Another example of the adverse effects of shrinkage is the impact it can have on shear wall performance. Shrinkage has been recognized as a factor in loose hold-down anchor bolt nuts in
 
-===== Page 1703 =====
+===== Page 1664 =====
 earthquake-damaged buildings. In this situation, the hold-down cannot resist tension until the slack is taken up, resulting in excessive movement of the shear wall under lateral loading. Since in most cases the shear wall sheathing conceals the hold-downs, this problem often goes undetected. Additional slippage or looseness due to wood shrinkage can also contribute to the overall wall lateral displacement, which results in more story drift than expected. This is especially the case for narrow shear walls (i.e., shear walls with a height-to-width ratio more than 1:1), since the variable da in Equation 23-2 plays a larger role in the lateral displacement of such walls based upon wall geometry.
 
 2304.4 Floor and roof framing. The framing of wood joisted floors and wood-framed roofs shall be in accordance with the provisions specified in Section 2308 unless a specific design is furnished.
@@ -471,7 +470,7 @@ Wood structural panels are defined in Chapter 2 as being plywood, OSB and compos
 
 Assessment of high-wind events has shown that failure of wall sheathing, in winds as low as 27 m/s, has led to damage due to breaching of the wall envelope. This section provides guidance for using wood structural panels to resist wind pressures. Table 2304.6.1 provides the required fastening, span rating, panel thickness and stud spacing for wood structural panel cladding based on wind speed and exposure category.
 
-===== Page 1704 =====
+===== Page 1665 =====
 Table 2304.6.1 provides guidelines for using wood structural panel wall sheathing to resist component and cladding wind pressures normal to the wall. The table clearly specifies the maximum wind speed and exposure category permitted for wood structural panel wall sheathing. It was developed using the component and cladding wind pressures (wind speed) given in Figure 30.5-1 of SBC 301 with the wood structural panel capacities based on the DOC PS 2 standard, engineering calculations and the APA panel design specification that is referenced in Section 2306.1. Nail head pull through and withdrawal, panel stiffness and bending strength were also considered. The panel-fasterer capacity was based on the area tributary to a single critical nail.
 
 2304.7 Interior paneling. Softwood wood structural panels used for interior paneling shall conform to the provisions of Chapter 8 and shall be installed in accordance with Table 2304.10.2. Panels shall comply with DOC PS 1, DOC PS 2 or ANSI/APA PRP 210. Prefinished hardwood paneling shall meet the requirements of ANSI A135.5. Hardwood plywood shall conform to HPVA HP-1.
@@ -499,7 +498,7 @@ There are four tables referenced in this section that establish either allowable
 
 Table 2304.8(1) applies to "surfaced dry" or "surfaced unseasoned" lumber used for floor or roof sheathing. These terms refer to the condition of the lumber at the time it was surfaced or finished. Surfaced dry indicates a maximum moisture content of 19 percent at the time of surfacing. This is critical when determining the actual dimension of the lumber. A piece that is surfaced dry is narrower
 
-===== Page 1705 =====
+===== Page 1666 =====
 than a piece that is surfaced unseasoned (often referred to as surfaced green). The grade stamp will indicate whether the lumber was surfaced dry or surfaced green.
 
 In Table 2304.8(2), the different agencies that publish grading rules are listed and are an important part of the criteria used in determining the adequacy of structural lumber sheathing. These requirements are outlined in ALSC standard DOC PS 20. The rules-writing agencies included in this table are the National Lumber Grades Authority (NLGA), West Coast Lumber Inspection Bureau (WCLIB), Western Wood Products Association (WWPA), Northern Softwood Lumber Bureau (NSLB), Northeastern Lumber Manufacturers Association (NELMA), Southern Pine Inspection Bureau (SPIB) and Redwood Inspection Service (RIS).
@@ -522,7 +521,7 @@ Along with design requirements in Section 2306.1.4, this section provides design
 
 2304.9.2 Layout patterns. Lumber decking is permitted to be laid up following one of five
 
-===== Page 1706 =====
+===== Page 1667 =====
 standard patterns as defined in Sections 2304.9.2.1 through 2304.9.2.5.
 
 This section describes typically used layout patterns for lumber decking. These layout patterns are determined, in part, by the location of end joints. The pattern is the basis for determining the allowable deck load in Section 2306.1.4.
@@ -567,7 +566,7 @@ This section gives the fastening requirements for floors that are constructed of
 
 2304.9.3.2 Nailing. The length of nails connecting laminations shall be not less than two and one-half times the net thickness of each lamination. Where decking supports are 1.2 m on center or less, side nails shall be installed not more than 750 mm on center alternating between top and bottom edges and staggered one third of the spacing in adjacent laminations. Where supports are spaced more than 1.2 m on center, side nails shall be installed not more than 450 mm on center alternating between top and bottom edges and
 
-===== Page 1707 =====
+===== Page 1668 =====
 staggered one-third of the spacing in adjacent laminations. For mechanically laminated decking constructed with laminations of 50 mm nominal thickness, nailing in accordance with Table 2304.9.3.2 shall be permitted. Two side nails shall be installed at each end of butt-jointed pieces.
 
 Laminations shall be toenailed to supports with 20d or larger common nails. Where the supports are 1200 mm on center or less, alternate laminations shall be toenailed to alternate supports; where supports are spaced more than 1200 mm on center, alternate laminations shall be toenailed to every support. For mechanically laminated decking constructed with laminations of 50 mm nominal thickness, toenailing in accordance with Table 2304.9.3.2 shall be permitted.
@@ -610,7 +609,7 @@ For the floor to distribute loads and act as a unit, fastening is critical; ther
 
 These requirements are specific to the layout of tongue-and-groove decking and are in addition to the general limitations stated in Section 2304.9.2.5.
 
-===== Page 1708 =====
+===== Page 1669 =====
 2304.10 Connectors and fasteners. Connectors and fasteners shall comply with the applicable provisions of Sections 2304.10.2 through 2304.10.8.
 
 This section contains requirements for connectors and fasteners used to connect wood members, including nails, staples, joist hangers, clips and framing anchors.
@@ -637,7 +636,7 @@ This table provides the minimum fastening requirements for all light wood-framed
 
 This requirement is a matter of workmanship (See commentary Figure 2304.10.3 for an illustration of a nail driven to fasten sheathing properly). Profunding nails that are not fully driven do not provide the intended connecting capacity and could be hazardous. Likewise, nails that are overdriven into structural sheathing may not perform as expected. Framing installation in the field is often less than perfect and fasteners can be overdriven to a point where the top layer of sheathing is fractured and crushed beneath the nail head. An occasional overdriven nail is common and may not be significant. However, as the percentage of overdriven fasteners increases, the issue becomes judging the point at which this adversely affects the stiffness and shear capacity of a diaphragm or shear wall element. The APA has recognized that this is a common occurrence and has made a guideline available at no cost on its website.
 
-===== Page 1709 =====
+===== Page 1670 =====
 (www.apawood.org). Another condition to be aware of in sheathing nailing is where the depth of the supporting member is less than the length of a commonly used fastener, such as in a case where sheathing will be applied over the top of flat decking. Shorter nails are available for these situations, but the holding and shear capacities are typically reduced.
 
 2304.10.4 Joist hangers and framing anchors. Connections depending on joist hangers or framing anchors, ties and other mechanical fastenings not otherwise covered are permitted where approved. The vertical load-bearing capacity, torsional moment capacity and deflection characteristics of joist hangers shall be determined in accordance with ASTM D7147.
@@ -658,7 +657,7 @@ Exception: Plain carbon steel fasteners, including nuts and washers, in SBX/DOT 
 
 Where there are concerns with decay or potential termite damage, the code requires either a naturally durable species of wood or wood that is treated with a preservative. Since the discontinuation of chromated copper arsenate for preservative-treated wood in residential or general consumer products, alternative preservative treatments have been
 
-===== Page 1710 =====
+===== Page 1671 =====
 necessary. Studies show that some of these are more corrosive to steel anchors and connectors. Corrosion-resistant fasteners are typically required for use in preservative-treated wood. This includes materials such as stainless steel or copper. Carbon steel typically must be galvanized. The exception is based on reports that show sodium borate disodium octaborate tetrahydrate (SBX/DOT) and zinc borate to be somewhat less corrosive than other alternative preservative treatments. In an interior location where moisture is not a concern, wood treated with these preservatives allows the use of plain carbon steel fasteners. The base requirements limit galvanized steel to the hot-dipped process. The hot-dip galvanizing process has the relative advantage of being very insensitive to process variables. Though mechanically galvanized fasteners can perform equally to hot-dipped galvanized fasteners, the mechanical galvanizing process, if not performed properly, may produce fasteners whose corrosion resistance does not equal that of hot-dipped galvanized fasteners. Mechanical galvanizing is very common for screws, and in fact is possibly the only way to deposit a thick zinc coating on them. Wood screws and lag screws are frequently installed in predrilled holes, so abrasion of the finish is not the same problem as for nails. Because mechanical galvanizing is a preferred method for certain fastener types, the code recognizes this process where it is appropriate.
 
 Guidance is given for connectors that are in contact with preservative-treated wood and used in exterior applications. The primary requirement is to follow the manufacturer's recommendations. Where none are given, the minimum coating, in accordance with ASTM A653, must be G185, which is the minimum coating currently recommended by many manufacturers.
@@ -679,7 +678,7 @@ The primary requirement for fasteners in fire-retardant-treated wood used on the
 
 In conventional construction, the minimum fastening required by Table 2304.10.2 is intended to provide a continuous connection between framing elements as required by this section. If the loads on the building exceed the parameters, the building, in total or in part, must be designed in accordance with the ASD or LRFD methodologies and the connections must be designed in accordance with those standards, providing continuity of load support throughout the structure. The designed connections may incorporate engineered tie or strap components with capacities specified by the manufacturer. This section specifies the minimum thickness of sheet metal for fabricated straps or ties to 0.85 mm base metal thickness, which is common among manufacturers. Designers and contractors must keep in mind that a wood framed building is simply a huge assembly of multiple independent parts connected together to form a complete structural system. When a building is subject to external forces, each independent
 
-===== Page 1711 =====
+===== Page 1672 =====
 part has a tendency to move into a different position and this tendency must be controlled by having a complete path to deliver the imposed forces into the ground. This load path may consist of hangers from a beam to a column, metal straps from an upper-level stud to a lower-level stud or from hold-down anchors into the concrete, etc. There are countless applications and load path possibilities, but the overall concept is that every individual piece must be adequately fastened to some adjacent piece to form the complete structure.
 
 2304.10.8 Framing requirements. Wood columns and posts shall be framed to provide full end bearing. Alternatively, column-and-post end connections shall be designed to resist the full compressive loads, neglecting end-bearing capacity. Column-and-post end connections shall be fastened to resist lateral and net induced uplift forces.
@@ -702,7 +701,7 @@ This section defines what heavy timber has to be by specifying minimum dimension
 
 2304.11.1.1 Column. Minimum dimensions of columns shall be in accordance with Table 2304.11. Columns shall be continuous or superimposed throughout all stories and connected in an approved manner. Girders and beams at column connections shall be closely fitted around columns and adjoining ends shall be cross tied to each other, or intertied by caps or ties, to transfer horizontal loads across joints. Wood bolsters shall not be placed on tops of columns unless the columns support roof loads only. Where traditional heavy timber detailing is used, connections shall be by means of reinforced concrete or metal caps with brackets, by properly designed steel or iron caps, with pintles and base plates, by timber splice plates affixed to the
 
-===== Page 1712 =====
+===== Page 1673 =====
 columns by metal connectors housed within the contact faces, or by other approved methods.
 
 The AWC publication, WCD 5, Heavy Timber Construction, provides details for the proper connection of heavy timber columns and beams. Traditionally, heavy timber structures were designed and constructed using a prescriptive approach, much like today's conventional construction provisions for light frame buildings. The number and size of bolts, lag screws or connectors should be determined through analysis of the loads to be supported. Pintles provide a method to fasten the butt ends of beams or columns. A pintle acts like a short column, connecting the ends of the structural elements. Minimum sizes for fire-resistance rating are given in Table 2304.11.
@@ -730,7 +729,7 @@ This section provides the requirements for exterior walls of cross-laminated tim
 
 Minimum construction requirements and dimensions for partitions in heavy timber construction are provided in this section. Partitions must either be formed by not less than two layers of 25 mm matched boards or laminated construction 100 mm thick if they are constructed of solid wood. Partitions are permitted to be constructed of materials other than solid wood if they have at least a 1-hour fire-resistance rating. An example of the use of alternative materials is when a fire-resistance rating for a corridor wall is required. It is common practice to utilize a 1-hour fire-resistance-rated stud and gypsum wallboard.
 
-===== Page 1713 =====
+===== Page 1674 =====
 assembly between the exposed columns to form the walls of the corridor.
 
 2304.11.3 Floors. Floors shall be without concealed spaces or with concealed spaces complying with Section 602.4.4.3. Wood floors shall be constructed in accordance with Section 2304.11.3.1 or 2304.11.3.2.
@@ -759,7 +758,7 @@ The roof deck must be anchored frequently enough to resist uplift forces as pres
 
 2304.11.4.1 Cross-laminated timber roofs. Cross-laminated timber roofs shall be not less than 75 mm nominal in thickness and shall be continuous
 
-===== Page 1714 =====
+===== Page 1675 =====
 from support to support and mechanically fastened to one another.
 
 Minimum dimensions for cross-laminated timber roofs are specified here to establish a minimum fire resistance rating for this material where used in Type IV construction. This does not eliminate the need to perform a structural analysis to determine the required thicknesses for structural load-carrying performance.
@@ -801,7 +800,7 @@ Experience has shown that foundation walls can absorb moisture from the ground a
 
 2304.12.1.3 Exterior walls below grade. Wood framing members and furring strips in direct
 
-===== Page 1715 =====
+===== Page 1676 =====
 contact with the interior of exterior masonry or concrete walls below grade shall be of naturally durable or preservative-treated wood.
 
 Wood attached directly to masonry or concrete will draw moisture from these materials, and may reach a moisture content greater than 20 percent, depending on the relative humidity of the basement.
@@ -833,7 +832,7 @@ Exception: Posts or columns that meet all of the following:
 
 Where a post or column is directly in concrete that is in direct contact with earth, it must be naturally durable or preservative treated. The exception illustrated in Commentary Figure 2304.12.2.2 permits the use of common, untreated lumber where the post or column is isolated from the earth or concrete. Generally,
 
-===== Page 1716 =====
+===== Page 1677 =====
 structural elements in basements or cellars are easier to inspect. Posts or columns in crawl spaces are required to have an 200 mm clearance to safeguard against termites between inspections and the clearance is identical to Section 2304.12.1.2. Requiring an impervious moisture barrier is intended to restrict the absorption of water from the earth or concrete pier.
 
 2304.12.2.3 Supporting member for permanent appurtenances. Naturally durable or preservative-treated wood shall be utilized for those portions of wood members that form the structural supports of buildings, balconies, porches or similar permanent building appurtenances where such members are exposed to the weather without adequate protection from a roof, eave, overhang or other covering to prevent moisture or water accumulation on the surface or at joints between members.
@@ -861,7 +860,7 @@ This requirement is similar to Section 2304.12.2.2 but emphasizes that posts and
 
 2304.12.2.7 Termite protection. In geographical areas where hazard of termite damage is known to be very heavy, wood floor framing in the locations specified in Section 2304.12.2.1 and exposed framing of exterior decks or balconies shall
 
-===== Page 1717 =====
+===== Page 1678 =====
 be of naturally durable species (termitic resistant) or preservative treated in accordance with AWPA U1 for the species, product preservative and end use or provided with approved methods of termite protection.
 
 This provision applies to floor framing such as posts, girders, joists and subfloor, and exposed framing of exterior decks or balconies where termite damage has been determined to be very heavy.
@@ -891,7 +890,7 @@ The exception provides some relief. Flooring and roof coverings meeting specific
 
 Tabulated modulus of elasticity design values in the ANSI/AWC NDS are intended for the calculation of immediate deformation under load. Under sustained loading, wood members exhibit additional time-dependent formation (creep), which develops at a steady rate over time. Where dead loads or sustained live loads represent a relatively high percentage of total design load, creep is a design consideration and is handled by these provisions in the ANSI/AWC NDS. In such situations, the total deflection under long-term loading is estimated by increasing the initial deflection associated with the long-term load component by the time-
 
-===== Page 1718 =====
+===== Page 1679 =====
 dependent creep factor of 1.5 for seasoned or 2.0 for unseasoned or wet lumber or glued-laminated timber (see Section 3.5.2, ANSI/AWC NDS).
 
 ## SECTION 2305 GENERAL DESIGN REQUIREMENTS FOR LATERAL FORCE-RESISTING SYSTEMS
@@ -930,7 +929,7 @@ x = Distance from chord splice to nearest support, in mm
 
  \( \Delta_{dia}= \)  Maximum mid-span diaphragm deflection determined by elastic analysis.
 
-===== Page 1719 =====
+===== Page 1680 =====
 Equation 23-1 provides the estimate of the deflection of a blocked wood structural panel diaphragm that is uniformly fastened using staples. Total deflection represents the sum of four components contributing to the overall deflection: bending deflection, shear deflection, fastener slip and chord splice slip. Guidance on the selection of various equation inputs, such as fastener deformation, effective panel thickness and sum of individual chord-splice values, is provided in Table 2305.2(1) and Table 2305.2(2). These tables provide the required parameters needed in the four-part equation. For ease of calculation, the "modulus of rigidity" term (G) is combined with the "effective thickness" term (t) to form a "panel rigidity capacity" term (Gt). Capacity terms, such as Gt, are used by the panel industry in lieu of section properties and allowable stresses as it makes it easier to tabulate and compare different panel types.
 
 The deflection computation is applicable only to blocked diaphragms.
@@ -976,7 +975,7 @@ The equation in this section provides an estimate of the deflection of a blocked
 
 This section contains a number of specifications intended to provide guidance to nonprofessional as well as professional users of the code. These specifications, based on accepted engineering practices and experiences, are considered to be the minimum acceptable methods for design and construction of wood elements in structures. When designed and built in accordance with the standards referenced in this section, a building or structure is deemed to comply with the code. These standards contain most of the information needed to adequately design a
 
-===== Page 1720 =====
+===== Page 1681 =====
 structure in accordance with the Allowable Stress Design (ASD) method. It is necessary for the designer to have a working knowledge of wood engineering principles to properly interpret these recommendations and meet the provisions of other applicable sections of the code.
 
 The most common and applicable practices are summarized in the standards listed in Section 2306.1. These standards contain references to additional technical publications that address special problems and design criteria for wood structures. The users of these standards should have training and expertise in engineering and construction in order to properly interpret the standards' requirements. These standards employ ASD—the traditional format for presenting safety checking equations in structural design standards. The basis of ASD is that actual working stresses resulting from specified service loads are compared to allowable stresses. Members and connections are selected so that actual stresses do not exceed allowable stresses.
@@ -999,7 +998,7 @@ The American Society of Agricultural and Biological Engineers (ASABE) is an educ
 
 APA—The Engineered Wood Association's recommendations and design standards are considered to provide the best criteria for the design and construction of structures
 
-===== Page 1721 =====
+===== Page 1682 =====
 incorporating plywood and other wood structural panel products.
 
 TPI 1 is the standard for the design, fabrication, quality control and erection of light-frame metal-plate-connected wood trusses. The standard was prepared through a joint effort by the American National Standards Institute (ANSI) and TPI. This standard should be used in conjunction with other standards for wood construction.
@@ -1020,7 +1019,7 @@ The allowable unit stresses for preservative-treated wood need not be adjusted f
 
 * Allowable unit stresses for preservative-treated wood do not need to be adjusted for treatment, but they are subject to other adjustments as required by the ANSI/AWC NDS. The allowable stresses for fire-retardant-treated wood products must be determined by testing that takes into account anticipated temperatures and humidity levels that will be encountered during service. The allowable stresses for untreated products are not applicable to fire-retardant-treated products because the treatment chemicals can reduce the strength of the materials. This is particularly true for products, such as roof sheathing, that can be subjected to conditions of high temperature and humidity. Before approving the use of fire-retardant-treated wood products, the building official should require the manufacturer of each subject product to submit its recommended allowable stresses and provide documentation on how those values were determined. This documentation should be required for each chemical that is to be used because performance will vary between formulations. Some manufacturers maintain ICC Evaluation Service Reports for their products which can be used by the engineer and building official to design and approve these products. Additionally, the building official should enforce any restriction on the use and location of any such treated product recommended by the manufacturer or justified based on the nature of the testing performed. For example, where these products are proposed for use in attics, the building official should make sure that they have been tested under conditions of high temperature and humidity comparable to the actual conditions that can occur in attics. The building official should also be alerted to the fact that the ventilation requirement in the code takes on added importance where such products are used in attics. Ventilation requirements should be strictly enforced, and the building official should consult the manufacturer to determine if
 
-===== Page 1722 =====
+===== Page 1683 =====
 any additional ventilation above the code requirements might be necessary. Ventilation is needed to control temperature and humidity levels to which the products will be subjected. A lack of adequate ventilation can change the service conditions to which the products are subjected and, as a result, reduce the strength of the products below the values published by the manufacturer.
 
 2306.1.4 Lumber Decking. The capacity of lumber decking arranged according to the patterns described in Section 2304.9.2 shall be the lesser of the capacities determined for moment and deflection according to the formulas in Table 2306.1.4.
@@ -1045,7 +1044,7 @@ As noted, wood structural panel diaphragms should be in accordance with the AWC 
 
 The design of horizontal diaphragms to resist shear stresses is also dependent on the
 
-===== Page 1723 =====
+===== Page 1684 =====
 orientation of continuous panel joints relative to the direction of load and not on the direction of the long dimension of the panel or framing. Six cases of panel orientation are illustrated in Table 2306.2(1). The fastening schedule and the resultant shear resistance will be affected by the panel layout (relative to load) selected. A diaphragm usually must resist loads in both transverse and longitudinal directions. Each direction must be considered separately with a different case of panel orientation; thus, the allowable load will be applicable to each direction.
 
 Blocked diaphragms have all panel edges, including the continuous panel joint, supported by and fastened to framing members. Blocking is used at the edges of panels that are not over joists to provide for connecting units and to assist in the transfer of shear forces to the adjacent panel. Unblocked diaphragms may be used, provided the applicable fastening schedule in Table 2304.9.1 is used and the design shear does not exceed that allowed for unblocked diaphragms in Table 2306.2(1). Unblocked diaphragms are often controlled by the buckling of the panel (skin). With the same fastener spacing, allowable design loads for blocked diaphragms are one and one-half to two times the design loads for unblocked diaphragms. In addition, the maximum loads for which blocked diaphragms may be designed are many times greater. The lateral forces and design shear that must be resisted by the diaphragm usually serve as the basis for choosing whether to use blocked or unblocked diaphragm construction.
@@ -1064,7 +1063,7 @@ Figure 2306.2(1) provides drawings for identification of cases 1 through 6 for u
 
 As Commentary Figure 2306.2(1) illustrates, splitting occurs parallel to the grain, so staggering the fasteners helps alleviate this problem. Notes c and d address the concern of splitting of framing members where tighter
 
-===== Page 1724 =====
+===== Page 1685 =====
 fastener spacing is specified. Commentary Figure 2306.2(2) illustrates staggered nailing that meets the intent of these footnotes (see commentary, Section 2306.2).
 
 This table contains values for stapled wood structural panel diaphragm assemblies that have higher capacities compared to those of Table 2306.2(1). These high-load diaphragms can be useful for larger flat-roofed structures subjected to high wind or seismic loads. The figures that accompany the table illustrate typical nailing patterns at panel joints. Note g requires high-load diaphragms to have special inspection in accordance with Section 1705. The capacities reflected in this table are based on calculations using the European Yield Method and were also confirmed by testing [also see commentary, Table 2306.2(1)].
@@ -1086,7 +1085,7 @@ The Table 2306.3(3) provides the shear capacities of gypsum board sheathing, exp
 
 Note f requires staples to be installed with the crown of the staple parallel to the long dimension of the framing members. This makes the installation requirement for staples consistent with what has been required for staples used in wood-framed diaphragms and shear walls.
 
-===== Page 1725 =====
+===== Page 1686 =====
 ## SECTION 2307 LOAD AND RESISTANCE FACTOR DESIGN
 
 2307.1 Load and resistance factor design. The design and construction of wood elements and structures using load and resistance factor design shall be in accordance with ANSI/AWC NDS and AWC SDPWS.
@@ -1113,10 +1112,10 @@ Given that these provisions are prescriptive, they do not typically require a st
 
 The AWC Wood Framed Construction Manual (WFCM) is an ANSI consensus standard that contains both engineering criteria and engineered prescriptive provisions for wood frame construction. It is developed by technical committees organized by the American Wood Council. This section states that the AWC WFCM may be used for buildings that fit within the WFCM's applicability limits for building size, configuration and loads as set out in Section 1.1.3 of the standard. While WFCM provisions are intended primarily for detached one-and two-family dwellings due to the floor live load assumption associated with those occupancies, many of the WFCM provisions for specific geographic wind and seismic may remain applicable for other buildings. For example, wind provisions for sizing of roof sheathing, wall sheathing, fastening schedule, uplift straps, shear anchorage, shear wall lengths and wall studs for out of plane wind loads are included in WFCM and are applicable for other use groups within the load limitations of the WFCM tables. Similarly, roof rafter size and spacing, and shear wall lengths and
 
-===== Page 1726 =====
+===== Page 1687 =====
 anchorage for seismic are applicable within the load limitations of the WFCM tables. Applications outside the scope of the WFCM tabulated requirements must be designed in accordance with accepted engineering practice.
 
-===== Page 1727 =====
+===== Page 1688 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -1171,7 +1170,7 @@ The following resource materials were used in the preparation of the commentary 
 
 25 TPI 1-14, National Design Standard for Metal Plate Connected Wood Trusses Construction. Alexandria, VA: Truss Plate Institute, 2014.
 
-===== Page 1728 =====
+===== Page 1689 =====
 ## TABLES AND FIGURES OF CHAPTER 23
 
 TABLE 2304.6.1
@@ -1202,7 +1201,7 @@ SHEATHING LUMBER, MINIMUM GRADE REQUIREMENTS: BOARD GRADE
 
 <table>SOLID FLOOR OR ROOF SHEATHINGSPACED ROOF SHEATHINGGRADING RULESUtilityStandardNLGA, WCLIB, WWPA4 common or utility3 common or standardNLGA, WCLIB, WWPA, NSLB or NELMANo. 3No. 2SPIBMerchantableConstruction commonRIS</table>
 
-===== Page 1729 =====
+===== Page 1690 =====
 TABLE 2304.8(3)
 
 ALLOWABLE SPANS AND LOADS FOR WOOD STRUCTURAL PANEL SHEATHING AND SINGLE-FLOOR GRADES CONTINUOUS OVER TWO OR MORE SPANS WITH STRENGTH AXIS PERPENDICULAR TO SUPPORTS
@@ -1225,7 +1224,7 @@ g. Span is permitted to be 600 mm on center where 18.8 mm wood strip flooring is
 
 h. Span is permitted to be 600 mm on center for floors where 37.50 mm of cellular or lightweight concrete is applied over the panels.
 
-===== Page 1730 =====
+===== Page 1691 =====
 TABLE 2304.8(4)
 
 ALLOWABLE SPAN FOR WOOD STRUCTURAL PANEL COMBINATION SUBFLOOR-UNDERLAYMENT (SINGLE FLOOR)
@@ -1252,7 +1251,7 @@ a. Uniform load deflection limitations 1/180 of span under live load plus dead l
 
 b. For composite and four-ply plywood structural panel, load shall be reduced by 0.72 kN/m².
 
-===== Page 1731 =====
+===== Page 1692 =====
 TABLE 2304.9.3.2
 
 FASTENING SCHEDULE FOR MECHANICALLY LAMINATED DECKING USING LAMINATIONS OF 50 mm NOMINAL THICKNESS
@@ -1265,19 +1264,19 @@ b. Where nails penetrate through two laminations and into the third, they shall 
 
 c. Where supports are 1200 mm on center or less, alternate laminations shall be toenailed to alternate supports; where supports are spaced more than 1200 mm on center, alternate laminations shall be toenailed to every support.
 
-===== Page 1732 =====
+===== Page 1693 =====
 TABLE 2304.10.2 FASTENING SCHEDULE
 
 <table>DESCRIPTION OF BUILDING ELEMENTSNUMBER AND TYPE OF FASTENERSPACING AND LOCATION<td colspan="3">Roof1. Blocking between ceiling joists, rafters or trusses to top plate or other framing below4-8d box (65 mm x 2.8 mm); or3-8d common (65 mm × 3.3 mm); or3-10d box (76 mm × 3.2 mm); or3-76 mm × 3.33 mm nails; or3-76 mm 14 gage staples, 10.9 mm crownEach end, toenailBlocking between rafters or truss not at the wall top plate, to rafter or truss2-8d common (65 mm × 3.3 mm)2-76 mm × 3.33 mm nails2-76 mm 14 gage staplesEach end, toenailFlat blocking to truss and web filler2-16d common (89 mm × 4.1 mm)3-76 mm × 3.3 mm nails3-76 mm 14 gage staplesEnd nail2. Ceiling joists to top plate16d common (89 mm × 4.1 mm) @ 150mm o.c.76 mm × 3.33 mm nails @ 150 mm o.c.76 mm × 14 gage staples @ 150 mm o.c.Face nail3. Ceiling joint not attached to parallel rafter, laps over partitions (no thrust) (see Section 2308.7.3.1, Table 2308.7.3.1)4-8d box (65 mm × 2.8 mm); or3-8d common (65 mm × 3.3 mm); or3-10d box (76 mm × 3.2 mm); or3-76 mm × 3.33 mm nails; or3-76 mm 14 gage staples, 10.9 mm crownEach joint, toenail4. Ceiling joint attached to parallel rafter (heel joint) (see Section 2308.7.3.1, Table 2308.7.3.1)Per Table 2308.7.3.1Face nail5. Collar tie to rafter3-10d common (76 mm × 3.7 mm); or4-10d box (76 mm × 3.2 mm); or4-76 mm × 3.3 mm nails; or4-76 mm 14 gage staples, 10.9 mm crownFace nail6. Rafter or roof truss to top plate (See Section 2308.7.5, Table 2308.7.5)3-10 common (76 mm × 3.7 mm); or3-16d box (89 mm × 3.3 mm); or4-10d box (76 mm × 3.2 mm); or4-76 mm × 3.3 mm nails; or4-76 mm 14 gage staples, 10.9 mm crown2 toenails on one side and 1 toenail on opposite side of rafter or truss*7. Roof rafters to ridge valley or hip rafters; or roof rafter to 50 mm ridge beam2-16d common (89 mm × 4.1 mm); or3-16d box (89 mm × 3.3 mm); or3-10d box (76 mm × 3.2 mm); or3-76 mm × 3.3 mm nails; or3-76 mm 14 gage staples, 10.9 mm crown; orEnd nail8. Stud to stud (not at braced wall panels)3-16d common (89 mm × 4.1 mm); or3-16d box (89 mm × 3.3 mm); or3-10d box (76 mm × 3.2 mm); or3-76 mm × 3.3 mm nails; or3-76 mm 14 gage staples, 10.9 mm crown; orToenail9. Stud to stud and abutting studs at intersecting wall corners (at braced wall panels)3-16d common (89 mm × 3.7 mm); or3-16d box (89 mm × 3.4 mm); or3-76 mm × 3.3 mm nails; or3-76 mm 14 gage staples, 10.9 mm crownToenail10. Built-up header (50 mm to 50 mm header)16d common (89 mm × 4.1 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16
 
-===== Page 1733 =====
+===== Page 1694 =====
 TABLE 2304.10.1
 
 FASTENING SCHEDULE (Continued)
 
 <table>DESCRIPTION OF BUILDING ELEMENTSNUMBER AND TYPE OF FASTENERSPACING AND LOCATION<td colspan="3">Wall12. Top plate to top plate16d common (89 mm × 4.1 mm); or10d box (76 mm × 3.2 mm); or76 mm × 3.3 mm nails; or76 mm 14 gage staples, 10.9 mm crown450 mm o.c. face nail13. Top plate to top plate, at end joints8-16d common (89 mm × 4.1 mm); or12-16d box (89 mm × 3.3 mm); or12-10d box (76 mm × 3.2 mm); or12-76 mm × 3.3 mm nails; or12-76 mm 14 gage staples, 10.9 mm crownEach side of end joint, face nail (minimum 600 mm lap splice length each side of end joint)14. Bottom plate to joint, rim joint, band joint or blocking (not at braced wall panels)16d common (89 mm × 4.1 mm)450 mm o.c. face nail15. Bottom plate to joint, rim joint, band joint or blocking at braced wall panels16d common (89 mm × 4.1 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm × 3.4 mm); or16d box (89 mm ×
 
-===== Page 1734 =====
+===== Page 1695 =====
 TABLE 2304.10.1
 
 FASTENING SCHEDULE (Continued)
@@ -1286,7 +1285,7 @@ FASTENING SCHEDULE (Continued)
 
 Continued
 
-===== Page 1735 =====
+===== Page 1696 =====
 TABLE 2304.10.1 FASTENING SCHEDULE (Continued)
 
 <table><td rowspan="2">DESCRIPTION OF BUILDING ELEMENTS<td rowspan="2">NUMBER AND TYPE OF FASTENER<td colspan="2">SPACING AND LOCATIONEdges (mm)Intermediate supports (mm)31.14.8 mm - 18.75 mm8d common (65 mm × 3.3 mm); or deformed (51 mm × 2.8 mm) (subfloor and wall)1503008d common or deformed (65 mm × 3.2 mm x 7 mm head) (roof) or RSRS-01 (59.4 x 2.82 mm) nail (roof)d150°150°59 mm × 2.8 mm x 6.65 mm head nail; or 51 mm 16 gage staple, 10.9 mm crown10020032.21.9 mm - 31.25 mm10d common (76 × 3.7 mm); or deformed (65 × 3.3 mm x 7 mm head)150300<td colspan="4">Other exterior wall sheathing33. 12.5 mm fiberboard sheathingb37.5 mm x 3 mm, galvanized roofing nail (10.9 mm head diameter); or 31.3 mm 16 gage staple with 10.9 mm or 25 mm crown7515034. 19.5 mm fiberboard sheathingb43.8 mm x 3 mm galvanized roofing nail (10.9 mm diameter head); or 37.5 mm 16 gage staple with 10.9 mm or 25 mm crown75150<td colspan="4">Wood structural panels, combination subfloor underlayment to framing35. 18.8 mm and less8d common (65 mm × 3.3 mm); or deformed (51 mm × 2.82 mm) or deformed 51 mm x 3 mm15030036. 21.9 mm -25 mm8d common (65 mm × 3.3 mm); or deformed (65 mm × 3.3 mm); or deformed (65 mm × 3 mm)15030037. 28.1 mm - 31.3 mm10d common (76 mm × 3.7 mm); or deformed (65 mm × 3.3 mm); or deformed (65 mm × 3 mm)150300<td colspan="4">Panel siding to framing38. 12.5 mm or less6d corrosion-resistant siding (46.9 mm × 2.65 mm); or 6d corrosion-resistant casing (51 mm × 2.51 mm)15030039. 15.6 mm8d corrosion-resistant siding (34.4 mm × 3.2 mm); or 8d corrosion-resistant casing (65 mm × 2.82 mm)150300<td colspan="4">Wood structural panels (WSP), subfloor, roof and interior wall sheathing to framing and particleboard wall sheathing to framingaEdges (mm)Intermediate supports (mm)<td colspan="4">Interior paneling40. 6.3 mm4d casing (37.5 mm × 2 mm); or 4d finish (37.5 mm × 1.8 mm)15030041. 9.4 mm6d casing (51 mm × 2.47 mm); or 6d finish (51 mm × 2.3 mm) (Panel supports at 600 mm)150300</table>
@@ -1305,7 +1304,7 @@ f. Fastening is only permitted where the ultimate design wind speed is less than
 
 g. Nails and staples are carbon steel meeting the specifications of ASTM F1667. Connections using nails and staples of other materials, such as stainless steel, shall be designed by acceptable engineering practice or approved under Section 104.11.
 
-===== Page 1736 =====
+===== Page 1697 =====
 TABLE 2304.11
 
 MINIMUM DIMENSIONS OF HEAVY TIMBER STRUCTURAL MEMBERS
@@ -1332,7 +1331,7 @@ b. Load per fastener = maximum shear per meter divided by the number of fastener
 
 c. Decrease  \( e_{n} \)  values 50 percent for seasoned lumber (moisture content < 19 percent).
 
-===== Page 1737 =====
+===== Page 1698 =====
 TABLE 2305.2(2)
 
 VALUES OF  \( G_{t} \)  FOR USE IN CALCULATING DEFLECTION OF WOOD STRUCTURAL PANEL SHEAR WALLS AND DIAPHRAGMS
@@ -1343,13 +1342,13 @@ VALUES OF  \( G_{t} \)  FOR USE IN CALCULATING DEFLECTION OF WOOD STRUCTURAL PAN
 
 a. 5-ply applies to plywood with five or more layers. For 5-ply plywood with three layers, use values for 4-ply panels.
 
-===== Page 1738 =====
+===== Page 1699 =====
 TABLE 2306.1
 STANDARDS FOR DESIGN AND CONSTRUCTION OF WOOD ELEMENTS IN STRUCTURES USING ALLOWABLE STRESS DESIGN
 
 <table>STANDARDS PROMULGATORSTANDARDTITLE<td colspan="3">American Wood CouncilANSI/AWC NDSNational Design Specification for Wood ConstructionSDPWSSpecial Design Provisions for Wind and Seismic<td colspan="3">American Society of Agricultural and Biological EngineersASABE EP 484.3Diaphragm Design of Metal-clad, Wood-Frame Rectangular BuildingsASABE EP 486.3Shallow Post and Pier Foundation DesignASABE EP 559.1Design Requirements and Bending Properties for Mechanically Laminated Wood Assemblies<td colspan="3">APA—The Engineered Wood AssociationANSI 117Standard Specifications for Structural Glued Laminated Timber of Softwood SpeciesANSI A190.1Structural Glued Laminated TimberPanel Design SpecificationPlywood Design Specification Supplement1—Design &amp; Fabrication of Plywood Curved PanelPlywood Design Specification Supplement2—Design &amp; Fabrication of Glued Plywood-lumber BeamsPlywood Design Specification Supplement3—Design &amp; Fabrication of Plywood Stressed-skin PanelsPlywood Design Specification Supplement4—Design &amp; Fabrication of Plywood Sandwich PanelsPlywood Design Specification Supplement5—Design &amp; Fabrication of All-plywood BeamsAPA T300Glulam Connection DetailsAPA S560Field Notching and Drilling of Glued Laminated Timber BeamsAPA S475Glued Laminated Beam Design TablesAPA X450Glulam in Residential ConstructionAPA X440Product and Application Guide: GlulamAPA R540Builders Tips: Proper Storage and Handling of Glulam Beams<td colspan="3">Truss Plate Institute, Inc.TPI 1National Design Standard for Metal Plate Connected Wood Truss Construction<td colspan="3">West Coast Lumber Inspection BureauAITC 104Typical Construction DetailsAITC 110Standard Appearance Grades for Structural Glued Laminated TimberAITC 113Standard for Dimensions of Structural Glued Laminated TimberAITC 119Standard Specifications for Structural Glued Laminated Timber of Hardwood SpeciesAITC 200Inspection Manual</table>
 
-===== Page 1739 =====
+===== Page 1700 =====
 TABLE 2306.1.4
 
 ALLOWABLE LOADS FOR LUMBER DECKING
@@ -1368,7 +1367,7 @@ l = Span of decking
 
  \( E' \)  = Modulus of elasticity adjusted by applicable factors.
 
-===== Page 1740 =====
+===== Page 1701 =====
 TABLE 2306.2(1)
 
 ALLOWABLE SHEAR VALUES (NEWTON/METER) FOR WOOD STRUCTURAL PANEL DIAPHRAGMS UTILIZING STAPLES WITH FRAMING OF DOUGLAS FIR-LARCH, OR SOUTHERN PINE \( ^{a} \)  FOR WIND OR SEISMIC LOADING \( ^{f} \)
@@ -1389,7 +1388,7 @@ f. For shear loads of normal or permanent load duration as defined by the ANSI/A
 
 g. For Case 1 through 6 descriptions see Figure 2306.2(1).
 
-===== Page 1741 =====
+===== Page 1702 =====
 TABLE 2306.2(2)
 
 ALLOWABLE SHEAR VALUES (NEWTON PER METER) FOR WOOD STRUCTURAL PANEL BLOCKED DIAPHRAGMS UTILIZING MULTIPLE ROWS OF STAPLES (HIGH-LOAD DIAPHRAGMS) WITH FRAMING OF DOUGLAS FIR-LARCH OR SOUTHERN PINE \( ^{a} \)  FOR WIND OR SEISMIC LOADING \( ^{b,g,h} \)
@@ -1414,7 +1413,7 @@ h. For shear loads of normal or permanent load duration as defined by the ANSI/A
 
 i. For fastener spacing diagrams see Figure 2306.2(2).
 
-===== Page 1742 =====
+===== Page 1703 =====
 TABLE 2306.3(1)
 
 ALLOWABLE SHEAR VALUES (NEWTON PER METER) FOR WOOD STRUCTURAL PANEL SHEAR WALLS UTILIZING STAPLES WITH FRAMING OF DOUGLAS FIR-LARCH OR SOUTHERN PINE \( ^{a} \)  FOR WIND OR SEISMIC LOADING \( ^{b,f,g,i} \)
@@ -1439,7 +1438,7 @@ h. Staples shall have a minimum crown width of 10.90 mm and shall be installed w
 
 i. For shear loads of normal or permanent load duration as defined by the ANSI/AWC NDS, the values in the table above shall be multiplied by 0.63 or 0.56, respectively.
 
-===== Page 1743 =====
+===== Page 1704 =====
 TABLE 2306.3(2)
 
 ALLOWABLE SHEAR VALUES (NEWTON PER LINEAR METER) FOR WIND OR SEISMIC LOADING ON SHEAR WALLS OF FIBERBOARD SHEATHING BOARD CONSTRUCTION UTILIZING STAPLES FOR TYPE V CONSTRUCTION ONLY \( ^{a,b,c,d,e} \)
@@ -1456,7 +1455,7 @@ d. Fastener shall be spaced 150 mm on center along intermediate framing members.
 
 e. Values are not permitted in Seismic Design Category D, E or F.
 
-===== Page 1744 =====
+===== Page 1705 =====
 TABLE 2306.3(3)
 
 ALLOWABLE SHEAR VALUES FOR WIND OR SEISMIC FORCES FOR SHEAR WALLS OF LATH AND PLASTER OR GYPSUM BOARD WOOD FRAMED WALL ASSEMBLIES UTILIZING STAPLES
@@ -1477,7 +1476,7 @@ f. Staples shall have a minimum crown width of 10.9 mm, measured outside the leg
 
 g. Staples for the attachment of gypsum lath and woven-wire lath shall have a minimum crown width of 18.8 mm, measured outside the legs.
 
-===== Page 1745 =====
+===== Page 1706 =====
 FIGURE 2303.1.1
 TYPICAL LABELS (GRADE MARKS)
 AMERICAN LUMBER STANDARDS COMMITTEE, U.S.D.C.
@@ -1488,7 +1487,7 @@ FIGURE 2303.4.1.2(1)
 
 PITMR AND PITMDB FOR TRUSS WEB MEMBERS REQUIRING TWO ROWS OF PITMR
 
-===== Page 1746 =====
+===== Page 1707 =====
 ELEVATION VIEW OF L, T OR SCAB REINFORCEMENT
 
 TYPES OF WEB MEMBER BUCKLING REINFORCEMENT
@@ -1523,7 +1522,7 @@ FIGURE 2303.4.1.2(3)
 
 PITMR AND PITMDB FOR TRUSS WEB MEMBERS REQUIRING TWO ROWS OF PITMR
 
-===== Page 1747 =====
+===== Page 1708 =====
 TYPES OF WEB MEMBER BUCKING REINFORCEMENT
 
 c.) Use the table below unless project specific web member reinforcement is provided on the truss design drawing or supplemental truss buckling reinforcement details are provided by the truss designer.
@@ -1536,7 +1535,7 @@ FIGURE 2303.4.1.2(4)
 
 ALTERNATIVE INSTALLATION USING BUCKING REINFORCEMENT FOR TRUSS WEB MEMBERS IN LIEU OF TWO ROWS OF PITMR
 
-===== Page 1748 =====
+===== Page 1709 =====
 a) Use minimum 50 x 100 mm stress graded lumber for PITMR and PITMDB unless otherwise specified.
 b) Web PITMDB and PITMDB not shown for clarity.
 c) Truss top chord and bottom chord members shall be restrained and braced.
@@ -1547,7 +1546,7 @@ FIGURE 2303.4.1.2(5)
 
 PITMR AND PITMDB FOR FLAT PORTION OF TOP CHORD IN A PIGGYBACK ASSEMBLY
 
-===== Page 1749 =====
+===== Page 1710 =====
 FIGURE 2304.9.2.1
 SIMPLE SPAN PATTERN
 
@@ -1558,7 +1557,7 @@ FIGURE 2304.9.2.3
 
 COMBINATION SIMPLE AND TWO-SPAN CONTINUOUS PATTERN
 
-===== Page 1750 =====
+===== Page 1711 =====
 FIGURE 2304.9.2.4
 CANTILEVERED PIECES INTERMIXED PATTERN
 
@@ -1568,32 +1567,32 @@ FIGURE 2304.9.4.1
 FIGURE 2304.9.4.3
 CONTROLLED RANDOM PATTERN 50 MM TONGUE-AND-GROOVE DECKING
 
-===== Page 1751 =====
+===== Page 1712 =====
 FIGURE 2304.9.5.1
 75 AND 100 mm TONGUE-AND-GROOVE DECKING
 
-===== Page 1752 =====
+===== Page 1713 =====
 FIGURE 2304.10.2
 
 STANDARD NAILS AND STAPLES
 
 INDEPENDENT NAIL PACKING CO., BRIDGEWATER, MA
 
-===== Page 1753 =====
+===== Page 1714 =====
 FIGURE 2304.10.3
 SHEATHING FASTENERS
 
 FIGURE 2304.12.1.1
 WOOD FRAMING CLEARANCES
 
-===== Page 1754 =====
+===== Page 1715 =====
 FIGURE 2304.12.1.5(1)
 SIDING CLEARANCES
 
 FIGURE 2304.12.1.5(2)
 SIDING CLEARANCE AT CONCRETE PATIO
 
-===== Page 1755 =====
+===== Page 1716 =====
 FIGURE 2304.12.2.1
 GIRDER END CLEARANCE
 
@@ -1603,7 +1602,7 @@ POST AND COLUMN PROTECTION
 FIGURE 2306.2(1)
 CASES 1 THROUGH 6 FOR USE WITH TABLE 2306.2(1)
 
-===== Page 1756 =====
+===== Page 1717 =====
 COMMENTARY FIGURE 2306.2(1)
 HOW WOOD SPLITS AND
 HOW STAGGERING MINIMIZES SPLITTING
@@ -1615,10 +1614,10 @@ NOTE: SPACE PANEL END AND EDGE JOINT 3 mm REDUCE SPACING BETWEEN LINES OF NAILS 
 FIGURE 2306.2(2)
 FASTENER SPACING DIAGRAMS FOR USE WITH TABLE 2306.2(2)
 
-===== Page 1757 =====
+===== Page 1718 =====
 COMMENTARY FIGURE 2306.2(2)
 STAGGERED NAILING
 
-===== Page 1758 =====
+===== Page 1719 =====
 This page left intentionally blank
-
+===== Page 1720 =====

@@ -1,4 +1,3 @@
-===== Page 0826 =====
 # CHAPTER 9—FIRE PROTECTION SYSTEMS
 
 ## General Comments
@@ -29,7 +28,7 @@ Exception: Any fire protection or life safety system or portion thereof not requ
 
 Fire protection and life safety systems are integral components of the protection and safety features of the building and are required to be properly installed, repaired, operated and maintained in accordance with the code and SBC 801. Improperly installed or maintained systems can negate any anticipated protection and, in fact, create a hazard in itself.
 
-===== Page 0827 =====
+===== Page 0788 =====
 While the code may not require a protection system for a specific building or portion thereof, due to its occupancy, the fire protection or life safety system would still be considered a required system if some other code tradeoff, exception or reduction was taken based on the installation of the fire protection or life safety system. See Commentary Figure 904.2.1. For example, a typical small office building may not require an automatic sprinkler system solely because of its Group B occupancy classification; however, if an exit access corridor fire-resistance-rating reduction is taken in accordance with Table 1020.1 for buildings equipped throughout with an NFPA 13 sprinkler system, that sprinkler system would be considered a required system. The exception acknowledges that a building owner or designer may elect to install a fire protection or life safety system that is not required by the code. Even though such a system is not required, it must comply with the applicable provisions of this Chapter and SBC 801. This requirement is predicated on the concept that any fire protection or life safety system not installed in accordance with the code is intrinsically lacking because it could give a false impression of properly installed protection.
 
 For example, if a building owner chooses to provide sprinkler protection in a certain area and such protection is not required by the code, the system must be installed in accordance with the applicable NFPA sprinkler standard (13, 13R or 13D) and other applicable requirements of the code, such as water supply and supervision. The extent of the protection thus provided would not be regulated.
@@ -48,7 +47,7 @@ All fire protection systems are to be subjected to an acceptance test to determi
 
 Access to all flow test connections, valves and points of fluid discharge required by other sections is to be provided at locations acceptable to the building official. Consideration should be given to the location of sprinkler system inspector test connections and the main drain valves, as well as to the
 
-===== Page 0828 =====
+===== Page 0789 =====
 valves necessary to test standpipe and fire pump installations.
 
 Consideration should also be given to the discharge of water from the various test connections for aqueous systems that should be arranged to discharge to the outside or to a drain with sufficient capacity to handle the anticipated water flow. If the test connection is piped to the outside, then protection should be furnished to prevent unnecessary damage to the property by providing splash blocks or similar protection. When the building drainage system is used, the indirect waste provisions of Chapter 7 of SBC 701 are to apply.
@@ -80,7 +79,7 @@ NFPA 4 is referenced for compliance in this section for the integrated testing o
 
 901.6.2.2 Smoke control systems. Where a fire alarm system is integrated with a smoke control system as outlined in Section 909,
 
-===== Page 0829 =====
+===== Page 0790 =====
 integrated testing shall comply with NFPA 4, with an integrated test performed prior to issuance of the certificate of occupancy and at intervals not exceeding 10 years, unless otherwise specified by an integrated system test plan prepared in accordance with NFPA 4. If an equipment failure is detected during integrated testing, a repeat of the integrated test shall not be required, except as necessary to verify operation of fire protection or life safety functions that are initiated by equipment that was repaired or replaced.
 
 NFPA 4 is referenced for compliance in this section for the integrated testing of fire alarm systems that are required to operate in combination with smoke control systems. The integrated test is to be completed before the building is allowed to be occupied and additionally every 10 years or less to ensure that the required fire protection systems continue to function as intended. In addition, it is stated that a repeat of the entire integrated test is not required when failed initiating equipment is repaired or replaced.
@@ -113,7 +112,7 @@ This section provides specific guidance on how a building needs to be divided in
 
 902.1 Pump and riser room size. Where provided, fire pump rooms and automatic sprinkler system riser rooms shall be designed with adequate space for all equipment necessary for the installation, as defined by the manufacturer, with sufficient working room around the stationary equipment. Clearances around equipment to elements of permanent construction, including other installed equipment and appliances, shall be sufficient to allow inspection, service, repair or replacement without removing such elements of
 
-===== Page 0830 =====
+===== Page 0791 =====
 permanent construction or disabling the function of a required fire resistance-rated assembly. Fire pump and automatic sprinkler system riser rooms shall be provided with a door(s) and unobstructed passageway large enough to allow removal of the largest piece of equipment.
 
 Section 902.1 establishes that, where a pump or rise room is necessary, the rooms housing fire protection system risers or fire pumps and their components have adequate space to facilitate their maintenance. This section does not require the construction of a room to house fire protection systems; however, if a room is provided, this section requires that it be adequately sized to allow for maintenance.
@@ -146,7 +145,7 @@ This section identifies the conditions requiring an automatic sprinkler system f
 
 Unless specifically allowed by the code, residential sprinkler systems installed in accordance with NFPA 13R or NFPA 13D are not recognized for reductions or exceptions permitted by other sections of the code. NFPA 13 systems provide the level of protection associated with adequate fire suppression for all occupancies. NFPA 13R and NFPA 13D systems are intended more to provide adequate
 
-===== Page 0831 =====
+===== Page 0792 =====
 time for egress but not necessarily for complete suppression of the fire. Commentary Figure 903.2 lists examples of where the various sprinkler thresholds differ in application.
 
 The area values contained in this section are intended to apply to fire areas, which are comprised of all floor areas bounded by fire barriers, fire walls or exterior walls. The minimum required fire-resistance rating of fire barrier assemblies that define a fire area is specified in Table 707.3.10. Because the areas are defined as fire areas, fire barriers, horizontal assemblies, fire walls or exterior walls are the only acceptable means of subdividing a building into smaller areas instead of installing an automatic sprinkler system. Where fire barriers and exterior walls define multiple fire areas within a single building, a fire wall defines separate buildings within one structure. Also note that some of the threshold limitations result in a requirement to install an automatic sprinkler system throughout the building while others may require only specific fire areas to be sprinkled.
@@ -170,7 +169,7 @@ It must be emphasized that the exception applies only to those spaces or areas t
 
 Note, however, that the exception requires a fire resistance-rated separation from other portions of the building and, most importantly,
 
-===== Page 0832 =====
+===== Page 0793 =====
 that the building cannot qualify for any code tradeoffs for fully sprinklered buildings.
 
 903.2.1 Group A. An automatic sprinkler system shall be provided throughout buildings and portions thereof used as Group A occupancies as provided in this section.
@@ -204,7 +203,7 @@ Condition 4 states that a sprinkler system is required for multiplex theater com
 
 1 The fire area exceeds  \( 465 m^{2} \) .
 
-===== Page 0833 =====
+===== Page 0794 =====
 2 The fire area has an occupant load of 100 or more.
 
 3 The fire area is located on a floor other than a level of exit discharge serving such occupancies.
@@ -243,7 +242,7 @@ Group A-4 occupancies are assembly uses intended for viewing of indoor sporting 
 
 Where any of the three listed conditions are applicable, an automatic sprinkler system is required throughout the fire area containing the Group A-4 occupancy, including the entire story where the Group A-4 occupancy is located, and in all floors between the Group A occupancy and exit discharge (see commentary, Sections 903.2.1 and 903.2.1.1).
 
-===== Page 0834 =====
+===== Page 0795 =====
 903.2.1.5 Group A-5. An automatic sprinkler system shall be provided for all enclosed Group A-5 accessory use areas in excess of 100 m².
 
 Group A-5 occupancies are assembly uses intended for viewing of outdoor activities. This occupancy classification could include amusement park structures, grandstands and open stadiums. A sprinkler system is not required in the open area of Group A-5 occupancies because the buildings would not accumulate smoke and hot gases. A fire in open areas would also be obvious to all spectators.
@@ -276,7 +275,7 @@ These reports provided the following conclusions:
 
 - There was an average of only 660 fires per year in all types of parking garages in the
 
-===== Page 0835 =====
+===== Page 0796 =====
 U.S. This represented a mere 0.006 percent of all fires annually.
 
 There were no fire fatalities in open parking garages of Type I or II construction. On average, there were only 2 injuries per year.
@@ -314,7 +313,7 @@ Ambulatory care facilities are Group B occupancies, which have an enhanced set o
 
 Exception: In buildings where every classroom has not fewer than one exterior exit door at ground level, an automatic sprinkler system is not required in any area below the lowest level of exit discharge serving that area.
 
-===== Page 0836 =====
+===== Page 0797 =====
 3 The Group E fire area has an occupant load of 300 or more.
 
 Group E occupancies are limited to educational purposes through the high school and day care centers serving children older than 2½ years of age. The 1115 m² fire area threshold for the sprinkler system was established to allow smaller schools and day care centers to be nonsprinklered to minimize the economic impact on these facilities. The 1115 m² threshold is similar to that used for several other occupancies, such as Group M occupancies.
@@ -349,7 +348,7 @@ The extent of sprinkler coverage is only intended to be for the Group F-1 occupa
 
 Group F-1 occupancies that manufacture upholstered furniture or mattresses in a fire area that exceeds 230 m² are required to be provided with an automatic sprinkler system
 
-===== Page 0837 =====
+===== Page 0798 =====
 throughout the fire area. Upholstered furniture and mattresses have the potential for rapid-growing and high-heat-release fires and this hazard is increased substantially where there are numerous upholstered furniture items or mattresses being manufactured. Such fires put the occupants and emergency responders at risk. This requirement exists regardless of whether the upholstered furniture has passed any fire-retardant tests.
 
 For more information on upholstered furniture and mattresses in a Group M occupancy, see the commentary to Section 903.2.7.2 and Section 903.2.9.4 for a Group S-1 occupancy.
@@ -373,7 +372,7 @@ This section also specifies the sprinkler design criteria, based on NFPA 13, for
 
 Table 903.2.5.2 designates the appropriate occupancy hazard classification for the various areas within a Group H-5 facility. The listed occupancy hazard classifications correspond to specific sprinkler system design criteria in NFPA 13. Ordinary Hazard Group 2 occupancies, for example, require a minimum design density of 8.1 Liters per minute per m² with a minimum design area of 140 m². An Extra Hazard Group 2 occupancy, in turn,
 
-===== Page 0838 =====
+===== Page 0799 =====
 requires a minimum design density of 16.3 Liters per minute per  \( m^{2} \)  with a minimum operating area of 230  \( m^{2} \) . The increased overall sprinkler demand for Extra Hazard Group 2 occupancies is based on the potential use and handling of substantial amounts of hazardous materials, such as flammable or combustible liquids.
 
 903.2.5.3 Pyroxyin plastics. An automatic sprinkler system shall be provided in buildings, or portions thereof, where cellulose nitrate film or pyroxylin plastics are manufactured, stored or handled in quantities exceeding 45 kg.
@@ -401,7 +400,7 @@ Exception 2 exempts sprinkler systems completely if the day care center is at th
 
 Exception 3 is also related to day cares that are still classified as Group I-4 by nature of the location in the building. In that case, an NFPA 13 system would be required on the floor where the center is located and all floors between and including the level of exit discharge. This is less
 
-===== Page 0839 =====
+===== Page 0800 =====
 stringent than the main requirement in Section 903.2.6 that requires the entire building to be sprinkled. As defined in Section 202, a Group I-4 childcare facility located at the level of exit discharge and accommodating no more than 100 children, with each child care room having an exit directly to the exterior, would be classified as a Group E occupancy.
 
 903.2.7 Group M. An automatic sprinkler system shall be provided throughout buildings containing a Group M occupancy where one of the following conditions exists:
@@ -429,7 +428,7 @@ This section requires sprinklers in any building that contains a Group R fire ar
 
 It should be noted that buildings constructed under SBC 1101/1102 are not included in Group R and would not, therefore, be subject to these particular requirements. SBC 1101/1102 is a stand-alone code for the construction of detached one- and two-family dwellings and multiple single-family dwellings (townhouses) not more than three stories in height with a separate means of egress and addresses the requirements for sprinklers in a different way. That is, all of the provisions for new construction that affect those buildings are
 
-===== Page 0840 =====
+===== Page 0801 =====
 to be covered exclusively by SBC 1101/1102 and are not to be covered by another International Code. Buildings that do not fall within the scope of SBC 1101/1102 would be classified in Group R and be subject to these provisions.
 
 With respect to life safety, the need for a sprinkler system is dependent on the occupants' proximity to the fire and the ability to respond to a fire emergency. Group R occupancies could contain occupants who may require assistance to evacuate, such as infants, those with a disability or who may simply be asleep. While the presence of a sprinkler system cannot always protect occupants in residential buildings who are aware of the ignition and either do not respond or respond inappropriately, it can prevent fatalities outside of the area of fire origin regardless of the occupants' response. Section 903.3.2 requires quick-response or residential sprinklers in all Group R occupancies. Full-scale fire tests have demonstrated the ability of quick-response and residential sprinklers to maintain tenability from flaming fires in the room of fire origin.
@@ -466,7 +465,7 @@ An automatic sprinkler system must be provided throughout all buildings containi
 
 The first three sprinkler threshold requirements for Group S-1 occupancies are identical to those of Groups F-1 and M (see commentary, Sections 903.2.4 and 903.2.7). Group S-1 occupancies, such as warehouses and self-storage buildings, are assumed to be used for the storage of combustible materials. While high-piled storage does not change the Group S-1 occupancy classification, automatic sprinkler protection, if required, may have to
 
-===== Page 0841 =====
+===== Page 0802 =====
 comply with the additional requirements of Chapter 32 of SBC 801. High-piled stock or rack storage in any occupancy must comply with the code and SBC 801.
 
 903.2.9.1 Repair garages. An automatic sprinkler system shall be provided throughout all buildings used as repair garages in accordance with Section 406, as shown:
@@ -501,7 +500,7 @@ The exception acknowledges that single-story self-storage buildings, regardless 
 
 903.2.10 Group S-2 parking garages. An automatic sprinkler system shall be provided throughout buildings classified as parking garages where any of the following conditions exists:
 
-===== Page 0842 =====
+===== Page 0803 =====
 1 Where the fire area of the enclosed parking garage in accordance with Section 406.6 exceeds 1115 m².
 
 2 Where the enclosed parking garage in accordance with Section 406.6 is located beneath other groups.
@@ -531,7 +530,7 @@ Sections 903.2.11.1 through 903.2.11.6 specify certain conditions under which an
 
 1 Openings below grade that lead directly to ground level by an exterior stairway
 
-===== Page 0843 =====
+===== Page 0804 =====
 complying with Section 1011 or an outside ramp complying with Section 1012. Openings shall be located in each 15 m, or fraction thereof, of exterior wall in the story on at least one side. The required openings shall be distributed such that the lineal distance between adjacent openings does not exceed 15 m.
 
 2 Openings entirely above the adjoining ground level totalling not less than 1.85 m \( ^{2} \)  in each 15 m, or fraction thereof, of exterior wall in the story on at least one side. The required openings shall be distributed such that the lineal distance between adjacent openings does not exceed 15 m The height of the bottom of the clear opening shall not exceed 1100 mm measured from the floor.
@@ -547,7 +546,7 @@ One application of this section has been addressed and is in the 2015 edition of
 
 The answer to that question is no. Because of the openness between the adjacent service levels, the below-grade area would be more appropriately regulated similar to a mezzanine rather than a story. A mezzanine is not regulated as a separate story but rather as part of the same story that it serves. Therefore, if the below-grade service level is in compliance with the applicable provisions of Section 505, the windowless story provisions of Section 903.2.11.1 would be evaluated based on the exterior wall openings of the main level and not the service mezzanine below. The direct interconnections between the two adjacent floor levels by multiple service openings provide access to the lower service area for firefighting and rescue operations. As such, it would not be regulated as a windowless story. The requirement to sprinkler the basement is independent of mixed-use conditions. Whether the basement is separated or Nonseparated is irrelevant to the need for sprinkler protection, nor does the requirement to provide sprinklers in the basement imply that sprinklers must be provided elsewhere. This requirement is applicable to the basement or any story without openings irrespective of other code provisions. Also, these provisions are not based on the size of a fire area but rather on the size of the basement. Thus, subdividing the basement into multiple fire areas would have no effect on the requirement. However, one benefit of the multiple fire areas could be that each fire area
 
-===== Page 0844 =====
+===== Page 0805 =====
 could have a separate limited area sprinkler system with less than 20 sprinklers.
 
 903.2.11.1.1 Opening dimensions and access. Openings shall have a minimum dimension of not less than 750 mm. Access to such openings shall be provided for the fire department from the exterior and shall not be obstructed in a manner such that firefighting or rescue cannot be accomplished from the exterior.
@@ -566,7 +565,7 @@ Rubbish and linen chutes. An automatic sprinkler system shall be installed at th
 
 Gravity rubbish (waste) and linen chutes can pose a significant hazard to building occupants if they are not properly installed and protected. Generally, these systems are installed in high-occupancy buildings where the occupants will be sleeping or are incapable of self-rescue, such as in Group I, R-1 and R-2 occupancies. For occupant convenience, openings to the chutes are commonly provided in areas accessible to the public and, in older buildings, the chute opening may be located in an exit access corridor. In comparison to other building shafts, gravity rubbish and linen chutes always contain fuel. As bags of waste debris or linen fall through the chute, they can deposit fluids such as waste cooking oil, which adheres to the shaft surface. This waste material and other debris provide fuel that can support and accelerate vertical fire spread. The greatest accumulation of fuel will be in the termination room; however, a significant amount of fuel that covers the interior surface area of the chute will be found in the sections of chutes closest to the collection or termination room. Therefore, it is important that the automatic sprinklers be properly placed and protected so they are available in the event
 
-===== Page 0845 =====
+===== Page 0806 =====
 of a fire in the termination room and to protect waste compaction equipment where such equipment is installed.
 
 Installation of gravity chutes for rubbish or linen requires compliance with the code, SBC 801 and Chapter 6 of NFPA 82. Under the code, permanent rubbish and linen chutes are constructed inside of a fire-resistance-rated shaft assembly with a minimum 1-hour fire-resistance rating in buildings less than four stories in height; in buildings four or more stories in height, the fire-resistance rating is increased to 2 hours by Section 713.4 of SBC 801. The design of the shaft system and its openings must also comply with the requirements in Sections 713.11 and 713.13 of SBC 801, which require the termination room receiving the discharged material to be separated from the building by a fire-resistance rating equivalent to that of the shaft that it serves.
@@ -591,7 +590,7 @@ Exception: Ducts where the largest cross-sectional diameter of the duct is less 
 
 Section 510 of SBC 501 addresses the requirements for hazardous exhaust systems. To protect against the spread of fire within a hazardous exhaust system and to prevent a duct fire from involving the building, an automatic sprinkler system must be installed to protect the exhaust duct system. Where materials conveyed in the ducts are not compatible with water, alternative extinguishing agents should be used. The fire suppression requirement is intended to apply to exhaust systems having an actual fire hazard. An automatic sprinkler system in the duct would be of little value for an exhaust system that conveys only nonflammable or
 
-===== Page 0846 =====
+===== Page 0807 =====
 noncombustible materials, fumes, vapors or gases.
 
 The exception recognizes the reduced hazard associated with smaller ducts and the impracticality of installing sprinkler protection. Another exception in SBC 501 indicates that laboratory hoods that meet specific provisions of SBC 501 are not required to be suppressed. Because SBC 501 is more specific in this regard, it should be consulted for the proper application of the exception.
@@ -622,7 +621,7 @@ Automatic sprinkler systems are to be installed to comply with the code and NFPA
 
 NFPA 13 contains the minimum requirements for the design and installation of automatic water sprinkler systems and exposure protection sprinkler systems. The requirements contained in the standard include the character and adequacy of the water supply and the selection of sprinklers, piping, valves and all of the materials and accessories. The standard does not include requirements for installation of private fire service mains and their appurtenances, installation of fire pumps or
 
-===== Page 0847 =====
+===== Page 0808 =====
 construction and installation of gravity and pressure tanks and towers.
 
 NFPA 13 defines seven classifications or types of water sprinkler systems: wet pipe [see Commentary Figure 903.3.1.1], dry pipe; preaction or deluge; combined dry pipe and preaction; antifreeze systems; sprinkler systems that are designed for a special purpose and outside sprinklers for exposure protection. While numerous variables must be considered in selecting the proper type of sprinkler system, the nutpipe sprinkler system is recognized as the most effective and efficient. The wet-pipe system is also the most reliable type of sprinkler system, because water under pressure is available at the sprinkler. Therefore, wet-pipe sprinkler systems are recommended wherever possible. The extent of coverage and distribution of sprinklers is based on the NFPA 13 standard. Numerous conditions exist in the standard where sprinklers are specifically required and also where they may or may not be located. Once it is determined that the sprinkler system is to be in accordance with NFPA 13, that standard must be reviewed for installation details. For example, exterior spaces such as combustible canopies are required to be equipped with sprinklers according to Section 8.15.7 of NFPA 13 where the canopy extends for a distance of 1200 mm or more. A 900 mm combustible canopy would not require sprinklers nor would a 1800 mm canopy constructed of noncombustible materials, provided there is no combustible storage under the canopy.
@@ -651,7 +650,7 @@ Condition 1 addresses restrictions where the application of water could create a
 
 It is not the intent of Condition 2 to omit sprinklers solely because of a potential for water damage. A desire to not sprinkler a
 
-===== Page 0848 =====
+===== Page 0809 =====
 certain area (such as a computer room or operating room) does not fall within the limitations of the exception unless there is something unique about the space that would result in water being incompatible. A computer room can be adequately protected using an automatic sprinkler system or an alternative gaseous suppression agent system or a combination of these systems. The intent of Condition 2 is to consider whether or not the contents would react adversely to the application of water. It is important to note that the building official must approve the use of this item. Note also that with respect to computer rooms, NFPA 75 (Protection of Information Technology Equipment) (not a referenced standard) recognizes automatic sprinklers as the primary fire protection system for computer rooms.
 
 Condition 3 recognizes the low fuel load and low occupancy hazards associated with generator and transformer rooms and, therefore, allows the omission of sprinkler protection if the rooms are separated from adjacent areas by 2-hour fire-resistance-rated construction. This condition assumes the room is not used for any combustible storage. This condition is similar to Section 8.15.11.3 of NFPA 13, which exempts electrical equipment rooms from sprinkler protection, provided the room is dedicated to the use of dry-type electrical equipment, is constructed as a 2-hour fire-resistance-rated enclosure, and is not used for combustible storage.
@@ -670,7 +669,7 @@ In the 1976 edition of the Life Safety Code (NFPA 101), to encourage cost-effect
 
 The history of apartment unit bathroom fires is statistically minimal. According to the NFPA Home Structure Fire Report, January 2009, Table 9B, "Reported Apartment Structure Fires by Area of Origin 2003-2006 Annual
 
-===== Page 0849 =====
+===== Page 0810 =====
 Averages," out of 113,000 fires/year, only 1,600 (1 percent) are in bathrooms. Given that there is more than 35 years of experience with the bathroom sprinkler exception being in place (since it was put into NFPA 101 in 1976), it would certainly be reasonable to expect anecdotal or statistical experience to indicate the existence of a problem if there were one.
 
 903.3.1.2 NFPA 13R sprinkler systems. Automatic sprinkler systems in Group R occupancies shall be permitted to be installed throughout in accordance with NFPA 13R where the Group R occupancy meets all of the following conditions:
@@ -705,7 +704,7 @@ Sidewall sprinklers that are used to protect such areas shall be permitted to be
 
 Balconies, decks and patios in buildings of Type V construction and used for Group R occupancies are required to have sprinkler protection when there is a roof or deck above. This is in addition to the requirements of NFPA 13R, which primarily addresses the life safety of occupants and not property protection. The intent is to address hazards such as grilling and
 
-===== Page 0850 =====
+===== Page 0811 =====
 similar activities. Since NFPA 13R does not require such coverage, there is potential that a fire on a balcony could grow much too large for the system within the building to handle. The concern is that a potential exterior balcony fire could spread to unprotected floor/ceiling assemblies and attic spaces and result in major property damage. Section 308.1.4 of SBC 801 specifically addresses restrictions on open flame cooking devices used on combustible balconies. Note that sprinklers are not intended to be provided in closets found on such balconies.
 
 Regardless of whether the exterior walking surface is attached to the building and called a balcony or is a freestanding structure such as a deck or patio the concern for fire ignition in the area adjacent to the exterior wall is the same. Sidewall sprinklers should be selected based on the area of coverage and climate. If the potential for freezing exists, a dry sidewall sprinkler should be used. Where the overhanging deck or balcony is extensive, an extended coverage sprinkler should be selected.
@@ -746,7 +745,7 @@ Condition 5 references two sections in Chapter 10 and requires automatic sprinkl
 
 The height of the roof assembly shall be determined by measuring the distance from the lowest required fire vehicle access road surface adjacent to the building to the eave of the highest pitched roof, the
 
-===== Page 0851 =====
+===== Page 0812 =====
 intersection of the highest roof to the exterior wall, or the top of the highest parapet, whichever yields the greatest distance. For the purpose of this measurement, required fire vehicle access roads shall include only those roads that are necessary for compliance with Section 503 of SBC 801.
 
 4 Group R-4, Condition 2 occupancy attics not required by Item 1 to have sprinklers shall comply with one of the following:
@@ -783,7 +782,7 @@ Since the building official has the authority to approve the type of sprinkler s
 
 This section requires the use of either listed quick-response or residential automatic
 
-===== Page 0852 =====
+===== Page 0813 =====
 sprinklers, depending on the type of sprinkler system required to achieve faster and more effective suppression in certain areas. Residential sprinklers are required in all types of residential buildings that would permit the use of an NFPA 13R or 13D sprinkler system. Quick-response and residential sprinklers are similar in nature. They use a lighter material for the operating mechanism, thus reducing the heat lag in the element. The faster the heat can be absorbed, the sooner the sprinkler will begin to discharge water. Quick-response sprinklers have shown that they operate up to 25 percent faster than traditional sprinklers and create conditions in the room of origin that significantly increase the tenability of the environment. In tests performed by Factory Mutual (FM) for the Federal Emergency Management Agency (FEMA), the gas temperature in the room of origin was 288°C with quick-response sprinklers, while it was 799°C for conventional sprinklers at the time of sprinkler activation. More importantly, while the carbon monoxide (CO) level was 1,860 ppm for conventional sprinklers, the CO level when tested with quick-response sprinklers was only around 350 ppm. Comparatively, the National Institute of Occupational Safety and Health (NIOSH) considers the IDLH (immediately dangerous to life and health) level of CO to be 1,200 ppm. Thus, quick-response sprinklers have been shown to add significantly to the life safety effects of standard sprinkler systems.
 
 Condition 1 requires the use of approved quick-response or residential sprinklers in smoke compartments containing care recipient sleeping units in Group I-2 occupancies. Even though properly operating standard sprinklers are effective, the extent of fire growth and smoke production that can occur before sprinkler activation creates the need for early warning to enable faster response by care providers and initiation of egress that is critical in occupancies containing persons incapable of self-preservation. The faster response time associated with quick-response or residential sprinklers increases the probability that the sprinklers will actuate before the care recipient's life would be threatened by a fire in their room.
@@ -804,7 +803,7 @@ To provide adequate sprinkler coverage, sprinkler protection must be extended un
 
 The exception recognizes that an alternative extinguishing system is permitted for
 
-===== Page 0853 =====
+===== Page 0814 =====
 commercial cooking systems in place of sprinkler protection for exhaust hoods that may be more than 1200 mm wide.
 
 The application of this section is more critical to the ongoing use of the space. The obstruction conditions, therefore, should have already been addressed during plan review and installation inspection. This section gives the fire code official and building owner adequate information to avoid the most typical obstruction-related issues in terms of proper sprinkler coverage.
@@ -835,7 +834,7 @@ NFPA 13R permits a common supply main to a building to serve both the sprinkler 
 
 The threads on connections and fittings that the fire department will use to connect a hose
 
-===== Page 0854 =====
+===== Page 0815 =====
 must be compatible with the fire department threads.
 
 Design documents must specify the type of thread to be used in order to be compatible with the fire department equipment after consultation and coordination with the fire code official. The criteria typically apply to fire department connections for sprinkler and standpipe systems, standpipe hose connections, yard hydrants and wall hydrants. NFPA 1963 gives the screw thread dimensions and the thread size of threaded connections, with nominal sizes ranging from 19 mm to 150 mm for the NS thread. While NFPA 1963 may be used as a guide, the code does not require that any particular standard be used. Rather, it is important that the fire code official be consulted for the appropriate thread selection.
@@ -869,7 +868,7 @@ Hydraulic calculations are required to be in accordance with NFPA 13 to demonstr
 
 Exceptions:
 
-===== Page 0855 =====
+===== Page 0816 =====
 1. Automatic sprinkler systems protecting one-and two-family dwellings.
 
 2. Limited area sprinkler systems in accordance with Section 903.3.8.
@@ -908,7 +907,7 @@ Required sprinkler systems are to be monitored by an approved supervising servic
 
 A central station is an independent off-site facility operated and maintained by personnel whose primary business is to furnish, maintain, record and supervise a signaling system. A proprietary system is similar to a central station system; however, a proprietary system is typically an on-site facility monitoring a number of buildings on the same site for the same owner. A remote station system has an alarm signal that is transmitted to a remote location acceptable to the building official and that is attended 24 hours a day. The receiving equipment is usually located at a fire station, police station, regional emergency communications center or telephone answering service. An alternative use to the three previous supervising methods is an audible signal that can be transmitted to a
 
-===== Page 0856 =====
+===== Page 0817 =====
 constantly attended location approved by the building official.
 
 The exception acknowledges that local water utilities and environmental authorities in many instances require, by local ordinances, that backflow prevention devices be installed in limited-area sprinkler system piping. To make the testing and maintenance of backflow prevention devices easier, test valves are installed on each side of the device. These valves are typically indicating-type valves and can function as shutoff valves for the sprinkler system, and therefore require some level of supervision.
@@ -937,7 +936,7 @@ SYSTEMS
 
 904.1 General. Automatic fire-extinguishing systems, other than automatic sprinkler systems, shall be designed, installed, inspected, tested and maintained in accordance with the provisions of this section and the applicable referenced standards.
 
-===== Page 0857 =====
+===== Page 0818 =====
 Section 904 covers alternative fire-extinguishing systems that use extinguishing agents other than water. Alternative automatic fire-extinguishing systems include wet-chemical, dry-chemical, foam, carbon dioxide, halon and clean-agent suppression systems. In addition to the provisions of Section 904, the indicated referenced standards include specific installation, maintenance and testing requirements for all systems.
 
 904.2 Where permitted. Automatic fire-extinguishing systems installed as an alternative to the required automatic sprinkler systems of Section 903 shall be approved by the building official.
@@ -969,7 +968,7 @@ Section 904.3.2 requires alternative fire-extinguishing systems to be designed f
 
 The requirements for fire-extinguishing system actuation correlate with the requirements of NFPA 17 and NFPA 17A. The requirement prescribes that when a hazard is protected by
 
-===== Page 0858 =====
+===== Page 0819 =====
 two or more fire-extinguishing systems, all of the systems must be designed to operate simultaneously. The reason for the revision is that a typical alternative automatic fire-extinguishing system has a limited amount of fire-extinguishing agent. The amount of agent that is available is based on the area or volume of the hazard and the fire behavior of the fuel. Because the amount of agent is limited, the simultaneous operation of all the fire-extinguishing systems ensures that enough agent is applied to extinguish the fire and prevent its spread from the area of origin.
 
 It is fairly common for a single hazard to be protected by two or more alternative automatic fire-extinguishing systems. For example, protection of a spray booth used for the application of flammable finishes using dry chemical commonly requires two or three alternative automatic fire-extinguishing systems. The reason is that many dry-chemical and all wet-chemical systems are pre-engineered systems. Utilizing listed nozzles, pre-engineered systems are designed and constructed based on the manufacturer's installation requirements. Because these systems are assembled using listed nozzles and extinguishing agents, one system may not be able to protect the spraying space and exhaust plenum. As a result, two or more systems may be required as a provision of an extinguishing system's listing to protect certain hazards.
@@ -992,7 +991,7 @@ Automatic fire-extinguishing systems need not be electrically supervised unless 
 
 904.4 Inspection and testing. Automatic fire-extinguishing systems shall be inspected and tested
 
-===== Page 0859 =====
+===== Page 0820 =====
 in accordance with the provisions of this section prior to acceptance.
 
 The completed installation must be tested and inspected to determine that the system has been installed in compliance with the code and will function as required. Full-scale acceptance tests must be conducted as required by the applicable referenced standard.
@@ -1040,7 +1039,7 @@ The fire code official has the authority to approve the type of dry-chemical ext
 
 The types of hazards and equipment that can be protected with dry-chemical extinguishing systems include: flammable and combustible liquids and combustible gases; combustible solids, which melt when involved in a fire; electrical hazards, such as transformers or oil circuit breakers; textile operations subject to flash surface fires; ordinary combustibles such as wood, paper or cloth and restaurant and commercial hoods, ducts and associated cooking appliance hazards, such as deep fat
 
-===== Page 0860 =====
+===== Page 0821 =====
 fryers and some plastics, depending on the type of material and configuration.
 
 Total flooding dry-chemical extinguishing systems are used only where there is a permanent enclosure surrounding the hazard that is adequate to enable the required concentration to be built up. The total area of unclosable openings must not exceed 15 percent of the total area of the sides, top and bottom of the enclosure. Consideration must be given to eliminating the probable sources of reignition within the enclosure because the extinguishing action of dry-chemical systems is transient.
@@ -1066,7 +1065,7 @@ NFPA 16 contains the minimum requirements for open-head deluge-type foam-water s
 
 This section also specifically requires that records be maintained of inspections and testing to increase the effectiveness of such systems. Without records of such inspections and testing it is more difficult to determine if the
 
-===== Page 0861 =====
+===== Page 0822 =====
 systems will be effective when activated and when future inspection and testing is necessary.
 
 904.8 Carbon dioxide systems. Carbon dioxide extinguishing systems shall be installed, maintained, periodically inspected and tested in accordance with NFPA 12 and their listing. Records of inspections and testing shall be maintained.
@@ -1093,7 +1092,7 @@ Local application systems are used where there is not a fixed enclosure around t
 
 Two other considerations in selecting the proper extinguishing system are ambient temperature and the personnel hazards associated with the agent. The ambient temperature of the enclosure for a total flooding system must be above  \( 21^{\circ} \) C for halon 1301 systems. Special consideration must also be given to the use of halon systems when the temperatures are in excess of  \( 482^{\circ} \) C because halon will readily decompose at such
 
-===== Page 0862 =====
+===== Page 0823 =====
 temperatures and the products of decomposition can be extremely irritating if inhaled, even in small amounts.
 
 Halon 1301 total-flooding systems must not be used in concentrations greater than 10 percent in normally occupied areas. Where personnel cannot vacate the area within 1 minute, Halon 1301 total flooding systems must not be used in normally occupied areas with concentrations greater than 7 percent. Halon 1301 total-flooding systems may be used with concentrations of up to 15 percent if the area is not normally occupied and the area can be evacuated within 30 seconds.
@@ -1114,7 +1113,7 @@ This section also relies on strict adherence to the system manufacturer's design
 
 Engineered clean-agent systems are specifically designed for protection of a particular hazard, whereas pre-engineered systems are designed to operate within predetermined limitations up to the noted maximums, thus allowing broader applicability to a variety of hazard applications.
 
-===== Page 0863 =====
+===== Page 0824 =====
 Total flooding systems are used where there is a fixed enclosure around the hazard that is adequate to enable the required clean-agent concentration to build up and be maintained within the space long enough to extinguish the fire. Such applications can include vaults, ovens, containers, tanks, computer rooms, paint lockers or enclosed machinery. In selecting the clean agent to be used in a given application, careful consideration must be given to whether the protected area is a normally occupied space, because different agents have different levels of concentration at which they may be a health hazard to occupants of the area.
 
 The fire code official has the authority to approve the type of clean-agent system to be installed and should become familiar with the unique characteristics and hazards of clean-agent extinguishing systems using all available resources on the subject.
@@ -1160,7 +1159,7 @@ Again, this is not intended to be occupant notification but to simply alert some
 
 See the commentary to Section 903.4.3.
 
-===== Page 0864 =====
+===== Page 0825 =====
 904.11.3 Testing and maintenance. Automatic water mist systems shall be tested and maintained in accordance with SBC 801.
 
 Testing and maintenance is critical to the long-term viability of automatic water mist systems. This section references SBC 801 for such provisions since that code focuses not simply on initial installation but on maintenance.
@@ -1194,7 +1193,7 @@ In addition to the general requirements of this section, five industry standards
 
 Regulatory requirements for the approval and installation of fire-extinguishing systems are the same as the approval required for all mechanical equipment and appliances. This section, therefore, requires extinguishing systems to be listed and labeled by an approved agency and installed in accordance
 
-===== Page 0865 =====
+===== Page 0826 =====
 with their listing and the manufacturer's installation instructions.
 
 The exception allows factory-built commercial cooking recirculating systems to be installed if they have been tested and listed in accordance with UL 710B. It is important that they be installed in accordance with the manufacturer's installation instructions so that the listing requirements are met. An improper installation could result in hazardous vapors being discharged back into the kitchen.
@@ -1221,7 +1220,7 @@ Common fuel shutoff valves include mechanical type gas valves and electrical sol
 
 Chemical-type fire-extinguishing systems discharge for only a limited time and can discharge only once before recharge and reset; therefore, precautions must be taken to prevent a fire from reigniting. After a fire is detected and the initial suppressant discharge begins, the fuel and power supply will be locked out, thereby preventing the operation of the appliances until all systems are again ready for
 
-===== Page 0866 =====
+===== Page 0827 =====
 operation. Fuel and power supply shutoff must be manually restored by resetting a mechanical linkage or holding (latching)-type circuit.
 
 904.13.3 Carbon dioxide systems. Where carbon dioxide systems are used, there shall be a nozzle at the top of the ventilating duct. Additional nozzles that are symmetrically arranged to give uniform distribution shall be installed within vertical ducts exceeding 6 m and horizontal ducts exceeding 15 m. Dampers shall be installed at either the top or the bottom of the duct and shall be arranged to operate automatically upon activation of the fire-extinguishing system. Where the damper is installed at the top of the duct, the top nozzle shall be immediately below the damper. Automatic carbon dioxide fire-extinguishing systems shall be sufficiently sized to protect against all hazards venting through a common duct simultaneously.
@@ -1250,7 +1249,7 @@ Sprinklers specifically listed for such use must be used when protecting deep-fa
 
 As nursing homes move away from institutional models, it is critical to have a functioning kitchen that can serve as the "hearth of the home." Instead of a large, centralized, institutional kitchen where all meals are prepared and delivered to a central dining room or the resident's room, the new "household model" nursing home uses de-centralized kitchens and small dining areas to create the feeling and focus of home. For persons with dementia, it is particularly important to have spaces that look familiar, like the kitchen in their former home, to increase their understanding and ability to function at their highest level. This section addresses the fire protection system needs for these kitchens. Note that these occupancies already contain quick-response sprinklers. This section provides the requirements for the hood fire-extinguishing system needed for the cooking hood located
 
-===== Page 0867 =====
+===== Page 0828 =====
 over the cook top or range. That system is required to be in compliance with UL 300A.
 
 904.14.1 Protection from fire. Cooktops and ranges shall be protected in accordance with Section 904.14.1.1 or 904.14.1.2.
@@ -1283,7 +1282,7 @@ The threads on connections to which the fire department may connect a hose must 
 
 This section requires the installation of standpipe systems to comply with the applicable provisions of NFPA 14 in addition to Section 905. NFPA 14 contains the minimum requirements for the installation of standpipe and hose systems for buildings and structures. The standard addresses additional requirements not addressed in the code, such as pressure limitations, minimum flow rates, piping specifications, hose connection details, valves, fittings, hangers and the testing and inspection of standpipes. The periodic inspection, testing and maintenance of standpipe systems must comply with NFPA 25.
 
-===== Page 0868 =====
+===== Page 0829 =====
 Section 905 and NFPA 14 recognize three classes of standpipe systems: Class I, II or III. The type of system required depends on building height, building area, type of occupancy and the extent of automatic sprinkler protection. Section 905 also recognizes five types of standpipe systems: automatic dry, automatic wet, manual dry, manual wet and semiautomatic dry. The use of each type of system is limited to the building conditions and locations identified in Section 905.3. The classes and types of standpipe systems are defined in Section 202.
 
 Section 912, to which this section refers, provides a comprehensive set of requirements for FDCs, reducing the opportunity for any of its requirements to be overlooked. See the commentary to Section 912.
@@ -1327,7 +1326,7 @@ Exceptions:
 
 Given the available manpower on the fire department vehicle, standard fire-fighting operations and standard hose sizes, a 9 m vertical distance is generally considered the maximum height to which a typical fire department engine company can practically and readily extend its hose lines. Thus, the maximum vertical travel (height) threshold is based on the time it would take a typical fire department engine (pumper) company to manually suppress a fire. The standpipe connection reduces the time needed for the fire department to extend hose lines up or down stairways to advance and apply water to the
 
-===== Page 0869 =====
+===== Page 0830 =====
 fire. For this use, a minimum Class III standpipe system is required.
 
 With respect to the height of the building, the threshold is measured from the level at which the fire department can gain access to the building directly from its vehicle and begin vertical movement. Floor levels above grade are measured from the lowest level of fire department vehicle access to the highest floor level above [see Commentary Figure 905.3.1(1)]. If a building contains floor levels below the level of fire department vehicle access, the measurement is made from the highest level of fire department vehicle access to the lowest floor level. In cases where a building has more than one level of fire department vehicle access, the most restrictive measurement is used because it is not known at which level the fire department will access the building. In other words, the vertical distance is to be measured from the more restrictive level of fire department vehicle access to the level of the highest (or lowest, if below) floor [see Commentary Figure 905.3.1(2)].
@@ -1346,7 +1345,7 @@ Exception 1 recognizes that with a fully operational automatic sprinkler system,
 
 Exception 2 allows for the use of Class I standpipes in Group B and E occupancies. Occupant-use hose stations are considered to be a legacy method of fire protection, existing for decades in model code requirements. In recent years, many fire safety and evacuation plans have all but abandoned occupant-use hoses in their training of building occupants, relying instead on fire extinguisher training (which is required in all new and existing Group B and E occupancies) and the primary focus of evacuation. Also, fire behavior can be different in these occupancies due to compartment fire loading. This creates fires that develop faster, create more heat in most situations, and produce greater amounts of toxic smoke. Collectively, the ability for occupants to safely and effectively utilize occupant-use hoses without firefighting gear and respiratory protection is considered to be greatly minimized. Occupant-use hose is permitted to not be installed in sprinkler-protected buildings that otherwise require standpipes. Even though this may seem to be tradeoff, the determination of whether to replace the manual method (occupant-use hose) with an automatic sprinkler system should be based on the occupants' ability to suppress a fire manually.
 
-===== Page 0870 =====
+===== Page 0831 =====
 Exception 3 allows for Class I standpipes to be installed in any parking garage. The standpipes are there for fire fighter use and in the rare occurrence a parking garage has trained personnel, they can add the necessary outlet reducer and hose line.
 
 Exception 4 is similar to Exception 1 but only addresses sprinklers in the basement. Thus, it is possible to use this exception if only the basement is protected by automatic sprinklers. However, Class I connections can only be provided in the basements not on the upper floors. The exception cannot be used for stories above grade unless the entire building is sprinkled and, therefore, compliant with Exception 1.
@@ -1379,7 +1378,7 @@ Exception 1 exempts open-air seating without enclosed spaces, such as grandstand
 
 Covered and open mall buildings are only required to have a standpipe system if Section 905.3.1 requires such features. If standpipes are not required because of building height, Class I hose connections that are connected to the automatic sprinkler system are still required. Also, to ensure that both the sprinkler system and hose connections will function at an acceptable level, the system must be sized for both the sprinkler demand and the hose connection demand. This section specifies a minimum flow rate and a maximum pressure loss to the most remote hose connection so that the fire department can gain full use of the hose connection during a fire. Hose
 
-===== Page 0871 =====
+===== Page 0832 =====
 connections are required when a standpipe system is not at key locations, such as entrances to exit passageways and at entrances to the covered or open mall. Note that these locations are essentially the same locations required for Class I hose connections in Section 905.4, except that this section also requires that the distance to reach any portion of a tenant space from a hose connection must not exceed 61 m.
 
 905.3.4 Stages. Stages greater than in area 100 m² shall be equipped with a Class III wet standpipe system with 40 mm and 65 mm hose connections on each side of the stage.
@@ -1408,7 +1407,7 @@ The requirement results in a standpipe system throughout the building, not just 
 
 Additionally, a heliport includes fueling operations. It is entirely possible for a spill to not only affect the roof-top, but also floors below as the liquid fuel spreads. The standpipe system will again be utilized in these situations.
 
-===== Page 0872 =====
+===== Page 0833 =====
 Section 2007.5 of SBC 801 requires a 65 mm standpipe outlet to be within 45 m of all portions of the heliport or helistop area and be either Class I or III.
 
 905.3.7 Marinas and boatyards. Standpipes in marinas and boatyards shall comply with Chapter 36 of SBC 801.
@@ -1442,7 +1441,7 @@ Hose connections are required for the fire department to make use of the standpi
 
 Because horizontal exits are also primary entrances to the fire floor, Item 2 states that hose connections must also be provided at each horizontal exit. The construction of the fire separation assembly used as the horizontal exit will protect the fire fighters while they are connecting to the standpipe system. The hose
 
-===== Page 0873 =====
+===== Page 0834 =====
 connections are to be located on each side of the horizontal exit to enable fire fighters to be in a protected area, regardless of the location of the fire. The exception acknowledges that there may already be a hose connection in close proximity to the horizontal exit if there is a stairway adjacent to the horizontal exit. The intent is to allow fewer standpipe outlets if the area can be adequately covered by the standpipes in stairways since those are the standpipes typically used by the fire department.
 
 Item 3 states that an exit passageway in a building required to have a standpipe system is typically used as an extension of a required exit stairway. This allows use of the exit passageway for fire-fighting staging operations in the same way as an exit stair. The exception acknowledges that there may already be a hose connection in close proximity to the exit passageway. If there is a stairway containing a hose connection in close proximity to the exit passageway that can meet the 9 m hose stream from a nozzle attached to 30 m of hose, then an additional standpipe is not required. The intent is to allow fewer standpipe outlets if the area can be adequately covered by the standpipes in stairways since those are the standpipes typically used by the fire department.
@@ -1467,7 +1466,7 @@ If the interior exit stairway is not required to have a rated enclosure, such as
 
 905.4.2 Interconnection. In buildings where more than one standpipe is provided, the standpipes shall be interconnected in accordance with NFPA 14.
 
-===== Page 0874 =====
+===== Page 0835 =====
 In cases where there are multiple Class I standpipe risers, the risers must be supplied from and interconnected to a common supply line. The required fire department connection must serve all of the sprinklers or standpipes in the building.
 
 905.5 Location of Class II standpipe hose connections. Class II standpipe hose connections located so that all portions of the building are within 9 m of a nozzle attached to 30 m of hose. Class II standpipe hose connections shall be located where they will have ready access.
@@ -1505,7 +1504,7 @@ As indicated in Section 905.4.2 for Class I standpipe systems, multiple standpip
 
 This section does not require that cabinets be provided to contain fire protection equipment. However, if they are provided, cabinets must be readily visible and accessible at all times. Sections 905.7.1 and 905.7.2 contain additional criteria for the construction and identification of the cabinets. Where cabinets are located in fire-resistance-rated assemblies, the integrity of the assembly must be
 
-===== Page 0875 =====
+===== Page 0836 =====
 maintained. Cabinet design for hose connections, control valves or other devices that require manual operation should be such that there is sufficient clearance between the cabinet body and the device to allow grasping of the device (quite likely with a gloved hand) and prompt operation of it.
 
 905.7.1 Cabinet equipment identification. Cabinets shall be identified in an approved manner by a permanently attached sign with letters not less than 50 mm high in a color that contrasts with the background color, indicating the equipment contained therein.
@@ -1556,7 +1555,7 @@ As stated in Section 3311, at least one standpipe is required during constructio
 
 905.11 Locking standpipe outlet caps. The fire code official is authorized to require locking caps on the outlets on standpipes where the responding fire department carries key wrenches for the removal that are compatible with locking FDC connection caps.
 
-===== Page 0876 =====
+===== Page 0837 =====
 Standpipe connection caps are vulnerable to theft. Vandalism is a concern when trash and debris are introduced into the outlet. This provision, when applied, will require the protected FDC and protected standpipe caps to have a compatible and standard opening mechanism.
 
 ## SECTION 906 PORTABLE FIRE EXTINGUISHERS
@@ -1605,7 +1604,7 @@ Portable fire extinguishers are required in areas containing special hazards, su
 
 Portable fire extinguishers are required in all buildings under construction, except in occupancies in Group R-3. The extinguishers are intended for use by construction personnel to suppress a fire in its incipient stages.
 
-===== Page 0877 =====
+===== Page 0838 =====
 Portable fire extinguishers are also required in laboratories, computer rooms and other workspaces in which fire hazards may exist based on the use of the space. Many of these will be addressed by the required occupancy group criteria or by the specific hazard provisions of Table 906.1. Laboratories, for example, may not be considered Group H, but still use limited amounts of hazardous materials that would make manual means of fire extinguishment desirable.
 
 The exception to Item 1 permits smaller PFE in dwelling units of Group R-2 occupancies instead of larger PFE in the common areas. Under the exception, the installation of 1-A:10-B:C PFE within individual dwelling units allows apartment owners to eliminate their installation in common areas such as corridors, laundry rooms and swimming pool areas. PFE in these areas are susceptible to vandalism or theft. Another issue is that larger PFE are more difficult for the infirm and elderly to safely deploy and operate.
@@ -1628,7 +1627,7 @@ Exceptions:
 
 2. In Group I-3, portable fire extinguishers shall be permitted to be located at staff locations.
 
-===== Page 0878 =====
+===== Page 0839 =====
 NFPA 10 contains minimum requirements for the selection, installation and maintenance of portable fire extinguishers. Portable fire extinguishers are investigated and rated in conformance to NFPA 10 and listed under a variety of standards. Portable fire extinguishers must be labeled and rated for use on fires of the type, severity and hazard class protected.
 
 This section references NFPA 10 for the selection and installation of portable fire extinguishers and states that the code is focused on the initial construction versus long-term maintenance of a building. The maintenance of portable fire extinguishers is dealt with in SBC 801.
@@ -1653,7 +1652,7 @@ Portable fire extinguishers for occupancies involving flammable or combustible l
 
 Class B fires involve flammable and combustible liquids, oil-based paints, solvents, flammable gases and similar materials. Selection of these extinguishers is made based on the depth of the liquid that could become involved in a fire. If the depth is 6.5 mm or less, selection is made using Table 906.3(2). Class B extinguishers for greater liquid depth, characterized in NFPA 10 as “appreciable depth,” must be selected and installed in
 
-===== Page 0879 =====
+===== Page 0840 =====
 accordance with Section 6.3.2 of NFPA 10 [see commentary, Table 906.3(2)].
 
 906.3.3 Class C fire hazards. Portable fire extinguishers for Class C fire hazards shall be selected and placed on the basis of the anticipated Class A or B hazard.
@@ -1679,7 +1678,7 @@ Fire extinguishers must be located in readily accessible locations along normal 
 
 Portable fire extinguishers must be located where they are readily visible at all times. If visual obstruction cannot be avoided, the location of the extinguishers must be marked by
 
-===== Page 0880 =====
+===== Page 0841 =====
 an approved means of identification. This could include additional signage, lights, arrows or other means approved by the fire code official. Unobstructed does not necessarily mean visible from all angles within the space. Often, columns or furnishings may obscure the extinguisher from one direction or another. These are not by themselves obstructions. The intent is that the extinguisher is not hidden but rather can be readily found. If the extinguisher is placed in the wall behind a door, it is clearly obstructed since it cannot be easily viewed. An extinguisher on a wall that is visible from most of the space would be considered unobstructed.
 
 906.7 Hangers and brackets. Hand-held portable fire extinguishers, not housed in cabinets, shall be installed on the hangers or brackets supplied. Hangers or brackets shall be securely anchored to the mounting surface in accordance with the manufacturer's installation instructions.
@@ -1715,7 +1714,7 @@ The clearance between the floor and the bottom of installed hand-held extinguish
 
 Wheeled fire extinguishers consist of a large-capacity (up to several hundred kilograms of agent) fire extinguisher assembly (either stored-pressure or pressure-transfer type) equipped with a carriage and wheels and discharge hose. They are constructed so that one able-bodied person could move the unit to the fire area and begin extinguishment unassisted. Wheeled fire extinguishers are capable of delivering greater flow rates and stream range for various extinguishing agents than hand-held portable fire extinguishers. Wheeled fire extinguishers are generally more effective in high-hazard areas and, as with any extinguisher, must be readily available and stored in an approved location. The wheeled fire extinguisher should be located a safe distance from the hazard area so that it will not become involved in the fire or access to it compromised by a fire. These units are typically found at airport fueling ramps.
 
-===== Page 0881 =====
+===== Page 0842 =====
 refineries, bulk plants and similar locations where high-challenge fires may be encountered. The extinguishing agents available in wheeled units include carbon dioxide, dry chemical, dry powder and foam.
 
 ## SECTION 907 FIRE ALARM AND DETECTION SYSTEMS
@@ -1741,7 +1740,7 @@ At least one major testing agency, Underwriters Laboratories, Inc. (UL), has a p
 
 Another issue that must be considered is the compatibility of the system components as required by NFPA 72. The labeling of system components discussed above should include
 
-===== Page 0882 =====
+===== Page 0843 =====
 any compatibility restrictions for components. Compatibility is primarily an issue of the ability of smoke detectors and fire alarm control panels (FACPs) to function properly when interconnected and affects the two-wire type of smoke detectors, which obtain their operating power over the same pair of wires used to transmit signals to the FACP (the control unit initiating device circuits). Laboratories will test for component compatibility either by actual testing or by reviewing the circuit parameters of both the detector and the FACP. Generally, if both the two-wire detector and the FACP are of the same brand, there should not be a compatibility problem. Nevertheless, the building official must be satisfied that the components are listed as being compatible. Failure to comply with the compatibility requirements of NFPA 72 can lead to system malfunction or failure at a critical time.
 
 907.2 Where required new buildings and structures. An approved fire alarm system installed in accordance with the provisions of this code and NFPA 72 shall be provided in new buildings and structures in accordance with Sections 907.2.1 through 907.2.23 and provide occupant notification in accordance with Section 907.5, unless other requirements are provided by another section of this code.
@@ -1762,7 +1761,7 @@ Fire alarm systems must be installed in accordance with the code and NFPA 72. NF
 
 Note that generally the fire alarm requirements are based on occupancy and not on fire area. Commentary Figure 907.2 contains the conditions that require when either system must be installed in a building. The extent that an alarm system must be installed in a building once it has been determined that such a system is required is based on a several factors. One, if it is the only occupancy in the building, then it would be required throughout the building. Two, if the building is a mixed occupancy, it can either be separated or Nonseparated. If the occupancy is separated in accordance with Section 508.4, then the alarm system is only required within that separated portion of the building. If the building is considered a Nonseparated, mixed occupancy building, then Section 508.3.1 states that the code applies to each portion of the building based on the occupancy classification of that space and that the most restrictive provisions of Chapter 9 shall apply to the building or portion thereof in which the Nonseparated occupancies are located. Therefore, if you have a Group A occupancy in a Nonseparated mixed occupancy (containing other occupancies such as Groups B and M) where
 
-===== Page 0883 =====
+===== Page 0844 =====
 the Group A occupancy exceeds an occupant load of 300, then the entire Nonseparated mixed occupancy would require the alarm system. Note that Section 508.3.1 focuses on each space to determine occupancy and requirements. Once the occupant load is determined, then any requirements, such as fire alarms, would be required throughout.
 
 The code does not address whether a nonseparated mixed occupancy has a completely independent means of egress such as in a strip mall. Additionally, in a building containing primarily Group A occupancies, the code does not clearly address whether such occupancies within a building should be looked at as an aggregate or individual space. The emergency voice/alarm communication requirements in Section 907.2.1.1 provide a criterion of 1,000 or more occupants in a Group A occupancy. A building with multiple Group A occupancies without separation of egress paths would need to be reviewed in aggregate. Fire area separation could not be used to provide separation of occupancies in this case.
@@ -1783,7 +1782,7 @@ Group A occupancies are typically occupied by a significant number of people who
 
 In situations where an assembly area and another occupancy are involved, the code specifies that it is the occupant load "due to the assembly occupancy" that would need to be 300 or more before the manual alarm system is required. For example, if the building is constructed with an assembly occupancy, such as a restaurant, with an occupant load of 250 and an adjacent office area with an occupant load of 100, the assembly space would not require an alarm system because the occupant load "due to the assembly occupancy" is less than 300. This is simply a clarification of the way the provisions were intended to be applied. This would be the intended way to apply the provision whether the building was constructed using the accessory, separated or Nonseparated-occupancy requirements of Chapter 5.
 
-===== Page 0884 =====
+===== Page 0845 =====
 In buildings that contain multiple assembly areas, the second portion of the code text requires that the aggregate occupant load of the assembly areas is used unless the spaces are separated as required for fire areas in Section 707.3.10. Consider two examples to address this portion of the requirements. In a multi-theater complex, the auditoriums are generally not separated from each other by the 2-hour fire-resistance rating that Table 707.3.10 would require; therefore, the aggregate occupant load of all of the assembly spaces would be combined to determine if the occupant load was 300 or more. If it was, then the manual alarm would be required in all of the assembly spaces. As another example, consider a strip mall shopping center with a restaurant at one end of the building with an occupant load of 200 and a different restaurant with an occupant load of 150 at the other end of the building. Even though these are two completely separate establishments and have an amount of retail occupancy between them, the occupant load of the assembly areas does exceed 300. Therefore, unless a 2-hour fire-resistance rated separation complying with Section 707.3.10 is provided somewhere between the two restaurants to separate them into different fire areas, a manual fire alarm would be required in the Group A occupancies. If a complying separation is provided at some point in the building, then each assembly space can be reviewed independently and would not require the installation of the alarm system. Be aware that the separation of assembly spaces or the need to aggregate the occupant loads from them could occur not only on the same floor within a building, but also to assembly uses located on different stories.
 
 The exception allows the omission of manual fire alarm boxes in buildings equipped throughout with an automatic sprinkler system if activation of the sprinkler system will activate the building evacuation alarms associated with the manual fire alarm system. This section also permits assembly type areas in Group E occupancies to comply with Section 907.2.3 instead of the requirements of this section. A typical high school, for example, contains many areas used for assembly purposes such as a gymnasium, cafeteria, auditorium or library; however, they all exist to serve as an educational facility as their main function. The exception does not eliminate the fire alarm system and occupant notification system, but rather permits them to be initiated automatically by the sprinkler waterfall switch(es) instead of by the manual fire alarm boxes. It also reduces the possibility of mischievous or malicious false alarms being turned on by way of manual fire alarm boxes in venues where large numbers of people congregate.
@@ -1799,7 +1798,7 @@ Providing occupant notification in these structures is challenging because of th
 
 Section 1109.2.7.3 sets forth requirements for audible PA systems in stadiums, arenas and grandstands. It requires that equivalent text information be provided to the audience and that the delivery time for these messages be the same as those broadcast from the PA system. The requirements apply to pre-recorded and real-time messages. Section 1109.2.7.3 also requires captioning of
 
-===== Page 0885 =====
+===== Page 0846 =====
 messages in stadiums, arenas and grandstands that have more than 15,000 fixed seats.
 
 Because messages being broadcast can include instructions to building or site occupants explaining the actions they need to take in the event of an emergency, the requirements of NFPA 72 are applicable for captioning systems. Such a system falls within the scope of Chapter 24 of NFPA 72 entitled "Emergency Communication Systems." NFPA 72 defines an emergency communications system (ECS) as a system designed for life safety that indicates the existence of an emergency and communicates the appropriate response and action. The ECS is required to be classified as either a one or two-way path system. It can be within a building or over a wide area or can be targeted to a particular group of recipients. The messages that will be broadcast are based on an emergency response plan developed during a risk analysis by the project stakeholders and is approved by the building official.
@@ -1835,7 +1834,7 @@ The design concept of MNS is relatively new in the design community. Captioning 
 
 3 The fire area contains an ambulatory care facility.
 
-===== Page 0886 =====
+===== Page 0847 =====
 Exception: Manual fire alarm boxes are not required where the building is equipped throughout with an automatic sprinkler system installed in accordance with Section 903.3.1.1 and the occupant notification appliances will activate throughout the notification zones upon sprinkler water flow.
 
 Group B occupancies generally involve individuals or groups of people in separate office areas. As a result, the occupants are not necessarily aware of what is going on in other parts of the building. Group B buildings with large occupant loads, even in single-story buildings or where a substantial number of occupants are above or below the level of exit discharge, increase the difficulty of alerting the occupants of a fire. This is especially true in nonsprinklered buildings with given occupant load thresholds. Group B occupancies include a specific use called ambulatory care facilities, which present a higher level of life hazard than the typical Group B occupancy. The fact that the care recipients of such facilities may be rendered incapable of self-preservation for limited periods of time makes the need for a fire alarm system critical. Section 907.2.2 requires a manual alarm system any time a fire area contains an ambulatory care facility. See the commentary to "Ambulatory care facility" in Section 202 and the commentary to Section 907.2.2.1.
@@ -1862,7 +1861,7 @@ The exception does not eliminate the fire alarm system, but rather permits it to
 
 2. Emergency voice/alarm communication systems meeting the requirements of Section 907.5.2.2 and installed in accordance with Section 907.6 shall not be required in Group E occupancies with occupant loads of 100 or less, provided that activation of the manual fire alarm system
 
-===== Page 0887 =====
+===== Page 0848 =====
 initiates an approved occupant notification signal in accordance with Section 907.5.
 
 3. Manual fire alarm boxes are not required in Group E occupancies where all of the following apply:
@@ -1905,7 +1904,7 @@ Exception 4 allows the omission of the manual fire alarm boxes in Group E occupa
 
 Exception: Manual fire alarm boxes are not required where the building is equipped throughout with an automatic sprinkler system installed in accordance
 
-===== Page 0888 =====
+===== Page 0849 =====
 with Section 903.3.1.1 and the occupant notification appliances will activate throughout the notification zones upon sprinkler water flow.
 
 This section is intended to apply to large multistory manufacturing facilities. For this reason, a manual fire alarm system would be required only if the building were at least two stories in height and had 500 or more occupants above or below the level of exit discharge. An unlimited area, two-story Group F occupancy complying with Section 507.5 of the code would be indicative of an occupancy requiring a manual fire alarm system.
@@ -1934,7 +1933,7 @@ It is not the intent of this section to require a smoke detection system through
 
 Exception 1 reduces the likelihood of accidental or malicious false alarm system activations by manual means by allowing the pull stations to be located in a more controlled
 
-===== Page 0889 =====
+===== Page 0850 =====
 area. It assumes the approved location is always accessible by care providers and within a distance of travel of 60 m.
 
 Exception 2 allows the common practice in Group I occupancies of notifying only the care providers instead of all building occupants in the event of a fire, subject to the approval of the fire code official. In order to have confidence that the actions taken will be appropriate, the code also requires that the responsibilities of the staff be documented in the fire safety and evacuation plan for the facility. These requirements are found in Section 404 of SBC 801. This will increase the likelihood for any staff training to be linked to the allowance of private mode signaling.
@@ -1969,7 +1968,7 @@ As with dwelling units or sleeping units in any occupancy, this section requires
 
 Automatic smoke detection is required in areas permitted to be open to corridors in occupancies classified as Group I-2 Condition 2 and corridors in Group I-2 Condition 1 occupancies (e.g., nursing homes, long-term care facilities and detoxification facilities). In recognition of quick-response sprinkler
 
-===== Page 0890 =====
+===== Page 0851 =====
 technology and the fact that the sprinkler system is electronically supervised, and because the doors to care recipient's sleeping units are continuously supervised by care providers when in the open position, smoke detectors are not required for adequate fire safety in care recipient sleeping units.
 
 In Group I-2 Condition 1 occupancies (nursing homes, long-term care facilities and detoxification facilities), some redundancy is appropriate because such facilities typically have less control over furnishings and personal items, thereby resulting in a less predictable and usually higher fire hazard load than Group I-2 Condition 2 occupancies (hospitals). Also, there is generally less care provider's supervision in these facilities than in other health care facilities and thus less control over care recipient smoking and other fire causes. Therefore, to provide additional protection against fires spreading from the room of origin, smoke detection is required in corridors of nursing homes, long-term care facilities and detoxification facilities.
@@ -1991,7 +1990,7 @@ Because of the evacuation difficulties associated with Group I-3 occupancies and
 
 This section specifies the systems that, upon activation, must initiate the required alarm signal immediately and automatically to the staff so that staff will respond in a timely manner.
 
-===== Page 0891 =====
+===== Page 0852 =====
 907.2.6.3.2 Manual fire alarm boxes. Manual fire alarm boxes are not required to be located in accordance with Section 907.4.2 where the fire alarm boxes are provided at staff attended locations having direct supervision over areas where manual fire alarm boxes have been omitted.
 
 Because of the potential for intentional false alarms and the resulting disruption to the facility, manual fire alarm boxes in Group I-3 occupancies may be either locked or made inaccessible to the occupants.
@@ -2035,7 +2034,7 @@ This section also specifies that the manual fire alarm boxes must, upon activati
 
 The extent of fire alarm application is based on the area in which the Group M occupancy is located. If the building is considered as a separated mixed occupancy, then the fire alarm system is only required in the individual
 
-===== Page 0892 =====
+===== Page 0853 =====
 occupancy in which the occupant load exceeds the threshold quantity. The rest of the building would not require a fire alarm system. This approach is noted in Section 508.4.1, which states that each separated space must comply with the code based on the occupancy classification of that portion of the building. If the Group M occupancy was part of a Nonseparated mixed use building, then the alarm system would be required in the entire building in accordance with Section 508.3.1. The determination as to when such a system is required would be based solely on the Group M occupant load.
 
 Exception 1 recognizes the increased level of fixed automatic protection inherently required in covered mall buildings including an automatic sprinkler system, and, possibly, a smoke control system. Covered mall buildings are also required to contain an emergency voice communication system (see Section 907.2.20).
@@ -2072,7 +2071,7 @@ Exception 1 eliminates the requirement for a manual fire alarm system if the sle
 
 Exception 2 does not omit the fire alarm system but rather permits it to be initiated automatically by sprinkler system waterflow switch(es) in lieu of manual fire alarm boxes. The sprinkler system must activate the occupant notification system and at least one manual fire alarm box shall be installed at an approved location. See
 
-===== Page 0893 =====
+===== Page 0854 =====
 the commentary to Section 907.2 for a discussion of the single manual fire alarm box. The exceptions do not affect the independent provision in Section 907.2.11 for single or multiple-station smoke alarms.
 
 907.2.8.2 Automatic smoke detection system. An automatic smoke detection system that activates the occupant notification system in accordance with Section 907.5 shall be installed throughout all interior corridors serving sleeping units.
@@ -2109,7 +2108,7 @@ Exceptions:
 
 The occupants of Group R-2 occupancies are not considered to be as transient as those of Group R-1, which increases the probability that residents can more readily notify each other of a fire. Therefore, Group R-1 occupancies must have a manual fire alarm system with audible and visual notification appliances subject to the exceptions in Section 907.2.8.1, whereas Group R-2 occupancies are required to have only a manual fire alarm system as stipulated in one of the three listed conditions. The threshold conditions are meant to be applied independently of each other.
 
-===== Page 0894 =====
+===== Page 0855 =====
 Exception 1 eliminates the requirement for a manual fire alarm system if the sleeping units have an exit discharging directly to a public way, exit court or yard. Even though the building may be two stories in height, the sleeping units on each floor must have access directly to an approved exit at grade level. The use of an exterior exit access balcony with exterior stairs serving the second floor does not constitute an exit directly at grade. The minimum 1-hour fire-resistance rating required for adequate separation of the sleeping units must be maintained.
 
 Exception 2 does not omit the fire alarm system but rather permits it to be initiated automatically by sprinkler system water flow switch(es) in lieu of manual fire alarm boxes. The sprinkler system must activate the occupant notification system. This exception does not affect the independent provisions of Section 907.2.11.
@@ -2143,7 +2142,7 @@ An NFPA study on student housing showed 3,300 structural fires in dormitories an
 
 The requirements in this section are very similar to the recommendations of the study done in New York State. It is important to note that the recommendations for that study were specifically aimed at the properties of the colleges and universities, so it was not the
 
-===== Page 0895 =====
+===== Page 0856 =====
 study's intent to cover off-campus housing in this particular regard. There were recommendations for off campus housing, to have annual inspections. This has since been clarified through the code development process and the section now specifically notes that the Group R-2 occupancies are specifically operated by a college or university.
 
 The exception allows for the elimination of the smoke detection system in the specific situation where there are no interior corridors and the occupants essentially exit directly to the outside. The lack of interior corridors and exterior exits reduces the amount of smoke one unit will expose to another. Note that smoke alarms within the units are still required by Section 907.2.10.2. Note also that it is entirely possible that some areas that are required to have smoke detection may have ambient conditions that warrant a different type of alarm-initiating device. Section 907.4.3 addresses this concern.
@@ -2173,7 +2172,7 @@ Because the occupants of a sleeping unit or suite may be asleep and unaware of a
 
 Smoke alarms are required in split-level arrangements, except those that meet the conditions described in Item 3. In accordance with Section 907.2.11.5, all smoke alarms within a sleeping unit or suite must be interconnected so that actuation of one alarm
 
-===== Page 0896 =====
+===== Page 0857 =====
 will actuate all smoke alarms within the sleeping unit or suite.
 
 907.2.11.2 Groups R-2, R-3, R-4 and I-1. Single or multiple-station smoke alarms shall be installed and maintained in Groups R-2, R-3, R-4 and I-1 regardless of occupant load at all of the following locations:
@@ -2212,7 +2211,7 @@ See the commentary to Section 907.2.11.3. Sections 907.2.11.3 and 907.2.11.4 are
 
 The installation of smoke alarms in areas remote from the sleeping area will be of minimal value if the alarm is not heard by the occupants. Interconnection of multiple smoke alarms within an individual dwelling unit or sleeping unit is required in order to alert a
 
-===== Page 0897 =====
+===== Page 0858 =====
 sleeping occupant of a remote fire within the unit before the combustion products reach the smoke alarm in the sleeping area and thus provide additional time for evacuation.
 
 The term “interconnection” refers to either hardwired systems or listed wireless systems. UL has listed smoke detectors that use this technology. It is presumed that on safely evacuating the unit or room of fire origin, an occupant will notify other occupants by actuating the manual fire alarm system or using other available means. Section 907.7.1 addresses the testing of the smoke alarms to demonstrate that interconnection of such smoke alarms is properly functioning.
@@ -2245,7 +2244,7 @@ The approved automatic smoke detection system is required to provide early warni
 
 907.2.12.1 Alarm. Activation of any single smoke detector, the automatic sprinkler system or any other automatic fire detection device shall immediately activate an audible and visible alarm at the building at a constantly attended location from which emergency action can be initiated, including the capability of manual initiation of requirements in Section 907.2.12.2.
 
-===== Page 0898 =====
+===== Page 0859 =====
 On activation of either a smoke detector or other automatic fire detection device or the automatic sprinkler system, an alarm must activate both an audible and visible alarm at a constantly attended location. The staff at the location is expected to be capable of then providing the required egress illumination, stopping the conflicting or confusing sounds and distractions and activating the exit marking required by Section 907.2.12.2. The staff is also expected to be capable of preventing additional people from entering the building.
 
 907.2.12.2 System response. The activation of two or more smoke detectors, a single smoke detector equipped with an alarm verification feature, the automatic sprinkler system or other approved fire detection device shall automatically do all of the following:
@@ -2286,7 +2285,7 @@ Exception 1 addresses airport traffic control towers and is based on the limited
 
 Open parking garages and places of outdoor assembly (Group A-5) are exempted by Exceptions 2 and 3, respectively, because of the free ventilation to the outside that exists in such structures.
 
-===== Page 0899 =====
+===== Page 0860 =====
 In Exception 4, low-hazard special industrial occupancies may be exempted when approved by the fire code official. Such buildings should be evaluated based on the occupant load and the hazards of the occupancy and its contents to determine whether the protection features required by Section 403 of the code are necessary.
 
 Buildings with occupancies in Groups H-1, H-2 and H-3 are excluded from the requirements of this section by Exception 5 because the fire hazard characteristics of these occupancies have not yet been considered in high-rise buildings.
@@ -2321,7 +2320,7 @@ The area that could be served by a 940 liters per second system (approximately 5
 
 Consistent with Section 606.2.3 of SBC 501, return air risers serving two or more stories must have smoke detectors installed at each story. Item 2 allows the use of a single listed
 
-===== Page 0900 =====
+===== Page 0861 =====
 smoke detector in each return air riser in a Group R-1 or R-2 occupancy if the capacity of each riser does not exceed 2360 liters per second and does not serve more than 10 air-inlet openings. This alternative recognizes that it is not as necessary in buildings dedicated to residential occupancies only to monitor the return air from each story prior to intermixing the return air in the common riser.
 
 ## 907.2.13.2 Fire department communication
@@ -2343,7 +2342,7 @@ two stories. A fire alarm system shall be installed in occupancies with an atriu
 
 Buildings containing an atrium that connects more than two stories are to be equipped with a fire alarm system that can be used to notify building occupants to begin evacuating in case of a fire. The other critical part of such fire alarm systems is to activate the smoke control system. The system is to be activated by smoke detection designed and installed in accordance with the rational analysis as required in Section 909.4. More specifically, smoke control systems are engineered systems that are activated by carefully placed and zoned smoke detection. If improperly designed and installed, the system may not be effective. For instance, wrongly placed or inappropriate smoke detection technology may not activate fast enough, and the smoke control system would be overwhelmed. This section goes on to state that the alarm system must be initiated in accordance with Section 907.5, which requires that the alarm system is to be initiated by the sprinkler system and any
 
-===== Page 0901 =====
+===== Page 0862 =====
 automatic or manual fire alarm-initiating devices in the building. It does not intend to require certain features to be installed within the atrium but rather is simply requiring that any such features present initiate the occupant notification system. It would not necessarily be appropriate to also initiate the smoke control system on activation of the alarm system within a building containing an atrium (see Section 909.12.3). The alarm system needs to be carefully zoned in such buildings to avoid an inappropriate activation of the smoke control system from a space not associated with the atrium.
 
 Groups A, E and M must have an emergency voice/alarm communications system that complies with Section 907.5.2.2 because of the number of persons to be evacuated and the lack of familiarity with the location of exits that is typical of occupants in Groups A and M.
@@ -2374,7 +2373,7 @@ As indicated in Section 405.5.2, each compartment of an underground building mus
 
 4 Each connection to a vertical duct or riser serving two or more floors from return air ducts or plenums of heating, ventilating and air-conditioning systems, except that in
 
-===== Page 0902 =====
+===== Page 0863 =====
 Group R occupancies, a listed smoke detector is allowed to be used in each return air riser carrying not more than 2360 Liters per second and serving not more than 10 air-inlet openings.
 
 Automatic smoke detectors are required in certain locations in all underground buildings so that a fire will be detected in its early stages of development. Underground buildings are similar to high-rise buildings in that they present an unusual hazard by being virtually inaccessible to exterior fire department suppression and rescue operations with the increased potential to trap occupants inside the structure. For this reason, the smoke detector location requirements for underground buildings are similar to those in Section 907.2.13.1 for high-rise buildings (see commentary, Section 907.2.13.1).
@@ -2403,7 +2402,7 @@ Exception: Audible appliances shall not be installed within the control tower ca
 
 Airport traffic control towers must be designed to comply with Section 412.2. These structures are unique in that they can be built to excessive heights and are often permitted to have one exit stairway. Section 412.2 requires that airport traffic control towers with an occupied floor more than 10.5 m above fire
 
-===== Page 0903 =====
+===== Page 0864 =====
 department vehicle access be equipped throughout with an automatic sprinkler system. The requirements for detection systems and associated occupant notification are addressed based on whether the airport traffic control tower is equipped throughout with an automatic sprinkler system and whether multiple exits are provided.
 
 The exception recognizes the sensitive nature of the operations that take place in the cab located at the top of the tower and prohibits the installation of audible alarm notification devices there. Notification of occupants within the cab is to be by visual notification appliances only.
@@ -2450,7 +2449,7 @@ Stationary lead-acid battery systems are commonly used for standby power, emerge
 
 907.3 Fire safety functions. Automatic fire detectors utilized for the purpose of performing fire safety functions shall be connected to the building's fire alarm control unit where a fire alarm system is required by Section 907.2. Detectors shall, upon activation, perform the intended function and activate the alarm notification appliances or activate
 
-===== Page 0904 =====
+===== Page 0865 =====
 a visible and audible supervisory signal at a constantly attended location. In buildings not equipped with a fire alarm system, the automatic fire detector shall be powered by normal electrical service and, upon actuation, perform the intended function. The detectors shall be located in accordance with NFPA 72.
 
 When the code requires installation of automatic fire detectors to perform a specific function, such as elevator recall or smokeproof enclosure ventilation, or when detectors are installed to comply with a permitted alternative, such as door-closing devices, these detectors must be connected to the building's automatic fire alarm system if the building is required by the code to have such a system.
@@ -2477,7 +2476,7 @@ Exception 2 recognizes that not all buildings are required to have a fire alarm 
 
 This section alerts the code user to additional requirements in Sections 1010.2.13 and 1010.2.14 that tie the operation of egress doors into the activation of an automatic fire detection system. A smoke or heat detection system is required to unlock delayed egress locks upon activation. The heat detection system can be the sprinkler system. For example, a similar
 
-===== Page 0905 =====
+===== Page 0866 =====
 requirement is found in Section 1010.3.3 that requires horizontal sliding doors used as a component of the means of egress, where required to be rated, to be self-closing or automatic closing upon smoke detection. Also, electrically locked egress doors in occupancies as required by Section 1010.2.13 must be capable of being automatically unlocked by activation of an automatic fire detection system, if one is installed.
 
 907.3.3 Elevator emergency operation. Automatic fire detectors installed for elevator emergency operation shall be installed in accordance with the provisions of ASME A17.1 and NFPA 72.
@@ -2516,7 +2515,7 @@ Manual fire alarm boxes must be located in the path of egress and be readily acc
 
 Manual fire alarm boxes are located near exits so that an adequate number of devices are available in the path of egress to transmit an alarm in a timely manner. These locations also encourage the actuation of a manual fire alarm box on the fire floor prior to entering the stair, resulting in the alarm being received from the actual fire floor and not another floor along the path of egress.
 
-===== Page 0906 =====
+===== Page 0867 =====
 The location also presumes that individuals will be evacuating the area where the fire originated. When evacuation of the fire area is unlikely, consideration could be given to putting manual fire alarm boxes in more convenient places. Examples of such instances would be officer stations in Group I-3 occupancies and care provider's stations in Group I-2 occupancies.
 
 The 60 m exit access travel distance limitation is consistent with the exit access travel distance permitted for most nonsprinklered occupancies. If the 60 m travel distance to a manual fire alarm box is exceeded in a nonsprinklered building, additional manual fire alarm boxes would be required.
@@ -2547,7 +2546,7 @@ This section addresses the concern that manual fire alarm boxes be kept clear an
 
 Smoke detectors must be used, except when ambient conditions would prohibit their use. This section would allow a heat detector to be installed in lieu of a smoke detector in areas where the ambient environment is hostile to smoke detectors and could lead to unwanted
 
-===== Page 0907 =====
+===== Page 0868 =====
 alarm activations. The smoke detector manufacturer's literature will identify the limitations on the use of smoke detectors, including environmental conditions such as humidity, temperature and airflow.
 
 907.4.3.1 Automatic sprinkler system. For conditions other than specific fire safety functions noted in Section 907.3, in areas where ambient conditions prohibit the installation of smoke detectors, an automatic sprinkler system installed in such areas in accordance with Section 903.3.1.1 or 903.3.1.2 and that is connected to the fire alarm system shall be approved as automatic heat detection.
@@ -2578,7 +2577,7 @@ Exceptions:
 
 2. A visible alarm notification appliance installed in a nurses' control station or other continuously attended staff location in a Group I-2 Condition 2 suite shall be an
 
-===== Page 0908 =====
+===== Page 0869 =====
 acceptable alternative to the installation of audible alarm notification appliances throughout a suite or unit or unit in Group I-2 Condition 2 occupancies that are in compliance with Section 907.2.6, Exception 2.
 
 3. Where provided, audible notification appliances located in each enclosed occupant evacuation elevator lobby in accordance with Section 3008.9.1 shall be connected to a separate notification zone for manual paging only.
@@ -2601,7 +2600,7 @@ NFPA 72 requirements for the audible notification appliances are based on if the
 
 907.5.2.1.2 Maximum sound pressure. The total sound pressure level produced by combining the ambient sound pressure level with all audible notification appliances operating shall not exceed 110 dBA at the minimum hearing distance from the audible appliance. Where the average ambient noise is greater than 105 dBA, visible alarm notification
 
-===== Page 0909 =====
+===== Page 0870 =====
 appliances shall be provided in accordance with NFPA 72 and audible alarm notification appliances shall not be required.
 
 In no case may the sound pressure level exceed 110 dBA at the minimum hearing distance from the audible appliance. This is consistent with Americans with Disabilities Act (ADA) requirements. Sound pressures above that level can cause pain or even permanent hearing loss. In such cases, audible alarms are not required to be installed but visual alarms would be necessary to compensate for the lack of audibility.
@@ -2631,7 +2630,7 @@ NFPA 72 requires both the 520 Hz and 3 KHz signal in the sleeping rooms of hotel
 
 907.5.2.2 Emergency voice/alarm communication systems. Emergency voice/alarm
 
-===== Page 0910 =====
+===== Page 0871 =====
 communication systems required by this code shall be designed and installed in accordance with NFPA 72. The operation of any automatic fire detector, sprinkler waterflow device or manual fire alarm box shall automatically sound an alert tone followed by voice instructions giving approved information and directions for a general or staged evacuation in accordance with the building's fire safety and evacuation plans required by Section 404 of SBC 801. In high-rise buildings, the system shall operate on at least the alarming floor, the floor above and the floor below. Speakers shall be provided throughout the building by paging zones. At a minimum, paging zones shall be provided as follows:
 
 1 Elevator groups.
@@ -2661,7 +2660,7 @@ This would include the ability to provide the live voice message at once through
 
 In certain circumstances that should be approved by the fire code officials, the emergency voice/arm communication system could be used to convey information other than fire alarm-related items. This could include severe weather warnings that might require evacuation or relocation, lockdown instructions
 
-===== Page 0911 =====
+===== Page 0872 =====
 (see commentary, Section 404.2.3 of SBC 801) and similar approved messages. In the event of such usage, the system must respond immediately to manual fire alarm box activations.
 
 907.5.2.2.4 Emergency voice/alarm communication captions. Where stadiums, arenas and grandstands have 15,000 fixed seats or more and provide audible public announcements, the emergency/voice alarm communication system shall provide prerecorded or real-time captions. Prerecorded or live emergency captions shall be from an approved location constantly attended by personnel trained to respond to an emergency.
@@ -2692,7 +2691,7 @@ Exception 1 states that visible alarm devices are not required in previously app
 
 In Exception 2, visible alarm devices are not required in exit elements because of the potential distraction during evacuation. Exits, as defined in Chapter 2, could include interior exit stairways or exit passageways but not exit access corridors. In tall buildings, exiting may
 
-===== Page 0912 =====
+===== Page 0873 =====
 be phased based on alarm zone. If the alarm floor and adjacent floors are notified of the emergency but the remainder of the building is not, then a visual device in the stairway would be confusing to those people who may not be coming from the alarm floor.
 
 Previously, some jurisdictions were requiring visible alarm notification appliances to be installed in elevator cars since there was no exception in the code or NFPA 72 to allow omission of this type of notification appliance in elevator cars. Exception 3 eliminates any confusion regarding the need to install visible notification appliances in elevator cars. The rationale for not installing visible notification appliances in elevator cars is the same as for interior exit stairways; high light intensity from these notification appliances may cause confusion and disorientation. Also, elevator passengers are “captive” in that they cannot respond to such devices until the elevator arrives at its destination or is recalled by the Phase I emergency recall feature, which could lead to passenger panic.
@@ -2711,7 +2710,7 @@ The exception allows employee work areas to provide only for spare capacity on n
 
 Fire alarm systems in Group I-1 and R-1 sleeping accommodations must be equipped with visible alarms to the extent stated in Table 907.5.2.3.2. The visible alarm notification devices in these rooms are to be activated by both the required in-room smoke alarm and the building fire alarm system. All visible alarm notification appliances in a building, however, need not be activated by individual room smoke alarms. It is not a requirement that the accessible sleeping units be provided with
 
-===== Page 0913 =====
+===== Page 0874 =====
 visible alarm notification appliances even though some elderly patients or residents may be both mobility and hearing impaired.
 
 This table specifies the minimum number of sleeping units that are to be equipped with visible and audible alarms. The numbers are based on the total number of sleeping accommodations in the facility. The requirements in this table are intended to be consistent with the ADASAD.
@@ -2745,7 +2744,7 @@ In terms of the specific capability requirements, this section provides directio
 
 It is important to remember that the location of visible notification devices, if installed, are driven by the requirements of NFPA 72, which
 
-===== Page 0914 =====
+===== Page 0875 =====
 may vary the approach taken based on the configuration of the space.
 
 907.6 Installation and monitoring. A fire alarm system shall be installed and monitored in accordance with Sections 907.6.1 through 907.6.6.3 and NFPA 72.
@@ -2782,7 +2781,7 @@ This section allows the building official the flexibility to not require individ
 
 The 2100 m² limitation noted in Exception 1 relates to the size of a typical fire alarm zone (see Section 907.6.4) and represents a small building. Exception 2 addresses manual fire alarm systems in which the location of initiation may not be an indicator of where the fire actually is or an automatic sprinkler waterflow alarm initiating device that could be announcing an entire building, along with a very limited number of other alarm initiating devices. Exception 3 recognizes that some devices will not work with this requirement. Finally, Exception 4 provides flexibility to existing system replacement. Replacement should be encouraged and requiring identification of alarm-initiating device locations is considered onerous.
 
-===== Page 0915 =====
+===== Page 0876 =====
 907.6.3.1 Annunciation. The initiating device status shall be annunciated at an approved on-site location.
 
 This section specifically notes that the alarm-initiating device status of trouble versus alarm needs to be provided in an approved location to enable rapid identification of problematic devices or alarm conditions by first responders.
@@ -2820,7 +2819,7 @@ Automatic fire detectors, especially smoke detectors, require periodic cleaning 
 
 907.6.6 Monitoring. Fire alarm systems required by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or by SBC 801 shall be monitored by this chapter or
 
-===== Page 0916 =====
+===== Page 0877 =====
 2 Smoke detectors in Group I-3 occupancies.
 
 3 Automatic sprinkler systems in one-and two-family dwellings.
@@ -2853,7 +2852,7 @@ NFPA 72 contains specific acceptance test procedures. Additional guidance on per
 
 To determine that smoke alarms have been properly installed and are ready to function as intended, they must be actuated during an acceptance test. The test also confirms that interconnected detectors will operate simultaneously as required. The responsibility for conducting the acceptance tests rests with the owner's or the owner representative as stated in Section 901.5.
 
-===== Page 0917 =====
+===== Page 0878 =====
 907.7.2 Record of completion. A record of completion in accordance with NFPA 72 verifying that the system has been installed and tested in accordance with the approved plans and specifications shall be provided.
 
 In accordance with NFPA 72, this section requires a written statement from the installing contractor that the fire alarm system has been tested and installed in compliance with the approved plans and the manufacturer's specifications. Any deviations from the approved plans or the applicable provisions of NFPA 72 are to be noted in the record of completion.
@@ -2888,7 +2887,7 @@ This section provides the requirement for how an emergency alarm system is to in
 
 909.1 Scope and purpose. This section applies to mechanical or passive smoke control systems where they are required by other provisions of this code. The purpose of this section is to establish minimum requirements for the design, installation and
 
-===== Page 0918 =====
+===== Page 0879 =====
 acceptance testing of smoke control systems that are intended to provide a tenable environment for the evacuation or relocation of occupants. These provisions are not intended for the preservation of contents, the timely restoration of operations or for assistance in fire suppression or overhaul activities. Smoke control systems regulated by this section serve a different purpose than the smoke and heat removal provisions found in Section 910. Mechanical smoke control systems shall not be considered exhaust systems under Chapter 5 of SBC 501.
 
 This section is clarifying the intent of smoke control provisions, which is to provide a tenable environment to occupants during evacuation and relocation and not to protect the contents, enable timely restoration of operations or facilitate fire suppression and overhaul activities. It should also be understood that a smoke control system cannot maintain tenable conditions within the immediate area of fire origin. There are provisions for high-rise buildings in Section 403.4.7 that are focused on the removal of smoke for post-fire and overhaul operations, which is very different than the smoke control provisions in Section 909. Another element addressed in this section is that smoke control systems serve a different purpose than smoke and heat vents (see Section 910). This eliminates any confusion that smoke and heat vents can be used as a substitution for smoke control. Additionally, a clarification is provided to note that smoke control systems are not considered an exhaust system in accordance with Chapter 5 of SBC 501. This is because such systems are unique in their operation and are not necessarily designed to exhaust smoke but are focused on tenability for occupants during egress. It should be noted that the smoke control provisions are duplicated in Chapter 5 of SBC 501.
@@ -2903,7 +2902,7 @@ management is required (see Section 408.9). Over time, smoke control provisions 
 
 Smoke control systems can be either passive or active. Active systems are sometimes referred to as mechanical. Passive smoke control systems take advantage of smoke barriers surrounding the zone in which the fire event occurs or high bay areas that act as reservoirs to control the movement of smoke to other areas of the building. Active systems utilize pressure differences to contain smoke within the event zone or exhaust flow rates sufficient to slow the descent of the upper-level smoke accumulation to some predetermined position above necessary means of egress paths through the zone of fire origin. On rare occasions, there is also a possibility of controlling the movement of smoke horizontally by opposed airflow.
 
-===== Page 0919 =====
+===== Page 0880 =====
 Essentially, there are three methods of mechanical or active smoke control that can be used separately or in combination within a design: pressurization, exhaust and opposed airflow.
 
 Of course, all of these active approaches can be used in combination with the passive method.
@@ -2924,7 +2923,7 @@ ICC's A Guide to Smoke Control in the 2006 IBC also provides guidance on design 
 
 909.3 Special inspection and test requirements. In addition to the ordinary inspection and test requirements that buildings, structures and parts thereof are required to undergo, smoke control systems subject to the provisions of Section 909 shall undergo special inspections and tests sufficient to verify the proper commissioning of the smoke control design in its final installed condition. The design submission accompanying the construction documents shall clearly detail procedures and methods to be used and the items subject to such inspections and tests. Such commissioning shall be in accordance with generally accepted engineering practice and, where possible, based on published standards for the
 
-===== Page 0920 =====
+===== Page 0881 =====
 particular testing involved. The special inspections and tests required by this section shall be conducted under the same terms in Section 1704.
 
 Because of the complexity and uniqueness of each design, special inspection and testing must be conducted. The designer needs to provide specific recommendations for special inspection and testing within his or her documentation. In fact, the code specifies in Chapter 17 that special inspection agencies for smoke control have expertise in fire protection engineering, mechanical engineering and certification as air balancers. Since the designs are unique to each building, there probably will not be a generic approach available to inspect and test such systems. The designer can and should, however, use any available published standards or guides when developing the special inspection and testing requirements for that particular design. ICC's A Guide to Smoke Control in the 2006 IBC provides some background on such inspections. Also, ASHRAE Guideline 5 is a good starting place, but only as a general outline. In addition, NFPA 92 also has extensive testing, documentation and maintenance requirements that may be a good resource. NFPA 92 is referenced in Sections 909.7 and 909.8 for the design of smoke control systems using the airflow method and exhaust method. Each system will require a unique commissioning plan that can be developed only after careful and thoughtful examination of the final design and all of its components and interrelationships. Generally, these provisions may be included in design standards or engineering guides.
@@ -2943,7 +2942,7 @@ This section requires that the design account for the effect temperature may hav
 
 When using the pressurization method, the expansion of hot gases needs to be accounted for, since it will take a larger volume of air to
 
-===== Page 0921 =====
+===== Page 0882 =====
 create the necessary pressure differences to maintain the area of fire origin in negative pressure. The expansion of the gases has the effect of pushing the hot gases out of the area of fire origin. Since sprinklers will tend to cool the gases, the effect of expansion is lower. The pressure difference required in Section 909.6.1 is specifically based on a sprinkler building. If the building is nonsprinklered, higher pressure differences may be required. The minimum pressure difference for certain unsprinklered ceiling height buildings is as follows:
 
 <table>Ceiling height (mm)Minimum difference, Papressure270025450035640045</table>
@@ -2965,7 +2964,7 @@ This section is focused on properly protecting equipment from weather conditions
 
 The intent of the smoke control provisions is to provide a tenable environment for occupants to either evacuate or relocate to a safe place. Evacuation and relocation activities include a pre-evacuation period (notifying occupants, seeking information, decision time, preparing to evacuate) and the movement period. In order to achieve this goal, the code has established 20 minutes or 1.5 times the calculated egress time, whichever is greater, as a minimum time for evacuation or relocation. Basically, this allows a designer to undertake an analysis to more closely determine the necessary time required. The code provides a safety factor of 1.5 times the egress time to account for uncertainty related to human behavior. It is stressed that the 20-minute duration as well as the calculated egress time, whichever approach is chosen, begins after the detection of the fire event and notification to the
 
-===== Page 0922 =====
+===== Page 0883 =====
 building occupants to evacuate have occurred, since occupants need to be alerted before evacuation can happen. The calculation of evacuation time needs to include delays with notification and the start of evacuation (i.e., pre-evacuation time). It is stressed that the code states 20 minutes or 1.5 times the egress time, whichever is greater (i.e., 20 minutes is a minimum). Egress of occupants can be addressed through hand calculations or through the use of computerized evacuation models. Some of the more advanced models can address a variety of factors, including the building layout, different sizes of people, different movement speeds and different egress paths available. With these types of models, the actual time can be even more precisely calculated. Of course, it is cautioned that in many cases these models provide the optimal time for egress. The safety factor of 1.5 within the code is intended to address many of these uncertainties.
 
 Note that this section applies to all types of smoke control designed in accordance with Section 909. Also, most smoke control systems will typically have the ability to run for much longer than 20 minutes as they are on standby power and may be able to continue to achieve the tenability goals.
@@ -3002,7 +3001,7 @@ Part of the strategy of smoke control systems, particularly smoke control system
 
 It is impossible for walls and floors to be constructed that are completely free from openings that may allow the migration of
 
-===== Page 0923 =====
+===== Page 0884 =====
 smoke; therefore, leakage needs to be compensated for within the design by calculating the leakage area of walls, ceilings and floors. The factors provided in Section 909.5, which originate from ASHRAE's provisions on leaky buildings, are used to calculate the total leakage area. The total leakage area is then used in the design process to determine the proper amount of air to create the required pressure differences across these surfaces that form smoke zones. Additionally, Section 909.5 provides ratios to determine the maximum allowable leakage in walls, interior exit stairways, shafts, floors and roofs. These leakage areas are critical in determining whether the proper pressure differences are provided when utilizing the pressurization method of smoke control. Pressure differences will decrease as the openings get larger.
 
 909.5.2 Testing of leakage area. Compliance with the maximum total leakage area shall be determined by achieving the minimum air pressure difference across the barrier with the system in the smoke control mode for mechanical smoke control systems utilizing the pressurization method. Compliance with the maximum total leakage area of passive smoke control systems shall be verified through methods such as door fan testing or other methods, as approved by the building official.
@@ -3031,7 +3030,7 @@ In terms of actual opening protection, Section 909.5.2 is simply referring the u
 
 There are several exceptions to this particular section. Exception 1 is specifically for passive systems. Passive systems, as noted, are systems in which there is no use of mechanical systems. Instead, the system operates primarily upon the configuration of barriers and layout of the building to provide smoke control.
 
-===== Page 0924 =====
+===== Page 0885 =====
 Passive systems can use spot-type detectors to close doors that constitute portions of a smoke barrier. Essentially, this means a full fire alarm system would not be required. Instead, single station detectors would be allowed to close the doors. Such doors would need to fail in the closed position if power is lost. The specifics as to approved devices would be found in NFPA 72.
 
 Exception 2 is based on the fact that some systems take advantage of the opposed airflow method such that smoke is prevented from migrating past the doors. Therefore, since the design already accounts for potential smoke migration at these openings through the use of air movement, it is unnecessary to require the barrier to be closed.
@@ -3054,7 +3053,7 @@ Another factor that adds to the reliability of smoke barriers is the protection 
 
 It should be noted that a smoke damper works differently than a fire damper. Fire dampers
 
-===== Page 0925 =====
+===== Page 0886 =====
 react to heat via a fusible link, while smoke dampers activate upon the detection of smoke. The smoke dampers used should be rated as Class II, 121°C. The class of the smoke damper refers to its level of performance relative to leakage. The temperature rating is related to its ability to withstand the heat of smoke resulting from a fire. It should be noted that although smoke barriers are only required to utilize smoke dampers, there may be many instances where a fire damper is also required. For instance, the smoke barrier may also be used as a fire barrier. Also, Section 717.5.3 would require penetration of shafts to contain both a smoke damper and a fire damper. Therefore, in some cases both a smoke damper and fire damper would be required. There are listings specific to combination smoke and fire dampers. Section 717.5.3, Exception 1.3 recognizes that dampers may inhibit the performance of a smoke control system. This exception allows duct penetrations without dampers if they will inhibit the performance of the smoke control system. More specific requirements about dampers can be found in Chapter 7 of this code and Chapter 6 of SBC 501.
 
 909.6 Pressurization method. The primary mechanical means of controlling smoke shall be by pressure differences across smoke barriers. Maintenance of a tenable environment is not required in the smoke control zone of fire origin.
@@ -3073,7 +3072,7 @@ In summary, the pressurization method is used in two ways. The first is through 
 
 In buildings permitted to be other than fully sprinkled, the smoke control system shall be designed to achieve pressure differences not less
 
-===== Page 0926 =====
+===== Page 0887 =====
 than two times the maximum calculated pressure difference produced by the design fire.
 
 The minimum pressure difference is established as 12 Pa in fully sprinkled buildings. This particular criterion is related to the pressures needed to overcome buoyancy and the pressures generated by the fire, which include expansion. This particular criterion is based on a sprinkled building. The pressure difference would need to be higher in a building that is not sprinkled. Additionally, the pressure difference needs to be provided based on the possible stack and wind effects present.
@@ -3120,7 +3119,7 @@ This method is allowed only where approved by the building official. As the titl
 
 909.7.1 Prohibited conditions. This method shall not be employed where either the quantity of air or the velocity of the airflow will adversely affect
 
-===== Page 0927 =====
+===== Page 0888 =====
 other portions of the smoke control system, unduly intensify the fire, disrupt plume dynamics or interfere with exiting. Airflow toward the fire shall not exceed 1.02 m/s. Where the calculated airflow exceeds this limit, the airflow method shall not be used.
 
 The airflow method has a limitation on maximum velocity. This limitation is because air may distort the flame and cause additional entrainment and turbulence; therefore, having a high velocity of air entering the zone of fire origin has the potential of increasing the amount of smoke produced. The velocity may also interact with other portions of the smoke control design. For instance, the pressure differences in other areas of the building may be altered, which may exceed the limitations of Sections 909.6.1 and 909.6.2. This section requires that when a velocity of over 1.02 m/s is calculated at the design fire, the airflow method is not allowed. The solution may result in requiring a barrier such as a wall or door. If the airflow design method is chosen to protect areas communicating with an atrium, the air added to the smoke layer needs to be accounted for in the exhaust rate.
@@ -3149,7 +3148,7 @@ Benefits—More realistic understanding of smoke movement in spaces with unusual
 
 In terms of computer models, as noted, there are essentially two methods that include zone models and CFD models. Generally, zone models are based on the unifying assumption that in any compartment where the effects of the fire are present, there are distinct control volumes (hot upper layer, cool lower layer). In real life, such distinct layers do not exist. An example of a zone model used in such applications include the Consolidated Model of Fire Growth and Smoke Transport (CFAST). See Chapter 31 of the SFPE Handbook of Fire Protection Engineering, 5th edition for further information on zone models. CFD models take this much further and actually divide the space into thousands or millions of interconnected "control volumes" ("three-dimensional cells" or "fields"). The model then yields time-varying predictions of temperature, gas velocity, gas species concentrations, etc. in each individual cell and how it interacts with those adjacent to it. The use of such models becomes more
 
-===== Page 0928 =====
+===== Page 0889 =====
 accurate with more numerous and smaller cells, but the computing power and expertise required is much higher than for zone models. See Chapter 32 of the SFPE Handbook of Fire Protection Engineering, 5th edition for further information of CFD models. As noted, the use of either type of model can be advantageous, but such use must be undertaken by someone qualified. Proper review and verification of the input and output is critical. As stated in the SFPE Engineering Guide, Guidelines for Substantiating a Fire Model for a Given Application, determining the suitability of a fire model is part of a five-step process that includes:
 
 1 Defining the problem of interest.
@@ -3178,7 +3177,7 @@ Equipment and controls would be part of the design; therefore, related provision
 
 909.8.1 Smoke layer. The height of the lowest horizontal surface of the smoke layer interface shall be maintained not less than 1.8 m above a walking
 
-===== Page 0929 =====
+===== Page 0890 =====
 surface that forms a portion of a required egress system within the smoke zone.
 
 The design condition to be used when applying NFPA 92 is to maintain the smoke layer interface at least 1.8 m above any walking surface that is considered part of the required egress within the particular smoke zone, such as an atrium, for 20 minutes or 1.5 times the calculated egress time (see Section 909.4.6). Chapter 10 considers the majority of occupiable space as part of the means of egress system. Also keep in mind that the criteria of 1.8 m does not apply just to the main floor surface of the mall or atrium but to any level where occupants may be exposed (for example, balconies) [see Commentary Figure 909.8.1(1)].
@@ -3203,7 +3202,7 @@ Note that the response time of the system components (detection, activation, ram
 
 Estimating the design fire is the most critical element in the smoke control system design; several design fire types and/or locations should be considered in the design of most systems. The fire is what produces the smoke to be controlled by the system; thus, the size of the fire directly impacts the quantity of smoke being produced. This section ensures that the design fire be determined through a rational analysis by a registered design professional with knowledge in this area. Such professionals should have experience in the area of fire dynamics, fire engineering and general building design, including mechanical systems. When determining the design fire, the designer should work with various stakeholders to determine the types of hazards and combustible materials (fire scenarios) on a permanent as well as temporary basis (i.e., Christmas/holiday decorative materials or scenery, temporary art exhibits) that may be present throughout the use of the building once occupied. Fire scenarios describe a sequence
 
-===== Page 0930 =====
+===== Page 0891 =====
 of possible events and set of conditions that describe the development of fire and the spread of combustion products throughout a building or part of a building. Those hazards then need to be translated to potential design fires to be used when determining the smoke layer interface height for the duration as determined by 909.4.6. See the commentary for Section 909.9.3 for potential sources when determining design fires.
 
 This section also does not mandate the type of fire (i.e., steady versus unsteady). A steady fire assumes a constant heat release rate over a period of time, where unsteady fires do not. An unsteady fire includes the growth and decay phases of the fire, as well as the peak heat release rate. An unsteady fire will hit a peak heat release rate when burning in the open, like an axisymmetric fire. An unsteady fire is a more realistic view of how fires actually burn. It should be noted that fires can be a combination of unsteady and steady fires when sufficient fuel is available. In other words, the fire initially grows (unsteady) then reaches a steady state and burns for some time at a particular heat release rate before decay occurs.
@@ -3237,7 +3236,7 @@ This section stresses that data obtained for use in a rational analysis need to 
 
 This section raises a few questions regarding activation of sprinklers and their impact on the fire both in terms of their ability to “control” as well as “extinguish” a fire. The first is concerning an assumption that sprinklers will immediately control the fire as soon as they are activated (i.e., control results in limiting further growth and maintaining the heat release rate at approximately the same fire size as when the sprinklers activated). This assumption may be true in some cases, but for high ceilings, the sprinkler may not activate or may be ineffective. Sprinklers may be ineffective in high spaces, since by the time they are activated, the fire is too large to control.
 
-===== Page 0931 =====
+===== Page 0892 =====
 Essentially, the fire plume may push away and evaporate the water before it actually reaches the seat of the fire. In addition, the fire may be shielded from sprinkler spray so that insufficient quantities of water reach the fuel. These are common problems with high-piled storage as well as other fires, including retail, and has been shown in actual tests. Also, if the fire becomes too large before the sprinklers are activated, the available water supply and pressure for the system may be compromised. Additionally, based on the layout of the room and the movement of the fire effluents, the wrong sprinklers could be activated, which leads to a larger fire size and depletion of the available water supply and pressure.
 
 Another issue is whether the sprinklers "control" or "extinguish" the fire. Typical sprinklers are assumed only to control fires as opposed to extinguishing them. Sprinklers may be able to extinguish the fire, but it should not automatically be assumed. A fire that is controlled will achieve steady state and maintain a certain fire size, which is very different from a fire that is actually extinguished.
@@ -3271,7 +3270,7 @@ Fans used for smoke control systems must be able to tolerate the possible elevat
 
 909.10.2 Ducts. Duct materials and joints shall be capable of withstanding the probable temperatures and pressures to which they are exposed as determined in accordance with Section 909.10.1. Ducts shall be constructed and supported in accordance with SBC 501. Ducts shall be leak tested to 1.5 times the maximum design pressure in accordance with nationally accepted practices. Measured leakage shall not exceed 5 percent of design flow. Results of such testing shall be a part of the documentation procedure. Ducts shall be
 
-===== Page 0932 =====
+===== Page 0893 =====
 supported directly from fire-resistance-rated structural elements of the building by substantial, noncombustible supports.
 
 Exception: Flexible connections, for the purpose of vibration isolation, complying with SBC 501 and that are constructed of approved fire-resistance-rated materials.
@@ -3291,7 +3290,7 @@ This section addresses the reliability of any dampers used within a smoke contro
 
 Another factor to take into account, with regard to timing of the system, is the fact that some dampers react more quickly than others, simply due to the particular smoke damper characteristics. Additionally, during the commissioning of the system, the damper is going to be exposed to many repetitions.
 
-===== Page 0933 =====
+===== Page 0894 =====
 These repetitions need to be accounted for in the overall reliability of the system.
 
 909.10.5 Fans. In addition to other requirements, belt-driven fans shall have 1.5 times the number of belts required for the design duty, with the minimum number of belts being two. Fans shall be selected for stable performance based on normal temperature and, where applicable, elevated temperature. Calculations and manufacturer's fan curves shall be part of the documentation procedures. Fans shall be supported and restrained by noncombustible devices in accordance with the requirements of Chapter 16.
@@ -3320,7 +3319,7 @@ With regard to components sensitive to power surges, they need to be provided wi
 
 909.12 Detection and control systems. Fire detection systems providing control input or output
 
-===== Page 0934 =====
+===== Page 0895 =====
 signals to mechanical smoke control systems or elements thereof shall comply with the requirements of Section 907. Such systems shall be equipped with a control unit complying with UL 864 and listed as smoke control equipment.
 
 This section is focused on proper monitoring of the fire detection systems that activate the smoke control system through compliance with Section 907 and UL 864. This requires a specific listing of the fire alarm control unit as smoke control equipment. UL 864 has a subcategory (UUKL) specific to fire alarm control panels for smoke control system applications.
@@ -3348,7 +3347,7 @@ It should be noted that electrical monitoring of the control components is not r
 
 Also, the fact that a smoke control system is non-dedicated (integrated with an HVAC system) does not mean that it is automatically being tested on a daily basis. It is cautioned that simply depending on occupant discomfort, for example, is sometimes an insufficient indicator of a fully functioning smoke control system. There may be various modes in which the HVAC system could operate that may not exercise the smoke control features and the sequence in which the system should operate. An example is an air-conditioning system operating only in full recirculating mode versus exhaust mode. This failure will likely not affect occupants and will not exercise the exhaust function. Plus, doors, which may be part of the smoke barrier, may not need to be closed in normal building operations but would need to be closed during smoke control system operation. This is why this section does not necessarily differentiate between dedicated and non-dedicated smoke control systems and requires the system components to be tested. It is important to note that this weekly test sequence is not an actual smoke event and is only intended to activate the system to ensure that the components are working correctly.
 
-===== Page 0935 =====
+===== Page 0896 =====
 The exception addresses the impracticality of requiring a weekly test for many buildings. For many systems, the weekly test requires the introduction of untreated air into the smoke zone. This can be impractical in areas with cold or hot climates and for buildings that require close control of temperature and humidity, such as art museums and similar facilities. The introduction of the untreated air can also result in wasting energy to reheat, recool, humidify, or dehumidify the smoke control zone.
 
 The intent of the exception is to provide means to verify that the required systems will be available when needed. The code requires control units to comply with UL 864, thus all components of the control system will be supervised. The exception includes requirements for verification of the power downstream of all disconnects, such as power breakers, power disconnects, automatic transfer switches, motor starters, and motor controls. This will provide reasonable assurance that power will be available for all smoke control components, such as fans, dampers, doors, and windows. The exception also adds the semi-annual requirement for a complete system test by reference to SBC 801 Section 909.20.7. This allows the building owner to schedule complete system testing on days that will reduce the impact to the building and energy needs. The combination of additional supervision and additional testing provides a reasonable alternative to weekly testing.
@@ -3373,7 +3372,7 @@ This section recognizes that a passive system does not address smoke containment
 
 When automatic activation is required, it must be accomplished by a properly zoned automatic sprinkler system and, if the engineering analysis requires them, smoke detectors. Manual control for the fire department needs to be provided. An important point with this particular requirement is that smoke control systems are engineered systems and a prescribed smoke detection system may not fit the needs of the specific design. Other types of detectors, such as beam detectors (within an atrium), may be used and could be more useful and more practical from a maintenance standpoint. Also, it may not be practical or appropriate for the building's fire alarm system to activate such systems, as it
 
-===== Page 0936 =====
+===== Page 0897 =====
 may alter the effectiveness of the system by pulling smoke through the building versus removing or containing the smoke. For example, a building with an atrium may have several floors below the space. If a fire occurs in one of the floors not associated with the atrium, the atrium smoke control system could possibly pull smoke throughout the building if the detection is zoned incorrectly.
 
 909.13 Control air tubing. Control air tubing shall be of sufficient size to meet the required response times. Tubing shall be flushed clean and dry prior to final connections and shall be adequately supported and protected from damage. Tubing passing through concrete or masonry shall be sleeved and protected from abrasion and electrolytic action.
@@ -3405,7 +3404,7 @@ As part of the acceptance testing of the smoke control system, the control air t
 
 This section requires that all portions of the fire detection system that activate the smoke control system be marked and identified appropriately. This includes all applicable fire alarm-initiating devices, the respective junction boxes, all data-gathering panels and fire alarm control panels. Additionally, all components of the smoke control system, which are not considered a fire detection system, are required to be properly identified and marked. This would include all applicable junction
 
-===== Page 0937 =====
+===== Page 0898 =====
 boxes, control tubing, temperature control modules, relays, damper sensors, automatic door sensors and air movement sensors.
 
 909.15 Control diagrams. Identical control diagrams showing all devices in the system and identifying their location and function shall be maintained current and kept on file with the building official, the fire department and in the fire command center in a format and manner approved by the fire chief.
@@ -3428,7 +3427,7 @@ One of the elements that makes a smoke control system effective is that its acti
 
 This section denotes what should be displayed on the control panel. The display is required to include all fans, an indication of the direction of airflow and the relationship of the components. Also, status lights are required, and this section sets out specific standardized colors to indicate normal status, closed status, open status and fault status. A standardized approach
 
-===== Page 0938 =====
+===== Page 0899 =====
 increases the likelihood that the fire department will be able to quickly become familiar with a system. Since the fire department has the ability to override the automatic functions of the system, this information is critical.
 
 909.16.2 Smoke control panel. The fire fighter's control panel shall provide control capability over the complete smoke control system equipment within the building as follows:
@@ -3458,7 +3457,7 @@ Exception: Power disconnects required by NFPA 70 (or its equivalent in SBC 401).
 
 This section clarifies that when a component of the system is placed in an on-off or open-close configuration, no other control point in the building, whether automatic or manual, can override the action established in the fire command center. If a system component is configured in auto mode, it can be controlled from locations within the building beyond the fire command center. Some controls are
 
-===== Page 0939 =====
+===== Page 0900 =====
 specifically designed to only allow an action from the fire command center.
 
 909.17 System response time. Smoke-control system activation shall be initiated immediately after receipt of an appropriate automatic or manual activation command. Smoke control systems shall activate individual components (such as dampers and fans) in the sequence necessary to prevent physical damage to the fans, dampers, ducts and other equipment. For purposes of smoke control, the fire fighter's control panel response time shall be the same for automatic or manual smoke control action initiated from any other building control point. The total response time, including that necessary for detection, shutdown of operating equipment and smoke control system startup, shall allow for full operational mode to be achieved before the conditions in the space exceed the design smoke condition. Upon receipt of an alarm condition at the fire alarm control panel, fans, dampers and automatic doors shall have achieved their proper operating state and the final status shall be indicated at the smoke control panel within 90 seconds. The system response time for each component and their sequential relationships shall be detailed in the required rational analysis and verification of their installed condition reported in the required final report.
@@ -3483,7 +3482,7 @@ This section requires ducts that are part of the smoke control system to be test
 
 909.18.3 Dampers. Dampers shall be tested for function in their installed condition.
 
-===== Page 0940 =====
+===== Page 0901 =====
 This section notes that all dampers need to be inspected to meet the function for which they are installed. For instance, a damper that is to be open when the system is in smoke control mode should be verified to be open when testing the system. Also, a damper may have a specific timing associated with its operation that would need to be verified through testing.
 
 909.18.4 Inlets and outlets. Inlets and outlets shall be read using generally accepted practices to determine air quantities.
@@ -3521,7 +3520,7 @@ Special inspections need to occur at two different stages during construction to
 
 The second round of testing occurs just prior to occupancy. The testing includes the verification of pressure differences across smoke barriers, as required in Sections 909.5.2 and 909.18.6, the verification of appropriate volumes of airflow as noted in the design, and finally the verification of the appropriate operation of the detection and control mechanisms as required in Sections 909.18.1 and 909.18.7. These tests need to occur just prior to occupancy, since the test results will more clearly represent actual conditions. This also makes a strong design and quality assurance during construction critical, as it is very costly and difficult in most cases to make
 
-===== Page 0941 =====
+===== Page 0902 =====
 changes at this stage. Note that the test does not actually place smoke into the space demonstrate or the smoke layer interface location. Instead, the testing is focused on all of the elements of the design such as airflow and duct closure as prescribed by the specific design.
 
 909.18.8.2 Qualifications. Approved agencies for smoke control testing shall have expertise in fire protection engineering, mechanical engineering and certification as air balancers.
@@ -3547,7 +3546,7 @@ This section stipulates that the certificate of occupancy cannot be issued unles
 
 909.20 Smokeproof enclosures. Where required by Section 1023.12, a smokeproof enclosure shall
 
-===== Page 0942 =====
+===== Page 0903 =====
 be constructed in accordance with this section. A smokeproof enclosure shall consist of an interior exit stairway or ramp that is enclosed in accordance with the applicable provisions of Section 1023 and an open exterior balcony, ventilated vestibule or pressurized stair and pressurized entrance vestibule meeting the requirements of this section. Where access to the roof is required by SBC 801, such access shall be from the smokeproof enclosure where a smokeproof enclosure is required.
 
 In a building that serves stories where the floor surface is located more than 23 m above the level of fire department access or more than 9 m below the level of exit discharge stairways, either a smokeproof enclosure or a pressurized stairway is required.
@@ -3573,7 +3572,7 @@ In order to maintain the separation between the smokeproof enclosure and the res
 
 Smoke and hot gases generated by fire may enter smokeproof enclosures through the
 
-===== Page 0943 =====
+===== Page 0904 =====
 doorways. This section provides for the diffusion of smoke and gases to the outside of the building by means of unenclosed openings to the outside.
 
 909.20.3.1 Balcony doors. Where access to the stairway or ramp is by way of an open exterior balcony, the door assembly into the enclosure shall be a fire door assembly in accordance with Section 716.
@@ -3603,7 +3602,7 @@ The entry from a vestibule into the stairway requires a 20-minute fire-protectio
 
 909.20.4.2 Vestibule ventilation. The vestibule shall be supplied with not less than one air change per minute and the exhaust shall be not less than 150 percent of supply. Supply air shall enter, and exhaust air shall discharge from the vestibule through separate, tightly constructed ducts used only for that purpose. Supply air shall enter the vestibule within 150 mm of the floor level. The top of the exhaust register shall be located at the top of the smoke trap but not more than 150 mm down from the top of the trap and shall be entirely within the smoke trap area. Doors in the open position shall
 
-===== Page 0944 =====
+===== Page 0905 =====
 not obstruct duct openings. Duct openings with controlling dampers are permitted where necessary to meet the design requirements, but dampers are not otherwise required.
 
 This section provides the basic criteria for the mechanical ventilation of the vestibule during a fire situation. Such ventilation is required to be activated via a smoke detector in accordance with Section 909.20.7. The basic requirements are for one air change per minute within the vestibule. Also the exhaust is required to be 150 percent of the supply. The exhaust is required to exceed the supply so that air will not be pushed into the stairway due to a positive pressure being created within the vestibule. It should be noted that there is not a minimum pressure difference requirement. Instead, the code simply prescribes a particular air change rate (exhaust).
@@ -3628,7 +3627,7 @@ In order to prevent smoke from migrating into the stairway from the vestibule, a
 
 This method is allowed only when the building is equipped throughout with an automatic sprinkler system. This is partially related to the fact that these pressure differences were developed based on a sprinklered fire. It should be noted that smokeproof enclosures are not required to be in buildings equipped throughout with an automatic sprinkler system, but the areas where smokeproof enclosures are required are often sprinklered buildings (i.e., high-rise buildings). This alternative would not require vestibules or an exterior exit balcony. The criteria for smoke control design are
 
-===== Page 0945 =====
+===== Page 0906 =====
 provided in terms of minimum and maximum pressure differences of 35 Pa and 85 Pa, respectively, between the shaft and the building. This pressure difference is to be achieved when all doors are closed, and maximum conditions of wind and stack effect have been taken into account. It should be noted that additional limitations may be placed on the maximum pressure differences for pressurized stairways due to the lower opening forces required in order to comply with Section 1010.1.3. If the maximum pressure difference of 35 would exceed the requirements of Section 1010.1.3, the maximum pressure difference would need to be lowered. Also note that Section 404.2.8 of ICC A117.1 would not require opening forces to be lowered for accessibility purposes if the door is a fire door. Finally, as with all other smoke control systems addressed in Section 909, such systems need to be designed through a rational analysis, tested and documented as such. See also commentary for Section 909.6.3.
 
 909.20.6 Pressurized stair and vestibule alternative. The provisions of Sections 909.20.6.1 through 909.20.6.3 shall apply to smokeproof enclosures using a pressurized stair and pressurized entrance vestibule.
@@ -3648,7 +3647,7 @@ In order to prevent smoke from migrating into the stairway from the vestibule, a
 
 In order to maintain the design pressure differential requirement, a controlled relief vent
 
-===== Page 0946 =====
+===== Page 0907 =====
 is to be provided in the upper area of the pressurized exit enclosure. This vent provides a safety component within the system to relieve over pressurization at the minimum rate and design pressure difference or relieve negative pressure to provide a consistent pressure difference between the stair enclosure and vestibule.
 
 909.20.7 Ventilating equipment. The activation of ventilating equipment required by the alternatives in Sections 909.20.4, 909.20.5 and 909.20.6 shall be by smoke detectors installed at each floor level at an approved location at the entrance to the smokeproof enclosure. When the closing device for the stairway and ramp shaft and vestibule doors is activated by smoke detection or power failure, the mechanical equipment shall activate and operate at the required performance levels. Smoke detectors shall be installed in accordance with Section 907.3.
@@ -3683,7 +3682,7 @@ Smokeproof enclosures and pressurized stair shaft ventilation systems must be in
 
 A question that often arises with the inclusion of the terms “control wiring” and “power wiring” is whether this addresses the smoke detection and fire alarm equipment associated with these ventilation systems. The original intent of the addition of these terms was focused primarily on the fans and related ductwork and not necessarily on the fire alarm system components related to the activation of such systems. This is not specifically discussed within the code itself, however. Code change FS172-07/08 placed this language in the code.
 
-===== Page 0947 =====
+===== Page 0908 =====
 There are three parts to the exception of this section. Exception 1.1 is allowing the use of 2-hour-rated cable. This provides the protection required in terms of rating but provides more flexibility in the placement of such wiring.
 
 Exception 1.2 allows a simple exception that provides a sufficient but not necessarily listed fire-resistance-rated approach by using concrete to encase the equipment or wiring. Exception 1.3 is intended to add the option of using conventional cables with a protective material applied to them. These materials are called “electrical circuit protective systems” and are recognized by NFPA 70 (or its equivalent in SBC 401) for protection of fire pump control wiring, emergency system circuit wiring, and critical operations power system circuit wiring.
@@ -3719,7 +3718,7 @@ Exceptions:
 
 This section states the minimum and the maximum positive pressure that must be achieved by the smoke control mechanical pressurization system. The minimum positive pressure is 25 Pa, the same as required for stairway pressurization in Section 909.20.5. The maximum pressure is 65 Pa which is a little less than the maximum allowed for stairway pressurization. The minimum pressure is to ensure that the stack effect is overcome, and the maximum pressure is an
 
-===== Page 0948 =====
+===== Page 0909 =====
 upper limit to ensure that the doors will operate properly. This section requires a test when the system is complete. The pressures are measured at the midpoint of each hoistway door with all elevator cars at the recall floor and all the hoistway doors open on that level. This simulates the Phase I recall requirements in Section 3003.2. Hoistway doors are then tested on each level to ensure proper operation.
 
 The supply air intake for the pressurization system must be located at least 6 m away from any source of contamination to ensure that the hoistway remains tenable through the fire event or well into it before the elevators can no longer be used. Also, if smoke is drawn into the supply air, the system will only spread smoke and not prevent its spread.
@@ -3739,7 +3738,7 @@ The pressurization method is based on using pressure differences produced by fan
 
 This section allows the use of the general building HVAC system to exhaust air to create/maintain the required pressure
 
-===== Page 0949 =====
+===== Page 0910 =====
 differential. It is to be noted that the requirements of the rest of Section 909.21, in particular, Section 909.21.10 regarding protection of equipment, would still apply to these components.
 
 909.21.2 Rational analysis. A rational analysis complying with Section 909.4 shall be submitted with the construction documents.
@@ -3781,7 +3780,7 @@ This section requires that the pressurization system will be activated when the 
 
 Testing will be required to evaluate the performance of the completed system (see commentary, Sections 909.18 and 909.19).
 
-===== Page 0950 =====
+===== Page 0911 =====
 909.21.8 Marking and identification. Detection and control systems shall be marked in accordance with Section 909.14.
 
 See the commentary to Section 909.14.
@@ -3826,7 +3825,7 @@ Exceptions:
 
 1. Frozen food warehouses used solely for storage of Class I and II commodities where protected by an approved automatic sprinkler system.
 
-===== Page 0951 =====
+===== Page 0912 =====
 2. Smoke and heat removal shall not be required in areas of buildings equipped with early suppression fast-response (ESFR) sprinklers.
 
 3. Smoke and heat removal shall not be required in areas of buildings equipped with control mode special application sprinklers with a response time index of 50  \( (m \cdot s)^{2} \)  or less that are listed to control a fire in stored commodities with 12 or fewer sprinklers.
@@ -3854,7 +3853,7 @@ This section also addresses multiple-story buildings where the Group F-1 or S-1 
 
 910.2.2 High-piled combustible storage. Smoke and heat removal required by Table 3206.2 of SBC 801 for buildings and portions thereof containing
 
-===== Page 0952 =====
+===== Page 0913 =====
 high-piled combustible storage shall be installed in accordance with Section 910.3 in unprinklered buildings. In buildings and portions thereof containing high-piled combustible storage equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1, a smoke and heat removal system shall be installed in accordance with Section 910.3 or 910.4. In occupied portions of a building equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1, where the upper surface of the story is not a roof assembly, a mechanical smoke removal system in accordance with Section 910.4 shall be installed.
 
 This section requires smoke and heat removal as it is required in Chapter 32 of SBC 801 for high-piled combustible storage. Specifically, Table 3206.2 sets out when smoke and heat removal is required. If Table 3206.2 does not require such protection, compliance with Section 910 is not necessary. The requirement in SBC 801 Table 3206.2 is based primarily on the size of the high-piled combustible storage area and whether or not the area is equipped with an automatic sprinkler system.
@@ -3899,7 +3898,7 @@ where:
 
  \( A_{VR} \)  = The required aggregate vent area  \( (m^{2}) \) .
 
-===== Page 0953 =====
+===== Page 0914 =====
 AFA = The area of the floor in the area that requires smoke removal.
 
 This section provides the design criteria to determine the area of smoke and heat vents required. The requirements are based on whether the area requiring smoke and heat vents is equipped with an automatic sprinkler system.
@@ -3926,7 +3925,7 @@ The rationale for this provision is that a mechanical smoke removal system capab
 
 910.4.2 Exhaust fan construction. Exhaust fans that are part of a mechanical smoke removal system shall be rated for operation at  \( 105^{\circ} \) C. Exhaust fan motors shall be located outside of the exhaust fan air stream.
 
-===== Page 0954 =====
+===== Page 0915 =====
 This section requires exhaust fan motors to be located out of the exhaust stream to protect the mechanical equipment from excessive heat. Provisions for the mechanical smoke removal system permit the system to be designed to handle air at ambient temperature provided that the fan motors are located outside the air stream. The basis for this provision is the thermocouple temperature data for the large-scale fire tests conducted at UL in 1997/1998, specifically Tests P-1 and P-4. (In Tests P-1 and P-4, no vents opened so the ceiling temperatures recorded would be unaffected by the activation of vents. See Pages 40 and 52 of the NISTIR 6196-1 report dated September 1998 for the thermocouple temperature data recorded as a function of time.
 
 The exposing temperatures and time periods were reviewed and not considered to pose a threat to the building structure, fans or power wiring.
@@ -3956,7 +3955,7 @@ The reason for this limitation is to prevent significant deflection of the plume
 
 910.4.4 Activation. The mechanical smoke removal system shall be activated by manual controls only.
 
-===== Page 0955 =====
+===== Page 0916 =====
 This section requires that mechanical systems are to be activated manually so that the fire department is in control of the system. In some situations, automatic operation could cause a fire to grow or spread, opening an excessive number of sprinklers. Automatic operation of the mechanical smoke removal system could also be detrimental to the operation of the sprinkler system in a manner similar to draft curtains. The effect of the automatic mechanical smoke removal system on sprinkler operation would depend on when the system was activated. The sooner the system is automatically activated, the greater the detrimental effect. The fire department will retain the option to shut down the exhaust system.
 
 910.4.5 Manual control location. Manual controls shall be located where they are able to be accessed by the fire service from an exterior door of the building and separated from the remainder of the building by not less than 1-hour fire barriers constructed in accordance with Section 707 or horizontal assemblies constructed in accordance with Section 711, or both.
@@ -3985,7 +3984,7 @@ As with any system or equipment, the long-term operation is critical. This secti
 
 Fireground operations usually involve establishing an incident command post where the incident command officer can observe what
 
-===== Page 0956 =====
+===== Page 0917 =====
 is happening, control arriving personnel and equipment, and direct the resources and firefighting operations effectively. A fire command center provides a centralized location for the incident commander to review details about the building and the incident and to effectively coordinate emergency responders and suppression activities with increased efficiency and speed.
 
 There are three overall situations where fire command centers are required.
@@ -4006,7 +4005,7 @@ Again, because of its importance to fire suppression and rescue operations, the 
 
 911.1.3 Size. The fire command center shall be not less than 0.015 percent of the total building area of the facility served or 20 m² in area, whichever is greater, with a minimum dimension of 0.7 times the square root of the room area or 3 m, whichever is greater. Where a fire command is required for Group F-1 and S-1 occupancies with a building footprint greater than 46500 m² in area, the fire command center shall have a minimum size of 9 m² with a minimum dimension of 2.4 m where approved by the fire code official.
 
-===== Page 0957 =====
+===== Page 0918 =====
 This section is intended to provide a minimum size and configuration of the fire command center that allows sufficient space for the necessary command personnel to effectively perform the required tasks associated with a fire command center without interfering with each other. Fire command centers need to be designed to accommodate several emergency response commanders wearing full protective equipment and also provide space to review building emergency plans during incidents, colocate decision makers within the Incident Command System (ICS) and interpret fire protection system and building system information generated by the features required by Section 911.1.6.
 
 The sizing requirements are addressed in two different ways. The first applies to high-rise buildings and assembly occupancies utilizing smoke-protected seating. The second method is focused on very large Group F-1 and S-1 occupancies.
@@ -4055,7 +4054,7 @@ Fire command centers are unique rooms in unique buildings and are strictly reser
 
 9 Emergency and standby power status indicators.
 
-===== Page 0958 =====
+===== Page 0919 =====
 10 A telephone for fire department use with controlled access to the public telephone system.
 
 11 Fire pump status indicators.
@@ -4094,7 +4093,7 @@ Item 13 prescribes requirements for the Building Information Card (BIC).
 
 The BIC is divided into multiple information areas and is intended to be formatted as a single form to provide a quick, concise source of information about the building. The code does not prescribe any particular format or layout for the BIC and does not have any limits on the level of information required to satisfy the requirements. It should be recognized that the intent of the BIC is to provide an easily understood and consistent tool to emergency responders who are taking control of systems in high-rise and smoke-protected assembly buildings. Jurisdictions should develop a policy to ensure that BICs are prepared in standard.
 
-===== Page 0959 =====
+===== Page 0920 =====
 consistent format to avoid confusing the responders, and yet provide the minimum information required so they can correctly and efficiently utilize all of the building features. The number and types of features required by this section can create a large volume of data, thus reinforcing the need for an approved layout as required by Section 911.1.4.
 
 911.1.7 Fire command center identification. The fire command center shall be identified by a permanent easily visible sign reading "FIRE COMMAND CENTER" located on the door to the fire command center.
@@ -4120,7 +4119,7 @@ FDCs must be readily visible and easily accessed. A policy constituting what is 
 
 Landscaping is often used to hide the FDCs from the public. This can greatly hamper the efforts of the fire department in staging operations and supplying water to the fire protection systems. Landscaping must be designed so that it does not obstruct the visibility of the FDC. Since fireground operations are based on local operational procedures, it is only reasonable that the fire chief of the jurisdiction have final approval.
 
-===== Page 0960 =====
+===== Page 0921 =====
 authority over the visibility of and access to the FDC.
 
 912.2.2 Existing buildings. On existing buildings, wherever the fire department connection is not visible to approaching fire apparatus, the fire department connection shall be indicated by an approved sign mounted on the street front or on the side of the building. Such sign shall have the letters "FDC" not less than 150 mm high and words in letters not less than 50 mm high or an arrow to indicate the location. Such signs shall be subject to the approval of the fire code official.
@@ -4149,7 +4148,7 @@ Care must be taken so that fences, utility poles, barricades and other obstructi
 
 Though not specifically mentioned in this section, it is also important that FDCs be installed with the hose connections well above adjoining grade to accommodate the free
 
-===== Page 0961 =====
+===== Page 0922 =====
 turning of a spanner wrench when connecting hoses to the FDC.
 
 912.4.3 Physical protection. Where fire department connections are subject to impact by a motor vehicle, vehicle impact protection shall be provided in accordance with Section 312 of SBC 801.
@@ -4186,7 +4185,7 @@ The exception recognizes that NFPA 13D does not require fire pumps or any pumps 
 
 913.2 Protection against interruption of service. The fire pump, driver and controller shall be protected in accordance with NFPA 20 against
 
-===== Page 0962 =====
+===== Page 0923 =====
 possible interruption of service through damage caused by explosion, fire, flood, earthquake, rodents, insects, windstorm, freezing, vandalism and other adverse conditions.
 
 This section lists hazards that must be taken into account when determining the extent of protection required for the fire pump and its auxiliary equipment. A pump room in a building that is protected against the listed hazards in compliance with the code would be considered in compliance. Because fire pumps are also typically located in separate detached structures, geographical and security issues must also be considered.
@@ -4220,7 +4219,7 @@ Exception: This section shall not apply to cables, or portions of cables, locate
 
 This section is provided to better protect cables used for survivability of circuits associated with fire pumps by referencing the appropriate standard. UL 2196 is the ANSI-approved standard for tests of fire-resistive cables. NFPA 20 includes selective survivability requirements to ensure integrity of certain critical circuits. NFPA 70 (or its equivalent in SBC 401) does not specify the applicable standard within its mandatory provisions but recognizes electrical circuit protective systems as an alternative to listed cables. An electrical circuit protective system is a field assembly of components that must be installed according to the listing requirements and manufacturer's instructions in order to maintain the listing for the system. There are more than two dozen electrical circuit protective systems listed in the UL Fire Resistance Directory.
 
-===== Page 0963 =====
+===== Page 0924 =====
 Section 901.8 requires that the fire pump room be separated by either 1-hour or 2-hour construction, depending on whether the building is high-rise. The exception clarifies that where the cables are located within the fire pump room or generator room, they are not required to be protected. The fire-resistance rating is not specified since it could be either 1 hour or 2 hours based on the requirements of other code sections.
 
 913.3 Temperature of pump room. Suitable means shall be provided for maintaining the temperature of a pump room or pump house, where required, above  \( 5^{\circ} \) C.
@@ -4260,7 +4259,7 @@ This section was developed to prevent fire fighters from falling through shafts 
 
 914.1.1 Exterior access to shaftways. Outside openings accessible to the fire department and that open directly on a hoistway or shaftway communicating between two or more floors in a building shall be plainly marked with the word "SHAFTWAY" in red letters not less than 150mm high on a white background. Such warning signs shall be placed so as to be readily discernible from the outside of the building.
 
-===== Page 0964 =====
+===== Page 0925 =====
 All exterior wall openings that are accessible to fire fighters by way of ladders and aerial equipment and open directly into shafts or hoistways communicating between two or more floors must be clearly marked (see Commentary Figure 914.1.1). The markings serve to warn emergency responders that the opening is unsafe for laddering to gain access to upper floors and could result in a fall to the bottom of the shaft if such a mistake were made.
 
 914.1.2 Interior access to shaftways. Door or window openings to a hoistway or shaftway from the interior of the building shall be plainly marked with the word "SHAFTWAY" in red letters not less than 150 mm high on a white background. Such warning signs shall be placed so as to be readily discernible.
@@ -4283,7 +4282,7 @@ CO is a colorless, tasteless, odorless gas that interrupts the attachment of oxy
 
 These provisions detail what occupancies require CO detection and where that detection is specifically to be located within the building. Also, flexibility on the use of single and multiple-station alarms versus CO detection systems is provided.
 
-===== Page 0965 =====
+===== Page 0926 =====
 Retroactive requirements are found in Chapter 11 of SBC 801. These requirements are essentially the same except that Group E classrooms are not addressed, and the CO alarms can be battery powered.
 
 915.1.1 Where required. Carbon monoxide detection shall be provided in Group I-1, I-2, I-4 and R occupancies and in classrooms in Group E occupancies in the locations specified in Section 915.2 where any of the conditions in Sections 915.1.2 through 915.1.6 exist.
@@ -4320,7 +4319,7 @@ There are two exceptions provided that recognize, based on several factors, that
 
 Exception 1 addresses buildings where there are no communicating openings between the location of the fuel-burning appliance and dwelling units, sleeping units and classrooms. The intent is that if the appliance is not serving the space and has no communication with the space, CO should not enter those spaces. This covers situations where CO emanating from the fuel-burning appliance has no direct path to a dwelling unit or sleeping unit, such as a water heater in an equipment room that only has access from the exterior of the building, and no openings through which the CO can get to dwelling units or sleeping units. An interior door, between the equipment room and a
 
-===== Page 0966 =====
+===== Page 0927 =====
 dwelling unit, even if it is self-closing, would not allow this exception to be used.
 
 Exception 2 is similar to the exception to Section 915.1.3 This exception requires the installation of one or more CO alarms in approved locations between fuel-burning appliances and the nearest dwelling unit, sleeping unit or classroom or on the ceiling of the room in which a fuel-burning appliance is located. CO alarms are only required where there are communicating openings including ducts, concealed spaces, interior hallways, stairs and spaces between the fuel-burning appliance or fuel-burning fireplace and the dwelling unit or sleeping unit where air can flow from the appliance to the dwelling unit or sleeping unit.
@@ -4361,7 +4360,7 @@ Sections 915.2.1 through 915.2.3 provide more detail on where detection is speci
 
 The language is similar to that required for smoke alarms, but the detection is only required outside of each sleeping area. If the fuel-burning appliance is within the bedroom or the attached bathroom, detection is required within the bedroom itself. Commentary Figure 915.2.1 shows the layout of carbon monoxide alarms versus smoke alarms. Note that if they are combined (smoke and CO alarms), the smoke alarm placement would be more restrictive.
 
-===== Page 0967 =====
+===== Page 0928 =====
 915.2.2 Sleeping units. Carbon monoxide detection shall be installed in sleeping units.
 
 Exception: Carbon monoxide detection shall be allowed to be installed outside of each separate sleeping area in the immediate vicinity of the sleeping unit where the sleeping unit or its attached bathroom does not contain a fuel-burning appliance and is not served by a forced air furnace.
@@ -4397,7 +4396,7 @@ This section provides the limits on the locations where carbon monoxide alarms c
 
 915.4.4 Combination alarms. Combination carbon monoxide/smoke alarms shall be an acceptable alternative to carbon monoxide alarms.
 
-===== Page 0968 =====
+===== Page 0929 =====
 Combination carbon monoxide/smoke alarms shall be listed in accordance with UL 217 and UL 2034.
 
 Since smoke alarms are required in many occupancies, often a single combination alarm is desired. In fact, in some jurisdictions the CO alarms are required to be combined with smoke alarms. To meet this requirement, the combination CO and smoke alarm must be listed to both UL 217 and UL 2034. See Commentary Figure 915.4.4 for an example of a combination CO and smoke alarm.
@@ -4444,7 +4443,7 @@ The equipment to be used in the gas detection system is to be specific to the ty
 
 The electric power supply for the gas detection system is to be installed permanently so that it will be able to operate continuously as
 
-===== Page 0969 =====
+===== Page 0930 =====
 required. As an alternative, subject to the approval of the fire code official, the power supply can be connected to an outlet that does not have a separate ON-OFF switch on the condition that it has an acceptable fixed restraint.
 
 916.5 Emergency and standby power. Standby or emergency power shall be provided, or the gas detection system shall initiate a trouble signal at an approved location if the power supply is interrupted.
@@ -4493,7 +4492,7 @@ This section provides a reference to SBC 801 for the inspection, testing and cal
 
 This section does not specifically require that a mass notification system be installed. Instead, it requires that a risk analysis be completed in accordance with NFPA 72 prior to the construction of a new building that requires a fire alarm system on a multiple-building college or university campus and has a cumulative building occupant load of 1,000 or more. If the
 
-===== Page 0970 =====
+===== Page 0931 =====
 results of the risk analysis state that a mass notification system shall be provided, then it is to be installed in accordance with the results and the acceptance of the fire code official.
 
 ## SECTION 918 EMERGENCY
@@ -4504,7 +4503,7 @@ results of the risk analysis state that a mass notification system shall be prov
 
 The provisions of Section 918 address the reliability of in-building two-way communication systems used by emergency responders inside of buildings. This is in keeping with the philosophy inherent in the International Codes that, when a facility grows too large or complex for effective fire response, fire protection features must be provided within the building. See the commentary to Section 510 of SBC 801 (and its companion Appendix J) for complete information on this topic.
 
-===== Page 0971 =====
+===== Page 0932 =====
 ## TABLES AND FIGURES OF CHAPTER 9
 
 TABLE 903.2.5.2
@@ -4519,14 +4518,14 @@ ADDITIONAL REQUIRED SUPPRESSION SYSTEMS
 
 <table>SECTIONSUBJECT402.5, 402.6.2Covered and open mall buildings403.3High-rise buildings404.3Atriums405.3Underground structures407.7Group I-2410.6Stages411.2Special amusement buildings412.2.4Airport traffic control towers412.3.6, 412.3.6.1, 412.5.6Aircraft hangars415.11.12Group H-5 HPM exhaust ducts416.5Flammable finishes417.4Drying rooms508.5.7Live/work units424.3Play structures427Buildings containing laboratory suites507Unlimited area buildings509.4Incidental uses1030.6.2.3Smoke-protected assembly seatingSBC 801Sprinkler system requirements as set forth in Section 903.2.11.6 of SBC 801</table>
 
-===== Page 0972 =====
+===== Page 0933 =====
 TABLE 906.1
 
 ADDITIONAL REQUIRED PORTABLE FIRE EXTINGUISHERS IN SBC 801
 
 <table>SBC 801 SECTIONSUBJECT303.5Asphalt kettles307.5Open burning308.1.3Open flames—torches309.4Powered industrial trucks2005.2Aircraft towing vehicles2005.3Aircraft welding apparatus2005.4Aircraft fuel-serving tank vehicles2005.5Aircraft hydrant fuel-serving vehicles2005.6Aircraft fuel-dispensing stations2007.7Heliports and helistops2108.4Dry cleaning plants2305.5Motor fuel-dispensing facilities2310.6.4Marine motor fuel-dispensing facilities2311.6Repair garages2404.4.1Spray-finishing operations2405.4.2Dip-tank operations2406.4.2Powder-coating areas2804.3Lunberyards/wood-working facilities2808.8Recycling facilities2809.5Exterior lumber storage2903.5Organic-coating areas3006.3Industrial ovens3104.12Tents and membrane structures3206.10High-piled storage3315.1Buildings under construction or demolition3317.3Roofing operations3408.2Tire rebuilding/storage3504.2.6Welding and other hot work3604.4Marinas3703.6Combustible fibers5703.2.1Flammable and combustible liquids, general5704.3.3.1Indoor storage of flammable and combustible liquids5704.3.7.5.2Liquid storage rooms for flammable and combustible liquids5705.4.9Solvent distillation units5706.2.7Farms and construction sites—flammable and combustible liquids storage5706.4.10.1Bulk plants and terminals for flammable and combustible liquids5706.5.4.5Commercial, industrial, governmental or manufacturing establishments—fuel dispensing5706.6.4Tank vehicles for flammable and combustible liquids5906.5.7Flammable solids6108.2LP-gas</table>
 
-===== Page 0973 =====
+===== Page 0934 =====
 TABLE 906.3(1)
 
 FIRE EXTINGUISHERS FOR CLASS A FIRE HAZARDS
@@ -4553,7 +4552,7 @@ VISIBLE ALARMS
 
 <table>NUMBER OF SLEEP UNITSSLEEPING ACCOMMODATIONS WITH VISIBLE ALARMS6 to 25226 to 50451 to 75776 to 1009101 to 15012151 to 20014201 to 30017301 to 40020401 to 50022501 to 1,0005% of total1,001 and over50 plus 3 for each 100 over 1,000</table>
 
-===== Page 0974 =====
+===== Page 0935 =====
 <table>OccupancyThresholdExceptionAll occupanciesBuildings with floor level ≥ 16.5 m above fire department vehicle access and occupant load ≥ 30.Open parking structures. F-2Assembly (A-1, A-3, A-4)Fire area &gt; 1,115 m² or fire area occupant load &gt; 300 or fire area above/below level of exit discharge. Multitheater complex (A-1 only)NoneAssembly (A-2)Fire area &gt; 465 m² or fire area occupant load &gt; 100 or fire area above/below level of exit discharge.NoneAssembly (A-5)Accessory areas &gt; 100 m².NoneAmbulatory care facility (B)≥ 4 care recipients incapable of self-preservation or any care recipients incapable of self-preservation above or below level of exit discharge.NoneEducational (E)Fire area &gt; 1,115 m² or below level of exit discharge.Each classroom has exterior door at grade.Factory (F-1)Fire area &gt; 1,115 sq. m. or building &gt; three stories or combined fire area &gt; 2,230 m²NoneMercantile (M)Woodworking &gt; 230 m² (F-1 only), Manufacture &gt; 230 m², (F-1), display and sale &gt; 465 m² (M), storage &gt; 230 m², (S-1) of upholstered furniture or mattresses. Bulk storage of tires &gt; 565 m³ (S-1 only).NoneStorage (S-1)Spinklers required.NoneHigh hazard (H-1, H-2, H-3, H-4, H-5)Spinklers required.Day Care at level of exit discharge and each classroom has exterior exit door.Institutional (I-1, I-2, I-3, I-4)Spinklers required.NoneResidential (R)Spinklers required.NoneRepair garage (S-1)Fire area &gt; 1,115 m² or ≥ two stories (including basement) with fire area &gt; 930 m² or repair garage servicing vehicles in basement or servicing commercial motor vehicles in fire area &gt; 465 m²NoneParking garage (S-1)Commercial motor vehicles parking area &gt; 465 m²NoneParking garage (S-2)Fire area &gt; 1,115 m² or fire area &gt; 465 m² for storage of commercial motor vehicles; or beneath other groups. (enclosed parking)Not if beneath Group R-3Covered and open malls (402.5)Spinklers required.Attached open parking structures.High-rises (403.3)Spinklers required.Open garages; certain telecommunications buildingsUnlimited area buildings (507)A-3, A-4, B, F, M, S: one story. B, F, M, S: two story.One story F-2 or S-2.</table>
 
 Note: Thresholds located in Section 903.2 unless noted. See also Table 903.2.11.6 for additional required suppression systems.
@@ -4562,7 +4561,7 @@ Note: Thresholds located in Section 903.2 unless noted. See also Table 903.2.11.
 
 SUMMARY OF OCCUPANCY-RELATED AUTOMATIC SPRINKLER THRESHOLDS
 
-===== Page 0975 =====
+===== Page 0936 =====
 FIGURE 903.2.11.1
 SPACING OF OPENINGS IN STORIES OR BASEMENTS
 
@@ -4570,7 +4569,7 @@ FIGURE 903.2.11.1.2(1)
 
 OPENINGS IN STORIES OR BASEMENTS—LESS THAN 23 METER FROM ANY POINT TO AN OPENING
 
-===== Page 0976 =====
+===== Page 0937 =====
 FIGURE 903.2.11.1.2(2)
 
 OPENINGS IN STORIES OR BASEMENTS—MORE THAN 23 METER FROM ANY POINT TO AN OPENING
@@ -4579,7 +4578,7 @@ FIGURE 903.2.11.1.2(3)
 
 OPENINGS IN STORIES OR BASEMENTS—LESS THAN 23 METER FROM ANY POINT TO AN OPENING
 
-===== Page 0977 =====
+===== Page 0938 =====
 ALL OPENINGS MINIMUM DIMENSIONS: 0.75m
 
 FIGURE 903.2.11.1.2(4)
@@ -4589,7 +4588,7 @@ FIGURE 903.2.11.3
 
 SPRINKLER REQUIREMENTS: OCCUPANTS 16.5 METER OR GREATER FROM FIRE DEPARTMENT VEHICLE ACCESS
 
-===== Page 0978 =====
+===== Page 0939 =====
 ## 1. Information required on shop drawings includes:
 
 — Name of owner and occupant
@@ -4684,7 +4683,7 @@ SPRINKLER REQUIREMENTS: OCCUPANTS 16.5 METER OR GREATER FROM FIRE DEPARTMENT VEH
 
 — Name of owner and occupant
 
-===== Page 0979 =====
+===== Page 0940 =====
 —Building identification
 
 —Description of hazard
@@ -4771,7 +4770,7 @@ SPRINKLER REQUIREMENTS: OCCUPANTS 16.5 METER OR GREATER FROM FIRE DEPARTMENT VEH
 
 SAMPLE SPRINKLER SYSTEM DRAWING AND DATA SUBMITTALS
 
-===== Page 0980 =====
+===== Page 0941 =====
 <table>NFPA 13NFPA 13RNFPA 13DExtent of protectionEquip throughout (Section 903.3.1.1)Occupied spaces (Section 903.3.1.2)Occupied spaces (Section 903.3.1.3)ScopeAll occupanciesLow-rise residentialOne- and two-family dwellingsSprinkler designDensity/area concept4-head design2-head designSprinklersAll typesResidential onlyResidential onlyDuration30 minutes (minimum)30 minutes10 minutesAdvantagesProperty and life protectionLife safety/tenabilityLife safety/tenability</table>
 
 FIGURE 903.3.1
@@ -4782,11 +4781,11 @@ FIGURE 903.3.1.1
 
 TYPICAL WET PIPE SYSTEM
 
-===== Page 0981 =====
+===== Page 0942 =====
 FIGURE 903.3.1.2.2
 OPEN-ENDED CORRIDOR
 
-===== Page 0982 =====
+===== Page 0943 =====
 <table>CODE SECTION*MODIFICATIONNFPA 13NFPA 13RNFPA 13D<td colspan="5">Increases504.3 and Table 504.3Height increase in feetyesyesno504.4 and Table 504.4Height increase in number of storiesyesyesno506.2 and Table 506.2Area increaseyesyesno1005.3.1, 1005.3.2bEgress widthyesyesnoTable 1017.2bTravel distanceyesyesno<td colspan="5">Rating ReductionsTable 508.4Separated occupanciesyesnono708.3Fire partitions (dwelling units, sleeping units)yesnonoTable 1020.1bCorridor wallsyesyesno<td colspan="5">MiscellaneousTables 307.1(1), 307.1(2)Hazardous material increaseyesnono404.2Atriumsyesnono507.4, 507.5Unlimited area buildingsyesnonoTable 705.8Allowable area of openingsyesnono705.8.5Vertical separation of openingsyesyesno718.3.2Residential floor/ceiling draftstoppingyesyescno718.3.3Nonresidential draftstoppingyesnono718.4.2Groups R-1, R-2 attic draftstoppingyesyescno718.4.3Other group draftstoppingyesnonoTable 803.9Interior finishyesyesno804.4.2Floor finishyesyesno907.2.1 - 907.2.10bManual fire alarm systemyes (A, B, E, F, M)yes (R-1, R-2)no1009.2.1bAccessible egressyesyesno1028.1bExit dischargeyesyesno1406.3Balconiesyesyesc dyesc</table>
 
 a. Section numbers refer to sections in the code.
@@ -4801,26 +4800,26 @@ d. For additional balcony requirements, see Section 903.3.1.2.
 
 SELECTED EXAMPLES OF REQUIREMENTS MODIFIED THROUGH USE OF AUTOMATIC SPRINKLER SYSTEMS
 
-===== Page 0983 =====
+===== Page 0944 =====
 FIGURE 904.11
 WATER MIST NOZZLE DISCHARGE
 
 FIGURE 905.3.1(1)
 HEIGHT THRESHOLD FOR STANDPIPES
 
-===== Page 0984 =====
+===== Page 0945 =====
 FIGURE 905.3.1(2)
 
 HEIGHT REQUIREMENTS FOR STANDPIPES WITH MULTIPLE LEVELS OF FIRE DEPARTMENT VEHICLE ACCESS
 
-===== Page 0985 =====
+===== Page 0946 =====
 <table><td colspan="2">MANUAL FIRE ALARM SYSTEMOccupancy Group(s)ThresholdAssembly (A-1, A-2, A-3, A-4, A-5)All with an occupant load of &gt; 300 (907.2.1)Business (B)Total Group B occupant load of &gt; 500; or &gt; 100 above/below level of exit discharge; or, in Group B fire areas containing an ambulatory care facility. (907.2.2)Educational (E)&gt; 50 occupants (several exceptions for manual fire alarm box placement) (907.2.3)Factory (F-1, F-2)&gt; 2 stories with occupant load of &gt; 500 above/below lowest level of exit discharge (exception for sprinklers) (907.2.4)High hazard (H)Group H-5 and in occupancies for manufacture of organic coatings. (907.2.5)Institutional (I-1, I-2, I-3, I-4)All (exceptions for I-1 and I-2 manual fire alarm box placement and private mode signaling) (907.2.6)Mercantile (M)Total Group M occupant load of &gt; 500; or, occupant load of &gt;100 above/below level of exit discharge (907.2.7)Hotels (R-1)All (exceptions for &lt; 2 stories with sleeping units having exit directly to exterior; sprinklers) (907.2.8.1)Multifamily (R-2)If units &gt; 3 stories above lowest level of exit discharge; or, &gt; 1 story below highest level of exit discharge; or, &gt; 16 units (exceptions for &lt; 2 stories with sleeping units having exit directly to exterior; sprinklers); open-ended corridors/no corridor (907.2.9.1)Residential care/assisted living (R-4)All (exceptions for sprinklers, manual fire alarm boxes at staff locations, direct exit to exterior &lt; 2 stories) (907.2.11.2)<td colspan="2">AUTOMATIC SMOKE DETECTION SYSTEMBusiness (B) Ambulatory care facilitiesFacility, plus public use areas outside of it including public corridors and elevator lobbies (exception for sprinklers) (907.2.2.1)High hazard (H)Highly toxic gases, organic peroxides, oxidizers (907.2.5)Institutional (I-1, I-2, I-3)All, in specific areas by occupancy (907.2.6.1, 907.2.6.2, 907.2.6.3.3)Hotels (R-1)All, in interior corridors (exception for buildings without interior corridors and with sleeping units having exit directly to exterior) (907.2.8.2)Residential care/assisted living (R-4)All, in corridors, waiting areas open to corridors, nonsleeping area habitable spaces and kitchens (exceptions for sprinklers and sleeping units having exit directly to exterior) (907.2.11.2)College and university buildings (R-2 dormitories)Common spaces; laundry, mechanical and storage rooms; interior corridors (exception for no interior corridors and each room has direct exit access or exit).</table>
 
 FIGURE 907.2
 
 SUMMARY OF MANUAL FIRE ALARM AND AUTOMATIC SMOKE DETECTION SYSTEM THRESHOLDS
 
-===== Page 0986 =====
+===== Page 0947 =====
 "X" INDICATES SMOKE ALARM
 
 ☒ INDICATES SMOKE ALARM
@@ -4836,21 +4835,21 @@ NOTE: ARROWS INDICATE DIRECTION OF AIR MOVEMENT
 FIGURE 909.4.1
 STACK EFFECT
 
-===== Page 0987 =====
+===== Page 0948 =====
 FIGURE 909.8(1)
 SMOKE LAYER INTERFACE IN AN ATRIUM
 
 FIGURE 909.8(2)
 AXISYMMETRICAL PLUME
 
-===== Page 0988 =====
+===== Page 0949 =====
 FIGURE 909.8(3)
 BALCONY SPILL PLUME
 
 FIGURE 909.8(4)
 WINDOW PLUME
 
-===== Page 0989 =====
+===== Page 0950 =====
 FIGURE 909.8(5)
 PLUGHOLING
 
@@ -4863,7 +4862,7 @@ Z IS THE HEIGHT FROM ATRIUM FLOOR TO THE HIGHEST OF EITHER (A) OR (B):
 FIGURE 909.8.1(1)
 CRITICAL LEVEL OF SMOKE (EXAMPLE)
 
-===== Page 0990 =====
+===== Page 0951 =====
 FIGURE 909.8.1(2)
 SMOKE LAYER INTERFACE
 
@@ -4871,7 +4870,7 @@ FIGURE 909.20.1
 
 DIMENSIONAL REQUIREMENTS FOR SMOKEPROOF ENCLOSURE VESTIBULE
 
-===== Page 0991 =====
+===== Page 0952 =====
 FIGURE 909.20.3.2
 
 SMOKEPROOF ENCLOSURE WITH OPEN VESTIBULE ARRANGEMENT
@@ -4880,14 +4879,14 @@ FIGURE 909.20.4.1
 
 SMOKEPROOF ENCLOSURE WITH CORRIDOR ARRANGEMENT
 
-===== Page 0992 =====
+===== Page 0953 =====
 FIGURE 909.20.4.2
 MECHANICALLY VENTILATED VESTIBULE
 
 FIGURE 910.3.2
 SMOKE AND HEAT VENT SPACING
 
-===== Page 0993 =====
+===== Page 0954 =====
 FIGURE 912.4.1
 LOCKING FDC CAPS
 (PHOTO COURTESY OF KNOX COMPANY)
@@ -4895,7 +4894,7 @@ LOCKING FDC CAPS
 FIGURE 912.5
 FIRE DEPARTMENT CONNECTION WITH SIGN
 
-===== Page 0994 =====
+===== Page 0955 =====
 FIGURE 914.1.1
 SHAFTWAY SIGNAGE
 
@@ -4907,10 +4906,10 @@ FIGURE 915.2.1
 
 CARBON MONOXIDE ALARM PLACEMENT VERSUS SMOKE DETECTION PLACEMENT
 
-===== Page 0995 =====
+===== Page 0956 =====
 FIGURE 915.4.4
 COMBINATION CARBON MONOXIDE AND SMOKE ALARM
 
-===== Page 0996 =====
+===== Page 0957 =====
 This page left intentionally blank
-
+===== Page 0958 =====

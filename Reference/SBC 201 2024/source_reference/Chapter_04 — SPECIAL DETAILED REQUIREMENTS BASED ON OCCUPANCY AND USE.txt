@@ -1,4 +1,3 @@
-===== Page 0253 =====
 # CHAPTER 4—SPECIAL DETAILED REQUIREMENTS BASED ON OCCUPANCY AND USE
 
 ## General Comments
@@ -26,7 +25,7 @@ The requirements contained in Chapter 4 are intended to apply to special uses an
 
 402.1 Applicability. The provisions of this section shall apply to buildings or structures defined herein as covered or open mall buildings not exceeding three floor levels at any point nor more than three stories above grade plane. Except as specifically required by this section, covered and open mall buildings shall meet applicable provisions of this code.
 
-===== Page 0254 =====
+===== Page 0215 =====
 Exceptions:
 
 1. Foyers and lobbies of Group B, R-1 and R-2 occupancies are not required to comply with this section.
@@ -47,7 +46,7 @@ Covered or open mall buildings that comply with all other applicable provisions 
 
 Where the intent is to apply the open mall building provisions of Section 402, it is necessary to establish a building perimeter line that can be used for the application of various special requirements, such as those regarding travel distance in Section 402.8.5. As shown in Commentary Figure 402.1.1, the perimeter line
 
-===== Page 0255 =====
+===== Page 0216 =====
 encloses all portions of the open mall building, including open-air walkways and spaces, but does not enclose any anchor buildings or parking garages adjacent to the open mall building. The designer has the discretion as to the relative location of the perimeter line, similar to the discretion they have to place an assumed imaginary line between two buildings located on the same lot. But even with that discretion, it is anticipated that the perimeter line will, in essence, enclose the same space as exterior walls would in a covered mall building.
 
 402.2 Open space. A covered mall building and attached anchor buildings and parking garages shall be surrounded on all sides by a permanent open space or not less than 18 m. An open mall building and anchor buildings and parking garages adjoining the perimeter line shall be surrounded on all sides by a permanent open space of not less than 18 m.
@@ -70,7 +69,7 @@ The exception allows covered or open mall buildings to reduce the required open 
 
 The required lease plan can be submitted after the certificate of occupancy has been issued because many times the developer does not have the information at the time of construction. The location of tenant separations may not be known until leases are negotiated with prospective tenants. This may occur after the mall has opened.
 
-===== Page 0256 =====
+===== Page 0217 =====
 During initial construction, it is anticipated that the building department will require tenant improvements to be submitted through the building permit process. After tenant spaces are prepared for occupancy and the lease plan is developed, subsequent modifications and changes must be submitted for approval prior to commencing construction or changing the use. It is important that the fire department receives copies of current lease plans, since not only does this help the fire department while performing fire prevention inspections, the lease plans also assist in fire department response to an emergency.
 
 402.4 Construction. The construction of covered and open mall buildings, anchor buildings and parking garages associated with a mall building shall comply with Sections 402.4.1 through 402.4.3
@@ -105,7 +104,7 @@ From an operational point of view, separating the tenant space from the mall is 
 
 Covered mall buildings are essentially large unlimited area mixed-occupancy buildings. Rather than complying with Section 508.3 or
 
-===== Page 0257 =====
+===== Page 0218 =====
 508.4, the building has a series of protections including the tenant separations specified in this section. In order to limit the spread of smoke, tenant separation walls are required to be fire partitions (see Section 708) having a fire-resistance rating of at least 1 hour and extending from the floor to the underside of the ceiling (see Commentary Figure 402.4). Extending tenant separations to the floor slab or roof deck above is not always practical or possible because of operation of the heating, ventilating and air-conditioning (HVAC) system. The effectiveness of the automatic sprinkler system is also a reason for not requiring tenant separations to extend above the ceiling, including attic spaces (see Section 708.4, Exception 4).
 
 The open mall “building” provides a unique question regarding separation of tenant spaces. The open mall building may likely be a collection of separate structures treated as one open mall “building.” The extent of the open mall building will be established by the perimeter line. Where a separate structure within an open mall contains multiple tenant spaces, those spaces need to be separated as required in this section.
@@ -129,7 +128,7 @@ A growing trend in the development of mall buildings and anchor buildings is the
 
 402.4.2.2.1 Openings between anchor building and mall. Except for the separation between Group R-1 sleeping units and the mall, openings between anchor buildings of Type IA, IB,
 
-===== Page 0258 =====
+===== Page 0219 =====
 IIA or IIB construction and the mall need not be protected.
 
 As with tenant separations, openings between the anchor building and the pedestrian area of the mall need not be protected. Such separations would defeat the merchandising purpose of covered malls by restricting customer flow and visual access. While the openings may be unprotected, the separations between the anchor building and all tenant spaces in the covered mall building are to be constructed as required in Section 402.4.2.2 for a fire wall (see commentary, Section 706) or fire barrier (see commentary, Section 707) since the anchor building is considered a separate building (see Commentary Figure 402.4).
@@ -156,7 +155,7 @@ Where pedestrian walkways are provided, they must be spatially separated in orde
 
 1 The automatic sprinkler system shall be complete and operative throughout occupied space in the mall building prior to occupancy of any of the tenant spaces. Unoccupied tenant spaces shall be similarly protected unless provided with approved alternative protection.
 
-===== Page 0259 =====
+===== Page 0220 =====
 2 Sprinkler protection for the mall of a covered mall building shall be independent from that provided for tenant spaces or anchor buildings.
 
 3 Sprinkler protection for the tenant spaces of an open mall building shall be independent from that provided for anchor buildings.
@@ -185,7 +184,7 @@ This section addresses one general fire safety feature (interior finishes) and t
 
 Although Section 803 addresses the wall and ceiling finish requirements for mall building tenant spaces and anchor buildings based on the occupancies involved, Section 803 does not specifically state the requirements for interior finish within the mall of a covered mall building. In addition, it does not specify the interior wall and ceiling finish requirements for exits of open or covered mall buildings. Since a covered mall building is actually a mixed-use building, the most restrictive occupancy requirement should most likely apply. The use of the mall has gone beyond its original intent of providing a wide-open walking space for people. It has become clear that malls are assembly spaces themselves, not taking into account the tenant assembly spaces that open into them. Therefore, the mall spaces and exits are regulated for interior finishes in a manner similar to Group A requirements. The wall and ceiling finishes must have a minimum flame
 
-===== Page 0260 =====
+===== Page 0221 =====
 spread index and smoke-developed index of Class B.
 
 402.6.2 Kiosks. Kiosks and similar structures (temporary or permanent) located within the mall of a covered mall building or within the perimeter line of an open mall building shall meet the following requirements:
@@ -215,7 +214,7 @@ To further control the use of kiosks and similar structures within the mall, the
 
 Indoor activity attractions for children and adults may include such things as jungle gyms, playhouses, climbing walls, laser tag facilities and a number of other activities with recreational structures. Where these structures exceed 3000 mm in height and 15 m² in area, the provisions of Section 424 must be followed. Play structures have to be separated from each other, as well as from kiosks and similar structures, by at least 6 m in order to limit the
 
-===== Page 0261 =====
+===== Page 0222 =====
 aggregate combustible fire loading created by such structures.
 
 402.6.4 Plastic signs. Plastic signs affixed to the storefront of any tenant space facing a mall or open mall shall be limited as specified in Sections 402.6.4.1 through 402.6.4.5.
@@ -245,7 +244,7 @@ In order that the amount of exposed plastic materials in the mall is minimized, 
 
 Foam plastics that are used in signs located in a mall must comply with the provisions of Sections 402.6.4.5.1 and 402.6.4.5.2. The provisions of the code include specific material requirements for the foam plastics, such as the allowable heat-release rate, density and thickness permitted.
 
-===== Page 0262 =====
+===== Page 0223 =====
 402.6.4.5.1 Density. The density of foam plastics used in signs shall be not less than 320 kg per m \( ^{3} \) .
 
 Foam plastics used in signs are limited to a minimum density of not less than 320 kg per m \( ^{3} \) . This limitation lessens the likelihood that the sign will add a significant fuel load to the tenant space entrance.
@@ -282,7 +281,7 @@ Consideration should be given to fire department access during an emergency. Fir
 
 402.8 Means of egress. Covered mall buildings, open mall buildings and each tenant space within a
 
-===== Page 0263 =====
+===== Page 0224 =====
 mall building shall be provided with means of egress as required by this section and this code. Where there is a conflict between the requirements of this code and the requirements of Sections 402.8.1 through 402.8.8, the requirements of Sections 402.8.1 through 402.8.8 shall apply.
 
 Covered mall buildings and open mall buildings, as well as each individual tenant space within the covered or open mall building, are required to have means of egress that comply with other provisions of the code especially Chapter 10. Keep in mind that the requirements of Section 402.8 will supersede some of the provisions of Chapter 10. In order to comply, travel through the mall area is considered as exit access and must comply with Section 402.8.5. Travel distance within a tenant space need only be measured to the entrance of the mall from the space (see Commentary Figure 402.8). As such, two distinct criteria must be met with regard to exit access travel distance: travel within the mall and travel within the tenant space.
@@ -312,7 +311,7 @@ Exception: Tenant spaces attached to a covered or open mall building but with a 
 
 The capacity of the exits serving the covered and open mall buildings must satisfy the
 
-===== Page 0264 =====
+===== Page 0225 =====
 calculated occupant load based on the gross leasable area. The individually calculated occupant loads of tenant spaces under Section 402.8.2 are used for determining required means of egress from a tenant space. The individual tenant space occupant loads are not summed into the occupant load for the mall as determined by this section and the use of the occupant load factor (OLF). Occupant load factors were determined empirically by surveying more than 270 covered mall shopping centers, studying mercantile occupancy parking requirements [5.0 cars per 100 m² of gross leasable area] and observing the number of occupants per vehicle during peak seasons (4.0 per car).
 
 The formula used for determining occupant load results in a smooth transition between the occupant load and the gross leasable area with a range of 30 to 50.
@@ -348,7 +347,7 @@ The occupant load for food courts must be determined in accordance with Section 
 
 402.8.3 Number of means of egress. Wherever the distance of travel to the mall from any location within a tenant space used by persons other than employees is greater than 23 m or the tenant space has an occupant load of 50 or more, not fewer than two means of egress shall be provided.
 
-===== Page 0265 =====
+===== Page 0226 =====
 This section applies within each tenant space. It dictates the minimum number of paths of travel an occupant is to have available to avoid a fire incident in the occupied tenant space. While providing multiple egress doorways from every tenant space is unrealistic, a point does exist where alternative egress paths must be provided, based on the number of occupants at risk, the distance occupants must travel to reach the mall and the relative hazards associated with the occupancy of the space. The 23 m travel distance and the 49-person occupant load limitations represent an empirical judgment of the risks associated with a single means of egress from a tenant space based on the inherent risks associated with the occupancy (such as occupant mobility, occupant familiarity with the mall, occupant response and the fire growth rate). The requirement for two exits for 50 or more occupants applies to all occupants of the tenant space, including employees. The 23 m travel distance does not apply to employees. Employee only areas of the tenant space can require travel greater than 23 m to reach the mall or other exit. A second means of egress is not required in spaces with an occupant load less than 50.
 
 402.8.4 Arrangements of means of egress. Assembly occupancies with an occupant load of 500 or more located within a covered mall building shall be so located such that their entrance will be immediately adjacent to a principal entrance to the mall and shall have not less than one-half of their required means of egress opening directly to the exterior of the covered mall building. Assembly occupancies located within the perimeter line of an open mall building shall be permitted to have their main exit open to the open mall.
@@ -364,7 +363,7 @@ This section applies within each tenant space. It dictates the minimum number of
 
 402.8.6 Access to exits. Where more than one exit is required, they shall be so arranged that it is
 
-===== Page 0266 =====
+===== Page 0227 =====
 possible to travel in either direction from any point in a mall of a covered mall building to separate exits or from any point in an open mall of an open mall building to two separate locations on the perimeter line, provided that neither location is an exterior wall of an anchor building or parking garage. The width of an exit passageway or corridor from a mall shall be not less than 1.7 m.
 
 Exception: Access to exits is permitted by way of a dead-end mall that does not exceed a length equal to twice the width of the mall measured at the narrowest location within the dead-end portion of the mall.
@@ -388,7 +387,7 @@ Exit passageways are generally treated similarly to exit stairways in that only 
 
 2 Doors or grilles shall not be brought to the closed position when there are 10 or more persons occupying spaces served by a single exit or 50 or more persons occupying spaces served by more than one exit.
 
-===== Page 0267 =====
+===== Page 0228 =====
 3 The doors or grilles shall be openable from within without the use of any special knowledge or effort where the space is occupied.
 
 4 Where two or more exits are required, not more than one-half of the exits shall be permitted to include either a horizontal sliding or vertical rolling grille or door.
@@ -431,7 +430,7 @@ The intent of Exception 3 is to exempt places of outdoor assembly (Group A-5) st
 
 Stand-alone open parking garages are exempted by Exception 2 because of the free ventilation to the outside that exists in such structures.
 
-===== Page 0268 =====
+===== Page 0229 =====
 Low-hazard special industrial occupancies, which meet the criteria of Section 503.1.1, are exempt from the high-rise provisions.
 
 Finally, Exception 5 addresses buildings with Group H-1, H-2 or H-3 occupancies. H-1 occupancies must be in detached buildings and are limited to single-story buildings (see Section 415.7 and Table 504.4). Where Groups H-2 and H-3 are required to be in detached buildings in accordance with Section 415.8, high-rise building standards do not apply. Detached buildings, by definition, are limited to a single story. Finally, H-2 occupancy buildings that are liquefied petroleum gas facilities, dry cleaning plants, grain processing facilities or facilities where combustible dusts are generated or stored are not subject to Section 403. Other H-2 and H-3 occupancies could be in a high-rise building and are subject to Section 403 requirements.
@@ -472,7 +471,7 @@ Since the overall reliability of the sprinkler system is greatly enhanced by the
 
 Sprinkler control valves with supervisory initiating devices and water-flow initiating devices must be provided for each floor to realize the reduction in fire-resistance rating. Annunciation by floor is intended to allow rapid identification of the fire location by the fire department. Sprinkler control valves on each floor are intended to permit servicing activated systems without impairing the water supply to large portions of the building. It is, therefore, necessary to equip the valves with supervisory initiating devices. NFPA 13 does not require annunciation per floor, since some systems may take on configurations that would not lend themselves to this type of zoning. In accordance with Section 102.4, the criteria for this section takes precedence over the
 
-===== Page 0269 =====
+===== Page 0230 =====
 permissive language of NFPA 13; therefore, in order to use the reductions allowed by this section, the sprinkler system must comply with these features. Without these sprinkler system enhancements, no reductions are permissible. The sprinkler system enhancements found in Section 403.3 are required regardless of whether a reduction in fire-resistance rating is included in the building design.
 
 403.2.1.1 Type of construction. The following reductions in the minimum fire-resistance rating of the building elements in Table 601 shall be permitted as follows:
@@ -499,7 +498,7 @@ As with previous sections, based on the effectiveness and reliability of a compl
 
 The reduced fire-resistance rating also does not apply to shafts which are either interior exit stairway enclosures or elevator hoist-ways (see also Section 403.2.3 for requirements applicable to these shafts.) The reduction does not apply to exit stairway and elevator shafts since they may continue to be used for egress or for fire-fighter access during a fire; therefore, the integrity of the shaft must be maintained. If, for some reason, the fire penetrates the 1-hour shaft, it will affect conditions on other floors; hence, the need to maintain the protection for
 
-===== Page 0270 =====
+===== Page 0231 =====
 interior exit stairway and elevator shafts at the 2-hour level.
 
 403.2.2 Structural integrity of interior exit stairways and elevator hoistway enclosures. For high-rise buildings of Risk Category III or IV in accordance with Section 1604.5, and for all buildings that are more than 128 m in building height, enclosures for interior exit stairways and elevator hoistway enclosures shall comply with Sections 403.2.2.1 through 403.2.2.4.
@@ -528,7 +527,7 @@ Concrete and masonry walls used for such enclosures are deemed to be adequate to
 
 403.2.2.4 Other wall materials. Any other wall materials that provide impact resistance equivalent to that required by Sections 403.2.2.1 for Soft Body Impact Classification Level 2 and 403.2.2.2 for Hard Body Impact Classification
 
-===== Page 0271 =====
+===== Page 0232 =====
 Level 3, as measured by the test method described in ASTM C1629/C1629M, shall be permitted.
 
 This section allows other materials to be tested and approved for application in these walls. Where a designer wished to include materials or a combination of materials not specified in Section 403.2.3.2 or 403.2.3.3, and wished to have the materials tested, it would be acceptable as a wall for these enclosures where it complies with the Level 3 Hard Body test.
@@ -553,7 +552,7 @@ The exception addresses where a telecommunications equipment facility is part of
 
 For all high-rise buildings with a building height in excess of 128 m, this section requires the sprinkler system to be designed with additional risers for each sprinkler zone. This redundancy provides increased reliability of the automatic sprinkler system. At least two risers must be provided for each sprinkler zone. Recommendation 12 of the NIST WTC report called for the redundancy of active fire suppression systems to be increased to
 
-===== Page 0272 =====
+===== Page 0233 =====
 accommodate the greater risks associated with increasing building height and population. Providing two risers in each zone allows for one riser to be taken out of service. The other will be able to supply sprinklers on the floors above and below. This will impede any fire spread and allow the fire department time to respond and extinguish the fire.
 
 403.3.1.1 Riser location. Sprinkler risers shall be placed in interior exit stairways and ramps that are remotely located in accordance with Section 1007.1.
@@ -578,7 +577,7 @@ The text's specific wording that the secondary supply be on-site rather than adj
 
 The required amount of water is equal to the hydraulically calculated sprinkler demand plus hose stream demand in accordance with NFPA 13 for a minimum 30-minute period. The
 
-===== Page 0273 =====
+===== Page 0234 =====
 necessary water demand will depend on the appropriate occupancy hazard classification in NFPA 13.
 
 Note that the beginning of Section 403.3.3 requires that the secondary water supply be automatic; in other words, switchover to the secondary water source cannot occur manually. This is consistent with the definitions of "Automatic sprinkler system" and "Classes of standpipe systems" in that both systems are required to be connected to a reliable water supply.
@@ -617,7 +616,7 @@ Direct the occupants of the fire zone to an area of refuge or exit.
 
 The alarm signal to the fire zone may include continuous sounding devices (e.g., bells, horns, chimes), as well as voice direction, which may momentarily silence the continuous sounding devices so as to be heard clearly. In accordance with Section 907.5.2.3, visible alarm notification appliances are required in the common and public areas of the high-rise buildings. Visible alarm appliances are also required in certain dwelling units and sleeping units, such as hotel guest rooms. The message of the voice/alarm is to be predetermined but does not need to be a recorded message. It would typically indicate that a fire has been
 
-===== Page 0274 =====
+===== Page 0235 =====
 reported at a specific location and that occupants should await further instructions or evacuate in accordance with the building's fire safety and evacuation plan. The voice/alarm signal will usually commence with a 3-to 10-second alert signal followed by the message. See the commentary to Section 907.5.2.2 for further requirements of the emergency voice/alarm communication system. Such systems can also be used for incidents other than fire.
 
 403.4.5 Emergency communication coverage. In-building, two-way emergency responder communication coverage shall be provided in accordance with Section 510 of SBC 801.
@@ -646,7 +645,7 @@ Exceptions:
 
 Section 403.4.7 requires new high-rise buildings to be provided with a smoke removal system to exhaust products of combustion following a fire incident. The intent of the requirement as clearly specified in the code is to facilitate the removal of smoke during the salvage and overhaul of a building after a fire has ended. "Overhaul and salvage operations" are generally understood to include searching the fire scene to detect and extinguish hidden fires or "hot spots." They also include controlling additional losses, stabilizing the incident scene by providing for fire-fighter safety and securing the structure. The smoke
 
-===== Page 0275 =====
+===== Page 0236 =====
 removal system is not a smoke control system as required for atrium or underground buildings. The smoke removal system in a high-rise building is not intended for use during a fire event. It is not intended to serve any health and life safety functions, and, therefore, is only required to operate after, and not during, a fire event. In comparison, a smoke control system for an atrium is a life safety function and is designed to operate during a fire event to control smoke that is generated by the fire and keep it from migrating to other portions of the structure. This is not a smoke control system required elsewhere in the code; therefore, Section 909 is not referenced and is not applicable.
 
 A smoke removal system can be a whole building system or a floor-by-floor localized system. It can also be provided by either natural means or a mechanical system. Where a mechanical ventilation system is utilized, the controls for the smoke removal system are allowed to be independent of the building's HVAC system, or it may be an integral part of that or other ventilation systems present in the building. The technical requirements for smoke removal design for high-rise buildings are included in Section 403.4.7. Two primary options for accomplishing post-fire smoke removal are provided.
@@ -672,7 +671,7 @@ Exception: In Group I-2, Condition 2, manual start and transfer features for the
 
 The section requires that, where generators are used to provide standby power, emergency power, or both, such generators be protected in a room of not less than 2-hour construction. The walls of the room are to be constructed as fire barriers. Since Section 2702.1.5 requires these systems to be supplied with power for 2 hours, for high-rise buildings it was thought to
 
-===== Page 0276 =====
+===== Page 0237 =====
 be essential that the generator be protected for that length of time. The purpose of the enclosure is to decrease the probability that a fire can affect both the normal and standby power systems. It is important to note that this requirement is more restrictive than the provisions found in the NEC (NFPA 70). NFPA 70 would only require either the 2-hour fire protection or a sprinkler system, but not both. Because high-rise buildings are required to be sprinkler protected, these standby systems end up with both the sprinkler protection and the separation.
 
 The controls of the systems are to be located in the building's fire command center. The exception allows hospitals to place the controls for critical branch emergency power in a location more appropriate for the hospital's chief engineer or other authorized person to control.
@@ -697,7 +696,7 @@ This section adds to the protection of standby and emergency power systems. Sect
 
 The standby power system must be adequate to provide power to smokeproof enclosures (Section 403.5.4) and elevators. Item 3 is not a distinct requirement as Item 2 already requires standby power to all elevators. Item 3 simply refers the code user to other sections where additional elevator requirements are imposed. Elevators in a high-rise building must be provided with standby power. Additional requirements are found in Section 1009.4 for elevators used as accessible means of egress; Section 3007 for fire service access elevators required by Section 403.6.1; and Section 3008 for occupant evacuation elevators provided under Section 403.6.2. These additional provisions may add to the standby power load. Where standby power is required for elevators, Section 3003 describes how it is to be provided. Under Section 3003, an arrangement must be made such that any elevator may be connected to the standby power with one elevator designated as the primary recipient of power once the standby system is activated. The primary elevator must be capable of serving all floors of a building. In extremely tall buildings, it may be necessary to designate multiple elevators as being primary recipients in order to permit usage of both local and express elevators. The capacity of the standby system must be such that all equipment that has to be operational at the same time will be able to function. The system need not, however, be capable of supplying the load for all connected equipment simultaneously where automatic load shedding is provided. For example, where multiple elevators are connected to the system, the standby power system need only be capable of supplying one elevator such that the elevator provides access to all floors and that central controls restrict operation of other elevators at the same time.
 
-===== Page 0277 =====
+===== Page 0238 =====
 The intent of the provisions of Section 3003 is not only to keep one elevator in operation, but also to make sure that all elevators at least initially make it to the designated level and allow passengers to exit the elevators (see commentary, Section 3003).
 
 Note that the requirements for elevators designated as fire service access elevators or elevators used for occupant evacuation have different and generally more restrictive requirements for standby power (see commentary, Sections 3007.8 and 3008.8).
@@ -730,7 +729,7 @@ This section requires that two of the interior exit stairways be separated from 
 
 Section 403.5.1 applies to all high-rise buildings subject to Section 403, regardless of the height of the building above 23 m. The requirement is either 9 m, or one-fourth of the diagonal measurement of the area served, whichever is less. This is the same diagonal that is measured for compliance with Section 1007. For any building with a diagonal exceeding 36 m, the enclosures of interior exit stairways must be at least 9 m apart at their closest points. Only where the diagonal is less than 36 m will the one-fourth of the diagonal come into play. For example, a building with a 30 m maximum diagonal would only need 7.5 m between the two interior exit stairway enclosures. In larger buildings, with an occupant load per story in excess of 500, a third stairway is required. Also in buildings in excess of 128 m, an additional stairway is required. The separation required by Section 403.5.1 only applies to two of the interior exit
 
-===== Page 0278 =====
+===== Page 0239 =====
 stairways. Any required third or fourth stairway could be directly adjacent to one of the first two interior exit stairways.
 
 Interlocking interior exit stairways (two interior exit stairways that “wrap” around each other as they descend through the building) or scissor stairways (two stairways in the same shaft enclosure) have to be considered as one interior exit stairway for the purposes of this section. Clearly a scissor stairway does not create two independent interior exit stairways, and therefore would not meet the needs of this requirement. Similarly, interlocking interior exit stairways often share a common enclosure wall with an interior exit stairway on each side. Obviously, two interior exit stairways sharing a common enclosure wall would not meet the minimum separation requirement.
@@ -751,7 +750,7 @@ The code requires that the extra stairway be sized so that where there is a loss
 
 The “additional” stairway has to comply with all the same requirements of any stairway in a high-rise building, including a design complying with smokeproof enclosures required by Section 403.5.4.
 
-===== Page 0279 =====
+===== Page 0240 =====
 The additional stairway is not affected by the remoteness requirement of Section 403.5.1. That section applies to the first two exit stairway enclosures required in a building. Additional stairways, whether required for occupant load, travel distance or this section, do not also need to comply with the remoteness requirement of Section 403.5.1.
 
 Exception 1 permits the installation of occupant evacuation elevators as an alternative to providing the additional exit stairway (see also the commentary to Sections 403.6.2 and 3008). The intent behind the exception is recognition that the requirement for an additional stairway is based on the loss of egress capacity under the circumstance of simultaneous total building evacuation and firefighting. Recognizing that occupant evacuation elevators provide an alternative way to meet a portion of the evacuation needs in these circumstances, the code allows the elevators as a substitute for the additional capacity provided by a third or fourth stairway. Where occupant evacuation elevators are proposed, the requirements of Section 3008 apply to all passenger elevators for general public use in the building (see commentary, Section 3008).
@@ -770,7 +769,7 @@ where the stairway doors are locked to restrict reentry as permitted in Section 
 
 This section serves as a reminder that the smokeproof enclosure provisions of Section 1023.11 are applicable to high-rise buildings. Section 909.20 provides the standards on the construction of a smokeproof enclosure. It is important to understand that this requirement is only applicable in the portions of the building where the stack effect is more of a factor and the resulting spread of smoke will be the greatest. For example, where the high-rise building consists of a tower portion with a larger area on the bottom that is only a couple of stories in height, these requirements would only be applicable to stairways in the tower portion that serve floors that are more than 23
 
-===== Page 0280 =====
+===== Page 0241 =====
 m above the level where fire department vehicles would be located. The requirement would not apply to stairways in a low-rise portion of a building not exceeding 23 m, nor to stairways within the tower that do not serve floors more than 23 m above the lowest level of fire department access.
 
 403.5.5 Luminous egress path markings. Luminous egress path markings shall be provided in accordance with Section 1025.
@@ -794,7 +793,7 @@ The requirement for a minimum capacity of 1600 kg for fire service access elevat
 
 Section 3008 provides the requirements for occupant evacuation elevators. When part of a fire safety and evacuation plan, occupant
 
-===== Page 0281 =====
+===== Page 0242 =====
 evacuation elevators are allowed in a building. A key element of applying Section 3008 is that all passenger elevators for general public use in the building must comply. Similar to fire service access elevators, occupant evacuation elevators must be provided with a lobby constructed of 1-hour fire-resistance-rated smoke barriers. Occupant evacuation elevators also require signs and other indicators, as well as a communication system connected to the fire command center to help occupants use the elevators. Where occupant evacuation elevators are provided, their requirements make for a substantially improved accessible means of egress over the requirements of Section 1009, which only allow for fire-fighter-assisted evacuation.
 
 For any high-rise building, elevators may be designed for occupant self-evacuation. In fact, Section 3008 could be applied to any building as long as the design complies with all of the requirements. Elevators are still prohibited by Section 1003.7 from serving as a means of egress for the general population of a building. However, in high-rise buildings in excess of 128 m in height, Section 403.5.2 requires there be an exit stairway provided in addition to those needed for egress capacity or travel distance purposes. This additional stairway is not required where the elevators in the building comply with Section 3008 and allow occupant self-evacuation.
@@ -817,7 +816,7 @@ Exception: The atrium floor area is permitted to be used for any approved use wh
 
 Because an automatic sprinkler system at the ceiling of an atrium may not be effective for a fire on the floor of the atrium due to the ceiling height or obstructions to the sprinkler discharge, the use and activities of the floor level and the types of materials in the atrium space must be controlled. This section applies to all atriums, regardless of their height or area. Low fire-hazard uses would limit the atrium.
 
-===== Page 0282 =====
+===== Page 0243 =====
 floor to such functions as pedestrian walk-through areas, security desks and reception areas. Storage areas, fabrication areas and office areas would not be low fire-hazard uses. Chapter 8 regulates the use of decorative materials and furnishings.
 
 Where the floor area is equipped with an automatic sprinkler system that can provide the required protection, then the use of the atrium floor is not restricted. The exception stipulates that such areas must be equipped with an automatic sprinkler system as is required throughout the remainder of the atrium. An example found in many hotel atrium is the restaurant. If the actual kitchen is in the atrium, certainly it is not low hazard and therefore would be sprinkled. The dining area may need to be sprinkled if the officials conclude that it is not low hazard.
@@ -854,7 +853,7 @@ Exceptions:
 
 In order to prevent the migration of smoke throughout interconnected levels of a building via the atrium, a mechanical smoke control system is to be installed in all atrium connecting more than two stories and in Group I-2 and Group I-1, Condition 2 buildings where atrium connect two or more stories. The smoke control system is to be designed and installed in accordance with the provisions of Section 909. See Commentary Figure 404.6(1) for examples of where smoke control is and is not required. For spaces such as atrium, the primary method of smoke control, in accordance with Section 909, is the exhaust method. Pressure differences in such a large space will be difficult to achieve. In addition, the
 
-===== Page 0283 =====
+===== Page 0244 =====
 pressurization method would not require the area of fire origin to be tenable. The airflow method is impractical with such large spaces. The airflow method is sometimes used in combination with the exhaust method to protect openings into the atrium (see commentary, Section 909). The smoke control system for the atrium is required to be connected to a standby source of power in accordance with Sections 404.7 and 909.11.
 
 Section 402.7.2 for covered mall buildings also references Section 404.5 for smoke control provisions where a covered mall building contains an atrium. It should be noted that where a covered mall building contains an atrium, all areas adjacent to the atrium without separating would need to be addressed when designing the smoke control system as required by Section 404.6, Exception 3.
@@ -889,7 +888,7 @@ One of the basic premises of atrium requirements is that an engineered smoke con
 
 Also, openings in the wall are required to be protected, in accordance with Section 707.6. In accordance with Section 713.4, shafts are required to have a fire-resistance rating of at least 2 hours where connecting more than three stories, and 1 hour where connecting two or three stories. The basis for the 1-hour requirement in Section 404.6 is that an automatic sprinkler system can be substituted for the 1 hour of fire resistance of a shaft.
 
-===== Page 0284 =====
+===== Page 0245 =====
 enclosure. The allowance is consistent with the 1-hour fire-resistance-rating reduction permitted in high-rise buildings (see Section 403.2.1.2).
 
 In lieu of a 1-hour fire-resistance-rated fire barrier separation, Exception 1 allows adjacent spaces to be separated by glass walls where automatic sprinklers have been installed to protect the glass. The sprinklers are to be located so as to wet the entire surface of the glass wall. Where there is a floor surface on each side of the wall, both sides of the glass must be protected. The glass must be in a gasketed frame such that the framing system can deflect without breaking the glass. Although this exception does not address obstructions or other window treatments, consideration must be given to locating such items to avoid interference with the required sprinkler heads. Without specific test evidence, curtain rods, traverse rods, curtains and draperies must be located at least 300 mm from the window surface [see Commentary Figure 404.6(1)]. The sprinkler system required for Exception 1 is not intended to be a deluge system. Instead, it is intended to protect the glazing material from breakage as a result of thermal shock. It is not necessary to activate all the sprinklers along the glazing material to provide such protection as long as the entire surface of the glazed panel is designed such that it can be wetted by the sprinkler system. Any doors through the required 1-hour fire barrier wall must be 3/4-hour rated in accordance with Table 716.1(3). However, where glass doors occur within the complying glass wall system established in Exception 1, such doors need not be fire-protection rated but they must be either self-closing or automatic-closing.
@@ -904,7 +903,7 @@ Exceptions 5 and 6 eliminate horizontal assembly separation at openings for esca
 
 As discussed in the commentary to Section 404.1, the atrium requirements are basically one of many options for protecting vertical openings through floors as established in the requirements of Section 712. More specifically, Section 712 has multiple options that are all legitimate approaches to addressing vertical openings. Where there are portions of the building applying other options in Section 712 that are not separated from the atrium, they can be considered part of the atrium themselves and be subject to the smoke control layer height of 1.8 m or could be considered as adjacent spaces and need to be accounted for when designing the smoke control system, as discussed previously. It should be noted that where the space is considered part of the atrium itself, the other options in Section 712 need not be considered as the atrium provisions are already being applied.
 
-===== Page 0285 =====
+===== Page 0246 =====
 404.7 Standby power. Equipment required to provide smoke control shall be provided with standby power in accordance with Section 909.11.
 
 To enhance the reliability of the required smoke control system, this section of the code mandates that the mechanical smoke control system must be provided with standby power. The reference to Section 909.11 allows the atrium's equipment to receive its primary power from the building's power system. A secondary standby power source is required should the building's primary system fail.
@@ -949,7 +948,7 @@ Exceptions: The provisions of Section 405 are not applicable to the following bu
 
 3. Fixed guideway transit systems.
 
-===== Page 0286 =====
+===== Page 0247 =====
 4. Grandstands, bleachers, stadiums, arenas and similar facilities.
 
 5. Where the lowest story is the only story that would qualify the building as an underground building and has an area not greater than  \( 140 \, m^{2} \)  and has an occupant load less than 10.
@@ -980,7 +979,7 @@ Any portion of the structure above ground level must conform to the height and a
 
 One of the most effective preventive measures to fire growth is the installation of an automatic sprinkler system. Because of the unique conditions for occupant egress and fire department access in the underground portion of a building, automatic sprinkler protection is required. The level of exit discharge and all floor levels below are required to be sprinklered throughout in accordance with Section 903.3.1.1. This section does permit a portion of a building to extend above the level of exit discharge and not be equipped with an
 
-===== Page 0287 =====
+===== Page 0248 =====
 automatic sprinkler system. where, however, another code section (see Section 903) requires an automatic sprinkler system in the above-ground portion, such a requirement would still be applicable. Note that a smoke control system is required in accordance with Section 405.5. Automatic sprinkler systems are essential elements of any smoke control system. Without suppression, the size of the fire or the resulting products of combustion will rapidly overwhelm most mechanical smoke control systems. The pressurization system requirements in Section 909 are based on the use of sprinklers. Pressure differences needed to contain the smoke to the area of origin would need to be greater in a nonsprinklered building.
 
 405.4 Compartmentation. Compartmentation shall be in accordance with Sections 405.4.1 through 405.4.3.
@@ -1004,7 +1003,7 @@ The provisions for smoke control and compartmentation found in Section 405 were 
 
 The smoke barrier walls and floor/ceiling assemblies that create the compartments must be fire-resistance rated for 1 hour and must meet the requirements of Section 709. Penetrations through the smoke barrier wall are limited to plumbing, piping and penetrations that are vital to the fire protection systems (i.e., sprinkler piping and electrical raceways). Special fire-resistance-rated doors are required to maintain the intended compartmentation, including gasketing and drop sills. Separate air distribution systems are
 
-===== Page 0288 =====
+===== Page 0249 =====
 required for each compartment. Components of the air distribution system are not permitted to penetrate the smoke barrier walls. These requirements are intended to help provide for the independence of the compartments separated by the smoke barrier walls by minimizing the penetrations therein. Note also that Section 711.2 addresses horizontal assemblies that are used as smoke barriers. The separate air distribution systems required by this section are focused on the smoke compartments specifically required by this section and would not necessarily require separate systems for each compartment as created by the requirements of Section 405.5.
 
 405.4.3 Elevators. Where elevators are provided, each compartment shall have direct access to an elevator. Where an elevator serves more than one compartment, an enclosed elevator lobby shall be provided and shall be separated from each compartment by a smoke barrier in accordance with Section 709. Doorways in the smoke barrier shall be protected by fire door assemblies that comply with Section 716, shall comply with the smoke and draft control assembly requirements of Section 716.2.2.1 with the UL 1784 test conducted without an artificial bottom seal, and shall be automatic-closing by smoke detection in accordance with Section 716.2.6.6.
@@ -1027,7 +1026,7 @@ The compartmentation referred to in this section is that discussed in Section 40
 
 405.6 Fire alarm systems. A fire alarm system shall be provided where required by Sections 907.2.18 and 907.2.19.
 
-===== Page 0289 =====
+===== Page 0250 =====
 The ability to communicate and offer warning of a fire can increase the time available for egress from the building. There are two components to the requirements for detection and alarm systems for underground buildings. The first aspect covered in Section 907.2.18 are smoke detection requirements based on the installation of a smoke control system. A fire alarm system is not required but an audible alarm sounding at a constantly attended location is required. Once the underground building has a floor level greater than 18 m below the finished floor of the level of exit discharge, a manual fire alarm system is required. This system is also required to be an emergency voice/alarm communications system. This allows better communication as occupants respond more readily to voice commands versus alarm signals.
 
 405.7 Means of egress. Means of egress shall be in accordance with Sections 405.7.1 and 405.7.2.
@@ -1058,7 +1057,7 @@ All underground buildings regulated by this section are required to be provided 
 
 3 Elevators, as required in Section 3003.
 
-===== Page 0290 =====
+===== Page 0251 =====
 The standby power system is required to supply electrical power to equipment that is essential to emergency egress, and firefighting and rescue operations. See the commentary to Sections 403.4.8.3 and 3003 regarding how elevators operate under standby power.
 
 405.8.2 Emergency power loads. The following are classified as emergency power loads:
@@ -1094,7 +1093,7 @@ Although not specifically referenced in the code, both Section 304 of SBC 501 an
 
 The special provisions for motor-vehicle-related occupancies address private garages and carports, public parking (both open and enclosed) garages, motor fuel-dispensing facilities and repair garages. All motor-vehicle-related occupancies are subject to the
 
-===== Page 0291 =====
+===== Page 0252 =====
 provisions of Section 406.2. Individual uses are subject to one or more of the subsequent sections. This section provides a guide to specific sections.
 
 406.2 Design. Private garages and carports, open and enclosed public parking garages, motor fuel-dispensing facilities and repair garages shall comply with Sections 406.2.1 through 406.2.9.
@@ -1133,7 +1132,7 @@ Exception 2 allows flooring that is a Class I material, as determined through th
 
 Regardless of the motor-vehicle-related occupancy (private or public garages, carports, repair garages, fuel dispensing facilities), there
 
-===== Page 0292 =====
+===== Page 0253 =====
 can be no openings in a common wall with a room used for sleeping. The risks of a fire and smoke quickly spreading into adjacent areas where occupants may be sleeping are too great.
 
 406.2.6 Fuel dispensing. The dispensing of fuel shall only be permitted in motor fuel-dispensing facilities in accordance with Section 406.7.
@@ -1158,7 +1157,7 @@ Exception: Elevation of the ignition source is not required for appliances that 
 
 This section primarily addresses equipment that has an ignition source. This is done to minimize the possibility of any spilled flammable liquids and resulting vapors from coming in contact with the ignition sources of heating equipment. For all motor-vehicle related occupancies, all possible ignition sources must be controlled and isolated. The overriding requirement is to elevate the source of ignition not less than 450 mm above the floor. One solution to elevating the ignition source would be to install the appliances in rooms that are not part of the garage. This section addresses connecting rooms to private garages. See Section 406.2.9.1.1 for other parking garage design options. The concern about rooms connected to a private garage but not part of a dwelling unit's living space is directed at adjoining closets or storage areas. Sometimes laundry equipment is found in a closet accessed via the garage.
 
-===== Page 0293 =====
+===== Page 0254 =====
 406.2.9.1.1 Parking garages. Connection of a parking garage with any room in which there is a fuel fired appliance shall be by means of a vestibule providing a two-doorway separation, except that a single door is permitted where the sources of ignition in the appliance are elevated in accordance with Section 406.2.9.
 
 Exception: This section shall not apply to appliance installations complying with Section 406.2.9.2 or 406.2.9.3.
@@ -1188,7 +1187,7 @@ Private garages and carports are usually considered accessory to the building th
 
 The section directs code users to places for separation requirements between private garages and other occupancies. The separations other than from dwelling units are
 
-===== Page 0294 =====
+===== Page 0255 =====
 treated no differently than other occupancy separations and therefore must comply with Section 508. Separation between private garages and dwelling units is specified in the two following sections. Please note that individual private garages in the same building are separated by 1-hour fire barriers as specified in Section 406.3.1.
 
 406.3.2.1 Dwelling unit separation. The private garage shall be separated from the dwelling unit and its attic area by means of gypsum board, not less than 12.5 mm in thickness, applied to the garage side. Garages beneath habitable rooms shall be separated from all habitable rooms above by not less than a 16 mm Type X gypsum board or equivalent and 12.5 mm gypsum board applied to structures supporting the separation from habitable rooms above the garage. Door openings between a private garage and the dwelling unit shall be equipped with either solid wood doors or solid or honeycomb core steel doors not less than 35 mm in thickness, or doors in compliance with Section 716.2.2.1 with a fire protection rating of not less than 20 minutes. Doors shall be self-closing and self-latching.
@@ -1211,7 +1210,7 @@ A roofed structure such as a carport, open on two or more sides without any encl
 
 There are fundamentally two types of parking garages regulated by SBC 201: private garages and public garages. Private garages
 
-===== Page 0295 =====
+===== Page 0256 =====
 are addressed by Section 406.3 and are defined in Section 202. Those structures that fall outside of the scope of Section 406.3 and the Section 202 definition of "Private garage" are considered as public parking garages. The primary difference between private and public garages is the size of the facility, rather than the use. Strictly limited in permissible height and area, private parking garages are typically not commercial in nature. They serve only a specific tenant or building and are not open for public use. It is important to note that there is no implication that public parking garages must be open to the public, as they are only considered public in comparison to private garages.
 
 Public parking garages are considered to be storage occupancies (Group S-2). In addition to the provisions of Sections 406.4, 406.5 and 406.6, public parking garages must also comply with the code provisions for Group S occupancies.
@@ -1237,7 +1236,7 @@ Since the vehicular ramps of parking garages are open to all levels, they are di
 
 The code establishes four types of garages: private, enclosed parking, repair garages and open parking. With the exception of private garages, all such structures are classified as Group S. Unlike other storage occupancies in which the fuel load is evenly distributed, garages represent a different fire hazard. Section 406.2 is applicable to all types of garages. Section 406.5 provides requirements that are unique to open parking garages, while Section 406.3 addresses private garages and Section 406.6 addresses enclosed parking garages. Section 406.4 requirements are
 
-===== Page 0296 =====
+===== Page 0257 =====
 applicable to both open and enclosed public garages.
 
 Because of generally fast-burning upholstery and gasoline or diesel fuel content, fires in individual vehicles can be quite extensive. Because of both the overall combustible loading within a parking garage, which yields a low combustible fuel load [approximately 10 kg/m \( ^{2} \) ], and the considerable amount of metal in vehicles, which absorbs heat, the overall fire hazards are low. Because of the permanently open exterior walls of open parking garages, which permit the dissipation of heated gases, special provisions are made for heights and areas of such structures.
@@ -1266,7 +1265,7 @@ Because permanently open exterior walls provide sufficient natural ventilation a
 
 Open parking garages can be constructed as part of a mixed-occupancy building. The building cannot be designed to take advantage of the height and area increases allowed by Sections 406.5.4.1 and 406.5.5. The code provides references to the placement of open parking garages as part of a covered or open mall building. It also provides specific references to three of the special building provisions in Section 510 where open parking garages may be located above or below other
 
-===== Page 0297 =====
+===== Page 0258 =====
 buildings. There is also a reference to the mixed-occupancy provisions of Section 508. There is also a reference to Section 406.5.11, where there are specific prohibitions for certain activities within an open parking garage.
 
 406.5.4 Area and height. Area and height of open parking garages shall be limited as set forth in Chapter 5 for Group S-2 occupancies and as further provided for in Section 508.1.
@@ -1287,7 +1286,7 @@ Table 406.5.4 is used in the same manner as Table 504.3, Table 504.4 and Table 5
 
 Allowable tier areas in Table 406.5.4 shall be increased for open parking garages constructed to heights less than the table maximum. The gross tier area of the garage shall not exceed that permitted for the higher structure. Not fewer than three sides of each such larger tier shall have continuous horizontal openings not less than 750 mm in clear height extending for not less than 80 percent of the length of the sides. All parts of such larger tier shall be not more than 60 m horizontally from such an opening. In addition, each such opening shall face a street or yard with access to a street with a width of not less than 9 m for the full length of the opening, and standpipes shall be provided in each such tier. Open parking garages of Type II construction, with all sides open, shall be unlimited in allowable area where the building height does not exceed 23 m. For a side to be considered open, the total area of openings along the side shall be not less than 50 percent of the interior area of the side at each tier and such openings shall be equally distributed along the length of the tier. For purposes of calculating the interior area of the side, the height shall not exceed
 
-===== Page 0298 =====
+===== Page 0259 =====
 2.15m. All portions of tiers shall be within 6 m horizontally from such openings or other natural ventilation openings as defined in Section 406.5.2. These openings shall be permitted to be provided in courts with a minimum dimension of 60 m for the full width of the openings.
 
 The area modifications permitted by Section 406.5.5 for open building perimeters, which are similar to Section 506.3, are also applicable to the area restrictions in Table 406.5.4.
@@ -1319,7 +1318,7 @@ Depending on the height of an open parking garage, Section 905.3.1 may require a
 
 Based on the use of open parking garages requiring convenient and frequent access between floor levels, enclosure of most vertical openings is not required or desired due to the opening requirements of Section 406.5.2. This would include the exit access stairways as
 
-===== Page 0299 =====
+===== Page 0260 =====
 permitted by Section 1019.3, Exception 6. Where a designer chooses to provide an enclosure, such as around an elevator hoistway, and the enclosure does not need to be rated, there is no requirement that a lobby be provided for the elevator.
 
 406.5.10 Ventilation. Ventilation, other than the percentage of openings specified in Section 406.5.2, shall not be required.
@@ -1364,7 +1363,7 @@ A building containing a Group S-2 enclosed parking garage is required to be spri
 
 This section provides prescriptive requirements for protecting this type of enclosed rack-storage-type parking garage, where there are typically no above-grade floors or access, exit stairways, or occupants other
 
-===== Page 0300 =====
+===== Page 0261 =====
 than what is needed for maintenance purposes. Fire fighters face many challenges with this type of structure. The general requirements are similar to high-piled rack and automated storage requirements in Chapter 32 of SBC 801.
 
 406.6.4.1 Separation. Mechanical-access enclosed parking garages shall be separated from other occupancies and accessory uses by not less than 2-hour fire barriers constructed in accordance with Section 707 or by not less than 2-hour horizontal assemblies constructed in accordance with Section 711, or both.
@@ -1400,7 +1399,7 @@ The use of hydrogen as a vehicle fuel necessitates that the code clearly address
 
 2 Plastics covered by aluminum facing having a thickness of not less than 0.30 mm or corrosion resistant steel having a base metal thickness of not less than 0.40 mm. The plastic shall have a flame spread index of 25 or less and a smoke-developed index of 450 or less when tested in the form intended for use in accordance with ASTM E84 or UL 723 and a self-ignition temperature of  \( 343^{\circ} \) C.
 
-===== Page 0301 =====
+===== Page 0262 =====
 or greater when tested in accordance with ASTM D1929.
 
 3 Panels constructed of light-transmitting plastic materials shall be permitted to be installed in canopies erected over motor vehicle fuel-dispensing station fuel dispensers, provided that the panels are located not less than 3 m from any building on the same lot and face yards or streets not less than 12 m in width on the other sides. The aggregate areas of plastics shall be not greater than 100 m². The maximum area of any individual panel shall be not greater than 10 m².
@@ -1441,7 +1440,7 @@ Some gases contain additives, such as ethyl mercaptan, that produce pungent odor
 
 When the flammable gas detection system identifies a gas level or levels exceeding those
 
-===== Page 0302 =====
+===== Page 0263 =====
 set for each installation, it must do three things: alert the occupants of the emergency, cut power to all possible ignition sources and dilute the concentration level with additional ventilation air.
 
 The gas detector or gas sensor is a critical part of the system for the detection of the different gases. The correct sensor must be selected and installed in approved locations as prescribed by the manufacturer's instructions. Section 916 provides detailed requirements for gas detection systems.
@@ -1472,7 +1471,7 @@ As previously noted, the provisions of this section are based in part on there b
 
 The provisions of Section 407 apply to both Group I-2 conditions unless the section specifically refers to one or the other. The requirements of Section 407 are intended to be
 
-===== Page 0303 =====
+===== Page 0264 =====
 additional special use and occupancy provisions for facilities that provide medical care for more than five persons for longer than 24 hours. For medical care outside of a Group I occupancy, please also see Section 422 for ambulatory care facilities. Other requirements for Group I-2 occupancies are provided throughout the code.
 
 407.2 Corridors continuity and separation. Corridors in occupancies in Group I-2 shall be continuous to the exits and shall be separated from other areas in accordance with Section 407.3 except spaces conforming to Sections 407.2.1 through 407.2.6.
@@ -1496,7 +1495,7 @@ Waiting areas and other areas open to the corridor also serve a useful purpose d
 
 In the design of health care facilities, it is desirable to have waiting areas and similar spaces open to the corridor. Such seating areas or gathering spaces provide care recipients and others a place to sit outside of the sleeping rooms for social interaction, or to wait near special care areas for their turn in a treatment room. In consideration of the additional protection features specified, small waiting areas and similar spaces are permitted to be open to corridors in Group I-2 occupancies within each smoke compartment.
 
-===== Page 0304 =====
+===== Page 0265 =====
 provided they are constructed to the corridor standards for Group I-2 occupancies, as specified in Section 407.3.
 
 Care recipient sleeping rooms, treatment rooms, and hazardous and incidental use areas cannot be open to the corridors under this section. Under Section 508, all Group H hazardous occupancies must be separated from other occupancies; therefore, it follows that such cannot be open to the corridors in Group I-2 facilities.
@@ -1530,7 +1529,7 @@ This section applies to all areas that house psychiatric care recipients who are
 
 To encourage care recipients of psychiatric facilities to participate in group meetings and therapeutic activities, treatment areas may be open to the corridor, provided that the area does not exceed  \( 140 \, m^{2} \)  and only one such area is provided within a smoke compartment. Other protection features that must be provided to permit the area to be open include: staff supervision, unobstructed access to exits and automatic fire detection in accordance with Section 907.2 within the area. The group meeting room, while not separated from the corridor, must be separated from other areas of the unit with construction as required for a corridor.
 
-===== Page 0305 =====
+===== Page 0266 =====
 407.2.4 Gift shops. Gift shops and associated storage that are less than  \( 46 \, m^{2} \)  in area shall be permitted to be open to the corridor where such spaces are constructed as required for corridors.
 
 Gift shops are not permitted to be open to a corridor in occupancies classified as Group I-2 unless they are less than  \( 46 \, m^{2} \)  in area (see Commentary Figure 407.2.1). The section allows any associated storage to be included in the  \( 46 \, m^{2} \)  limitation since the associated fire hazard in both areas would be the same, where the gift shop and associated storage are greater than  \( 46 \, m^{2} \)  combined, but the gift shop itself was less than  \( 46 \, m^{2} \) , an option would be to leave the gift shop open to the corridor and separate the storage from the gift shop and other areas with construction as required for corridors.
@@ -1567,7 +1566,7 @@ As nursing homes move away from institutional models, it is critical to have a f
 
 Allowing kitchens that serve a small, defined group of residents to be open to common spaces and, in some instances, corridors, is critically important to enhancing the feeling and memories of home for older adults. This allows residents to see and smell the food being prepared, which can enhance their appetites and evoke positive memories. Some residents, based on their abilities and cognition level, may even be able to participate in food preparation activities such as stirring, measuring ingredients, peeling vegetables, or folding towels. This becomes a social activity, where they can easily converse with the staff member cooking, as well as a way for the resident to
 
-===== Page 0306 =====
+===== Page 0267 =====
 maintain their functional abilities and to feel that they are still an important, contributing member of society. Commentary Figure 407.2.6(1) provides a picture of an open kitchen area. Commentary Figure 407.2.6(2) provides an example floor plan of a nursing home housing unit with an open kitchen.
 
 It is recognized that unattended cooking is a leading cause of fires. Therefore, the provisions of this section are aimed at limiting the potential of such fires and, in the event of such a fire, to limit the area affected by the fire. Limiting the number of care recipients being served by the kitchen reduces the amount of meals prepared, which also reduces the level of risk. A building may contain multiple cooking facilities, but not more than one cooking facility can be in a single smoke compartment and each cooking facility may not serve more than 30 care recipients.
@@ -1601,7 +1600,7 @@ The appliances that are permitted to be in a nursing home cooking facility are e
 
 The cooktop or range must have a shutoff switch that deactivates the appliance and is accessible only to staff. This may be a switch inside a locked cabinet, a keyed switch or an electronic switch with passcode or similar security. It may be located on the wall near the appliance, in a kitchen cabinet or inside the pantry or other room. The intent is that the cooktop or range is only able to be used when staff are aware that it is being used or if staff is able to supervise. Similarly, a timer is required
 
-===== Page 0307 =====
+===== Page 0268 =====
 to deactivate the cooktop, range or oven after 120 minutes in case a staff member was distracted by, or tending to, an urgent care situation. The timer should be able to be reset by the staff member, as needed, when cooking something that requires a cooking time of longer than 120 minutes. A portable fire extinguisher must be located within 9 m of each cooking appliance. The intent is that it a staff member can quickly reach it in the event of an emergency. Ideally, it would be located in the same room as the cooking appliance but can be located outside the room as long as the travel distance does not exceed 9 m. A best practice would be that this a Class K fire extinguisher.
 
 Exception 1: Cooktops and ranges used for limited cooking, outside of care-recipient sleeping smoke compartments, don't have the volume of cooking activities as those described in Section 407.2.7 or a commercial cooking facility. Examples of these limited cooking arrangements include employee break rooms in the business area of a hospital and activity rooms that may be used for baking cookies or similar activity or therapeutic cooking. In these limited cooking scenarios, the additional safeguards of upgraded hoods, shutoffs and timers are not justified. The space containing these cooktops and ranges would still need to comply with SBC 501 for ventilation of domestic equipment.
@@ -1620,7 +1619,7 @@ Note that the provisions of Section 509 must be considered in determining the fi
 
 As with corridor wall construction (see commentary, Section 407.3), the door assemblies need only be capable of resisting the passage of smoke. Corridor doors in occupancies classified as Group I-2 are not required to be self-closing or automatic-closing except where required by other sections, such as for doors serving incidental uses as required in Section 509, or doors in shaft walls that enclose a vertical opening or exit stairway or ramp. This provision is primarily intended to apply to care recipient sleeping room corridor doors. Doors in walls that separate incidental uses in accordance with Section 509 are required to be self-closing to minimize the possibility that corridors will be affected by a fire originating in those adjacent areas. Self-closing or automatic-closing doors in the shaft walls of vertical openings and exit stairways and ramps are still required to avoid a breech in vertical opening protection that would enable rapid fire spread from story to story and for adequate protection of the exits. It is important to recognize that this section contains a specific set of requirements for the corridor doors in this occupancy and that the provisions of this section must be followed versus the provisions of Section 710.5.2 for doors in smoke partitions (see code and commentary, Section 102.1). Full-scale fire tests and historical experience indicate that the automatic sprinkler system will provide
 
-===== Page 0308 =====
+===== Page 0269 =====
 adequate protection to persons outside of the room of origin. It is also expected that staff will be adequately trained and will close the doors to care recipient sleeping rooms within the affected areas, or will evacuate patients to an adjacent smoke compartment. The presence of the automatic sprinkler system, particularly one equipped with quick-response heads, increases the probability that staff will be able to close the door to the room of origin and thereby limit the size of the fire. Roller latches are not permitted on these doors, as they are not regarded as providing positive latching that will allow the door to act as a reliable smoke protective.
 
 407.3.1.1 Door construction. Doors in corridors not required to have a fire protection rating shall comply with the following:
@@ -1645,7 +1644,7 @@ Previous versions of this code and legacy codes have created a tried and tested 
 
 Exceptions:
 
-===== Page 0309 =====
+===== Page 0270 =====
 1. Rooms with exit doors opening directly to the outside at ground level.
 
 2. Rooms arranged as care suites complying with Section 407.4.4.
@@ -1687,7 +1686,7 @@ This section limits the overall travel distance within an individual patient sle
 
 Many nursing homes have long corridors that residents must traverse. Residents who are physically unable to traverse the distance without being able to rest periodically have little recourse but to use a wheelchair, an outcome counter to maintaining their ambulatory skills. The provisions of this section are aimed at maintaining the corridor's function by keeping furniture secure in place and only allowing limited installations. The spacing of the furniture also supports the therapeutic use of the furniture by residents moving from one location to another farther down the corridor.
 
-===== Page 0310 =====
+===== Page 0271 =====
 407.4.4 Group I-2 care suites. Care suites in Group I-2 shall comply with Sections 407.4.4.1 through 407.4.4.4 and either Section 407.4.4.5 or 407.4.4.6.
 
 Care suites are typically either groups of patient sleeping rooms or groups of care and treatment rooms and associated support/staff spaces that operate as a unit. Care suites are recognized to be an effective tool to provide some flexibility, due to functional considerations, in providing appropriate patient care and allowing for the ability to reach an exit access. Use of suites is a particularly useful tool at intensive care units and emergency departments in patient treatment areas. The ability to have a full visual wall system or open plan not only allows for patient privacy and improved patient care but also functions as extremely beneficial during any type of emergency situation, including defending-in-place and evacuation.
@@ -1722,7 +1721,7 @@ Travel distance within the suite is limited to 30 m and is measured from the mos
 
 Within care suites, patient rooms and treatment rooms are generally not required by the code to have doors. However, for clinical needs (infection control, privacy, noise control, etc.), doors are commonly required for rooms within care suites. This section clarifies what types of doors are permitted within a suite. Considered in the allowances is that staff will be assisting
 
-===== Page 0311 =====
+===== Page 0272 =====
 in evacuation and will be familiar with door operation.
 
 407.4.4.5 Care suites containing sleeping room areas. Sleeping rooms shall be permitted to be grouped into care suites where one of the following criteria is met:
@@ -1754,7 +1753,7 @@ According to the definition for "Care suite" in Chapter 2, suites covered by the
 
 Exception: Care suites not containing sleeping rooms shall be permitted to be not greater than 1400 m² in area where
 
-===== Page 0312 =====
+===== Page 0273 =====
 an automatic smoke detection system is provided throughout the care suite in accordance with Section 907.
 
 A 900 m² limitation for care suites not containing sleeping rooms was in the legacy codes before sprinkler protection was required in Group I-2 occupancies. Designs to address current diagnostic and treatment methods have proven difficult to achieve within the previous 900 m² requirement. Sprinkler protection provides an additional level of life safety to building occupants, which justifies the area increase to 1200 m². Additionally, providing an automatic smoke detection system throughout a care suite provides an added level of life safety, which can be used to increase the area to 1400 m². Sprinkler protection and smoke detection are very effective measures of providing life safety to building occupants. Providing these additional levels of life safety will allow for more functional design to better meet increased space requirements for the area of a care suite not containing sleeping rooms.
@@ -1781,7 +1780,7 @@ Exceptions:
 
 Each smoke compartment is limited to an area of not more than 2100 m² for nursing homes (Group I-2, Condition 1) and 3700 m² for hospitals (Group I-2, Condition 2) (see the definition of "Smoke compartment" in Section 202). The maximum area of the smoke compartment provides two protection features.
 
-===== Page 0313 =====
+===== Page 0274 =====
 First, the number of persons who are exposed to smoke and fumes will be limited. Typical designs indicate that the number of persons exposed will usually be less than 100 and, more likely, 50 or less. Second, the overall dimensions of the smoke compartment must result in a maximum travel distance to the smoke barrier door of 60 m for all design configurations.
 
 407.5.2 Exit access travel distance. The distance of travel from any point in a smoke compartment to a smoke barrier door shall be not greater than 60 m.
@@ -1810,7 +1809,7 @@ Refuge areas required by this section are distinct from areas of refuge and exte
 
 To prevent creation of a dead-end smoke compartment, exits are to be arranged so as to permit access without returning through a smoke compartment from which egress
 
-===== Page 0314 =====
+===== Page 0275 =====
 originated. This section does not require an exit from within each smoke compartment, but where the compartment does not have an exit, then it must have direct access to two adjacent smoke compartments. While this might be seen as allowing a string of compartments, the travel distance will eventually result in the provision of an exit. See Commentary Figures 407.5.4(1) and 407.5.4(2) for acceptable and unacceptable egress arrangements.
 
 407.5.5 Horizontal assemblies. Horizontal assemblies supporting smoke barriers required by this section shall be designed to resist the movement of smoke. Elevator lobbies shall be in accordance with Section 3006.2.
@@ -1836,7 +1835,7 @@ Fire alarms are essential to this occupancy where many of those receiving care a
 
 407.9 Automatic fire detection. Corridors in Group I-2, Condition 1, occupancies and spaces permitted to be open to the corridors by Section
 
-===== Page 0315 =====
+===== Page 0276 =====
 407.2 shall be equipped with an automatic fire detection system.
 
 Group I-2, Condition 2 occupancies shall be equipped with smoke detection as required in Section 407.2.
@@ -1855,7 +1854,7 @@ Exception 1 requires smoke detectors to be located in the care recipient's sleep
 
 Group I-2 occupancies, particularly those specializing in the treatment of mental disabilities such as Alzheimer's, often provide a secured yard for care recipient use. During an emergency, it may be difficult to safeguard care recipients if they are allowed to have direct access to a public way. This section essentially creates a safe area where people may move from the building without having unrestricted access to the public way.
 
-===== Page 0316 =====
+===== Page 0277 =====
 407.11 Electrical systems. In Group I-2 occupancies, the essential electrical system for electrical components, equipment and systems shall be designed and constructed in accordance with the provisions of Chapter 27 and NFPA 99.
 
 This section's mandate for compliance with NFPA 99 will ensure the required power system is provided in Group I-2 occupancies. A reference to Chapter 27 will comprehensively address electrical systems, including references to NFPA 70 (or its equivalent in SBC 401), NFPA 110 and 111.
@@ -1877,7 +1876,7 @@ The elimination of Condition 1 from the provisions of Section 408 may result in 
 
 Means of egress from detention and correctional occupancies that traverse other use areas shall, as a minimum, conform to requirements for detention
 
-===== Page 0317 =====
+===== Page 0278 =====
 and correctional occupancies.
 
 Exception: It is permissible to exit through a horizontal exit into other contiguous occupancies that do not conform to detention and correctional occupancy egress provisions but that do comply with requirements set forth in the appropriate occupancy, as long as the occupancy is not a Group H use.
@@ -1906,7 +1905,7 @@ Swinging doors in occupancies in Group I-3 may not be acceptable for security re
 
 This provision allows the use of trap doors in the floor of an observation location as both the access and the means of egress from the tower. In order to provide the 360-degree visibility necessary for guard observation stations, the size of the base of each such elevated station must be kept to a minimum.
 
-===== Page 0318 =====
+===== Page 0279 =====
 These towers are usually limited to prison/jail staff. The trap doors work in conjunction with the spiral stairway and ship's ladders provisions of the next two sections.
 
 408.3.4 Spiral stairways. Spiral stairways that conform to the requirements of Section 1011.10 are permitted for access to and between staff locations.
@@ -1941,7 +1940,7 @@ Although not addressed by this section, where the sallyport is in the path that 
 
 5 The glazing shall be in a gasketed frame and installed in such a manner that the framing
 
-===== Page 0319 =====
+===== Page 0280 =====
 system will deflect without breaking (loading) the glass before the sprinkler system operates.
 
 6 Obstructions, such as curtain rods, drapery traverse rods, curtains, drapes or similar materials shall not be installed between the automatic sprinklers and the glazing.
@@ -1966,7 +1965,7 @@ Exception: Provisions for remote locking and unlocking of occupied rooms in Occu
 
 The provisions of this section do not mandate remote release locks; rather, the facility determines the level and manner in which security is to be provided. Door locking arrangements fall into one of the conditions defined in Section 308.4. where remote release locks are provided, the means of operating them must be external to the resident housing area so the staff is not required to enter the housing area to release the locks. Clearly, in Conditions 3 and 4, excessive delay in releasing locks puts the occupants at additional risk. Locks in Conditions 3 and 4 must be able to be released promptly (within 2 minutes) with the minimum staff that will be available. A control center is typically provided for two or more housing areas from which the locks are controlled. In evaluating the use and arrangement of the remote release, consideration must be given to the intended staffing levels at different times of the day, as well as the locations of the remote release. The condition definitions of Section 308.4 are intended to relate to the time necessary to
 
-===== Page 0320 =====
+===== Page 0281 =====
 evacuate the residents to a refuge area, such as a smoke compartment; therefore, in Condition 4, manual release locks may be used only where no more than 10 locks have to be unlocked in order to move all occupants from one smoke compartment to another and provided that this can be accomplished within 3 minutes. The time period of 3 minutes is presumed to be a reasonable staff response time to a fire emergency. So that the time to release the locks is kept to a minimum, it cannot take more than two separate keys to release the 10 locks. Again, the intended staff levels of the facility need to be considered (see Commentary Figure 408.4.1).
 
 408.4.2 Power-operated doors and locks. Power-operated sliding doors or power-operated locks for swinging doors shall be operable by a manual release mechanism at the door. Emergency power shall be provided for the doors and locks in accordance with Section 2702.
@@ -2003,7 +2002,7 @@ This section requires that vertical openings be protected in the manner establis
 
 2 Means of egress capacity is sufficient for all occupants from all interconnected cell tiers and areas.
 
-===== Page 0321 =====
+===== Page 0282 =====
 3 The height difference between the floor levels of the highest and lowest cell tiers shall not exceed 7 m.
 
 4 Egress from any portion of the cell tier to an exit or exit access door shall not require travel on more than one additional floor level within the housing unit.
@@ -2034,7 +2033,7 @@ Exception: Spaces having a direct exit to one of the following, provided that th
 
 One of the basic premises of this section is that evacuation of a Group I-3 facility is impractical because of the need to maintain security. The security measures may also result in a delayed evacuation as compared to residential occupancies in which free egress is allowed. Therefore, it is essential to provide a refuge area to which residents can be relocated when it becomes necessary to evacuate them from the housing units. For this reason, each cell tier and each floor with an occupant load of 50 or more is required to be divided into at least two
 
-===== Page 0322 =====
+===== Page 0283 =====
 smoke compartments using smoke barriers that comply with Sections 408.8 and 709 (see commentary, Section 709). It should be noted that Section 709 provides several exceptions to smoke barriers used in Group I-3 occupancies (e.g., construction, doors and opening protectives). A further exception allowing increased glazing is permitted by the provisions of Section 408.7.
 
 The exception provides three alternatives that are common-sense options to movement into a smoke compartment. Where the particular occupancy condition affords free, unobstructed access with no delay to the exterior, to a separate building or through a horizontal exit, then defend-in-place provisions are not needed.
@@ -2069,7 +2068,7 @@ This section allows sprinkler-protected glazing in walls in a Group I-3 facility
 
 Resident housing areas usually consist of sleeping areas and other contiguous common area spaces, such as day rooms or activity areas onto which sleeping areas open. The separation required by this section is intended to separate housing areas, where the occupants in those areas may be asleep, from other activity areas since people asleep are
 
-===== Page 0323 =====
+===== Page 0284 =====
 more vulnerable to a fire emergency. The separation requirements are based on the relative evacuation difficulty as determined by the occupancy condition. Sections 408.8.1 through 408.8.4 give the separation requirements for the various occupancy conditions for which separation is necessary.
 
 408.8.1 Occupancy Conditions 3 and 4. Each sleeping area in Occupancy Conditions 3 and 4 shall be separated from the adjacent common spaces by a smoke-tight partition where the distance of travel from the sleeping area through the common space to the corridor exceeds 15 m.
@@ -2094,7 +2093,7 @@ Where the partition is required to be capable of resisting the passage of smoke,
 
 An engineered smoke control system through which the products of combustion can be vented is required for smoke compartments in which there are no openings. The intent of the system is to provide a tenable environment during the period it takes the occupants to egress from a smoke compartment that is the area of fire origin. As it often takes longer to evacuate a Group I-3 facility due to the locking and restricted egress paths, the maintenance of a tenable environment is essential. As
 
-===== Page 0324 =====
+===== Page 0285 =====
 defined for this section only, a windowless building is a building or portion thereof with only nonoperable windows, windows that are not readily breakable or no windows. The intent of this section is that staff must have some means to ventilate the products of combustion; therefore, where the window cannot be broken by items readily available to the staff, the area is considered windowless.
 
 408.10 Fire alarm system. A fire alarm system shall be provided in accordance with Section 907.2.6.3.
@@ -2123,7 +2122,7 @@ The projection room is to be enclosed in accordance with Section 409.2 to isolat
 
 The projection room is to be constructed as required by the construction type of the building. Since the room dimensions are small, ventilation is provided to reduce heat buildup and accumulation of dust particles. A minimum fire-resistance rating is not required unless by other provisions of the code. Limited openings are permitted and are not required to be protected so as to facilitate the intended function of projecting the image onto the auditorium screen. Openings to the auditorium must not exceed 25 percent of the area of the
 
-===== Page 0325 =====
+===== Page 0286 =====
 wall between the projection room and the auditorium. Glass or other approved material must be provided that will completely close the opening and prevent a sharing of atmospheres with the audience or seating area.
 
 In order to minimize the buildup of heat in any area, adequate floor space must be available. The space is required to be at least 7.5 m² in size for a single projector and an additional 3.75m² for each additional projector. The room must be of adequate size so that not less than 750 mm by 750 mm of clear working space is available on each side and behind the projectors, floodlights, spotlights and similar equipment. For adjacent equipment, a clear space of 750 mm is adequate.
@@ -2152,7 +2151,7 @@ Projectors with an integral lamp exhaust system use air to cool the equipment du
 
 409.4 Lighting control. Provisions shall be made for control of the auditorium lighting and the means of egress lighting systems of theaters from inside
 
-===== Page 0326 =====
+===== Page 0287 =====
 the projection room and from not less than one other convenient point in the building.
 
 The projection room is usually an attended location, but it is also a likely area for a fire to originate. Lighting controls that provide adequate normal and emergency auditorium lighting must be provided in the projection room. Upon detection of a fire anywhere in the building, the operator can immediately provide adequate illumination for the occupants, egressing the auditorium. A second location for the lighting controls is also required somewhere else in the building, so that entry into the projection room is not required to provide the necessary illumination, as it could be the location of fire origin. This second control is required to be conveniently located for the staff yet inaccessible to unauthorized persons.
@@ -2191,7 +2190,7 @@ This section indicates the scope of the code provisions that apply to stage cons
 
 Exception: Stages need not be constructed of the same materials as required for the type of construction provided that the construction complies with one of the following:
 
-===== Page 0327 =====
+===== Page 0288 =====
 1. Stages of Type IIB or IV construction with a nominal 50 mm wood deck, provided that the stage is separated from other areas in accordance with Section 410.2.4.
 
 2. In buildings of Type IIA, IIIA and VA construction, a fire-resistance-rated floor is not required, provided that the space below the stage is equipped with an automatic sprinkler system or fire-extinguishing system in accordance with Section 903 or 904.
@@ -2216,7 +2215,7 @@ This section identifies the components of the technical production areas located
 
 The normal use and operation of a stage requires that equipment, normally rigging, be installed and rearranged as production requirements vary. This equipment is normally installed by clamping or welding to the structural framing over and around the stage, making protecting the framing by encasement or membranes infeasible; hence, a fire-resistance rating is not required for these elements. In order to control the fuel load in this area, however, the code requires that all of the elements must be of approved materials consistent with the requirements of the building's construction type. The exception to this requirement is that in all cases, the floors of fly galleries and catwalks may be constructed of any approved material regardless of the building's construction type. Such spaces are generally limited in area, access is restricted to authorized personnel, and they require floor materials that will deaden
 
-===== Page 0328 =====
+===== Page 0289 =====
 sound so as not to disrupt the performance below. These auxiliary areas do not have to meet the code's requirements as another story, mezzanine level or equipment platforms.
 
 410.2.3 Exterior stage doors. Where protection of openings is required, exterior exit doors shall be protected with fire door assemblies that comply with Section 716. Exterior openings that are located on the stage for means of egress or loading and unloading purposes, and that are likely to be open during occupancy of the theater, shall be constructed with vestibules to prevent air drafts into the auditorium.
@@ -2239,7 +2238,7 @@ NFPA 80 requirements for the fire curtain include but are not limited to: testin
 
 Horizontal sliding fire door assemblies can also be used to protect the opening. These doors are tested in accordance with either NFPA 252 or UL 10B. For this installation, the door must have a fire protection rating of not less than one hour. This is a longer protection period than required by the fire curtain option.
 
-===== Page 0329 =====
+===== Page 0290 =====
 Water curtains conforming with Section 903.3.1.1 are viewed as providing an equivalent degree of protection to that of a fire curtain. This, in part, recognizes that emergency ventilation is also required in accordance with Section 410.2.7, which will assist in controlling smoke movement. The duration of protection is, of course, continuous as long as the sprinkler system is in operation. Lastly, today's assembly facilities, such as arenas and theaters in the round, make the use of a traditional fire curtain impractical. As such, a smoke control system or a natural ventilation system may be utilized in lieu of methods directly protecting the stage opening, provided the special allowances for smoke-protected assembly seating are not being applied.
 
 410.2.6 Scenery. Combustible materials used in sets and scenery shall meet the fire propagation performance criteria of Test Method 1 or Test Method 2, as appropriate, of NFPA 701, in accordance with Section 806 and SBC 801. Foam plastics and materials containing foam plastics shall comply with Section 2603 and SBC 801.
@@ -2260,7 +2259,7 @@ In addition to roof vents, another option for emergency ventilation (i.e., smoke
 
 410.3 Platform construction. Permanent platforms shall be constructed of materials as
 
-===== Page 0330 =====
+===== Page 0291 =====
 required for the type of construction of the building in which the permanent platform is located. Permanent platforms are permitted to be constructed of fire-retardant-treated wood for Types I, II and IV construction where the platforms are not more than 750 mm above the main floor, and not more than one-third of the room floor area and not more than 280 m \( ^{2} \)  in area. Where the space beneath the permanent platform is used for storage or any purpose other than equipment, wiring or plumbing, the floor assembly shall be not less than 1-hour fire-resistance-rated construction. Where the space beneath the permanent platform is used only for equipment, wiring or plumbing, the underside of the permanent platform need not be protected.
 
 This section establishes the scope of the code requirements for platform construction. A permanent platform is basically raised floor construction. As such, the construction must be consistent with that of all the floors in the building.
@@ -2281,7 +2280,7 @@ Separation of the stage from appurtenant rooms provides a significant level of f
 
 410.4.2 Separation from each other. Dressing rooms, scene docks, property rooms, workshops, storerooms and compartments appurtenant to the
 
-===== Page 0331 =====
+===== Page 0292 =====
 stage shall be separated from each other by not less than 1-hour fire barriers constructed in accordance with Section 707 or horizontal assemblies constructed in accordance with Section 711, or both.
 
 As an additional level of protection, rooms and compartments appurtenant to the stage must be separated from one another by an approved 1-hour fire-resistance-rated fire barrier and horizontal assemblies. Rooms appurtenant to the stage (e.g., property rooms and activities with a history of fire incidents, such as scenery workshops) often have very high fuel loads. This additional level of fire containment is intended to minimize fire growth and limit fires in these areas to the room of origin.
@@ -2316,7 +2315,7 @@ Exception: A means of escape to a roof in place of a second means of egress is p
 
 In those cases where a second means of egress from a technical production area is required, typically where the travel distance limits of Section 410.5.3.2 cannot be met, it is necessary to limit the common path of travel to 30 m. This ensures that limited occupant travel will be necessary before the occupants have a choice of two paths that lead to the two required means of egress. The exception permits one of the means of egress to lead to the roof. The exceptions can be used only where two means of egress are required.
 
-===== Page 0332 =====
+===== Page 0293 =====
 410.5.3.4 Path of egress travel. The following exit access components are permitted where serving technical production areas:
 
 1 Stairways.
@@ -2360,7 +2359,7 @@ Exception 3 acknowledges the limited hazards associated with portable orchestra 
 
 Because of the potentially large fuel load and three-dimensional aspect of the fire hazard
 
-===== Page 0333 =====
+===== Page 0294 =====
 associated with stages greater than 100 m \( ^{2} \)  in area, a Class III wet standpipe system is required on each side of such stages. The standpipes are required to be equipped with both a 40 mm and 65 mm hose connection. The required design criteria for the standpipe system, including hoses and cabinets, is specified in Section 905.3.4.
 
 ## SECTION 411 SPECIAL AMUSEMENT AREAS
@@ -2385,7 +2384,7 @@ One protection strategy to minimize the potential hazard to occupants is to cont
 
 Since many structures used for special amusement areas are portable or temporary, it is not practical to require a permanent, automatic sprinkler water supply as required in Chapter 9. Instead, the building official may allow a reliable, temporary water supply. There are other unique design considerations for the sprinkler system, such as drainage and pipe and sprinkler support, which may be necessary.
 
-===== Page 0334 =====
+===== Page 0295 =====
 because of the movement of the structures from one location to another.
 
 411.3 Automatic smoke detection. Buildings containing special amusement areas shall be equipped with an automatic smoke detection system in accordance with Section 907.2.12.
@@ -2418,7 +2417,7 @@ Photo luminescent exit signs operate due to exposure to specific sources of ligh
 
 All interior finish materials must be tested for surface-burning performance in accordance with ASTM E84 or UL 723. Due to the potential for fire to spread quickly in the relatively confined spaces in these uses, only Class A materials are permitted to be used as interior finish in a special amusement area. These special amusement areas are not permitted the one classification reduction that would normally be allowed by Table 803.13 in a sprinklered building.
 
-===== Page 0335 =====
+===== Page 0296 =====
 ## SECTION 412 AIRCRAFT-RELATED OCCUPANCIES
 
 412.1 General. Aircraft-related occupancies shall comply with Sections 412.1 through 412.7 and SBC 801.
@@ -2451,7 +2450,7 @@ Airport traffic control towers are structures designed for highly specific funct
 
 Standby or emergency power is not specified in Section 412 for aircraft control towers.
 
-===== Page 0336 =====
+===== Page 0297 =====
 However, many of the systems in the tower such as means of egress illumination, smokeproof enclosures, the elevator and the fire detection system will need standby or emergency power as specified in those provisions.
 
 412.2.1 Construction. The construction of airport traffic control towers shall comply with the provisions of Sections 412.2.1.1 through 412.2.1.3
@@ -2489,7 +2488,7 @@ Again, the intent of the control tower is visibility of the aircraft and the air
 
 Where a tower has two exit stairways, this section does not apply. The code recognizes that the benefit of a second exit in a tower-type structure is greatly reduced where the two exits would be in very close proximity, as would
 
-===== Page 0337 =====
+===== Page 0298 =====
 occur for towers with a small cab. Larger cabs that one would expect at larger airports such as O'Hare in Chicago and Los Angeles International would more easily be able to be provided with two exit stairways.
 
 Therefore, for towers with a small cab (observation level) with limited area per floor and limited number of occupants, only one exit is required per floor provided that the occupant load of each floor is 15 or less.
@@ -2538,7 +2537,7 @@ Once again, the control tower provisions rely on high-rise provisions. In this c
 
 412.2.4 Automatic sprinkler system. Where an occupied floor is located more than 10.5 m above the lowest level of fire department vehicle access, airport traffic control towers shall be equipped with
 
-===== Page 0338 =====
+===== Page 0299 =====
 an automatic sprinkler system in accordance with Section 903.3.1.1.
 
 Sprinkler systems are required for all towers being constructed under Section 412 once there is an occupied floor above 10.5 m. This occupied floor could be the cab itself. This height was selected because shorter towers should be reachable by ladders typically found at rural fire stations and smaller airports. These are also the types of airports that would have the shorter towers.
@@ -2576,7 +2575,7 @@ To abate the hazards of a fire condition from spreading from a commercial aircra
 
 As part of the hangar requirements, the use and separation of any basement levels are rigidly controlled. A fire in the main level of a hangar could pose a severe hazard not only to the occupants of basements but also to the fire department itself. The floor/ceiling assembly located between the hangar and the first basement level below must be of Type IA construction. With a floor of 2-hour fire-resistance-rated construction along with the supporting construction, a fire on the main level should be contained. Not only is the floor construction required to be rated, but it must be properly sealed or otherwise made waterproof. This requirement prevents the chances of a fire or liquids and vapors from seeping into the floor.
 
-===== Page 0339 =====
+===== Page 0300 =====
 construction and leaking into the basement level. Further, the code prohibits any openings or access between the main level of the hangar and the basement level. This would include fire-resistance-rated shafts. Any opening into the basement has to be made from the exterior of the structure via areaway construction.
 
 412.3.3 Floor surface. Floors shall be graded and drained to prevent water or fuel from remaining on the floor. Floor drains shall discharge through an oil separator to the sewer or to an outside vented sump.
@@ -2603,7 +2602,7 @@ Two exceptions to the separation requirements are provided. Unit heaters or vent
 
 Any application of spraying or “doping” of flammable finishes or solvent treatments to aircraft is prohibited within the hangar. These types of operations must be done in a separate detached building that is provided with an automatic fire-extinguishing system. Although not specifically stated here, the intent of the
 
-===== Page 0340 =====
+===== Page 0301 =====
 code is to treat those types of buildings as aircraft paint hangars in accordance with Section 412.5.
 
 Doping is a type of lacquer used to protect, waterproof and make taut cloth surfaces of airplane wings. It is used on lighter-than-air, ultra-light and some light aircraft. It is essentially painting on fabric. Doping is not used on metallic surfaces; however, the use of flammable paints is also addressed in this section. Where flammable finishes are applied, the process must occur in a separate building not attached to the hangar. Because the code text refers to Section 903, the intent is for an automatic sprinkler system to be installed, unless otherwise approved.
@@ -2654,7 +2653,7 @@ TABLE 412.3.6, ancillary uses that are separated from aircraft servicing areas b
 
 The classification of aircraft hangars for fire suppression purposes is based on the hangar's
 
-===== Page 0341 =====
+===== Page 0302 =====
 type of construction and fire area size. Fire area size is based on the aggregate floor area bounded by exterior walls and 2-hour fire walls where provided. For the purposes of hangar classification, ancillary uses located within the fire area are not required to be included in the fire area size provided they are separated from the aircraft servicing area by minimum 1-hour fire barriers.
 
 Many times there are ancillary areas associated with an aircraft hangar, such as offices, maintenance shops and storage rooms. Since the fire suppression requirements of NFPA 409 are primarily for the protection of aircraft within the storage and servicing area, inclusion of the floor area of the ancillary spaces into the fire suppression criteria is considered unnecessary. The fire protection requirements in the ancillary areas are considered to be less extensive than those required for the aircraft servicing and storage areas. Therefore, their inclusion in the application of
@@ -2681,7 +2680,7 @@ A smoke alarm is required in the hangar space in accordance with Section 907.2.2
 
 412.4.4 Independent systems. Electrical, mechanical and plumbing drain, waste and vent
 
-===== Page 0342 =====
+===== Page 0303 =====
 (DWV) systems installed within the hangar shall be independent of the systems installed within the dwelling. Building sewer lines shall be permitted to be connected outside the structures.
 
 Exception: Smoke detector wiring and feed for electrical subpanels in the hangar.
@@ -2714,7 +2713,7 @@ To lessen the likelihood of a fire in the actual painting or aircraft cleaning a
 
 412.5.5 Storage. Storage of flammable or combustible liquids exceeding the maximum
 
-===== Page 0343 =====
+===== Page 0304 =====
 allowable quantities per control area in Table 307.1(1) shall be in a liquid storage room.
 
 The storage of all flammable and combustible liquids must be limited to a liquid storage room. The applicable requirements of Section 415 and SBC 801 must be followed for liquid storage rooms to reduce the fire risks to the rest of the hangar operation.
@@ -2754,7 +2753,7 @@ It is common to have various rooms surrounding the main assembly floor where sup
 
 412.7 Heliports and helistops. Heliports and helistops shall be permitted to be erected on buildings or other locations where they are
 
-===== Page 0344 =====
+===== Page 0305 =====
 constructed in accordance with Sections 412.7.1 through 412.7.5.
 
 This section contains special use and occupancy requirements for a very unique and specialized aircraft occupancy those related to helicopters. Because of the limited space requirements necessary for the landing and taking off of helicopters, these areas are more likely to be incorporated into other buildings and structures, such as hospitals or large office buildings, than facilities for fixed-wing aircraft. Included in these requirements are provisions for minimum clearance sizes, structural use and design, means of egress and a referenced standard for roof-top locations. Heliports and helistops pose less fire hazard than the storage of these aircraft in hangars, but increased life safety risks.
@@ -2783,7 +2782,7 @@ In addition to the specific requirements of Section 412.7, roof-top heliports an
 
 In order to assist with fire suppression activities, a standpipe system is required in those buildings with a roof-top helistop or heliport. Section 905.3.6 requires that the standpipe system be extended to the roof level on which the helistop or heliport is located. Section 2007.5 of SBC 801 provides additional information with regard to the placement of standpipe connections.
 
-===== Page 0345 =====
+===== Page 0306 =====
 # CHAPTER 4—SPECIAL DETAILED REQUIREMENTS BASED ON OCCUPANCY AND USE
 
 ## SECTION 413 COMBUSTIBLE STORAGE
@@ -2818,7 +2817,7 @@ The provisions of Section 414 apply to the use and storage of hazardous material
 
 414.1.1 Other provisions. Buildings and structures with an occupancy in Group H shall comply with this section and the applicable provisions of Section 415 and SBC 801.
 
-===== Page 0346 =====
+===== Page 0307 =====
 Section 415 is referenced for specific provisions applicable to occupancies classified as Groups H-1, H-2, H-3, H-4 and H-5. Regardless of the actual quantity of hazardous materials present, the use and storage of all such materials are required to comply with the applicable provisions of SBC 801.
 
 414.1.2 Materials. The safe design of hazardous material occupancies is material dependent. Individual material requirements are also found in Sections 307 and 415, and in SBC 501 and SBC 801.
@@ -2843,7 +2842,7 @@ This section, in conjunction with the maximum allowable quantity tables in Secti
 
 The exception applies to higher education laboratories. Section 428 has a different set of criteria applicable to higher education laboratories, which supersede the provisions of Section 414.
 
-===== Page 0347 =====
+===== Page 0308 =====
 414.2.1 Construction requirements. Control areas shall be separated from each other by fire barriers constructed in accordance with Section 707 or horizontal assemblies constructed in accordance with Section 711, or both.
 
 Control areas are compartments of a building surrounded by fire barrier walls and fire-resistance-rated horizontal assemblies. Where there are no fire barriers or fire-resistance-rated horizontal assemblies, the entire building is a single control area, for the purpose of applying these code provisions. Therefore, where more than the permitted maximum allowable quantities of Table 307.1(1) or 307.1(2) are anticipated in the building, additional control areas with minimum 1-hour fire barrier wall construction (2 hours where more than three stories) must be provided in order to not warrant a high-hazard occupancy classification. The provisions for required fire barriers also minimize the possibility of simultaneous involvement of multiple control areas due to a single fire condition. A fire in a single control area would involve only the amount of hazardous materials as limited by the maximum allowable quantities.
@@ -2864,7 +2863,7 @@ Note a clarifies that the maximum allowable quantity of hazardous materials per 
 
 Note b clarifies the fire barrier separation needed to establish the boundaries of the control area that include not only the vertical wall assemblies but also the floor/ceiling
 
-===== Page 0348 =====
+===== Page 0309 =====
 assemblies in order to be adequately separated from all adjacent interior spaces. Example: Determine the maximum amount of Class IB flammable liquids that can be stored within a single-story, 900 m \( ^{2} \)  nonsprinklered Group F-1 occupancy (see Commentary Figure 414.2.2) of Type IIB construction without classifying the storage area as Group H-2.
 
 - Based on a maximum allowable quantity of 455 L for Class IB flammable liquids from Table 307.1(1), a maximum of 455 L can be stored in each of the four control areas. Therefore, while the building may actually contain a total of 1820 L, a maximum of 455 L is permitted in each control area that is separated from all adjacent control areas by minimum 1-hour fire barriers constructed in accordance with Section 707.
@@ -2890,7 +2889,7 @@ The maximum quantity of hazardous materials permitted in a building without clas
 
 Exception: The floor assembly of the control area and the construction supporting the floor of the control area are allowed to be 1-hour fire-resistance-rated in buildings of Types IIA, IIIA, IV and VA construction, provided that both of the following conditions exist:
 
-===== Page 0349 =====
+===== Page 0310 =====
 1. The building is equipped throughout with an automatic sprinkler system in accordance with Section 903.3.1.1.
 
 2. The building is three or fewer stories above grade plane.
@@ -2911,7 +2910,7 @@ This section, in conjunction with Table 414.2.5(1), establishes the maximum quan
 
 This section addresses Group M occupancies utilized for the wholesale and retail sale of flammable and combustible liquids. Group M occupancies must be able to display flammable and combustible liquids for sale to the public. The maximum allowable quantities of flammable and combustible liquids per control
 
-===== Page 0350 =====
+===== Page 0311 =====
 area can exceed the limitations of Table 307.1(1), provided they are in compliance with the amounts in Table 414.2.5(2) and displayed and stored in accordance with Section 5704.3.6 of SBC 801. Section 307.1.1, Item 2 also addresses this design alternative to a Group H occupancy classification for flammable and combustible liquids in
 
 mercantile occupancies.
@@ -2938,7 +2937,7 @@ Table 414.2.5(2) provides the maximum allowable quantity of flammable and combus
 
 The easier the flammable or combustible liquid is to ignite, the more restrictive is the quantity of liquid allowed. As such, the table severely limits the quantity of Class IA liquids. Class IIIB liquids, on the other hand, given their flash
 
-===== Page 0351 =====
+===== Page 0312 =====
 points above  \( 93^{\circ} \) C, are unlimited in a building with an automatic sprinkler system.
 
 The automatic sprinkler system must be designed in accordance with NFPA 13. Flammable and combustible liquids displayed on shelves of 1800 mm or less are treated as an Ordinary Hazard Group 2 occupancy in accordance with NFPA 13, which would require a minimum sprinkler density of 0.76 Liters per minute per square meter over the most remote 140 m \( ^{2} \)  area.
@@ -2964,7 +2963,7 @@ The exhaust system required by this section must be provided with an emergency m
 
 Process-type systems involving the use of hazardous materials generally involve many design variables. Many times, the building official may not be aware of the potentially
 
-===== Page 0352 =====
+===== Page 0313 =====
 dangerous chemical combination or use of incompatible materials that might be inherent in a given system. This section simply requires that all systems involving the use of hazardous materials should be designed to prevent an unwanted mixture of hazardous materials from occurring.
 
 414.5 Inside storage, dispensing and use. The inside storage, dispensing and use of hazardous materials shall be in accordance with Sections 414.5.1 through 414.5.3 of this code and SBC 801.
@@ -2997,7 +2996,7 @@ A backup emergency power source is considered essential for required systems mon
 
 Exemption 1 correlates with industry treatment of portable container storage. Notably, storage of small, closed containers does not pose a risk that warrants ventilation for these materials. FM Data Sheet 7-29, “Ignitable Liquid Storage in Portable Containers,” does not require mechanical ventilation for flammable liquids in closed containers of not greater than 25 L individual capacity, with a flash point of not
 
-===== Page 0353 =====
+===== Page 0314 =====
 greater than  \( 38^{\circ} \) C and a boiling point equal to or greater than  \( 38^{\circ} \) C. NFPA 30, Flammable and Combustible Liquids Code, also recognizes that closed container storage does not pose a risk that warrants ventilation (ventilation is required where there is open dispensing). These materials are in sealed containers in storage. Any loss of power would require an immediate cessation of operations, which would eliminate spill risk. By limiting the container size, the potential for accidental spills is significantly reduced.
 
 Exemptions 2 and 3 address low-hazard oxidizers and organic peroxides that do not present a severe fire or reactivity hazard. Highly toxic and toxic materials (see Section 414.5.2) must conform to applicable requirements of Chapter 60 of SBC 801. For example, emergency power may be required for treatment systems utilized to process the accidental release of highly toxic or toxic compressed gases caused by a leak or rupture in storage cylinders or tanks. Without emergency power, all required monitoring systems, including the treatment system for neutralizing potential leaking gas, would be rendered inoperative if a power failure or other electrical system failure occurred.
@@ -3020,7 +3019,7 @@ This section requires the outdoor storage, dispensing and use of hazardous mater
 
 This section provides the minimum construction requirements for outdoor storage areas of hazardous materials that require protection from the elements. The need for weather protection is dependent on the specific material requirements in SBC 801. For ready access to materials, many such structures are commonly constructed as an attached canopy. Depending on the hazardous material involved, additional protection, such as fire suppression
 
-===== Page 0354 =====
+===== Page 0315 =====
 of the outside storage area, fire-resistance-rated exterior wall construction or a limitation on exterior wall openings, may be necessary. Structures not in compliance with the provisions of this section would be regulated as inside storage, and as such, would be considered a Group H, high-hazard occupancy where the maximum allowable quantities of a specific hazardous material were exceeded.
 
 414.6.1.1 Walls. Walls shall not obstruct more than one side of the structure.
@@ -3061,7 +3060,7 @@ An automatic sprinkler system is required throughout buildings or portions of bu
 
 An emergency alarm is required in all areas utilized for the storage, dispensing, use and handling of hazardous materials in accordance with Sections 415.5.1 through 415.5.4. This Section assumes the area in question is where
 
-===== Page 0355 =====
+===== Page 0316 =====
 hazardous materials are used in excess of the maximum allowable quantities indicated in Tables 307.1(1) and 307.1(2) and, therefore, the building is classified as a Group H occupancy.
 
 415.5.1 Storage. An approved manual emergency alarm system shall be provided in buildings, rooms or areas used for storage of hazardous materials. Emergency alarm-initiating devices shall be installed outside of each interior exit or exit access door of storage buildings, rooms or areas. Activation of an emergency alarm-initiating device shall sound a local alarm to alert occupants of an emergency situation involving hazardous materials.
@@ -3090,7 +3089,7 @@ This Section recognizes the use of inside storage rooms that are utilized for op
 
 415.6.2 Liquid storage rooms and rooms for flammable or combustible liquid use in closed systems. Liquid storage rooms and rooms for flammable or combustible liquid use in closed systems, having a floor area of not more than  \( 100 \, m^{2} \)  need not be located on the outer perimeter where they are in accordance with SBC 801 and NFPA 30.
 
-===== Page 0356 =====
+===== Page 0317 =====
 This Section is similar to Section 415.6.1 except that a larger room area is permitted since the flammable and combustible liquids are in either storage or closed use. Storage and closed use represent a much lower hazard than the open-use condition, as vapors cannot readily be released to the atmosphere.
 
 415.6.3 Spray paint booths. Spray paint booths that comply with SBC 801 need not be located on the outer perimeter.
@@ -3121,7 +3120,7 @@ Where Table 415.6.5 requires a detached building due to the quantity of hazardou
 
 The physical separation requirements for Group H-2 and H-3 occupancies that contain explosive materials are not regulated by SBC
 
-===== Page 0357 =====
+===== Page 0318 =====
 201, but rather by Chapter 56 in SBC 801. In those situations where SBC 801 does not provide minimum separation requirements, it is necessary to do a specific analysis of the conditions and develop a technical report as described in Section 414.1.3.
 
 415.6.5 Detached buildings for Group H-1, H-2 or H-3 occupancy. The storage or use of hazardous materials in excess of those amounts specified in Table 415.6.5 shall be in accordance with the applicable provisions of Sections 415.7 and 415.8.
@@ -3156,7 +3155,7 @@ Group H-2 and H-3 occupancies that contain materials that pose a health as well 
 
 415.8.2 Separation of incompatible materials. Hazardous materials other than those listed in Table
 
-===== Page 0358 =====
+===== Page 0319 =====
 415.6.5 shall be allowed in manufacturing, processing, dispensing, use or storage areas when separated from incompatible materials in accordance with the provisions of SBC 801.
 
 In addition to those hazardous materials specifically listed in Table 415.6.5, it is acceptable to use or store other types of hazardous materials in a detached building, provided that incompatible materials are isolated from each other in accordance with SBC 801.
@@ -3186,7 +3185,7 @@ Additionally, the provisions of Sections 415.9.1.1 through 415.9.1.9 permit the 
 
 415.9.1.1 Mixed occupancies. Where the storage tank area is located in a building of two or more occupancies and the quantity of liquid
 
-===== Page 0359 =====
+===== Page 0320 =====
 exceeds the maximum allowable quantity for one control area, the use shall be completely separated from adjacent occupancies in accordance with the requirements of Section 508.4.
 
 This Section requires mandatory fire-resistance-rated separation of the Group H storage tank area from adjacent areas containing other groups. By referencing Section 508.4 for separated mixed occupancies, the storage tank area would require a minimum fire barrier construction, both horizontally and vertically, whenever a mixed-occupancy condition occurs.
@@ -3218,7 +3217,7 @@ This section requires an alarm system to indicate a leak in the storage tank. Th
 
 Section 5704.2.7.3.3 of SBC 801 specifies the proper location of the tank vent to enable flammable vapors to be released to the outside air and dissipate without creating a hazard. It
 
-===== Page 0360 =====
+===== Page 0321 =====
 also requires the tank vent to terminate a minimum of 3.6 m above grade and 1.5 m from building openings and lot lines to reduce the possibility of ignitable concentrations of the vapors collecting near the discharge end of the vent pipe, entering building openings or exposing adjoining property.
 
 415.9.1.7 Room ventilation. Storage tank areas storing Class I, II or IIIA liquids shall be provided with mechanical ventilation. The mechanical ventilation system shall be in accordance with SBC 501 and SBC 801.
@@ -3252,7 +3251,7 @@ This section refers back to Section 415.9.1, where the standards for the handlin
 
 In order to restrict the potential fire involvement of a storage room of hazardous gases within a Group H-3 or H-4 occupancy, a 1-hour fire-resistance-rated fire barrier, horizontal assemblies or both, are required to separate
 
-===== Page 0361 =====
+===== Page 0322 =====
 gas rooms from other adjacent areas. The required fire-resistance-rated 1-hour barrier separation is not due to a mixed-occupancy condition but rather further compartmentation in a Group H-3 or H-4 occupancy.
 
 415.10.3 Floors in storage rooms. Floors in storage areas for corrosive liquids and highly toxic or toxic materials shall be of liquid-tight, noncombustible construction.
@@ -3284,7 +3283,7 @@ Exception: The quantity limitations for any hazard category in Table 415.11.1.1 
 
 This Section regulates the total amount of hazardous materials, whether in use or storage, within a single fabrication area based on the density/quantity of material specified in Table 415.11.1.1. The exception permits a
 
-===== Page 0362 =====
+===== Page 0323 =====
 fabrication area to have a total quantity of HPM of either the quantity specified in Table 415.11.1.1.1 or the maximum allowable quantities per control area specified in Table 307.1(1) or 307.1(2), whichever is greater. For example, a small fabrication area may have a quantity in accordance with Tables 307.1(1) and 307.1(2) even though it may exceed the quantities specified in Table 415.11.1.1.1. Conversely, a large fabrication area may have an aggregate quantity that exceeds those specified in Tables 307.1(1) and 307.1(2) where it does not exceed the quantities specified in Table 415.11.1.1.1.
 
 Again, this Section refers to an aggregate quantity of hazardous materials that are in use and storage within a single fabrication area. Section 415.11.1.1.2 further limits the amount of HPM that is being stored within a fabrication area.
@@ -3309,7 +3308,7 @@ This Section provides the overall limit of HPM that can be stored within a singl
 
 415.11.1.2 Separation. Fabrication areas, whose sizes are limited by the quantity of hazardous
 
-===== Page 0363 =====
+===== Page 0324 =====
 materials allowed by Table 415.11.1.1.1, shall be separated from each other, from corridors and from other parts of the building by not less than 1-hour fire barriers constructed in accordance with Section 707 or horizontal assemblies constructed in accordance with Section 711, or both.
 
 ## Exceptions:
@@ -3339,7 +3338,7 @@ This Section permits the interconnection of the operation floor and a mechanical
 
 415.11.1.5 Shafts and openings through floors. Elevator hoistways, vent shafts and other openings through floors shall be enclosed where required by Sections 712 and 713. Mechanical, duct and piping penetrations within a fabrication area shall not extend through more than two floors. The annular space around penetrations for cables, cable trays, tubing, piping, conduit or ducts shall be sealed at the floor level to restrict the movement of air. The fabrication area, including the areas through which the ductwork and piping extend, shall be considered to be a single conditioned environment.
 
-===== Page 0364 =====
+===== Page 0325 =====
 Section 712 specifies the conditions where a shaft enclosure or some other application of addressing vertical openings in multistory buildings is required. This section provides the requirements for specific opening penetrations through a floor within a fabrication area. The maximum number of stories that are allowed to be interconnected is three, since penetrations are limited to two floors. The penetrations for duct and piping are to have the annular space protected. Where such penetrations exist, the fire separation required by Section 415.11.1.2 is to separate the entire interconnected volume.
 
 415.11.1.6 Ventilation. Mechanical exhaust ventilation at the rate of not less than 5.08 liters per second per square meter of floor area shall be provided throughout the portions of the fabrication area where HPM are used or stored. The exhaust air duct system of one fabrication area shall not connect to another duct system outside that fabrication area within the building.
@@ -3366,7 +3365,7 @@ Except as permitted in the exception to Section 415.11.2 for existing facilities
 
 Consistent with Chapter 27, electrical installations are required to comply with NFPA 70 (or its equivalent in SBC 401). This Section specifically permits the dilution of concentrations of hazardous areas such that the hazardous location provisions of NFPA 70 (or its equivalent in SBC 401) need not apply. This is because some of the equipment used in HPM facilities cannot comply with the hazardous location provisions of NFPA 70 (or its equivalent in SBC 401). The nature of the
 
-===== Page 0365 =====
+===== Page 0326 =====
 fabrication process also dictates the use of the dilution concept. Typically, such facilities have a ventilation system designed to provide at least 24 air changes per hour.
 
 At least 0.15 L/s per m \( ^{2} \)  or 24 air changes in a 2.4 m high fabrication area are required at all locations in order not to apply the hazardous location provisions of NFPA 70 (or its equivalent in SBC 401). Also, an average rate of 0.20 L/s per m \( ^{2} \)  or 32 air changes in a 2.4 m high fabrication area are required if the hazardous location provisions of NFPA 70 (or its equivalent in SBC 401) are not applied.
@@ -3398,7 +3397,7 @@ Exception 1 allows corridors to be used for the movement of HPM that is only use
 
 Exception 2 addresses HPM facilities that existed before the adoption and enforcement of this section. It permits the transport of HPM in egress corridors in existing buildings under the conditions specified in Items 2.1, 2.2 and 2.3. Where alterations are made to a fabrication area, such corridors must be upgraded. Chapter 27 of SBC 801 provides additional requirements for the storage, handling and transporting of HPM in existing HPM facilities. Item 2.1 of the exception requires that corridors be upgraded to a 1-hour fire-resistance rating for the entire length of the wall common to the fabrication area. Additionally, the entire length of the corridor that is used for transporting HPM to the fabrication area being renovated must also be upgraded to have a 1-hour fire-resistance rating. Item 2.2 requires a means to notify trained personnel of an emergency condition in an egress corridor. A local alarm is required to alert the occupants of a potential hazardous condition. The intent of Item 2.3 is to permit a "pass-through" for providing HPM to a fabrication area. A pass-through, such as a storage cabinet, is used to store and receive HPM for the fabrication area. The pass-through
 
-===== Page 0366 =====
+===== Page 0327 =====
 must be separated from the egress corridor by 1-hour fire-resistance-rated construction, including a 1-hour-rated self-closing fire door, and be protected by an automatic sprinkler system.
 
 415.11.3 Service corridors. Service corridors within a Group H-5 occupancy shall comply with Sections 415.11.3.1 through 415.11.3.4.
@@ -3431,7 +3430,7 @@ This section requires an emergency alarm system in all areas where HPM is transp
 
 An emergency telephone system or manual alarm pull station is required in service corridors. Such devices must initiate an alarm at the emergency control station as well as activate a local audible device.
 
-===== Page 0367 =====
+===== Page 0328 =====
 415.11.4.2 Corridors and interior exit stairways and ramps. Emergency alarms for corridors, interior exit stairways and ramps and exit passageways shall comply with Section 415.5.2.
 
 Since HPM would not be in exit access corridors or interior exit stairways unless they were being transported to another approved area, the emergency alarm requirements of Section 415.5.2 for dispensing, use and handling must be complied with.
@@ -3467,7 +3466,7 @@ The amount of hazardous material in an HPM room or gas room is only limited by r
 
 2 Rooms shall be separated from other areas by fire barriers constructed in accordance with Section 707 or horizontal assemblies constructed in accordance with Section 711, or both. The fire-resistance rating shall be not less than 1 hour for rooms up to  \( 14 \, m^{2} \)  in area and not less than 2 hours where the room is more than  \( 14 \, m^{2} \)  in area.
 
-===== Page 0368 =====
+===== Page 0329 =====
 3 Shelving, racks and wainscotting in such areas shall be of noncombustible construction or wood of not less than 25 mm nominal thickness or fire-retardant-treated wood complying with Section 2303.2.
 
 4 Rooms used for the storage of Class I flammable liquids shall not be located in a basement.
@@ -3500,7 +3499,7 @@ Doors that are in an interior wall that comprises part of the storage room enclo
 
 Exhaust ventilation for gas rooms shall be designed to operate at a negative pressure in relation to the
 
-===== Page 0369 =====
+===== Page 0330 =====
 surrounding areas and direct the exhaust ventilation to an exhaust system.
 
 Similar to fabrication areas and service corridors, mechanical exhaust ventilation is required in liquid storage rooms, HPM rooms and gas rooms (see commentary, Sections 415.11.1.6 and 415.11.3.2).
@@ -3545,7 +3544,7 @@ Excess flow control valves regulate the flow of hazardous materials within the p
 
 5 Readily accessible manual or automatic remotely activated fail-safe emergency shutoff valves shall be installed on piping
 
-===== Page 0370 =====
+===== Page 0331 =====
 and tubing other than waste lines at the following locations:
 
 5.1 At branch connections into the fabrication area.
@@ -3587,7 +3586,7 @@ Exception: A continuous gas detection system is not required for occasional tran
 
 In addition to the requirements of Section 415.11.7.4 for HPM piping and tubing in an egress corridor, a gas detection system is required for early notification of a potential leak of an HPM gas.
 
-===== Page 0371 =====
+===== Page 0332 =====
 The exception is similar to the exception in Section 415.11.7.4. In essence, the gas detection system required by this Section as well as the additional provisions in Section 415.11.7.4 are not required where the exception is met (see commentary, Section 415.11.7.4).
 
 ## 415.11.8.2 Gas detection system operation.
@@ -3619,7 +3618,7 @@ The required local alarm is intended to alert occupants to a hazardous condition
 
 Exception: Where the gas detection sampling point initiating the gas detection system alarm is at the use location or within a gas valve enclosure of a branch line downstream of a piping distribution manifold, the shutoff valve for the branch line located in the piping distribution manifold enclosure shall automatically close.
 
-===== Page 0372 =====
+===== Page 0333 =====
 Where gas detection systems are required, automatic emergency shutoff valves are required to stop the flow of hazardous material from possibly deteriorating further in an emergency. This Section also clarifies where such shutoffs are required to be located and what specifically is required to be shut off depending on where the gas is detected.
 
 415.11.9 Manual fire alarm system. An approved manual fire alarm system shall be provided throughout buildings containing Group H-5. Activation of the alarm system shall initiate a local alarm and transmit a signal to the emergency control station. The fire alarm system shall be designed and installed in accordance with Section 907.
@@ -3683,7 +3682,7 @@ A backup emergency power source is considered essential for systems that are mon
 
 10 Flow alarm switches for pyrophoric liquids and Class 3 water-reactive liquids cabinet exhaust ventilation systems required in Section 2705.2.3.4 of SBC 801.
 
-===== Page 0373 =====
+===== Page 0334 =====
 11 Electrically operated systems required elsewhere in this code or in SBC 801 applicable to the use, storage or handling of HPM.
 
 This Section specifies the types of systems within a Group H-5 occupancy that are required to be connected to an approved emergency power system. As indicated in Section 2702, all emergency power systems must be installed in accordance with the applicable requirements of NFPA 70 (or its equivalent in SBC 401), NFPA 110 and 111.
@@ -3728,7 +3727,7 @@ Galvanized steel is not an appropriate duct material for all substances handled 
 
 Exception 1 states that automatic sprinklers are not required where the risk to people or property is limited, such as where nonmetallic ducts approved for installation without sprinklers are used. Exception 2 states that where ducts do not exceed 4 m in length and
 
-===== Page 0374 =====
+===== Page 0335 =====
 are installed exposed below ceiling level, sprinklers may be omitted. The limited duct length and exposure reduces the potential of a concealed fire hazard.
 
 415.11.12.3 Automatic sprinkler locations. Sprinkler systems shall be installed at 4 m intervals in horizontal ducts and at changes in direction. In vertical ducts, sprinklers shall be installed at the top and at alternate floor levels.
@@ -3754,7 +3753,7 @@ As the material being sprayed is flammable, it is critical that the surfaces of 
 
 416.2.2 Surfaces. The interior surfaces of spray rooms shall be smooth and shall be so constructed to permit the free passage of exhaust air from all parts of the interior and to facilitate washing and
 
-===== Page 0375 =====
+===== Page 0336 =====
 cleaning and shall be so designed to confine residues within the room.
 
 Rough, corrugated or uneven surfaces are difficult to clean. Periodic cleaning of interior surfaces reduces the fire hazard posed by the accumulation of flammable or combustible coatings. Due to the physical properties of aluminum, it is unsuitable for cleaning and scraping of overspray residue.
@@ -3778,7 +3777,7 @@ Detailed requirements for the design and construction of spray booths are given 
 
 Spray application operations are to be protected with an automatic sprinkler system or fire-extinguishing system. While an automatic sprinkler system is the most desirable type of suppression system, this Section would allow the use of other effective extinguishing agents, such as dry chemical or foam. Because of the ease of ignition of flammable liquids, specifically spray paint applications of a flammable liquid, an automatic fire sprinkler system or fire-extinguishing system is required in rooms in which spray painting is conducted, as well as rooms in which flammable materials are used for painting, brushing, dipping or mixing on a regular basis. Dry sprinklers should not be used for the protection of spray operations, except possibly at the exhaust duct penetrations to the outside. Wet pipe, preaction or deluge systems should be used so that water is placed on the fire in the shortest possible time. Where the entire building is not protected with an automatic sprinkler system, then the system protecting the spray booth or room may be a limited area sprinkler system in accordance with Section 903.3.8. Locating sprinklers in paint spray booths presents an unusual problem, since the sprinkler may become clogged with paint. The most satisfactory solution is to locate the sprinklers in areas in a way that the paint spray will most likely not reach the sprinkler. Even in the most ideal locations, the sprinkler will need to be cleaned frequently. A coating of grease with a low melting point, such as petroleum jelly, motor oil or a soft neutral soap, will facilitate cleaning of the sprinkler. Other alternatives that are commonly used include cellophane bags with a thickness of 0.076 mm or less or thin paper bags to protect the sprinklers. These coverings will likely need to be changed frequently due to the buildup of spray residue. Additional guidance on fire protection requirements for the application of flammable finishes can be found in Chapter 24 of SBC 801.
 
-===== Page 0376 =====
+===== Page 0337 =====
 ## SECTION 417 DRYING ROOMS
 
 417.1 General. A drying room or dry kiln installed within a building shall be constructed entirely of approved noncombustible materials or assemblies of such materials regulated by the approved rules or as required in the general and specific sections of this chapter for special occupancies and where applicable to the general requirements of SBC 501.
@@ -3799,7 +3798,7 @@ The insulation of metal drying room and kiln enclosures from adjacent combustibl
 
 The possibility of ignition increases in a drying room utilized in conjunction with hazardous materials, such as combustible fibers and other finely divided materials. The installation of an approved fire-extinguishing system in accordance with Chapter 9 will contain a fire within the drying room until the fire department (or industrial fire brigade) arrives. In sprinkled buildings, fire suppression can be easily and economically provided by installing sprinklers within the drying room or area. Wet pipe, precaution or deluge systems should be used so that water is placed on the fire in the shortest possible time. Note that dryers used in conjunction with plywood, veneer and composite board mill operations are required by SBC 801 to be protected by an approved deluge water-spray system. See the commentary to Chapter 28 of SBC 801 for further information on lumber and woodworking facilities. In nonsprinklered or partially sprinkled buildings, the system protecting the drying room may be an approved, limited area sprinkler system in accordance with Section 903.3.8. An alternative fire-extinguishing system consisting of dry chemical, carbon dioxide, clean agent or other approved non-water-based fire extinguishing system in accordance with Section 904 can provide an equivalent level of protection, depending on the nature of the drying room contents. See the commentary to Section 904 for a discussion of the various alternative fire-extinguishing systems available.
 
-===== Page 0377 =====
+===== Page 0338 =====
 ## SECTION 418 ORGANIC COATINGS
 
 The manufacture of organic coatings encompasses operations that produce decorative and protective coatings for architectural uses, industrial products and other specialized purposes. Requirements of this chapter address the hazards associated with the manufacture of solvent-based organic coatings. Water-based materials are exempt from these requirements. These provisions are consistent with Chapter 29 of SBC 801, which contains more detailed requirements for the manufacture of organic coatings. NFPA 35 also provides additional guidance on the maintenance of facilities utilized for the manufacture of organic coatings.
@@ -3828,7 +3827,7 @@ Once ignited, nitrocellulose will continue to burn even in the absence of oxygen
 
 Finished products, which are also classified as flammable or combustible liquids, must also comply with the applicable provisions of Chapter 57 of SBC 801 and NFPA 30. As a minimum, a 2-hour fire-resistance-rated construction consisting of horizontal assemblies and fire barriers with approved opening protectives is required between the processing area and the storage area to eliminate mutual involvement in a single fire scenario. A higher degree of fire separation may be required depending on the building's occupancy classification.
 
-===== Page 0378 =====
+===== Page 0339 =====
 ## SECTION 419 ARTIFICIAL DECORATIVE VEGETATION
 
 419.1 Artificial decorative vegetation. Artificial decorative vegetation exceeding 1.8 m in height and permanently installed outdoors within 1.5 m of a building, or on the roof of a building, shall comply with Section 321.1 of SBC 801.
@@ -3857,7 +3856,7 @@ This requirement also applies to walls that separate these Group R and I occupan
 
 See the commentary to Section 420.2. Section 711.2 requires floor assemblies providing this separation to be not less than 1-hour fire-resistance rated. Where the building's sprinkler protection is provided by a system complying with NFPA 13, the rating can be reduced to 30 minutes. Section 708.4 requires 1-hour-rated fire partitions to be supported by construction that has the same rating or better; however, this requirement is waived for these floor
 
-===== Page 0379 =====
+===== Page 0340 =====
 assemblies in buildings of Type IIB, IIIB and VB construction.
 
 420.4 Automatic sprinkler system. Group R occupancies shall be equipped throughout with an automatic sprinkler system in accordance with Section 903.2.8. Group I-1 occupancies shall be equipped throughout with an automatic sprinkler system in accordance with Section 903.2.6. Quick response or residential automatic sprinklers shall be installed in accordance with Section 903.3.2.
@@ -3894,7 +3893,7 @@ See the commentary to Section 420.6.
 
 4 In Group I-1, Condition 1, the corridors onto which the spaces open are protected by an automatic fire detection system installed in accordance with Section 907, or the spaces are equipped throughout with quick response sprinklers in accordance with Section 903.3.2.
 
-===== Page 0380 =====
+===== Page 0341 =====
 5 In Group I-1, Condition 2, the corridors onto which the spaces open, in the same smoke compartment, are protected by an automatic fire detection system installed in accordance with Section 907, or the smoke compartment in which the spaces are located is equipped throughout with quick-response sprinklers in accordance with Section 903.3.2.
 
 6 The space is arranged so as not to obstruct access to the required exits.
@@ -3936,7 +3935,7 @@ Exceptions:
 
 2. Cooktops and ranges used for care-recipient training or nutritional counseling
 
-===== Page 0381 =====
+===== Page 0342 =====
 are not required to comply with Item 3 of this Section.
 
 When cooking for a maximum of 30 care recipients in each cooking facility (as described in Section 420.8), the combination of these safety measures and standard safety aspects of Group I-1 occupancies such as sprinklers, trained staff and rated corridor walls helps reduce the level of risk to an acceptable level while providing a real social and emotional benefit to care recipients.
@@ -3962,7 +3961,7 @@ This section provides basic requirements for the building official to follow in 
 
 420.11.1 Cooking appliances. Where located in Group R-2 college dormitories, domestic
 
-===== Page 0382 =====
+===== Page 0343 =====
 cooking appliances for use by residents shall be in compliance with all of the following:
 
 1 The types of domestic cooking appliances shall be limited to ovens, cooktops, ranges, warmers, coffee makers and microwaves.
@@ -4005,7 +4004,7 @@ Operable windows are prohibited to further reduce the likelihood of allowing hyd
 
 The purpose of this section is to prevent a dangerous accumulation of flammable gas in the room through the use of an exhaust ventilation system. The Sourcebook for Hydrogen Applications recommends ventilation at the rate of 5.08 liters per second per square meters of floor area, which is
 
-===== Page 0383 =====
+===== Page 0344 =====
 consistent with the requirements in Chapter 5 of SBC 501.
 
 421.5 Gas detection system. Hydrogen fuel gas rooms shall be provided with a gas detection system that complies with Sections 421.5.1, 421.5.2, and 916.
@@ -4040,7 +4039,7 @@ Complex outpatient surgeries outside of the hospital are now commonplace. They a
 
 The code identifies medical care Group I occupancies as having 24-hour stay. Without a 24-hour stay, these surgery centers are classified as Group B. Strictly regulating such
 
-===== Page 0384 =====
+===== Page 0345 =====
 occupancies as a typical Group B occupancy is considered inappropriate, as this would allow the rendering of an unlimited number of people incapable of self-preservation with no more protection than a business office. These types of facilities contain distinctly different hazards to life and safety than other business occupancies, such as:
 
 Care recipients incapable of self-preservation require rescue by other occupants or fire personnel.
@@ -4064,7 +4063,7 @@ In larger facilities, the creation of smoke compartments is required to allow a 
 
 Defend-in-place, or protect in place, is a concept that has long been employed as the preferred method of fire response in hospitals due to the fragile nature of the occupants. Occupants in this setting, and similarly in ambulatory care facilities, are often dependent on the building infrastructure given that immediate evacuation would place their lives at risk. This infrastructure typically includes life support systems such as medical gases, emergency power and environmental controls that rely on continued building operation. Previous versions of this code have created a tried and tested set of requirements to support this concept, such as smoke compartmentation and areas of refuge. However, previous codes have not specifically described the concept of occupants remaining within a building during a
 
-===== Page 0385 =====
+===== Page 0346 =====
 fire emergency, leading to confusion and misapplication during design and enforcement. The concept is predicated on the use of smoke compartmentation.
 
 422.3.2 Refuge area. Not less than 2.8 m \( ^{2} \)  for each non-ambulatory care recipient shall be provided within the aggregate area of corridors, care recipient rooms, treatment rooms, lounge or dining areas and other low-hazard areas within each smoke compartment. Each occupant of an ambulatory care facility shall be provided with access to a refuge area without passing through or utilizing adjacent tenant spaces.
@@ -4095,7 +4094,7 @@ NFPA 99: Health Care Facilities Code provides an assessment tool for determining
 
 3 A shutoff for the fuel and electrical supply to the cooking equipment shall be provided in a location to which only staff has access.
 
-===== Page 0386 =====
+===== Page 0347 =====
 4 A timer shall be provided that automatically deactivates the cooking appliances within a period of not more than 120 minutes.
 
 5 A portable fire extinguisher shall be provided. Installation shall be in accordance with Section 906 and the extinguisher shall be located within a 9 m distance of travel from each domestic cooking appliance.
@@ -4120,7 +4119,7 @@ ICC 500-compliant storm shelters are only designed to provide protection during 
 
 423.2 Construction. Storm shelters shall be constructed in accordance with this code and ICC 500 and shall be designated as hurricane shelters, tornado shelters, or combined hurricane and tornado shelters. Buildings or structures that are
 
-===== Page 0387 =====
+===== Page 0348 =====
 also designated as emergency shelters shall also comply with Table 1604.5 as Risk Category IV structures.
 
 Any storm shelter not required by this Section shall be permitted to be constructed, provided that such structures meet the requirements of this code and ICC 500.
@@ -4155,7 +4154,7 @@ Exception 1 recognizes that a relaxation of wall and ceiling finish requirements
 
 Exception 2 addresses congregate living facilities, lodging houses and custodial care facilities housed in buildings with one or two dwelling units and 16 or fewer occupants classified as Group R-3 or R-4 under SBC 201. It is intended to prevent any possible issues that might stem from having a Group B (as permitted by Exception 1) structure adjacent or accessory to a Group R building.
 
-===== Page 0388 =====
+===== Page 0349 =====
 423.3.2 Storm shelters within host buildings. Where designated storm shelters are constructed as a room or space within a host building that will normally be occupied for other purposes, the requirements of this code for the occupancy of the building, or the individual rooms or spaces thereof, shall apply unless otherwise required by ICC 500.
 
 Frequently, storm shelters are designated rooms or spaces within larger facilities (or "host buildings") that are designed to function as storm shelters in tornadoes or hurricanes but are used for other purposes under normal circumstances. A common example is a classroom, study hall, gymnasium or cafeteria space in a school building. The purpose of adding this statement to the standard is to establish that the standard is not intended to supplant the requirements for the normal use of the space. For instance, determination of occupant load for the use of the space as a shelter does not change the occupant load of the space in its "normal" function.
@@ -4184,7 +4183,7 @@ Tornado warning times are unpredictable and often very short (the average lead t
 
 423.5.1 Required occupant capacity. The required occupant capacity of the storm shelter shall include all of the buildings on the site and shall be the greater of the following:
 
-===== Page 0389 =====
+===== Page 0350 =====
 1 The total occupant load of the classrooms, vocational rooms and offices in the Group E occupancy.
 
 2 The occupant load of the largest indoor assembly space that is associated with the Group E occupancy.
@@ -4210,7 +4209,7 @@ This section requires the shelter to be within a building or within a distance o
 
 Play structures have been regulated for some time by the code where such structures are located within covered mall buildings. The primary concern, consistent with other structures located within a covered mall building, is the combustibility of such play structures. Due to the potential fire hazards, the regulations are now applicable where such structures are located within any building regulated by this code, regardless of occupancy classification. The current provisions are essentially identical to those that historically regulated children's play structures located within covered mall buildings. Where these structures exceed 3 m in height or 14 m² in area, the provisions of Sections 424.2 through 424.5 must be followed.
 
-===== Page 0390 =====
+===== Page 0351 =====
 424.2 Materials. Children’s play structures shall be constructed of noncombustible materials or of combustible materials that comply with the following:
 
 1 Fire-retardant-treated wood complying with Section 2303.2.
@@ -4246,7 +4245,7 @@ The amount of combustible materials associated with play structures is rigidly l
 
 * Play structures are limited to a 56 m² area limitation unless adequate fire safety is proven to the building official by way of a special investigation.
 
-===== Page 0391 =====
+===== Page 0352 =====
 424.5.1 Design. Play structures exceeding 55 m \( ^{2} \)  in area or 3 m in height shall be designed in accordance with Chapter 16.
 
 In cases where play structures exceed 55 square meter or are higher than 3 m, the structure shall be subject to structural load requirements of Chapter 16 and designed according to common engineering practice.
@@ -4271,7 +4270,7 @@ The construction of buildings in which combustible dusts can be readily ignitabl
 
 426.1.2 Grinding rooms. Every room or space occupied for grinding or other operations that
 
-===== Page 0392 =====
+===== Page 0353 =====
 produce combustible dusts in such a manner that the room or space is classified as a Group H-2 occupancy shall be enclosed with fire barriers constructed in accordance with Section 707 or horizontal assemblies constructed in accordance with Section 711, or both. The fire-resistance rating of the enclosure shall be not less than 2 hours where the area is not more than 280 m \( ^{2} \) , and not less than 4 hours where the area is greater than 280 m \( ^{2} \) .
 
 Grinding rooms are to be separated from remaining parts of the building by construction having a fire resistance rating of at least 2 hours, where the area of the room is greater than 280 m \( ^{2} \) , the fire-resistance rating of the enclosure must be at least 4 hours. Not only is it the intent to protect the room from an explosion fire but also, assuming the explosion venting results in minimal structural damage, for the enclosure to contain the resulting fire, if any, to the room of origin. Without venting, it is doubtful that the enclosure could withstand the forces exerted on the walls by an explosion.
@@ -4302,7 +4301,7 @@ Exception: Buffing operations are not required to be separated where all of the 
 
 3. The collecting system shall discharge the rubber particles to an approved outdoor noncombustible or fire-resistant container,
 
-===== Page 0393 =====
+===== Page 0354 =====
 which is emptied at frequent intervals to prevent overflow.
 
 Tire rebuilding plants are classified in Group F-1 occupancies in accordance with Section 306.2. Depending on an evaluation of the actual hazards presented by a given operation, which could include grinding, buffing or gluing of tires or tire components, the plant or portions of it might be classified as Group H. This section specifies that the buffing operations must be separated from other operations by a 1-hour fire barrier. The intent is to keep the higher hazard operations separate, thereby reducing the potential for a rapidly spreading fire.
@@ -4327,7 +4326,7 @@ This section contains specific construction, ventilation and suppression require
 
 427.2.2 One-hour interior room. Where an exterior wall cannot be provided for the room, a 1-hour interior room shall be provided and shall be a room or enclosure separated from the remainder of the building by fire barriers constructed in accordance with Section 707 or horizontal assemblies constructed in accordance with Section
 
-===== Page 0394 =====
+===== Page 0355 =====
 711, or both, with a fire-resistance rating of not less than 1 hour. Openings between the room or enclosure and interior spaces shall be provided with self-closing smoke- and draft-control assemblies having a fire protection rating of not less than 1 hour. An automatic sprinkler system shall be installed within the room. The room shall be exhausted through a duct to the exterior. Supply and exhaust ducts shall be enclosed in a 1-hour rated shaft enclosure from the room to the exterior. Approved mechanical ventilation shall comply with SBC 501 and be provided with a minimum rate of 0.00508 m \( ^{3} \) /s/m \( ^{2} \)  of the area of the room.
 
 This Section contains specific construction, ventilation and suppression requirements for interior rooms that contain medical gases in quantities requiring a permit under Section 105 of SBC 801. Interior rooms must have mechanical ventilation with a protected duct system exhausting to the exterior. See the commentary to Section 427.2.1.
@@ -4356,7 +4355,7 @@ Higher education facilities still need to comply with all other requirements of 
 
 When utilizing the allowances of Section 428, the building will be designed with laboratory suites which are very similar in concept to control areas. Chapter 38 of SBC 801 also contains detailed requirements for laboratory suite construction that are correlated. Users must utilize both codes when determining requirements for construction of laboratory suites.
 
-===== Page 0395 =====
+===== Page 0356 =====
 Laboratory suites provide a much higher level of fire and hazardous materials protection than the traditional control area design described in Section 414. Besides the additional requirements found in this section, laboratory suites are required to have:
 
 Rated fire barriers for compartmentation of laboratory suites within buildings.
@@ -4402,7 +4401,7 @@ Section 428 does not modify any egress requirements. Therefore, buildings contai
 
 Emergency or standby power is necessary where required in Section 414.5.2. It only applies if there are laboratory suites one story below grade plane, or where located more than six stories above grade plane.
 
-===== Page 0396 =====
+===== Page 0357 =====
 428.3.7 Ventilation. Ventilation shall be in accordance with Chapter 7 of NFPA 45, and SBC 501.
 
 Laboratory ventilation must be in accordance with Chapter 7 of NFPA 45 and SBC 501. NFPA 45 has ventilation criteria specific to laboratories, including chemical fume hoods, local ventilated enclosures, fume arms, special local exhaust devices and other systems for exhausting air from laboratory work areas in which flammable gases, vapors or particulate matter are released. This provides an additional level of safety in laboratories. Chapters 4, 5, and 6 of SBC 501 contain many of the general construction requirements for ventilation, exhaust systems and duct systems. Chapter 5 of SBC 501 addresses requirements for hazardous exhaust systems and Chapter 7 of NFPA 45 further complements those provisions by providing very specific requirements for the type of system or hazardous material used.
@@ -4419,7 +4418,7 @@ To use Section 428 as a design method, automatic sprinkler protection must be pa
 
 Table 428.3 provides the limitations for these laboratory suites. In this case, it is the maximum allowable quantities.
 
-===== Page 0397 =====
+===== Page 0358 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -4472,7 +4471,7 @@ The following resource materials were used in the preparation of the commentary 
 
 24 NFPA 34-15, Dipping and Coating Processes Using Flammable or Combustible Liquids. Quincy, MA: National Fire Protection Association, 2015.
 
-===== Page 0398 =====
+===== Page 0359 =====
 25 NFPA 35-11, Manufacture of Organic Coatings. Quincy, MA: National Fire Protection Association, 2011.
 
 26 NFPA 40-11, Storage and Handling of Cellulose Nitrate Film. Quincy, MA: National Fire Protection Association, 2011.
@@ -4535,12 +4534,12 @@ The following resource materials were used in the preparation of the commentary 
 
 55 UL 325-02, Door, Drapery, Gate, Louver and Window Operations and Systems—with Revisions through February 2006. Northbrook, IL: Underwriters Laboratories Inc., 2002.
 
-===== Page 0399 =====
+===== Page 0360 =====
 56 UL 1994-04, Standard for Luminous Egress Path Marking Systems, with Revisions through February of 2005. Northbrook, IL: Underwriters Laboratories Inc., 2005.
 
 57 UL 2075-2013, Standard for Gas and Vapor Detectors and Sensors. Northbrook, IL: Underwriters Laboratories Inc., 2013.
 
-===== Page 0400 =====
+===== Page 0361 =====
 ## TABLES AND FIGURES OF CHAPTER 4
 
 TABLE 403.2.4
@@ -4577,7 +4576,7 @@ b. Groups shall be as classified in accordance with NFPA 409.
 
 c. Membrane structures complying with Section 3102 shall be classified as a Group IV hangar.
 
-===== Page 0401 =====
+===== Page 0362 =====
 TABLE 412.6
 
 AIRCRAFT MANUFACTURING EXIT ACCESS TRAVEL DISTANCE (METERS)
@@ -4598,7 +4597,7 @@ a. Percentages shall be of the maximum allowable quantity per control area shown
 
 b. Separation shall include fire barriers and horizontal assemblies as necessary to provide separation from other portions of the building.
 
-===== Page 0402 =====
+===== Page 0363 =====
 TABLE 414.2.5(1)
 
 MAXIMUM ALLOWABLE QUANTITY PER INDOOR AND OUTDOOR CONTROL AREA
@@ -4641,7 +4640,7 @@ b. To be considered as sprinkled, a building shall be equipped throughout with a
 
 c. Where wholesale and retail sales or storage areas exceed 4,645 square meters in area, the maximum allowable quantities are allowed to be increased by 2 percent for each 100 square meters of area in excess of 4,645 square meters, up to a maximum of 100 percent of the table amounts. A control area separation is not required. The cumulative amounts, including amounts attained by having an additional control area, shall not exceed 113,600 liters.
 
-===== Page 0403 =====
+===== Page 0364 =====
 TABLE 414.5.1
 EXPLOSION CONTROL REQUIREMENTS a,h
 
@@ -4663,7 +4662,7 @@ g. A method of explosion control shall be provided when Class 2 water-reactive m
 
 h. Explosion venting is not required for Group H-5 fabrication areas complying with Section 415.11.1 and SBC 801.
 
-===== Page 0404 =====
+===== Page 0365 =====
 TABLE 415.6.5
 
 DETACHED BUILDING REQUIRED
@@ -4676,14 +4675,14 @@ b. "Maximum Allowable Quantity" means the maximum allowable quantity per control
 
 c. Limited to Division 1.4 materials and articles, including articles packaged for shipment, that are not regulated as an explosive or unpackaged articles used in process operations that do not propagate a detonation or deflagration between articles, provided the net explosive weight (mass) of individual articles does not exceed 0.5 kilogram.
 
-===== Page 0405 =====
+===== Page 0366 =====
 TABLE 415.11.1.1.1
 
 QUANTITY LIMITS FOR HAZARDOUS MATERIALS IN A SINGLE FABRICATION
 
 <table>HAZARD CATEGORYSOLIDS (kg per m²)LIQUIDS (liters per m²)GAS (m³ @ NTP per m²)<td colspan="4">PHYSICAL-HAZARD MATERIALSCombustible dustNote bNot ApplicableNot ApplicableCombustible fiberNote bNot ApplicableNot ApplicableCombustible liquidNote b,cNot ApplicableNot ApplicableCombustible ClassII0.40.8Combustible liquidIIIA0.8Not LimitedCombustible ClassIIIB1.6Not ApplicableCombustible ClassI, II and IIIA1.6Not ApplicableCryogenic gasFlammableNot ApplicableNot ApplicableExplosivesOxidizingNot ApplicableNot ApplicableFlammable gasGaseousNot ApplicableNot ApplicableFlammable liquidLiquefied0.100.38Flammable liquidA1.01.0Flammable liquidIB1.01.0Flammable liquidIC1.01.0Combination ClassIA, IB and IC1.01.0Combination ClassI, II and IIIA1.61.6Flammable solid0.005Not ApplicableNot ApplicableOrganic peroxideUnclassified detonableNote bNot ApplicableOrganic peroxideClass I0.1250.5Organic peroxideClass II0.5Not LimitedOrganic peroxideClass III0.5Not LimitedOrganic peroxideClass IV0.5Not LimitedOrganic peroxideClass V0.5Not LimitedOxidizing gasGaseous0.380.38Oxidizing gasLiquefied0.380.38Combination of gaseous and liquefiedNot Applicable0.380.38OxidizerClass 40.0151.2OxidizerClass 30.0151.2OxidizerClass 20.0151.2OxidizerClass 10.0151.2Combination classClass 1, 2, 30.050.05Pyrophoric materialClass 40.050.05Unstable reactiveClass 30.1250.10Unstable reactiveClass 20.50.40Unstable reactiveClass 10.50.40</table>
 
-===== Page 0406 =====
+===== Page 0367 =====
 TABLE 415.11.1.1.1
 
 (CONTINUED) QUANTITY LIMITS FOR HAZARDOUS MATERIALS IN A SINGLE FABRICATION
@@ -4712,7 +4711,7 @@ b. Fire barriers shall include walls, floors and ceilings necessary to provide s
 
 c. Vertical fire barriers separating laboratory suites from other spaces on the same floor shall be permitted to be 1-hour fire-resistance rated.
 
-===== Page 0407 =====
+===== Page 0368 =====
 REPRESENTS GROSS LEASABLE AREA
 
 FIGURE 402.1
@@ -4721,7 +4720,7 @@ COVERED MALL BUILDING
 FIGURE 402.1.1
 OPEN MALL PERIMETER
 
-===== Page 0408 =====
+===== Page 0369 =====
 A WALL CONSTRUCTED AS REQUIRED FOR AN EXTERIOR WALL
 
 2 WALL CONSTRUCTED AS REQUIRED FOR A TENANT SEPARATION BY SECTION 402.4.2.1
@@ -4736,34 +4735,34 @@ FIGURE 402.4
 
 TENANT SPACE AND ANCHOR BUILDING SEPARATIONS
 
-===== Page 0409 =====
+===== Page 0370 =====
 FIGURE 402.4.3
 MINIMUM WIDTH OF OPEN MALL
 
-===== Page 0410 =====
+===== Page 0371 =====
 MAXIMUM AREA OF SIGN IS LIMITED TO 20 PERCENT OF WALL AREA
 
 FIGURE 402.6.4
 STOREFRONT SIGNAGE WITH PLASTIC SIGNS
 
-===== Page 0411 =====
+===== Page 0372 =====
 FIGURE 402.8
 MEANS OF EGRESS
 
-===== Page 0412 =====
+===== Page 0373 =====
 FIGURE 402.8.1.1
 COVERED MALL MINIMUM WIDTH
 
 FIGURE 403.1(1)
 HIGH-RISE BUILDINGS
 
-===== Page 0413 =====
+===== Page 0374 =====
 WHERE WIND VELOCITIES ARE CONSIDERABLY GREATER AT UPPER LEVELS, SUCTION ON "DOWNWIND" SIDE CAN CAUSE INCREASED PRESSURE DIFFERENCE BETWEEN UPPER AND LOWER LEVELS.
 
 FIGURE 403.1(2)
 HIGH-RISE BUILDINGS—STACK EFFECT
 
-===== Page 0414 =====
+===== Page 0375 =====
 FIGURE 403.1(3)
 HIGH-RISE BUILDINGS—EVACUATION TIMES
 
@@ -4777,7 +4776,7 @@ FIGURE 403.5.1
 
 HIGH-RISE BUILDINGS: REMOTENESS OF INTERIOR EXIT STAIRWAY ENCLOSURES
 
-===== Page 0415 =====
+===== Page 0376 =====
 FIGURE 403.6.1
 
 HIGH-RISE BUILDINGS: FIRE SERVICE ACCESS ELEVATORS
@@ -4792,7 +4791,7 @@ FIGURE 404.6(1)
 
 ENCLOSURE OF ATRIUMS (EXCEPTION 1)
 
-===== Page 0416 =====
+===== Page 0377 =====
 FIGURE 404.6(2)
 ENCLOSURE OF ATRIUMS (EXCEPTION 3)
 
@@ -4810,19 +4809,19 @@ FIGURE 404(10)
 
 EXIT STAIRWAY IN ATRIUM
 
-===== Page 0417 =====
+===== Page 0378 =====
 FIGURE 405.1
 EXAMPLES OF UNDERGROUND BUILDINGS
 
-===== Page 0418 =====
+===== Page 0379 =====
 FIGURE 405.4
 EXAMPLE OF COMPARTMENTATION, ELEVATOR PROTECTION AND EGRESS OF AN UNDERGROUND BUILDING
 
-===== Page 0419 =====
+===== Page 0380 =====
 FIGURE 405.4.1
 EXAMPLE OF HORIZONTAL COMPARTMENTATION
 
-===== Page 0420 =====
+===== Page 0381 =====
 A1, A2 = AERA OF OPENINGS
 L1, L2 = LENGTH OF OPENINGS
 L1 + L2 > 40 PERCENT OF BUILDING PERIMETER
@@ -4831,7 +4830,7 @@ A1 + A2 > 20 PERCENT OF BUILDING PERIMETER WALLAREA
 FIGURE 406.5.2
 TWO-STORY OPEN PARKING GARAGE
 
-===== Page 0421 =====
+===== Page 0382 =====
 SD) FIRE DETECTION (SEE SECTION 407.8)
 
 FIGURE 407.2.2
@@ -4840,14 +4839,14 @@ GROUP I-2: CARE PROVIDERS' STATION
 FIGURE 407.2.5
 NURSING HOME HOUSING UNIT
 
-===== Page 0422 =====
+===== Page 0383 =====
 FIGURE 407.2.6(1)
 NURSING HOME WITH OPEN-PLAN KITCHEN
 
 FIGURE 407.2.6(2)
 NURSING HOME HOUSING UNIT FLOOR PLAN
 
-===== Page 0423 =====
+===== Page 0384 =====
 FIRE-RESISTANCE-RATED FIRE BARRIER: OR
 
 PROVIDE CONSTRUCTION CAPABLE OF RESISTING THE PASSAGE OF SMOKE (SEE SECTION 509.4)
@@ -4862,10 +4861,10 @@ PATIENT SLEEPING SUITE GREATER THAN 93 SQ meter OR PATIENT TREATMENT SUITES GREA
 FIGURE 407.4.4
 GROUP I-2 EXAMPLE OF SUITE
 
-===== Page 0424 =====
+===== Page 0385 =====
 
 
-===== Page 0425 =====
+===== Page 0386 =====
 FIGURE 407.5.4(1)
 ACCEPTABLE EGRESS ARRANGEMENT
 
@@ -4874,7 +4873,7 @@ IF PATIENTS ARE MOVED FROM COMPARTMENT B TO C, THERE IS NO EXIT AVAILABLE WITHOU
 FIGURE 407.5.4(2)
 UNACCEPTABLE EGRESS ARRANGEMENT
 
-===== Page 0426 =====
+===== Page 0387 =====
 CONDITION 5
 
 DETENTION AND CORRECTIONAL OCCUPANCY CONDITIONS.
@@ -4887,7 +4886,7 @@ SB) SMOKE BARRIER OR HORIZONTAL EXIT FIGURE 408.1
 
 GROUP 1-3: OCCUPANCY CONDITIONS
 
-===== Page 0427 =====
+===== Page 0388 =====
 - INDICATES LOCKS REQUIRING MANUAL RELEASE
 FIGURE 408.4.1
 GROUP I-3: MANUAL RELEASE
@@ -4895,7 +4894,7 @@ GROUP I-3: MANUAL RELEASE
 FIGURE 408.5.1(1)
 GROUP I-3: VERTICAL OPENINGS
 
-===== Page 0428 =====
+===== Page 0389 =====
 BOTH STAIRS SIZED FOR CUMULATIVE OCCUPANCY IN ACCORDANCE WITH CONDITION 2 OF THE EXCEPTION
 
 FIGURE 408.5.1(2)
@@ -4904,7 +4903,7 @@ GROUP I-3: VERTICAL OPENINGS
 FIGURE 408.6.1
 GROUP I-3: SMOKE COMPARTMENTS
 
-===== Page 0429 =====
+===== Page 0390 =====
 • CELL BLOCK A MAY FIND REFUGE IN CELL BLOCK B OR GYM
 • CELL BLOCK B MAY FIND REFUGE IN CELL BLOCK A OR GYM
 • GYM MAY FIND REFUGE IN CELL BLOCK A OR B
@@ -4917,7 +4916,7 @@ GROUP I-3: REFUGE AREA
 FIGURE 414.2
 CONTROL AREAS
 
-===== Page 0430 =====
+===== Page 0391 =====
 *ASSUME CLASS IB FLAMMABLE LIQUIDS
 
 FIGURE 414.2.2
@@ -4926,7 +4925,7 @@ CONTROL AREAS
 FIGURE 415.11.2
 ALLOWABLE HPM CORRIDOR ARRANGEMENTS
 
-===== Page 0431 =====
+===== Page 0392 =====
 FIGURE 415.11.12.1
 CROSS-SECTIONAL DIAMETERS OF VARIOUS-SHAPED DUCTS
 
@@ -4934,7 +4933,7 @@ FIGURE 422.2
 
 EXAMPLE OF SEPARATION FOR AMBULATORY CARE FACILITY
 
-===== Page 0432 =====
+===== Page 0393 =====
 FIGURE 422.3(1)
 
 EXAMPLE OF SMOKE COMPARTMENTS WITH AMBULATORY CARE FACILITIES
@@ -4943,6 +4942,6 @@ FIGURE 422.3(2)
 
 EXAMPLE OF SMOKE COMPARTMENTS WITH AMBULATORY CARE FACILITIES
 
-===== Page 0433 =====
+===== Page 0394 =====
 This page left intentionally blank
-
+===== Page 0395 =====

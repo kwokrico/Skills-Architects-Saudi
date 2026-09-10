@@ -1,4 +1,3 @@
-===== Page 1989 =====
 # CHAPTER 33—SAFEGUARDS DURING CONSTRUCTION
 
 ## General Comments
@@ -43,7 +42,7 @@ Demolition and construction operations must not create a hazard for the occupant
 
 Safe and sanitary procedures for the removal of building construction and demolition waste must be provided. The method of waste
 
-===== Page 1990 =====
+===== Page 1951 =====
 removal must not pose a hazard, eyesore or nuisance to the public and neighboring properties. Examples of acceptable practices include: using a professional disposal service to haul away debris; limiting areas used for storing and handling demolished materials; enclosing storage areas so that only authorized personnel can gain access; establishing routes that waste removal vehicles are permitted to use; covering or tarping debris to prevent flying objects; and providing fully enclosed chutes to control falling objects and dust. Additionally, waste removal should be scheduled when adjoining property and the public will be least exposed to unusual and possibly dangerous situations caused by fumes, noise and dust, as well as unfamiliar events involved during a demolition process. Note that the accepted practice of waste removal is subject to the approval of the applicable governing authority.
 
 3302.3 Fire safety during construction. Fire safety during construction shall comply with the applicable requirements of this code and the applicable provisions of Chapter 33 of SBC 801.
@@ -77,7 +76,7 @@ A vacant lot must be graded in accordance with Section 3303.4 in such a way that
 
 Utility providers, such as electrical, telephone, water, gas or sewer, often recommend or
 
-===== Page 1991 =====
+===== Page 1952 =====
 require notification and have certain guidelines to follow.
 
 Potential on-site underground obstructions, such as utility service lines, and buried oil, gasoline or septic tanks, should be investigated. If the temporary use of some existing service, such as electricity or water, is requested during the demolition project, then temporary permits must be obtained with the appropriate stipulations, including any rerouting or protection requirements from the applicable governing authority.
@@ -114,7 +113,7 @@ Compliance with this section ensures that the fill installed to support a buildi
 
 3305.1 Facilities required. Sanitary facilities shall be provided during construction, remodeling or demolition activities in accordance with SBC 701.
 
-===== Page 1992 =====
+===== Page 1953 =====
 Construction employees must have plumbing facilities available during the construction or demolition process of a building. The facilities must conform to the requirements set forth in SBC 701.
 
 ## SECTION 3306 PROTECTION OF PEDESTRIANS
@@ -141,7 +140,7 @@ A barrier consisting of a horizontal rail and supports must be constructed with 
 
 When a barrier is required by Table 3306.1, it must be constructed to impede, separate and obstruct passage of pedestrians onto a construction site. The structure must be a minimum 2.4 m in height and located continuously along the walkway on the side
 
-===== Page 1993 =====
+===== Page 1954 =====
 where construction activities are being done. Openings, such as doors or gates, are permitted as long as the only time they are open is during use by authorized personnel. As such, when the doors or gates are not being used, they must remain closed.
 
 3306.6 Barrier design. Barriers shall be designed to resist loads required in Chapter 16 unless constructed as follows:
@@ -185,7 +184,7 @@ Note that this section provides two design options. One option permits the cover
 
 Any safeguards required by this chapter must be kept in good functional condition for the
 
-===== Page 1994 =====
+===== Page 1955 =====
 entire duration of the construction or demolition activity so that the public will not be placed in harm's way. Once a building or structure is occupiable and the site is properly graded, the protection must be removed. As such, public property that was affected by the construction activity must be restored to or left in the condition that existed prior to the work.
 
 3306.9 Adjacent to excavations. Every excavation on a site located 1.5 m or less from the street lot line shall be enclosed with a barrier not less than 1.8 m in height. Where located more than 1.5 m from the street lot line, a barrier shall be erected where required by the building official. Barriers shall be of adequate strength to resist wind pressure as specified in Chapter 16.
@@ -216,7 +215,7 @@ Monitoring may include surveying or inclinometers, which are current standard co
 
 This section focuses on the need to remove retention systems appropriately and at the correct time to ensure structural integrity of the surrounding foundations. Removal is as critical
 
-===== Page 1995 =====
+===== Page 1956 =====
 as the implementation of the retention system during initial construction.
 
 ## SECTION 3308 TEMPORARY USE OF STREETS, ALLEYS AND PUBLIC PROPERTY
@@ -257,7 +256,7 @@ Buildings under construction that are determined to require more extensive time 
 
 3310.2 Maintenance of means of egress. Required means of egress shall be maintained at all
 
-===== Page 1996 =====
+===== Page 1957 =====
 times during construction, demolition, remodeling or alterations and additions to any building.
 
 Exception: Existing means of egress need not be maintained where approved temporary means of egress systems and facilities are provided.
@@ -288,7 +287,7 @@ A certificate of occupancy must not be issued by the building official if a requ
 
 3312.2 Operation of valves. Operation of sprinkler control valves shall be permitted only by properly authorized personnel and shall be accompanied by notification of duly designated parties. When the sprinkler protection is being regularly turned off and on to facilitate connection of newly completed segments, the sprinkler control valves shall be checked at the end of each work period to ascertain that protection is in service.
 
-===== Page 1997 =====
+===== Page 1958 =====
 The scope of this section is to provide fire safety procedures during construction operations in accordance with the code and SBC 801. A sprinkler system must remain operable unless work is being done on it. In such a case, the water must only be shut off by authorized personnel coupled with the notification of the proper authorities so that a form of check and balance is achieved to make certain the water is turned back on.
 
 ## SECTION 3313 WATER SUPPLY FOR FIRE PROTECTION
@@ -315,7 +314,7 @@ This section is simply looking for minimum fire flow and reasonable access to a 
 
 This section is focused on the progression of construction vertically for more-combustible construction types. It was prompted by an increase in construction fires that caused significant damage to both the building under construction and to buildings in close proximity to the fire. As construction progresses vertically
 
-===== Page 1998 =====
+===== Page 1959 =====
 this is key to triggering the need for available fire flow. Again, fire flow will likely be required for the building when complete; these provisions simply ensure that it is available during construction. The requirements for fire flow are based on the amount of fire separation distance to surrounding property. The lower the fire separation distance, the more restrictive the trigger for fire flow becomes.
 
 3313.3.1 Fire separation up to 9 m. Where a building of Type III, IV or V construction has a fire separation distance of less than 9 m from property lot lines, and an adjacent property has an existing structure or otherwise can be built on, the water supply shall provide either a minimum of 1900 L/m, or the entire fire flow required for the building when constructed, whichever is greater.
@@ -344,19 +343,19 @@ This is the most lenient trigger for fire flow for vertical construction of comb
 
 * This section recognizes hazards that exist where larger structures are being constructed. Once a building under construction reaches a certain height [12 m] or size [4645 m² on any
 
-===== Page 1999 =====
+===== Page 1960 =====
 story], fires become more difficult to fight and the potential for loss becomes much greater. In addition, these larger fires, especially in more urban areas, become an exposure concern to surrounding buildings. The fire watch is necessary for both combustible and noncombustible construction, as the activities and materials at a construction site make all types of construction susceptible to fire. This section recognizes that the installation of automatic detection and fire-extinguishing systems during construction is not practical and that at a minimum, early notification for fire department response will improve protection for the building under construction and neighboring properties.
 
 The section will not mitigate the socioeconomic impacts of losses created by such fires; however, the provisions seek to minimize the potential damage by initiating faster notification. This section is located in both SBC 801 and this code to make sure that this requirement is initiated, regardless of how the codes have been adopted and implemented. The trigger of 12 m is consistent with Section 3312, which requires that a stairway be provided, and Section 3314, which requires that a standpipe be provided.
 
-===== Page 2000 =====
+===== Page 1961 =====
 ## Bibliography
 
 The following resource material was used in the preparation of the commentary for this chapter of the code:
 
 1 DOL 29 CFR; Part 1910-74, Occupational Safety and Health Standards. Washington, DC: U.S. Department of Labor-Occupational Safety and Health Administration, 1974.
 
-===== Page 2001 =====
+===== Page 1962 =====
 ## TABLES OF CHAPTER 33
 
 TABLE 3306.1
@@ -364,6 +363,6 @@ PROTECTION OF PEDESTRIANS
 
 <table>HEIGHT OF BUILDING (meters)DISTANCE FROM CONSTRUCTION TO LOT LINETYPE OF PROTECTION REQUIRED2.4 or lessLess than 1500 mm1500 mm or moreConstruction railingsNone<td rowspan="4">More than 2.4Less than 1500 mm1500 mm or more, but not more than one-fourth the height of constructionBarrier and covered walkway1500 mm or more, but between one-fourth and one-half the height of constructionBarrier and covered walkway1500 mm or more, but exceeding one-half the height of constructionBarrier1500 mm or more, but exceeding one-half the height of constructionNone</table>
 
-===== Page 2002 =====
+===== Page 1963 =====
 This page left intentionally blank
-
+===== Page 1964 =====

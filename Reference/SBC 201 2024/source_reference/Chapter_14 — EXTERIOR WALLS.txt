@@ -1,4 +1,3 @@
-===== Page 1416 =====
 # CHAPTER 14—EXTERIOR WALLS
 
 ## General Comments
@@ -35,7 +34,7 @@ The exterior wall envelope design shall be considered to resist wind-driven rain
 
 2.1. Exterior wall envelope test assemblies shall include not fewer than one opening, one control joint, one wall/eave interface and one wall sill. Tested openings and penetrations shall be representative of the intended end-use configuration.
 
-===== Page 1417 =====
+===== Page 1378 =====
 2.2. Exterior wall envelope test assemblies shall be not less than 1.2 m by 2.4 m in size.
 
 2.3. Exterior wall envelope assemblies shall be tested at a minimum differential pressure of 0.3 kN/m².
@@ -58,7 +57,7 @@ Exception 2 permits the use of exterior wall finishes that do not meet the presc
 
 Exception 3 relates to exterior insulation and finish systems (EIFS) constructed in accordance with Section 1407.2, which references ASTM E2568. Section 1407.4.1 also addresses EIFS with drainage, which is required on Type V framed walls in Group R1, R2, R3 and R4 occupancies.
 
-===== Page 1418 =====
+===== Page 1379 =====
 1402.3 Structural. Exterior walls, and the associated openings, shall be designed and constructed to resist safely the superimposed loads required by Chapter 16.
 
 Exterior walls and their associated openings and components are required to resist all structural loads in accordance with the provisions of Chapter 16. This Section is a correlative cross reference to emphasize the applicability of Chapter 16.
@@ -86,7 +85,7 @@ The large-scale testing requirement is applicable for exterior walls of Type I, 
 
 This Section does not apply to fenestration products or the flashing of fenestration
 
-===== Page 1419 =====
+===== Page 1380 =====
 products. The intent of this Section is to apply to the installation of water-resistive barriers over the opaque areas of exterior walls. When installed in this manner, combustible WRBs add a fuel load to the exterior wall and have the potential to propagate flame if ignited. The amount of combustible material used in the flashing of fenestration products is insignificant and will contribute very little fuel load or spread of fire over an exterior wall.
 
 Exception 1 recognizes that “heavy” types of noncombustible exterior wall veneers can provide protection to the water-resistive barrier, thus eliminating the need for NFPA 285 testing where the water-resistive barrier is the only combustible component in the exterior wall. Table 1404.2, which describes the allowable minimum thicknesses of brick, concrete, stone, terra cotta, stucco or steel, is referenced.
@@ -127,7 +126,7 @@ Water-resistive barriers shall comply with one of the following:
 
 Many exterior veneers provide weather resistance but may allow either penetration of water through joints or seams or the development of condensation to occur behind the veneer. To increase the weather resistance
 
-===== Page 1420 =====
+===== Page 1381 =====
 of the wall, a layer of asphalt felt or other approved material is required to be installed over the wall backing. The felt layer and the flashing provide a water-resistive barrier behind the exterior veneer. The water-resistive barrier material must be attached to the studs or sheathing in a way that will not allow the penetration of water as a result of the attachment method in accordance with water-resistance performance criteria applied to a specific water-resistive barrier material or system. Some common or traditional WRB material types have been addressed by Items 1, 2 and 3. Item 4 allows for innovative approved materials and systems to be used.
 
 1403.3 Wood. Exterior walls of wood construction shall be designed and constructed in accordance with Chapter 23.
@@ -162,7 +161,7 @@ This material is commonly used for roofing, flashing, gutters, downspouts and ge
 
 This material is commonly used for roofing, flashing, gutters, downspouts and general sheet metal work. Among other requirements, ASTM B101 specifies that the lead must uniformly coat the surfaces, edges and ends of the copper.
 
-===== Page 1421 =====
+===== Page 1382 =====
 1403.6 Concrete. Exterior walls of concrete construction shall be designed and constructed in accordance with Chapter 19.
 
 Chapter 19 contains the general requirements for use of concrete in buildings, including provisions for the minimum thickness of concrete units used as veneers and wall coverings, and their installation and protection.
@@ -200,7 +199,7 @@ It is critical for exposed materials to remain in place during the flame spread 
 
 Based on the heat-release rate exhibited by polypropylene material, a minimum distance of 3 m is required between the structure with the polypropylene siding and any adjacent structure.
 
-===== Page 1422 =====
+===== Page 1383 =====
 1403.13 Foam plastic insulation. Foam plastic insulation used in exterior wall covering assemblies shall comply with Chapter 26.
 
 Foam plastic insulation is commonly included as a component in exterior wall covering assemblies for energy code compliance and is included in the current definition of exterior wall coverings. Therefore, this section appropriately references the applicable material requirements in Chapter 26. It is important to note that specific requirements for foam plastic insulation installed in exterior walls is shown in Section 2603.5.
@@ -244,7 +243,7 @@ Exceptions:
 
 4. Class I and II vapor retarders with vapor permeance greater than 1 perm when measured by ASTM E96 water method (Procedure B) shall be allowed on the
 
-===== Page 1423 =====
+===== Page 1384 =====
 interior side of any frame wall in all climate zones.
 
 The purpose of these requirements is to provide prescriptive methods for control of water vapor and related moisture control considerations. The code prescribes three different vapor retarder classes, based on the vapor permeability of the material. These are defined in Chapter 2. Table 1404.3(1), correlates the vapor retarder class with the acceptable materials. Table 1404.3(2) aligns vapor retarder classes with the climate zones in which they are permitted. Table 1404.3(3) details the applications in which Class III vapor retarders are permitted based on climate zone. In addition, hygrothermal analysis could be used to provide approved designs by analyzing the moisture control of the combination of materials used in a specific exterior wall assembly. Climate zone provisions are determined simply by referring to the map [see Commentary Figure 1404.3(1)]. Also, climate zones can be determined from Commentary Figure 1404.3(2) using the heating (HDD) and cooling degree-days (CDD) for the location. Use of a Class II interior vapor retarder with foam sheathing on the exterior has been shown to provide a very stable and dry wall assembly where applied in accordance with Table 1404.3(4). This was demonstrated in a joint study conducted in 2017 by the US Department of Energy and industry experts where wall assemblies in 22 buildings across colder US climate zones were monitored for moisture performance. Regarding the use of Class II (e.g., Kraft paper) vapor retarders, the report found "very stable moisture content levels" and that their use "does not seem to alter the ability of walls with exterior foam sheathing to dry out." The report concluded the "combination of exterior insulation and a Class II vapor retarder show promise as a technology for increased R-value with minimal changes in construction practices." See Moisture Performance of High-R Wall Systems, prepared for the US DOE and the National Association of Home Builders by Home Innovation Research Labs (May 2018). These studies and others are incorporated and evaluated in an ASTM symposium paper broadly assessing design guidance and hygrothermal performance of modern light-frame wall assemblies (Crandell, 2017). It served to confirm the requirements in Table 1404.3(4) and also refine requirements for use of Class III vapor retarders in Table 1404.3(3) [see commentary, Table 1404.3(3)]. The use of a Class I interior vapor retarder in frame walls with a Class I vapor retarder on the exterior requires an approved design for the case of a double vapor barrier assembly. The
@@ -255,7 +254,7 @@ The exceptions note that vapor retarders are not required for basement walls and
 
 See the commentary to Section 1404.3. Vapor retarder classes are defined in Section 202 in terms of vapor permeability. The standard test method used to determine perm value is ASTM E96. Procedure A (dry cup). However, this table provides a list of materials that can be used for each class of vapor retarder and are deemed to comply with the test standard. No testing is required for these materials. All other materials are required to be tested. The table also clarifies that where paints are used as vapor retarders, they must be applied in accordance with the manufacturer's instructions to achieve the required perm rating for the vapor retarder class. In addition, some vapor retarders have the capability to become more vapor permeable than measured using ASTM E96. Procedure A (dry cup). These types of vapor retarders are not distinguished by the vapor retarder classes, materials, and criteria listed in Table 1404.3(1) or in the vapor retarder class definition of Section 202. However, in Section 1404.3, special cases are mentioned where the vapor retarder (of a required vapor retarder class) used on the interior side of an assembly must also have a vapor permeance of greater than 1 perm in accordance with ASTM E96. Procedure B (wet cup). This additional requirement ensures that the vapor retarder controls outward vapor flow in the winter as intended by the vapor retarder classes while also increasing in vapor permeance during the nonwinter
 
-===== Page 1424 =====
+===== Page 1385 =====
 seasons to promote inward vapor flow, minimize moisture accumulation risk on the interior side of the assembly, and increase drying capability of the entire assembly.
 
 This table describes the material conditions required on the exterior side of a wall (i.e., vented cladding or continuous insulation) where using a Class III vapor retarder in accordance with Table 1404.3(2) and for compliance with Section 1404.3. Class III vapor retarders allow more moisture vapor to pass through them toward the outside of the assembly in the winter. Thus, the materials on the exterior side of the assembly must either be capable of allowing that vapor to be removed (e.g., vented cladding and sheathing with adequate vapor permeability) or be continuous insulation of sufficient R-value (relative to the cavity insulation R-value as represented by  \( 2 \times 4 \)  or  \( 2 \times 6 \)  wall conditions) to keep the wall materials warm enough to prevent moisture accumulation or condensation. As shown in this table, the requirements vary by climate. Use of a Class III vapor retarder in accordance with this table also provides substantial capability for exterior wall assemblies to dry inward during nonwinter seasons of the year. For climate zones, see the commentary to Section 1404.3.
@@ -273,7 +272,7 @@ This Section clarifies how the combination of different insulating methods can p
 
 1404.3.2 Hybrid insulation for moisture control with Class III vapor retarders. For the purposes of compliance with Table 1404.3(3), the combined R-values of spray foam plastic insulation and continuous insulation shall be permitted to be
 
-===== Page 1425 =====
+===== Page 1386 =====
 counted toward the continuous R-value requirement.
 
 This Section clarifies how spray foam in a wall cavity can be used to supplement (rather than replace per Section 1404.3.1) the continuous insulation required by Table 1404.3(3). Thus, spray foam in the wall cavity and continuous insulation on the exterior are used for common purpose. Consequently, this "hybrid" insulation approach to moisture control can result in a reduced R-value (and thickness) for the exterior continuous insulation component. For compliance with Table 1404.3(3), the combined R-values of spray foam plastic insulation and continuous insulation is permitted to be counted toward the continuous R-value requirement. The spray foam used for this purpose should meet the same maximum permeance requirements as applied to Section 1404.3.1.
@@ -293,7 +292,7 @@ Water can penetrate walls constructed of masonry materials from a number of sour
 
 Walls constructed of anchored masonry veneer must be designed to accommodate water penetration and to provide a means to both stop the moisture penetration and for the moisture to leave the wall. This stipulates the use of flashing to stop moisture penetration into the wall backing and small openings (weepholes) to allow the moisture to exit the wall. In order for these two components to
 
-===== Page 1426 =====
+===== Page 1387 =====
 function as intended, the weepholes must be installed immediately above the flashing so that moisture collected by the flashing can exit the wall, preventing the accumulation of water at the flashing location.
 
 1404.5 Wood veneers. Wood veneers on exterior walls of buildings of Types I, II, III and IV construction shall be not less than 25 mm nominal thickness, 10 mm exterior hardwood siding or 9 mm exterior-type wood structural panels or particleboard and shall conform to the following:
@@ -326,7 +325,7 @@ This requires that the seismic design and detailing of anchored masonry veneer b
 
 2 With wood stud backing, a 50 by 50 mm 1.6 mm zinc-coated or non-metallic coated wire mesh with two layers of water-resistive barrier in accordance with Section 1403.2 shall be applied directly to wood studs spaced not more than 400 mm on center. On studs, the mesh shall be attached with 50 mm corrosion-resistant steel wire furring nails at 100 mm on center providing a minimum 30
 
-===== Page 1427 =====
+===== Page 1388 =====
 mm penetration into each stud and with 8d annular threaded nails at 200 mm on center. into top and bottom plates or with equivalent wire ties. There shall be not less than a 2.7 mm zinc-coated or non-metallic coated wire, or approved equal, attached to the stud with not smaller than an 8d (0.120 in. diameter) annular threaded nail for every 0.2 m \( ^{2} \)  of stone veneer. This tie shall be a loop having legs not less than 375 mm in length, so bent that the tie will lie in the stone veneer mortar joint. The last 50 mm of each wire leg shall have a right-angle bend. 25 mm minimum thickness of cement grout shall be placed between the backing and the stone veneer.
 
 3 With cold-formed steel stud backing, a 50 by 50 mm 1.6 mm zinc-coated or non-metallic coated wire mesh with two layers of water-resistant barrier in accordance with Section 1403.2 shall be applied directly to steel studs spaced a not more than 400 mm on center. The mesh shall be attached with corrosion-resistant # 8 self-drilling, tapping screws at 100 mm on center, and at 200 mm on center into top and bottom tracks or with equivalent wire ties. Screws shall extend through the steel connection not fewer than three exposed threads. There shall be not less than a 2.7 mm corrosion-resistant wire, or approved equal, attached to the stud with not smaller than a #8 self-drilling, tapping screw extending through the steel framing not fewer than three exposed threads for every 0.2 m² of stone veneer. This tie shall be a loop having legs not less than 375 mm in length, so bent that the tie will lie in the stone veneer mortar joint. The last 50 mm of each wire leg shall have a right-angle bend. 25 mm minimum thickness of cement grout shall be placed between the backing and the stone veneer. The cold-formed steel framing members shall have a minimum bare steel thickness of 1 mm.
@@ -345,7 +344,7 @@ The second and third methods require that two layers of a water-resistive barrie
 
 Anchored slab-type veneer refers to thin stone masonry veneers that are individually supported. These units do not bear on the successive units below but are anchored to and supported vertically by the backup construction with corrosion-resistant dowels located at the edges of each unit. This type of veneer anchorage applies to the use of thin stone units that are typically not set in mortar.
 
-===== Page 1428 =====
+===== Page 1389 =====
 but are made watertight at the edges through the use of sealant materials. The strength of the veneer ties is required to be adequate to support twice the weight of the veneer in tension to provide for an adequate margin of safety, such that the veneer will remain in place in case it works loose of the grout and backing.
 
 1404.9 Terra cotta. Anchored terra cotta or ceramic units not less than 40 mm thick shall be anchored directly to masonry, concrete or stud construction. Tied terra cotta or ceramic veneer units shall be not less than 40 mm thick with projecting dovetail webs on the back surface spaced approximately 200 mm on center. The facing shall be tied to the backing wall with corrosion-resistant metal anchors of not less than No. 8 gage wire installed at the top of each piece in horizontal bed joints not less than 300 mm nor more than 450 mm on center; these anchors shall be secured to 6 mm corrosion-resistant pencil rods that pass through the vertical aligned loop anchors in the backing wall. The veneer ties shall have sufficient strength to support the full weight of the veneer in tension. The facing shall be set with not less than a 50 mm space from the backing wall and the space shall be filled solidly with Portland cement grout and pea gravel. Immediately prior to setting, the backing wall and the facing shall be drenched with clean water and shall be distinctly damp when the grout is poured.
@@ -376,7 +375,7 @@ This section contains requirements for the flashing at the foundation, which are
 
 The clearance requirements within this section are consistent with stucco applications. However, they go one step further by specifying a minimum 12.5 mm clearance to exterior walking surfaces that are supported by the same foundation that supports the wall to which the exterior veneer is adhered. This 12.5 mm clearance requirement allows for architectural and aesthetic improvements in the installation of adhered masonry veneer.
 
-===== Page 1429 =====
+===== Page 1390 =====
 1404.10.1.4 Adhered masonry veneer installed with lath and mortar. Exterior adhered masonry veneer installed with lath and mortar shall comply with the following.
 
 The purpose of this section is to establish the minimum material and installation requirements for adhered masonry veneer installed with lath and mortar, including lathing; scratch coat; adhering veneer to scratch coat and to masonry and concrete; cold weather construction; and hot weather construction.
@@ -409,7 +408,7 @@ Temperature extremes affect materials used for the installation of masonry mater
 
 To ensure proper installation, this Section defines two distinct classes of porcelain tile commonly used in exterior adhered applications: those weighing less than or equal to 0.17 kN/m \( ^{2} \)  and those weighing more than 0.17 kN/m \( ^{2} \) . Porcelain tiles weighing less than 0.17 kN/m \( ^{2} \)  are limited to 1.6 m \( ^{2} \)  in area and 1.8 m in edge length. This allows porcelain tiles manufactured as large as 1.8 m x 3.6 m to be cut modularly to meet the proposed code criteria and to be installed within existing industry expansion joint spacing criteria. Porcelain tiles weighing between 0.17 kN/m \( ^{2} \)  and 0.30 kN/m \( ^{2} \)  are limited to 0.8 m \( ^{2} \)  in area and 1.2 m in edge length to ensure that common sizes of conventional thicknesses and weights will be safely adhered to building.
 
-===== Page 1430 =====
+===== Page 1391 =====
 exteriors. These limitations are consistent with current construction practices and current adhesive capabilities.
 
 1404.10.3 Interior adhered masonry veneers. Interior adhered masonry veneers shall have a maximum weight of  \( 957 \, N/m^2 \)  and shall be installed in accordance with Section 1404.10. Where the interior adhered masonry veneer is supported by wood construction, the supporting members shall be designed to limit deflection to 1/600 of the span of the supporting members.
@@ -440,7 +439,7 @@ The need to provide electrical grounding for metal veneers has been widely discu
 
 1404.12 Glass veneer. The area of a single section of thin exterior structural glass veneer shall not exceed 1.0 m² where that section is not more than 4500 mm above the level of the sidewalk or grade level directly below and shall not exceed 0.56 m² where it is more than 4500 mm above that level.
 
-===== Page 1431 =====
+===== Page 1392 =====
 Structural glass veneer is produced in the same manner as plate glass (see commentary Chapter 24), with the addition of metallic oxides that are blended into the glass to provide opacity and color. To accommodate the forces due to expansion and contraction of differing materials in exterior installations, the maximum area of structural glass veneer is limited based on the height above grade.
 
 1404.12.1 Length and height. The length or height of any section of thin exterior structural glass veneer shall not exceed 1200 mm.
@@ -469,7 +468,7 @@ Structural glass veneer installed more than 900 mm above sidewalk level is subje
 
 Glass has an expansion coefficient of roughly 4.5, which is less than most metals. To minimize the potential for cracking or chipping of glass panels and the development of sharp
 
-===== Page 1432 =====
+===== Page 1393 =====
 edges due to differential movement, this section stipulates both the requirements for factory finishing of glass veneer panel edges and the minimum requirements for joints between sections.
 
 1404.12.6 Mechanical fastenings. Thin exterior structural glass veneer installed above the level of the heads of show windows and veneer installed more than 3600 mm above sidewalk level shall, in addition to the mastic cement and shelf angles, be held in place by the use of fastenings at each vertical or horizontal edge, or at the four corners of each glass unit. Fastenings shall be secured to the wall or backing with expansion bolts, toggle bolts or by other methods. Fastenings shall be so designed as to hold the glass veneer in a vertical plane independent of the mastic cement. Shelf angles providing both support and fastenings shall be permitted.
@@ -500,7 +499,7 @@ This Section prescribes requirements for the installation of vinyl siding over e
 
 Fasteners and fastener penetration for wood construction must comply with this Section.
 
-===== Page 1433 =====
+===== Page 1394 =====
 Fasteners must be corrosion resistant and meet the minimum head diameter, shank diameter and fastener penetration specified in this Section. Note that other fastening methods are allowed and must be in compliance with both the manufacturer's instructions and the construction documents.
 
 1404.14.1.2 Fasteners and fastener penetration for cold-formed steel light-frame construction. For cold-formed steel light-frame construction, corrosion-resistant fasteners shall be used. Screw fasteners shall penetrate through the steel with not fewer than three exposed threads. Other fasteners shall be installed in accordance with the approved construction documents and manufacturer's instructions.
@@ -525,7 +524,7 @@ This section specifies the material standards and type of material required for 
 
 1404.16.2 Lap siding. Fiber-cement lap siding having a maximum width of 300 mm shall comply with the requirements of ASTM C1186, Type A, minimum Grade II (or ISO 8336, Category A, minimum Class 2). Lap siding shall be lapped a
 
-===== Page 1434 =====
+===== Page 1395 =====
 minimum of 32 mm and lap siding not having tongue-and-groove end joints shall have the ends protected with caulking, covered with an H-section joint cover, located over a strip of flashing or shall be otherwise designed to comply with Section 1402.2. Lap siding courses shall be installed with the fastener heads exposed or concealed in accordance with the approved manufacturer's instructions.
 
 This section specifies the material standards and type of material required for fiber cement siding used in a lap configuration. In addition, details of installation necessary for fiber cement siding are specified.
@@ -553,7 +552,7 @@ Exception: Plastics complying with Chapter 26.
 
 The requirements given in this Section apply to combustible elements of exterior walls. The elements included are exterior wall veneers such as vinyl or wood siding, architectural trim,
 
-===== Page 1435 =====
+===== Page 1396 =====
 gutters, half-timbering, balconies, bay and oriel windows, plastic panels and foam plastics. The code requires walls to be noncombustible for buildings of construction Types I, II, III and IV in order to limit the fuel load. Many common types of materials used for architectural enhancement of exterior walls are combustible. Therefore, the code provides limitations as well as requirements for flame spread and radiant heat exposure testing in order to mitigate the hazards associated with combustible materials as permitted elements of noncombustible construction.
 
 The code contains requirements for application of combustible exterior wall coverings based on a large number of factors. Design decisions and plan reviews need to consider the following:
@@ -616,7 +615,7 @@ Fireblocking. Building materials, or materials approved for use as fireblocking,
 
 The specific requirements relating to the combustible exterior wall finish include resistance to ignition through radiant heat exposure testing (see Section 1405.1.1.1). The exception is provided for plastic materials that comply with the requirements of Chapter 26 for
 
-===== Page 1436 =====
+===== Page 1397 =====
 limitations on flame spread, ignition properties and amount of plastic.
 
 1405.1.1 Type I, II, III and IV constructions. On buildings of Type I, II, III and IV constructions, exterior wall coverings shall be permitted to be constructed of combustible materials, complying with the following limitations:
@@ -659,7 +658,7 @@ There are three exceptions to the test requirements. Exception 1 is given becaus
 
 Exception 2 relates to materials covered by one of the veneers listed in Table 1404.2, including the minimum material thickness requirements. For example, the exception would apply to the building paper under vinyl siding, not the vinyl siding itself. Again, this is an exception to eliminate any confusion that might result from the presence within a wall
 
-===== Page 1437 =====
+===== Page 1398 =====
 assembly of combustible components that are not the exposed exterior finish.
 
 Exception 3 is provided because, although most aluminum alloys are combustible, aluminum has a higher ignition temperature than wood. Although not tested, it is anticipated that the critical radiant heat flux would therefore also be higher.
@@ -690,7 +689,7 @@ The exception allows for larger distances between the exterior wall covering and
 
 1406.1 General. The provisions of this section shall govern the materials, construction and quality of metal composite materials (MCM) for use as
 
-===== Page 1438 =====
+===== Page 1399 =====
 exterior wall coverings in addition to other applicable requirements of Chapter 14 and 16.
 
 MCMs are panels with a solid plastic core that is encapsulated with a metal facer on both sides. Typical facers are aluminum and steel sheet. MCMs are typically used in exterior applications as a weather covering; however, they do not provide insulation. Section 1406 regulates MCMs that are used as exterior wall coverings. MCMs used in a specific assembly, including joints and structure attachments and attachment members, are MCM systems. Commentary Figures 1406.1(1), 1406.1(2) and 1406.1(3) illustrate the details of some types of MCM systems.
@@ -726,7 +725,7 @@ Exception: MCM systems that are part of an exterior wall envelope not containing
 
 Evidence must be submitted to confirm that the installation of MCM systems will not reduce the fire-resistance rating of exterior walls that are required by Section 704.5 to have a rating. These data may consist of testing performed in accordance with ASTM E119 of the MCM applied to the fire-resistance-rated wall assembly, as provided for in Section 703.2, or an alternative method, such as engineering analysis, as provided for in Section 703.2.1.3, respectively (see commentary, Sections 703.2 and 703.2.2).
 
-===== Page 1439 =====
+===== Page 1400 =====
 1406.9 Surface-burning characteristics. Unless otherwise specified, MCM shall have a flame spread index of 75 or less and a smoke-developed index of 450 or less when tested in the maximum thickness intended for use in accordance with ASTM E84 or UL 723.
 
 MCMs are required to have a basic flame spread index of 75 and a smoke-developed index of 450. This is consistent with the requirements for other types of plastics intended for use in building construction, including foam plastics. As indicated in Section 1406.10.1, the flame spread rating required is more restrictive (25 or less) when MCMs are installed on buildings of Types I, II, III and IV construction.
@@ -751,7 +750,7 @@ Exceptions:
 
 The requirements for the installation of a thermal barrier to separate the MCM from the interior of the building are similar to the requirements contained in Section 2603.5.2. Before 1975, experience had shown that foam plastics covered with plaster or 12.5 mm gypsum wallboard had performed satisfactorily in building fires. For this reason, 12.5 mm gypsum wallboard was included in the code as a minimum requirement. It was recognized that specifying a single material would not be desirable in a performance code. Therefore, testing in accordance with NFPA 275 is allowed to qualify other materials. This test method was developed to specifically address the testing of materials to qualify as a thermal barrier. The test method provides specific construction samples, fire exposures and acceptance criteria to qualify a material to be a 15-minute thermal barrier. The test method addresses both the capability of the material to retard heat transfer via a fire-resistance test and to remain in place via a full-scale fire test. There are two exceptions to the requirements of this Section. The first is through the use of large-scale fire testing of the MCM system. The system must be tested in a configuration that incorporates details that are representative of a typical installation. The second is where the MCM is limited to use as a component of balconies and similar projections or as architectural trim and embellishments.
 
-===== Page 1440 =====
+===== Page 1401 =====
 1406.10.3 Full-scale tests. The MCM system shall be tested in accordance with, and comply with, the acceptance criteria of NFPA 285. Such testing shall be performed on the MCM system with the MCM in the maximum thickness intended for use.
 
 The final data required to permit the use of MCM systems on buildings of Types I, II, III and IV construction are the result of full-scale testing of the system. This testing is intended to determine that the system will not have the tendency to propagate the spread of fire over the surface of the panels or through the panel core.
@@ -789,7 +788,7 @@ The important aspect of this section is that, like all other exterior cladding m
 
 For wood-framed walls or any light-frame construction using wood sheathing or other water-soluble materials, it is essential to protect the supporting substrate from moisture. The EIFS system, like all other exterior
 
-===== Page 1441 =====
+===== Page 1402 =====
 veneers, must be able to allow water that gets behind the cladding to drain.
 
 1407.4.1.1 Water-resistive barrier. For EIFS with drainage, the water-resistive barrier shall comply with Section 1403.2 or ASTM E2570.
@@ -835,7 +834,7 @@ As with other exterior weather coverings, HPL systems must comply with the requi
 
 All materials used as weather coverings are required to exhibit a certain level of durability to be effective in providing protection to the structure and its occupants.
 
-===== Page 1442 =====
+===== Page 1403 =====
 1408.8 Fire-resistance rating. Where HPL systems are used on exterior walls required to have a fire-resistance rating in accordance with Section 705, evidence shall be submitted to the building official that the required fire-resistance rating is maintained.
 
 Exception: HPL systems not containing foam plastic insulation, which are installed on the outer surface of a fire-resistance-rated exterior wall in a manner such that the attachments do not penetrate through the entire exterior wall assembly, shall not be required to comply with this section.
@@ -862,7 +861,7 @@ The requirements for the installation of a thermal barrier to separate the HPL f
 
 1 The HPL system is specifically approved based on tests conducted in accordance with NFPA 286, and with the acceptance criteria of Section 803.1.1.1, or with UL 1040 or UL 1715. Such testing shall be performed with the HPL in the minimum and maximum thicknesses intended for use. The HPL system shall include seams, joints and other
 
-===== Page 1443 =====
+===== Page 1404 =====
 typical details used in the installation and shall be tested in the manner intended for use.
 
 2 The HPL is used as elements of balconies and similar projections, architectural trim or embellishments.
@@ -907,10 +906,10 @@ Because of the composite nature of HPL and the proprietary nature of the panel c
 
 Plastic composite decking is a recognized exterior deck component material. Provisions for this material are contained in Section 2612.
 
-===== Page 1444 =====
+===== Page 1405 =====
 which includes minimum requirements related to labeling, structural performance, flame spread, termite and decay resistance, and construction requirements.
 
-===== Page 1445 =====
+===== Page 1406 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -935,7 +934,7 @@ The following resource materials were used in the preparation of the commentary 
 
 10 TMS 402-2013, Building Code for Masonry Structures. Longmont, CO: The Masonry Society, 2013.
 
-===== Page 1446 =====
+===== Page 1407 =====
 ## TABLES AND FIGURES OF CHAPTER 14
 
 TABLE 1404.2
@@ -951,7 +950,7 @@ c. As measured at the bottom of decorative grooves.
 
 d. 4.88 kg/m² for cold-rolled copper and lead-coated copper, 3.66 kg/m² for copper shingles, high-yield copper and lead-coated high-yield copper.
 
-===== Page 1447 =====
+===== Page 1408 =====
 TABLE 1404.3(1)
 
 VAPOR RETARDER MATERIALS AND CLASSES
@@ -976,14 +975,14 @@ a. Vented cladding shall include vinyl lap siding, polypropylene, or horizontal 
 
 b. The requirements in this table apply only to insulation used to control moisture in order to permit the use of Class III vapor retarders. The insulation materials used to satisfy this option also contribute to but do not supersede the thermal envelope requirements of the International Energy Conservation Code (or its equivalent in SBC 601/SBC 602).
 
-===== Page 1448 =====
+===== Page 1409 =====
 TABLE 1404.3(4)
 
 CONTINUOUS INSULATION WITH CLASS II VAPOR RETARDER
 
 <table>CLIMATE ZONEPERMITTED CONDITIONS \( ^{a} \)3Continuous insulation with R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value  \( \geq \)  R-value
 
-===== Page 1449 =====
+===== Page 1410 =====
 FIGURE 1404.3(1)-A
 
 CLIMATE ZONE MAP FOR SAUDI ARABIA-ALL REGIONS
@@ -992,7 +991,7 @@ FIGURE 1404.3(1)-B
 
 CLIMATE ZONE MAP FOR SAUDI ARABIA-SA EAST
 
-===== Page 1450 =====
+===== Page 1411 =====
 FIGURE 1404.3(1)-C
 
 CLIMATE ZONE MAP FOR SAUDI ARABIA-SA NORTH
@@ -1001,38 +1000,38 @@ FIGURE 1404.3(1)-D
 
 CLIMATE ZONE MAP FOR SAUDI ARABIA-SA SOUTH
 
-===== Page 1451 =====
+===== Page 1412 =====
 <table>ZONE NUMBERTHERMAL CRITERIA06000 &lt; CDD10°C15000 &lt; CDD10°C &lt; 600023500 &lt; CDD10°C ≤ 50003CDD10°C &lt; 3500 and HDD18°C ≤ 20004CDD10°C &lt; 3500 and 2000 &lt; HDD18°C ≤ 30005CDD10°C &lt; 3500 and 3000 &lt; HDD18°C ≤ 400064000 &lt; HDD18°C ≤ 500075000 &lt; HDD18°C ≤ 700087000 &lt; HDD18°C</table>
 
 FIGURE 1404.3(2)
 THERMAL CLIMATE ZONE DEFINITIONS—FROM TABLE C301.3 OF THE IEC
 
-===== Page 1452 =====
+===== Page 1413 =====
 FIGURE 1404.4(1)
 FLASHING SIDING/ROOF INTERFACE
 
 FIGURE 1404.4(2)
 FLASHING AT SIDING/WINDOW INTERFACE
 
-===== Page 1453 =====
+===== Page 1414 =====
 FIGURE 1404.4(3)
 FLASHING UNDER WINDOW IN EXTERIOR WALL
 
 FIGURE 1404.4(4)
 FLASHING AT VARIOUS POINTS
 
-===== Page 1454 =====
+===== Page 1415 =====
 FIGURE 1404.4(5)
 FLASHING EXTENSION
 
-===== Page 1455 =====
+===== Page 1416 =====
 FIGURE 1404.7
 STONE VENEER WITH CONCRETE BACKING
 
-===== Page 1456 =====
+===== Page 1417 =====
 
 
-===== Page 1457 =====
+===== Page 1418 =====
 FIGURE 1404.10(1)
 MASONRY VENEER ADHERED TO MASONRY BACKING
 
@@ -1040,28 +1039,28 @@ FIGURE 1404.10(2)
 MASONRY VENEER ADHERED TO STEEL-FRAME BACKING
 (COURTESY OF BRICK INDUSTRY)
 
-===== Page 1458 =====
+===== Page 1419 =====
 FIGURE 1404.17
 WOOD WEATHERBOARD ATTACHMENT
 
 FIGURE 1406.4
 ORIEL WINDOW
 
-===== Page 1459 =====
+===== Page 1420 =====
 <table>TEST STANDARDTITLESUMMARYASTM D635Test Method for Rate of Burning and/or Extent and Time of Burning of Plastics in a Horizontal PositionA smaller scale test that provides an indication of the rate of burning of a material.ASTM D1929Test Method for Determining Ignition Temperature of PlasticsA smaller scale test that provides an indication of the ignitability of a material.ASTM E84Test Methods for Surface Burning Characteristics of Building MaterialsSmaller scale test that provides relative ranking of flame spread ability of a material.NFPA 275Standard Method of Fire Tests for the Evaluation of Thermal BarriersA fire test that identifies specific sample construction, fire exposures and acceptance criteria to qualify a material or product for use as a thermal barrier.NFPA 285Standard Fire Test Method for the Evaluation of Fire Propagation Characteristics of Exterior Non-load-bearing Wall Assemblies Containing Combustible ComponentsA full-scale test to better understand how fire would propagate or spread both horizontally and vertically. It typically tests the wall as it is to be installed.NFPA 286Standard Methods of Fire Test for Evaluating Contribution of Wall and Ceiling Interior Finish to Room Fire GrowthThis is termed the room corner test and provides a good understanding of how a material will behave in more realistic burning configurations.</table>
 
 FIGURE 1406.10(1)
 APPLICABLE STANDARDS MCMS
 
-===== Page 1460 =====
+===== Page 1421 =====
 FIGURE 1406.1(2)
 SECTION THROUGH VERTICAL JOINT (HORIZONTAL JOINT SIMILAR)
 
-===== Page 1461 =====
+===== Page 1422 =====
 FIGURE 1406.1(3)
 TYPICAL RUT AND RETURN SYSTEM SECTION THROUGH VERTICAL JOINT
 (HORIZONTAL JOINT SIMILAR)
 
-===== Page 1462 =====
+===== Page 1423 =====
 This page left intentionally blank
-
+===== Page 1424 =====

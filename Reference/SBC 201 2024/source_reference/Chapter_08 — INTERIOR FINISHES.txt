@@ -1,4 +1,3 @@
-===== Page 0805 =====
 # CHAPTER 8—INTERIOR FINISHES
 
 ## General Comments
@@ -37,7 +36,7 @@ This section is specific to decorative materials and trim, and their specific ha
 
 Building materials located below the elevation required by Section 1612 (which refers to ASCE 24 for specific elevation requirements), including interior finishes, trim and decorative materials, must be resistant to flood damage. Many elevated buildings located in flood hazard areas have enclosed lower areas below the elevated floor. "Flood-damage-resistant materials" are defined as "any construction material capable of withstanding direct and prolonged contact with floodwaters without
 
-===== Page 0806 =====
+===== Page 0767 =====
 sustaining any damage that requires more than cosmetic repair." In ASCE 24, the term "prolonged contact" means at least 72 hours, and the term "cosmetic repair" means cleaning the affected surfaces with commercially available cleaners and repairing as necessary. For further guidance, refer to FEMA TB #2, Flood Damage-Resistant Material Requirements for Buildings Located in Special Flood Hazard Areas.
 
 802.5 Application. Combustible materials shall be permitted to be used as finish for walls, ceilings, floors and other interior surfaces of buildings.
@@ -68,7 +67,7 @@ It should be noted that SBC 801 further regulates some building contents with re
 
 This section contains options for qualifying interior wall and finish materials; testing in accordance with NFPA 286; or testing in accordance with ASTM E84 or UL 723. Sections 803.1.1 and 803.1.1.1 contain requirements related to NFPA 286, whereas Section 803.1.2 contains requirements related to ASTM E84 and UL 723. For further information on test method NFPA 286, see the commentary to Section 803.1.1. For further information on test methods ASTM E84 and UL 723, see the commentary to Section 803.1.2.
 
-===== Page 0807 =====
+===== Page 0768 =====
 803.1.1 Interior wall and ceiling finish materials tested in accordance with NFPA 286. Interior wall and ceiling finish materials shall be classified in accordance with NFPA 286 and comply with section 803.1.1.1. Materials complying with Section 803.1.1.1 shall be considered to also comply with the requirements of a class A.
 
 NFPA 286 is known as a “room-corner” fire test and is similar to that referenced for textile wall coverings in Section 803.5.1.1 (NFPA 265) [see Commentary Figure 803.1.1(1) and Figure 803.1.1(2)]. In this test, materials are mounted covering three walls of the compartment (excluding the wall containing the door) and the ceiling. In the case where testing is only for ceiling finish properties, the sample only needs to be mounted on the ceiling. Then a fire source consisting of a gas burner is placed in one corner, flush against both walls (furthest from the doorway) of the compartment with the following exposure conditions:
@@ -110,7 +109,7 @@ Wall and ceiling interior finish and trim materials are required to have limits 
 
 These standards establish flame spread index based on the area under a curve when the actual flame spread distance is plotted as a function of time. The code has divided the acceptable range of flame spread indexes (0-200) into three classes: Class A (0-25), Class B (26-75) and Class C (76-200). For all three classes, the code has established a common acceptable range of smoke-developed index of 0-450. An indication of relative fire performance is as follows: an inorganic reinforced-cement board has a flame spread and smoke-developed index of zero, while
 
-===== Page 0808 =====
+===== Page 0769 =====
 select grade red oak wood flooring has a flame spread and smoke-developed index of 100.
 
 803.1.3 Interior wall and ceiling finish materials with different requirements. The materials indicated in Section 803.2 through 803.13 shall be tested as indicated in the corresponding section.
@@ -139,7 +138,7 @@ This particular section allows textile materials and expanded vinyl wall coverin
 
 The gas diffusion burner is used to expose the material on the wall in the room. The fire test starts with a heat release rate exposure of 40 kW for the first 5 minutes in both tests but is then followed by 150 kW for 10 minutes.
 
-===== Page 0809 =====
+===== Page 0770 =====
 in NFPA 265 and by 160 kW for 10 minutes in NFPA 286.
 
 2 The gas burner is placed 50 mm away from each of the walls in NFPA 265, whereas it is placed flush against both walls in NFPA 286.
@@ -178,7 +177,7 @@ This section recognizes that the methods for attaching interior finishes could c
 
 803.8 Expanded vinyl ceiling coverings. Where used as interior ceiling finish materials, expanded vinyl ceiling coverings shall be tested in the manner intended for use, using the product mounting system, including adhesive, and shall comply with
 
-===== Page 0810 =====
+===== Page 0771 =====
 the requirements of Section 803.1.1 or section 803.5.2.
 
 This section recognizes that the methods for attaching interior finishes could contribute to the flame spread characteristics of the interior finish material. For expanded vinyl ceiling coverings, the variety of adhesives and mounting methods are such that the entire system needs to be tested in the Steiner tunnel tests or the room corner test specified in Section 803.1.1 or 803.5.2.
@@ -208,7 +207,7 @@ This section addresses the correct mounting method for wall coverings in ASTM E8
 
 803.13 Interior finish requirements based on group. Interior wall and ceiling finish shall have a flame spread index not greater than that specified in Table 803.13 for the group and location designated. Interior wall and ceiling finish materials tested in accordance with NFPA 286 and meeting the
 
-===== Page 0811 =====
+===== Page 0772 =====
 acceptance criteria of Section 803.1.1.1, shall be permitted to be used where a Class A classification in accordance with ASTM E84 or UL 723 is required.
 
 The requirements for flame spread indexes for interior finish materials applied to walls and ceilings are contained in Table 803.13 (see Sections 804 and 805 for floor finish requirements). The referenced test for determining flame spread indexes is ASTM E84 or UL 723, which establishes a relative measurement of flame spread across the surface of the material. The classifications used in Table 803.13 are defined in Section 803.1. See the commentary to Section 803.1 for additional information on the uses and limitations of the test procedure. This section also allows the use of NFPA 286 as noted in the exception to Section 803.1 and Section 803.2 (without the exception). Section 803.5, in particular, states that materials that pass NFPA 286 in accordance with the pass/fail criteria in Section 803.2.1 can be used as an alternative to ASTM E84. Passing NFPA 286 means that the material would be considered equivalent to Class A. In other words, it can be used as a replacement for all categories, as Class A is the most restrictive (see commentary, Section 803.1.2 for more detail on the test).
@@ -235,7 +234,7 @@ Where an assembly is required to have a fire-resistance rating or be of noncombu
 
 803.15.1 Direct attachment and furred construction. Where walls, ceilings or structural elements are required by any provision in this code to be of fire-resistance-rated or noncombustible
 
-===== Page 0812 =====
+===== Page 0773 =====
 construction, the interior finish material shall be applied directly against such construction or to furring strips not exceeding 44 mm, applied directly against such surfaces.
 
 Interior finish materials are required to be applied directly to the exposed surface of structural elements or to the furring attached to such surfaces. By applying the finish directly to the surface, the potential for the back side to contribute to a fire is diminished and, as a result, the effects on the fire-resistance rating and the creation of combustible cavities in noncombustible walls are minimized.
@@ -274,7 +273,7 @@ The hangers and assembly members of dropped ceilings that are below the main cei
 
 803.15.3 Heavy timber construction. Wall and ceiling finishes of all classes as permitted in this Chapter that are installed directly against the wood decking or planking of heavy timber construction in Section 602.4.4.2 or 2304.11 or to wood furring strips applied directly to the wood decking or
 
-===== Page 0813 =====
+===== Page 0774 =====
 planning shall be fireblocked as specified in Section 803.15.1.1.
 
 Attachment directly to heavy timber decking or planking eliminates concealed spaces (see Section 803.3). Furing strips of any depth are allowed when concealed spaces are treated according to Section 803.15.1.1. Again, the intent is to reduce the likelihood of fire spread between these spaces.
@@ -308,7 +307,7 @@ The use of a classification system eliminates the need to state the actual criti
 
 The only method to ascertain that a floor meets the criteria of this section is to request a copy of the test report for the specific material being installed. Therefore, it is critical that the carpeting be properly identified in order to verify that acceptable materials are being provided in the appropriate locations. The identification is to be provided on the material
 
-===== Page 0814 =====
+===== Page 0775 =====
 itself since a manufacturer's designation is required.
 
 804.4 Interior floor finish requirements. Interior floor covering materials shall comply with Sections 804.4.1 and 804.4.2 and interior floor finish materials shall comply with Section 804.4.2.
@@ -337,7 +336,7 @@ This section provides several methods of allowing combustible materials in the f
 
 Sleepers, bucks and nailing blocks are permitted to be of combustible materials only where the void space is filled with a noncombustible material or is fireblocked in accordance with Section 718. Section 718 permits a maximum concealed space area of
 
-===== Page 0815 =====
+===== Page 0776 =====
 9.3 m². In either case, the open spaces cannot extend under or through permanent partitions or walls. The purpose of the fill or fireblocking is to reduce the impact of a fire in a concealed combustible space in the floor. Likewise, fire spread around partitions or walls through the concealed space in the floor is also intended to be prevented.
 
 805.1.2 Wood finish flooring. Wood finish flooring is permitted to be attached directly to the embedded or fireblocked wood sleepers and shall be permitted where cemented directly to the top surface of fire-resistance-rated floor assemblies or directly to a wood subfloor attached to sleepers as provided for in Section 805.1.1.
@@ -374,7 +373,7 @@ Exceptions:
 
 2. In Group R-2 dormitories, within sleeping units and dwelling units, the permissible amount of curtains, draperies, fabric hangings and similar decorative materials suspended from walls or ceiling shall not exceed 50 percent of the aggregate wall areas where the building is equipped throughout with an approved automatic
 
-===== Page 0816 =====
+===== Page 0777 =====
 sprinkler system installed in accordance with Section 903.3.1.
 
 3. In Group B and M occupancies, the amount of combustible fabric partitions suspended from the ceiling and not supported by the floor shall comply with Section 806.4 and shall not be limited.
@@ -402,7 +401,7 @@ Materials tested only to NFPA 701 are not permitted for use as interior finish m
 
 The other standard test method that can be used is NFPA 289. This test method quantifies the contribution of materials to heat and smoke
 
-===== Page 0817 =====
+===== Page 0778 =====
 release when subjected to different ignition sources. This test method also determines the potential for growth of a fire and the fire spread of a given material when exposed to an ignition source in a controlled environment.
 
 806.5 Foam plastic. Foam plastic used as trim in any occupancy shall comply with Section 2604.2.
@@ -435,7 +434,7 @@ The testing apparatus and specimen mounting requirements of ASTM E84 make it dif
 
 Exception: Lockers constructed entirely of wood and noncombustible materials shall be permitted to be used wherever interior finish materials are required to meet a Class C classification in
 
-===== Page 0818 =====
+===== Page 0779 =====
 accordance with Section 803.1.2.
 
 Lockers are often included in building plans (such as in schools) and they should be checked at the time of issuing the certificate of occupancy instead of waiting until after the building is in use. Where lockers constructed of combustible materials are used, the lockers shall be considered to be interior finish and shall comply with wall and ceiling finishes requirements included in Section 803.
@@ -479,7 +478,7 @@ construction. Acoustical ceiling systems that are part of fire-resistance-rated 
 
 A suspended acoustical ceiling system by itself does not possess a fire-resistance rating. Acoustical ceiling systems are part of an assembly that has a specified fire-resistance rating. Acoustical lay-in panels must remain in place for the tested assembly to be effective.
 
-===== Page 0819 =====
+===== Page 0780 =====
 ## Bibliography
 
 The following resource materials were used in the preparation of the commentary for this chapter of the code:
@@ -504,7 +503,7 @@ The following resource materials were used in the preparation of the commentary 
 
 10 UL 723-2008, Standard for Test for Surface Burning Characteristics of Building Materials—with Revisions through May 2005. Northbrook, IL: Underwriters Laboratories Inc., 2008.
 
-===== Page 0820 =====
+===== Page 0781 =====
 ## TABLES AND FIGURES OF CHAPTER 8
 
 TABLE 803.13
@@ -539,7 +538,7 @@ k. Finish materials as provided for in other sections of this code.
 
 m. Corridors in ambulatory care facilities shall be provided with Class A or B materials.
 
-===== Page 0821 =====
+===== Page 0782 =====
 FIGURE 803.1.1(1)
 ROOM CORNER TEST
 
@@ -549,18 +548,18 @@ ASTM E84 TUNNEL TEST
 FIGURE 803.1.2(2)
 FLAME IN TUNNEL TEST
 
-===== Page 0822 =====
+===== Page 0783 =====
 FIGURE 803.1.1(2)
 FLAME IN ROOM CORNER TEST
 
-===== Page 0823 =====
+===== Page 0784 =====
 FIGURE 803.15.4
 THIN INTERIOR FINISH
 
 FIGURE 804.2
 RADIANT FLOOR PANEL TEST (NFPA 253)
 
-===== Page 0824 =====
+===== Page 0785 =====
 Wall area: 2 walls  \( (6 \times 3.6) + 2 \)  walls  \( (3 \times 3.6) = 64.8 \, \text{m}^2 \) , 10% of wall =  \( 64.8 \times 0.10 = 6.5 \, \text{m}^2 \)
 
 Decorative trim coverage =  \( 6.5 \, \text{m}^2 \)
@@ -569,6 +568,6 @@ Ceiling  \( 6 \times 3 = 18 \, \text{m}^2 \) , 10% of ceiling =  \( 18 \times 0.
 
 Decorative trim coverage =  \( 1.8 \, \text{m}^2 \)
 
-===== Page 0825 =====
+===== Page 0786 =====
 This page left intentionally blank
-
+===== Page 0787 =====
