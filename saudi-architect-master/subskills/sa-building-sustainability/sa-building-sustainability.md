@@ -41,13 +41,13 @@ To provide a compliant Saudi-specific strategy, I need the following:
 ## 3. Professional Delivery Workflow
 - **The "Evidence Index":** A live tracker mapping every SBC 601 requirement and Mostadam credit to a specific Drawing Number or Specification Section.
 - **Early-Stage Modeling:** Shift from prescriptive paths to Whole Building Energy Simulation (e.g., IESVE/EnergyPlus) early in Schematic Design to optimize CAPEX vs. OPEX.
-- **NOC Management:** Coordination with Saudi Civil Defence (SBC 501) to ensure high-performance insulation (e.g., PIR/Mineral Wool) meets fire propagation standards (NFPA 285 equivalent).
+- **NOC Management:** Coordination with Saudi Civil Defence (SBC 801) to ensure high-performance insulation (e.g., PIR/Mineral Wool) meets fire propagation standards (NFPA 285 equivalent).
 - **Construction Evidence (The Golden Thread):** Tracking site photos, material submittals (MARs), and delivery notes required for the Final Mostadam Certificate.
 
 ## 4. Cross-Reference Routing
 - **Façade Systems & Thermal Breaks:** Refer to `sa-building-envelope`.
 - **Statutory Permitting & SBPS Portal:** Refer to `sa-op-submission-strategy`.
-- **MEP/Cooling Plants & SBC 801:** Refer to `sa-building-services`.
+- **MEP/Cooling Plants & SBC 501:** Refer to `sa-building-services`. Green-building criteria, where they apply, are SBC 1001, separate from the Mostadam rating.
 
 ## References
 

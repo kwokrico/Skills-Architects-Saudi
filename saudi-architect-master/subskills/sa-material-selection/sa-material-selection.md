@@ -30,7 +30,7 @@ disable-model-invocation: true
 * **Corrosion Resistance (C4/C5):** For coastal projects (NEOM, Red Sea, Jeddah), mandate Grade 316L stainless steel or specific coastal-grade aluminum finishes to withstand high salinity and humidity.
 
 ## 2. Regulatory & Commercial Alignment
-* **SBC 501 Fire Compliance:** All cladding and interior finishes must meet stringent Civil Defence requirements (ASTM E84, NFPA 285, or EN 13501-1) with valid SASO (Saudi Standards, Metrology and Quality Organization) certification.
+* **SBC 801 Fire Compliance:** All cladding and interior finishes must meet stringent Civil Defence requirements (ASTM E84, NFPA 285, or EN 13501-1) with valid SASO (Saudi Standards, Metrology and Quality Organization) certification.
 * **Local Content (SDR):** Prioritize materials that contribute to Saudi "Local Content" requirements, supporting the national economy and reducing lead-time risks.
 * **Mostadam & Sustainability:** Align selections with Mostadam (Green Building) credits, focusing on recycled content, regional sourcing, and low-VOC emissions.
 

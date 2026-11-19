@@ -26,7 +26,7 @@ disable-model-invocation: true
 # KSA Tender & Contract Administration (Architectural Leadership)
 
 ## 1. Core Competencies
-- **Tender Strategy & Scope Alignment:** Ensuring the "Employer’s Requirements" or "Bill of Quantities" accurately reflect SBC compliance (e.g., SBC 501 Fire Safety specs) to prevent latent variations.
+- **Tender Strategy & Scope Alignment:** Ensuring the "Employer’s Requirements" or "Bill of Quantities" accurately reflect SBC compliance (e.g., SBC 801 Fire Safety specs) to prevent latent variations.
 - **Contract Administration (FIDIC KSA Context):** Rigorous management of Sub-Clause 13 (Variations and Adjustments), Sub-Clause 8.4 (Extension of Time), and Sub-Clause 14 (Contract Price and Payment) under Saudi-specific Particular Conditions.
 - **Safeguarding Design Integrity:** Managing the "Value Engineering" (VE) process to ensure cost-cutting does not compromise **Mostadam** ratings, SBC 601 energy targets, or Saudi Civil Defence (SCD) approvals.
 

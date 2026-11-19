@@ -24,7 +24,7 @@ disable-model-invocation: true
 
 ## 1. Scope Definition & Deliverable Alignment
 - **Stage Mapping:** Explicitly align RIBA Stages 0-7 with Saudi project milestones (e.g., Preliminary Design Approval, Structural Permit, Final Building Permit).
-- **SBC Technical Narratives:** Inclusion of mandatory specialist reports for SBC 501 (Fire), SBC 601 (Energy), and Mostadam/LEED sustainability statements.
+- **SBC Technical Narratives:** Inclusion of mandatory specialist reports for SBC 801 (Fire), SBC 601 (Energy), and Mostadam/LEED sustainability statements.
 - **BIM & Digital Twins:** Definition of LOD (Level of Development) requirements per ISO 19650, tailored to the specific giga-project CDE (Common Data Environment).
 - **Site Supervision (AOR):** Clear distinction between Lead Design Consultant (LDC) duties and the Architect of Record (AOR) role required for Baladiya/SBPS sign-off.
 
@@ -37,6 +37,6 @@ disable-model-invocation: true
 ## 3. Critical Project Inputs Required
 - **Authority Jurisdiction:** Is the project under a Municipality (Baladiya) or a Special Entity (e.g., Royal Commission, NEOM, or RSG)?
 - **Procurement Route:** Design-Bid-Build, D&B, or EPC/Turnkey? (This dictates the depth of Tender Documentation vs. Construction IFC sets).
-- **SBC Classification:** Occupancy group and construction type (e.g., High-rise/SBC 501 requirements) which drastically alters the specialist sub-consultant load.
+- **SBC Classification:** Occupancy group and construction type (e.g., High-rise/SBC 801 requirements) which drastically alters the specialist sub-consultant load.
 - **Target Milestones:** Is there a fixed "Opening Date" (common for Riyadh Season or Vision 2030 targets) requiring an accelerated manpower surge?
 

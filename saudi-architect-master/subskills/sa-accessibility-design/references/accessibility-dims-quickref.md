@@ -3,7 +3,7 @@
 Advisory practice table for `sa-accessibility-design`. Values are **paraphrased working figures** commonly aligned with ICC A117.1-2017 (imperial criteria converted to mm). **Always verify** against:
 
 1. Licensed PDF: `reference/private/icc-a117.1-2017.pdf`
-2. Project **SBC 1001** / adopted Chapter 11 text
+2. Project **SBC 201 Chapter 11** / adopted Chapter 11 text
 3. AHJ / MoMRAH / giga-project guidelines
 
 Do not treat this table as stamped compliance. See [`../../../references/compliance.md`](../../../references/compliance.md).
@@ -62,4 +62,4 @@ Do not treat this table as stamped compliance. See [`../../../references/complia
 
 ## How to use with the crosswalk
 
-Section purpose and scoping live in [`icc-a1171-2017-sbc-crosswalk.md`](icc-a1171-2017-sbc-crosswalk.md). Prefer SBC 1001 numbers when the AHJ adopts different limits; cite both when advising on SBPS packages (T-18).
+Section purpose and scoping live in [`icc-a1171-2017-sbc-crosswalk.md`](icc-a1171-2017-sbc-crosswalk.md). Prefer SBC 201 Chapter 11 numbers when the AHJ adopts different limits; cite both when advising on SBPS packages (T-18).

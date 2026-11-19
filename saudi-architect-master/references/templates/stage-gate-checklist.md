@@ -31,7 +31,7 @@
 | Stage | Additional requirement | Done |
 |-------|------------------------|------|
 | 2 | Massing vs FAR / masterplan | [ ] |
-| 3 | SBC 1001 routes conceptually resolved | [ ] |
+| 3 | SBC 201 Chapter 11 routes conceptually resolved | [ ] |
 | 4 | SCD NOC application status documented | [ ] |
 | 5 | SBPS permit / PtC pathway clear | [ ] |
 | 6 | Snag / IST status for PC | [ ] |

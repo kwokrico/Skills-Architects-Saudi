@@ -30,8 +30,8 @@ disable-model-invocation: true
 * **Industrial/Economic Zones:** Coordination with **MODON** or **Royal Commission (RC)** for manufacturing or specialized logistics sites.
 
 ## 2. Core Spatial Constraints & SBC Alignment
-* **SBC 201 & 1001 Integration:** Early-stage verification of "Occupancy Classification" and "Construction Type" which dictate maximum allowable floor areas and heights before fire-separation becomes a massing driver.
-* **Access & Civil Defence:** Alignment with **SBC 501** for fire apparatus access roads (widths, turning radii, and proximity to hydrants/facades) and **Saudi Civil Defence** site-wide requirements.
+* **SBC 201:** Early-stage verification of occupancy classification and construction type, which dictate maximum allowable floor areas and heights before fire separation becomes a massing driver. Accessibility scoping is SBC 201 Chapter 11.
+* **Access & Civil Defence:** Alignment with **SBC 801** for fire apparatus access roads (widths, turning radii, and proximity to hydrants/facades) and **Saudi Civil Defence** site-wide requirements.
 * **Public Realm & Setbacks:** Management of **"Sikka"** (alleys), setbacks for privacy in residential typologies, and integration with the **Saudi Green Initiative** (SGI) mandates for urban shading and landscaping.
 * **Infrastructure Interfaces:** Coordinating with **SEC** (Power), **NWC** (Water/Sewage), and transport authorities for ROW (Right of Way) and utility corridor protection.
 

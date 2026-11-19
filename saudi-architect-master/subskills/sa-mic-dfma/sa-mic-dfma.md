@@ -23,7 +23,7 @@ disable-model-invocation: true
 # KSA Modular, Precast & DfMA Delivery (Technical & Regulatory)
 
 ## 1. Strategic Deployment for Saudi Projects
-* **SBC Compliance & Certification:** Ensuring off-site components meet SBC 201 (Structural) and SBC 501 (Fire) before arriving at site. Guidance on SASO certification requirements for modular units.
+* **SBC Compliance & Certification:** Ensuring off-site components meet SBC 201 (general building code) and SBC 801 (Fire) before arriving at site. Guidance on SASO certification requirements for modular units.
 * **Programme Acceleration:** Leveraging repeatable typologies (e.g., ROSHN residential units, Red Sea hospitality pods) to mitigate the "Summer Surge" and Hajj/Ramadan labour fluctuations.
 * **Climate Resilience:** Utilizing factory-controlled environments to achieve high-performance thermal envelopes (SBC 601) and dust-ingress seals (IP-rated joints) that are difficult to execute in 45°C+ site conditions.
 

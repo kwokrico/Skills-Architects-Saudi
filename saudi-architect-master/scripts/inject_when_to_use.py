@@ -10,7 +10,7 @@ SUB = BASE / "subskills"
 # skill_id -> list of (question, use_instead) — "—" means this skill is primary
 ROUTING: dict[str, list[tuple[str, str]]] = {
     "sa-accessibility-design": [
-        ("Inclusive circulation, ramps, lifts, SBC 1001", "—", "sa-building-codes"),
+        ("Inclusive circulation, ramps, lifts, SBC 201 Chapter 11", "—", "sa-building-codes"),
         ("General SBC occupancy matrix only", "sa-building-codes", "—"),
         ("Fire egress / SCD NOC", "sa-fire-life-safety", "—"),
     ],
@@ -94,7 +94,7 @@ ROUTING: dict[str, list[tuple[str, str]]] = {
         ("Post-contract claims", "sa-tender-contract-administration", "—"),
     ],
     "sa-fire-life-safety": [
-        ("SBC 501, egress, smoke, compartmentation", "—", "sa-scd-licensing-compliance"),
+        ("SBC 801, egress, smoke, compartmentation", "—", "sa-scd-licensing-compliance"),
         ("SCD inspection / safety license only", "sa-scd-licensing-compliance", "—"),
         ("General code matrix", "sa-building-codes", "—"),
     ],
@@ -196,7 +196,7 @@ ROUTING: dict[str, list[tuple[str, str]]] = {
     ],
     "sa-construction-health-safety": [
         ("Site safety, RAMS, accident, HSE audit", "—", "—"),
-        ("Fire strategy / SBC 501 design", "sa-fire-life-safety", "—"),
+        ("Fire strategy / SBC 801 design", "sa-fire-life-safety", "—"),
         ("Site supervision quality", "sa-site-supervision", "—"),
     ],
 }

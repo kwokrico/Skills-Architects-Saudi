@@ -63,7 +63,7 @@ Structured Markdown with:
 ## 1. Core Architectural Focus Areas (SBC-Aligned)
 
 - **Spatial Strategy & Efficiency:** Optimise Gross-to-Net ratios (target ≤ 75%) by vetting MEP plant rooms, risers (Ø300–600 mm), and distribution zones against **SBC 301** occupancy loads (0.65–1.0 m²/person).
-- **Life Safety & Fire Protection:** Ensure compartmentation, smoke management, and egress align with **SBC 501** (max fire area 2,500 m², 2-hr ratings) and **SCD** requirements.
+- **Life Safety & Fire Protection:** Ensure compartmentation, smoke management, and egress align with **SBC 201** and **SBC 801**, and with **SCD** requirements. Confirm every numeric limit in the licensed code.
 - **Envelope Integrity:** Detail MEP penetrations for thermal bridging control and air tightness (≤ 3 m³/h·m² @50Pa per **SBC 601**), supporting **Mostadam** targets.
 - **Desert Durability:** Coordinate sand-trap louvres (velocity ≤ 2.5 m/s), MERV 13+ multi-stage filtration, and AHU placement to resist dust ingress and extreme loads (150–250 W/m² cooling).
 
@@ -82,7 +82,7 @@ Structured Markdown with:
 
 ## 3. Regulatory Compliance Checklist Template
 
-**SBC 501 Fire Safety:**
+**SBC 801 fire-protection checklist (verify every figure in the licensed code before use):**
 - □ Fire pumps: 100% + 50% standby capacity
 - □ Smoke vents: minimum 2.5% of roof area
 - □ Egress: 1 stair per 2,500 m², clear width 1.2 m minimum

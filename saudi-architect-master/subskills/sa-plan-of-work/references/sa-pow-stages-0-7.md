@@ -52,7 +52,7 @@ Use with `sa-plan-of-work`. Confirm AHJ, occupancy, and code edition before gate
 | Coordinated layouts | Schematic drawing set index | Architect |
 | Structural grid concept | Grid memo | `sa-structural-systems` |
 | MEP plant / shaft strategy | Services coordination brief | `sa-building-services` |
-| Accessibility routes | SBC 1001 checklist | `sa-accessibility-design` |
+| Accessibility routes | SBC 201 Chapter 11 checklist | `sa-accessibility-design` |
 
 **Gate:** Schematic issue pack (`sa-deliverables-workstages`); SCD in-principle meeting scheduled.
 
@@ -112,4 +112,4 @@ Use with `sa-plan-of-work`. Confirm AHJ, occupancy, and code edition before gate
 
 ## Fast-track overlap note
 
-On giga-projects, Stages 3–5 often run concurrently. Document **hold points** where SBC 501 or SCD NOC must not be bypassed.
+On giga-projects, Stages 3–5 often run concurrently. Document **hold points** where SBC 801 or SCD NOC must not be bypassed.

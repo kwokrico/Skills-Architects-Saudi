@@ -49,7 +49,7 @@ disable-model-invocation: true
 |---------|----------------|
 | Building Control Full Plans | SBPS building permit / special-authority design gate |
 | Planning permission | Municipal masterplan / subdivision / organizational survey |
-| FSO / Approved Doc B | SBC 501 + SCD NOC |
+| FSO / Approved Doc B | SBC 801 + SCD NOC |
 | Part L | SBC 601 + Mostadam |
 | CC (completion certificate) | Is'har / BCC + SCD Safety License |
 
@@ -74,7 +74,7 @@ disable-model-invocation: true
 ## 6. Per-stage KSA reminders
 
 - **Stage 2:** Lock FAR/coverage against organizational survey or masterplan — not planning alone on lease plots (`sa-lease-compliance`).
-- **Stage 3:** SBC 501 workshop before façade freeze; sand/dust detailing (`sa-building-envelope`).
+- **Stage 3:** SBC 801 workshop before façade freeze; sand/dust detailing (`sa-building-envelope`).
 - **Stage 4:** Mostadam credit register aligned with SBC 601 envelope targets.
 - **Stage 5:** Golden Thread MAR trail starts; SASO long-leads on order.
 - **Stage 6:** Partial OP only where AHJ permits; never conflate contractual PC with Is'har.

@@ -25,7 +25,7 @@ disable-model-invocation: true
 # KSA Professional Indemnity & Design Liability Control
 
 ## 1. Critical Risk Pillars in Saudi Practice
-- **SBC & Civil Defence Compliance:** Liability often shifts when "Equivalent Compliance" (NFPA/International) is rejected by Saudi Civil Defence in favor of strict SBC 501. We must define who carries the risk for redesign due to evolving SBCNC interpretations.
+- **SBC & Civil Defence Compliance:** Liability often shifts when "Equivalent Compliance" (NFPA/International) is rejected by Saudi Civil Defence in favor of strict SBC 801. We must define who carries the risk for redesign due to evolving SBCNC interpretations.
 - **The "Fast-Track" Gap:** Documenting the risks of early procurement packages (Long Lead Items) issued before the Building Permit (SBPS) is secured.
 - **Standard of Care:** Moving away from "Fitness for Purpose" (often pushed by Saudi developers) toward the RIBA/ARB standard of "Reasonable Skill and Care" practiced by an international consultant in the KSA market.
 

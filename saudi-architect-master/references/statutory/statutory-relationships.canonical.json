@@ -1,0 +1,160 @@
+{
+  "version": 2,
+  "title": "Saudi statutory document relationships",
+  "description": "How the named Saudi building instruments depend on each other. This is a source map, not a permit determination for a plot.",
+  "diagrams": [
+    {
+      "id": "code_stack",
+      "title": "Code Law and the building-code volumes",
+      "description": "The Code Law adopts the Saudi Building Code. Chapter 1 of SBC 201 also adopts the companion volumes, including private sewage, housing up to three storeys, and fuel gas. SBC 313-TG is a technical guide. SBC 902 is a catalogue volume. Mostadam is a rating beside the green-building volume.",
+      "accessibility": "The Code Law points to the executive regulation, the violations classification, and the Saudi Building Code volumes. SBC 201 keeps occupancy, egress, and accessibility. Companions cover fire, structure, a dotted technical guide, electrical, mechanical, plumbing, private sewage, energy, green building, existing buildings, housing up to three storeys, and fuel gas. Historical buildings are a catalogue volume. A conflicting foreign code is prohibited. Mostadam rates a project and is not the green-building code.",
+      "kind": "flowchart",
+      "data": {
+        "direction": "TB",
+        "nodes": [
+          {"id": "code_law", "label": "Code Law M/43"},
+          {"id": "exec_reg", "label": "Executive Regulation 1213"},
+          {"id": "violations", "label": "Violations classification 78"},
+          {"id": "sbc", "label": "SBC 2024 volumes"},
+          {"id": "sbc_201", "label": "SBC 201 general"},
+          {"id": "sbc_801", "label": "SBC 801 fire"},
+          {"id": "sbc_struct", "label": "SBC 301-312 structure"},
+          {"id": "sbc_313", "label": "SBC 313-TG guide"},
+          {"id": "sbc_services", "label": "SBC 401, 501, 701"},
+          {"id": "sbc_702", "label": "SBC 702 private sewage"},
+          {"id": "sbc_energy", "label": "SBC 601 and 602 energy"},
+          {"id": "sbc_1001", "label": "SBC 1001 green building"},
+          {"id": "sbc_901", "label": "SBC 901 existing"},
+          {"id": "sbc_902", "label": "SBC 902 historical"},
+          {"id": "sbc_1101", "label": "SBC 1101/1102 housing"},
+          {"id": "sbc_1201", "label": "SBC 1201 fuel gas"},
+          {"id": "mostadam", "label": "Mostadam rating manuals"},
+          {"id": "foreign", "label": "IBC, IFC, or GBC"}
+        ],
+        "edges": [
+          {"from": "code_law", "to": "exec_reg", "label": "enables"},
+          {"from": "code_law", "to": "violations", "label": "classifies breach"},
+          {"from": "code_law", "to": "sbc", "label": "adopts"},
+          {"from": "sbc", "to": "sbc_201", "label": "occupancy, egress, access"},
+          {"from": "sbc", "to": "sbc_801", "label": "fire protection"},
+          {"from": "sbc", "to": "sbc_struct", "label": "loads and members"},
+          {"from": "sbc", "to": "sbc_313", "label": "technical guide", "arrow": "-.->"},
+          {"from": "sbc", "to": "sbc_services", "label": "electrical, mechanical, plumbing"},
+          {"from": "sbc", "to": "sbc_702", "label": "private sewage"},
+          {"from": "sbc", "to": "sbc_energy", "label": "energy"},
+          {"from": "sbc", "to": "sbc_1001", "label": "green code"},
+          {"from": "sbc", "to": "sbc_901", "label": "existing buildings"},
+          {"from": "sbc", "to": "sbc_902", "label": "catalogue volume", "arrow": "-.->"},
+          {"from": "sbc", "to": "sbc_1101", "label": "up to 3 storeys"},
+          {"from": "sbc_201", "to": "sbc_1101", "label": "101.2 exception", "arrow": "-.->"},
+          {"from": "sbc", "to": "sbc_1201", "label": "fuel gas"},
+          {"from": "sbc_201", "to": "sbc_801", "label": "egress stays in 201"},
+          {"from": "mostadam", "to": "sbc_1001", "label": "rating, not the code", "arrow": "-.->"},
+          {"from": "code_law", "to": "foreign", "label": "conflict prohibited", "arrow": "-.->"}
+        ]
+      }
+    },
+    {
+      "id": "municipal_permit",
+      "title": "Municipal permit path",
+      "description": "The building permit on Balady joins the licensing regulation, the organizational plan, the use conditions, and Civil Defence approval.",
+      "accessibility": "The Municipalities Law leads to the licensing law and its executive regulation, which issues the Balady building permit. The urban-boundary rules feed the organizational plan, which sets intensity. Use conditions also feed the permit. The Civil Defence Law and SBC 201 with SBC 801 feed Civil Defence approval, which the permit requires. On conflict, the Saudi Building Code prevails over a conditions booklet.",
+      "kind": "flowchart",
+      "data": {
+        "direction": "LR",
+        "nodes": [
+          {"id": "muni_law", "label": "Municipalities Law M/5"},
+          {"id": "licence_law", "label": "Licensing Procedures Law"},
+          {"id": "licence_reg", "label": "Licensing executive regulation"},
+          {"id": "urban", "label": "Urban boundary to 1450H"},
+          {"id": "org_plan", "label": "Approved organizational plan"},
+          {"id": "conditions", "label": "MoMAH use conditions"},
+          {"id": "cd_law", "label": "Civil Defence Law M/10"},
+          {"id": "fire_codes", "label": "SBC 201 and SBC 801"},
+          {"id": "scd", "label": "SCD approval"},
+          {"id": "permit", "label": "Balady building permit"}
+        ],
+        "edges": [
+          {"from": "muni_law", "to": "licence_law", "label": "municipal authority"},
+          {"from": "licence_law", "to": "licence_reg", "label": "permit procedure"},
+          {"from": "licence_reg", "to": "permit", "label": "issues"},
+          {"from": "urban", "to": "org_plan", "label": "development stage"},
+          {"from": "org_plan", "to": "permit", "label": "intensity and height"},
+          {"from": "conditions", "to": "permit", "label": "use rules"},
+          {"from": "cd_law", "to": "scd", "label": "safety rules"},
+          {"from": "fire_codes", "to": "scd", "label": "design basis"},
+          {"from": "scd", "to": "permit", "label": "required first"},
+          {"from": "conditions", "to": "fire_codes", "label": "SBC prevails", "arrow": "-.->"}
+        ]
+      }
+    },
+    {
+      "id": "parallel_approvals",
+      "title": "Parallel approvals on the same project",
+      "description": "Environment, water, public storm drainage, traffic, aviation, heritage, excavation, and a special authority constrain the project beside the building permit. Building storm drainage stays in SBC 701.",
+      "accessibility": "The Environment Law leads to the construction environmental permit. The Waste Management Law applies when the project manages waste. The Water Law leads to the Saudi Water Authority connection rules and then the water company. Storm drainage goes to the Amanah. The traffic-impact guide and the parking guide constrain access. The Civil Aviation Law constrains height near an airport. The Heritage Law constrains a classified site. The excavation regulation covers road openings. A special-authority manual replaces the municipal default only when that authority is the approval body.",
+      "kind": "flowchart",
+      "data": {
+        "direction": "LR",
+        "nodes": [
+          {"id": "env_law", "label": "Environment Law M/165"},
+          {"id": "env_permit", "label": "NCEC construction permit"},
+          {"id": "waste_law", "label": "Waste Management Law M/3"},
+          {"id": "water_law", "label": "Water Law M/159"},
+          {"id": "swa", "label": "SWA connection rules"},
+          {"id": "nwc", "label": "NWC water and sewer"},
+          {"id": "storm", "label": "Amanah storm drainage"},
+          {"id": "traffic", "label": "Traffic-impact guide"},
+          {"id": "parking", "label": "Parking design guide"},
+          {"id": "gaca", "label": "Civil Aviation Law M/44"},
+          {"id": "heritage", "label": "Heritage Law M/3"},
+          {"id": "excavation", "label": "Excavation licences regulation"},
+          {"id": "special", "label": "Special-authority manual"},
+          {"id": "project", "label": "Project"}
+        ],
+        "edges": [
+          {"from": "env_law", "to": "env_permit", "label": "classifies the activity"},
+          {"from": "env_permit", "to": "project", "label": "construction permit"},
+          {"from": "waste_law", "to": "project", "label": "when waste is managed"},
+          {"from": "water_law", "to": "swa", "label": "connection duty"},
+          {"from": "swa", "to": "nwc", "label": "service provider"},
+          {"from": "nwc", "to": "project", "label": "water and sewer"},
+          {"from": "storm", "to": "project", "label": "public rain and flood"},
+          {"from": "traffic", "to": "project", "label": "access impact"},
+          {"from": "parking", "to": "traffic", "label": "stalls and layout"},
+          {"from": "gaca", "to": "project", "label": "height near an airport"},
+          {"from": "heritage", "to": "project", "label": "classified site"},
+          {"from": "excavation", "to": "project", "label": "road opening"},
+          {"from": "special", "to": "project", "label": "when it is the authority", "arrow": "-.->"}
+        ]
+      }
+    },
+    {
+      "id": "conflict_order",
+      "title": "Which text wins",
+      "description": "SBC 201 does not cancel other government law. It adopts the Chapter 1 companions only to the extent cited, and it beats a cited standard on the same subject. The Arabic summary and the appendices do not charge on their own. Building storm drainage is SBC 701. Public rain and flood drainage stays with the Amanah.",
+      "accessibility": "Other government law is not cancelled by SBC 201. SBC 201 adopts the Section 101.4 companions to the extent cited. SBC 201 beats a cited NFPA or ASHRAE standard on the same subject. A standard named inside that first standard is not imported. The Arabic summary is not the charging text. Appendices apply only when the adopting instrument names them.",
+      "kind": "flowchart",
+      "data": {
+        "direction": "TB",
+        "nodes": [
+          {"id": "gov_law", "label": "Other government law"},
+          {"id": "sbc201_en", "label": "SBC 201 English SI"},
+          {"id": "companions", "label": "101.4 companions"},
+          {"id": "standards", "label": "Cited NFPA or ASHRAE"},
+          {"id": "nested", "label": "Standard named inside that standard"},
+          {"id": "arabic_summary", "label": "SBC 201-AR Arabic summary"},
+          {"id": "appendices", "label": "Appendices A-M"}
+        ],
+        "edges": [
+          {"from": "gov_law", "to": "sbc201_en", "label": "not cancelled by 102.2"},
+          {"from": "sbc201_en", "to": "companions", "label": "adopts to the extent cited"},
+          {"from": "sbc201_en", "to": "standards", "label": "beats on the same subject"},
+          {"from": "standards", "to": "nested", "label": "does not import", "arrow": "-.->"},
+          {"from": "arabic_summary", "to": "sbc201_en", "label": "summary, not the charging text", "arrow": "-.->"},
+          {"from": "appendices", "to": "sbc201_en", "label": "only if adopted", "arrow": "-.->"}
+        ]
+      }
+    }
+  ]
+}

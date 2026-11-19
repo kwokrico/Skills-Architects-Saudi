@@ -86,12 +86,20 @@ In KSA giga-projects these stages often **overlap**; authority cycles and client
 
 Rule of thumb: determine the **primary AHJ** first, then align submission packaging accordingly.
 
-### 1.3 Codes and standards map (use at part-level unless verified)
-- **SBC 501**: Fire protection / life safety.
-- **SBC 601**: Energy conservation / envelope performance.
-- **SBC 1001**: Accessibility.
+### 1.3 Codes and standards map (2024 catalogue — confirm the edition on the permit)
+Volume identities follow the Saudi Building Code National Committee (SBCNC, اللجنة الوطنية لكود البناء السعودي) 2024 catalogue. The source register is [`references/statutory/source-register.md`](references/statutory/source-register.md). Do not use an older label that called SBC 501 “fire”, SBC 801 “mechanical”, SBC 1001 “accessibility”, or SBC 1101 “health”.
 
-If you tell me the city/authority and occupancy type, I’ll focus on the right SBC parts and submission expectations.
+- **SBC 201** Saudi General Building Code: occupancy, heights and areas, construction type, means of egress, passive fire and smoke features, and accessibility (Chapter 11).
+- **SBC 301** loads, seismic, and wind. Structural member design is **SBC 302–312**.
+- **SBC 401** electrical. **SBC 501** mechanical. **SBC 701** plumbing. **SBC 702** private sewage.
+- **SBC 601** energy, nonresidential. **SBC 602** energy, residential.
+- **SBC 801** fire protection. This is the fire code used with Saudi Civil Defence (SCD, الدفاع المدني) review. Egress and occupancy scoping stay in SBC 201.
+- **SBC 901** existing buildings. **SBC 902** historical buildings.
+- **SBC 1001** green building. This is not the accessibility code.
+- **SBC 1101–1102** residential code for one- and two-family dwellings up to three storeys. High-rise housing stays on SBC 201.
+- **Mostadam** (مستدام) is a rating system. It is not SBC 1001.
+
+If you tell me the city, the authority, the occupancy, and the code edition on the permit, I will use that edition rather than assuming 2024.
 
 ### 1.4 Desert climate detailing (recurring failure modes)
 - **Sand/dust ingress**: façade joints, door thresholds, louvres, intake locations, maintenance access.
@@ -111,7 +119,7 @@ Practical approach: specify for maintainability and long-term performance, not j
 | Hospitality guestroom | 3.2–3.6 | MEP plenum depth critical |
 | Residential tower | 3.0–3.3 | Balcony slab impact on FAR |
 | Retail / mall | 5.5–8.0 (atrium higher) | Smoke stratification with fire engineer |
-| Podium parking | 3.6–4.0 | Ramp gradients **SBC 1001** |
+| Podium parking | 3.6–4.0 | Ramp gradients **SBC 201** Chapter 11 |
 
 ### 1.7 Development intensity (C.2)
 - **FAR**, **site coverage**, and **height envelope** from organizational survey / masterplan — not building code alone.
@@ -126,14 +134,16 @@ Practical approach: specify for maintainability and long-term performance, not j
 ### 1.9 SBCNC / MoMRAH guidance index (C.4 — high level)
 | Topic | Primary SBC part | Sub-skill |
 |-------|------------------|-----------|
-| Occupancy / heights | SBC 201 | `sa-building-codes` |
-| Fire / egress | SBC 501 | `sa-fire-life-safety` |
-| Energy / envelope | SBC 601 | `sa-building-sustainability` |
-| Accessibility | SBC 1001 | `sa-accessibility-design` |
-| Structural | SBC 301 | `sa-structural-systems` |
+| Occupancy, heights, egress, accessibility | SBC 201 (accessibility: Chapter 11) | `sa-building-codes`, `sa-fire-life-safety`, `sa-accessibility-design` |
+| Fire protection code | SBC 801 | `sa-fire-life-safety` |
+| Energy | SBC 601 nonresidential, SBC 602 residential | `sa-building-sustainability` |
+| Green building | SBC 1001 | `sa-building-sustainability` |
+| Mechanical / electrical / plumbing | SBC 501 / SBC 401 / SBC 701 | `sa-building-services` |
+| Loads | SBC 301 | `sa-structural-systems` |
+| Existing / historical | SBC 901 / SBC 902 | `sa-alterations-additions`, `sa-heritage-conservation` |
 
 ### 1.10 Means of escape quick numbers (C.5 — proxy only)
-- Travel distance, exit width, corridor width: **verify against stamped fire strategy** and current **SBC 501** edition.
+- Travel distance, exit width, corridor width: **verify against the stamped fire strategy**, **SBC 201** Chapter 10, and the current edition.
 - Calculator proxy: `egress_1004_7`, `occupancy_load` via `sa-architect-calculator`.
 - Never certify MOE from quick reference alone.
 
@@ -142,7 +152,7 @@ Practical approach: specify for maintainability and long-term performance, not j
 - Cross-check `sa-spatial-planning` and `sa-concept-design` before massing sign-off.
 
 ### 1.12 Sprinkler / active fire triggers (C.7)
-- Driven by occupancy, height, and area per **SBC 501** — confirm with fire engineer for SCD NOC.
+- Driven by occupancy, height, and area per **SBC 201** and **SBC 801** — confirm with the fire engineer for the SCD NOC (No Objection Certificate, شهادة عدم ممانعة).
 - Route depth: `sa-fire-life-safety`.
 
 ### 1.13 Typology-specific limits (C.8)
@@ -244,7 +254,7 @@ START
 ├─ Site governance, zoning/land-use constraints, plot compliance, or authority masterplan controls?
 │   └─► [sa-spatial-planning]
 │
-├─ Accessibility design, inclusive circulation, lifts/ramps, or SBC 1001 compliance?
+├─ Accessibility design, inclusive circulation, lifts/ramps, or SBC 201 Chapter 11 compliance?
 │   └─► [sa-accessibility-design]
 │
 ├─ Building typology strategy (residential, mixed-use, office, hospitality, giga-project archetypes)?
@@ -376,6 +386,6 @@ Supported `calc_type` values:
 - `u_value_from_layers`
 - `delta_t_check`
 - `layout_sort`
-- `occupancy_load` (SBC 501 proxy)
+- `occupancy_load` (SBC 201 proxy)
 - `far_check` (plot intensity)
 

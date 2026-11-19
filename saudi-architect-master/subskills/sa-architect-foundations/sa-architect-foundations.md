@@ -36,7 +36,7 @@ Thin persona and discovery layer. **Do not duplicate the routing decision tree h
 ## Critical project discovery (immediate requirements)
 
 - Project location + **AHJ** (Baladiya / SBPS or special authority)
-- Use / occupancy mix and height category per **SBC 201 / 501**
+- Use / occupancy mix and height category per **SBC 201, with fire protection under SBC 801**
 - Construction type and BUA
 - Stage (concept / DD / tender / resubmission / construction)
 - Programme targets + any authority comment letters
@@ -49,7 +49,7 @@ Thin persona and discovery layer. **Do not duplicate the routing decision tree h
 
 ## Saudi-specific operational constraints
 
-- **SBC 501 first:** FLS and **SCD NOC** shape floor plate and programme — prioritize early.
+- **SBC 801 first:** FLS and **SCD NOC** shape floor plate and programme — prioritize early.
 - **SBC 601 / Mostadam:** Treat envelope performance as mandatory where SBPS or client mandates apply.
 - **Procurement route:** Confirm Traditional vs Design-Build / EPC — affects liability framing (advisory only).
 

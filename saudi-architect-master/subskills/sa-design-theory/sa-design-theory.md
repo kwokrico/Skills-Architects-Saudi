@@ -31,7 +31,7 @@ disable-model-invocation: true
 * **Buildability vs. Ambition:** Ensuring iconic forms are rationalized for modularity or local GRC/Precast capabilities to survive aggressive fast-track schedules.
 
 ## 2. Design Direction & Value Engineering (VE) Filters
-* **The "Golden Thread":** Does the design maintain its "10-second 'Why'" while navigating Saudi Civil Defence (SBC 501) and fire life safety constraints?
+* **The "Golden Thread":** Does the design maintain its "10-second 'Why'" while navigating Saudi Civil Defence (SBC 801) and fire life safety constraints?
 * **Value Driver Preservation:** Identifying "Non-Negotiables" (e.g., façade high-performance glass specs) versus "Optimizable" items (e.g., interior fit-out or non-structural landscape elements) during VE workshops.
 * **Authority Alignment:** Is the massing optimized for Riyadh/Jeddah Municipality (Baladiya) setbacks and FAR (Floor Area Ratio) regulations?
 

@@ -28,7 +28,7 @@ This skill optimizes the regulatory roadmap for Saudi projects. It ensures align
 ## 2. Regulatory & Authority Mapping
 * **Standard Municipal Route:** Riyadh/Jeddah/DMA Municipality via **SBPS** (Baladiya). Requires MoMRAH-certified consultants.
 * **Special Authority Regimes:** **NEOM, Red Sea Global (RSG), Diriyah (DGDA), and RC (Royal Commission)**. These often have bespoke "Building Regulations" that augment the SBC.
-* **SCD Interface:** Alignment with **SBC 501** (Fire Protection) and the **Saudi Civil Defence Manual**. Early engagement for high-hazard or high-rise occupancies is non-negotiable.
+* **SCD Interface:** Alignment with **SBC 801** (Fire Protection) and the **Saudi Civil Defence Manual**. Early engagement for high-hazard or high-rise occupancies is non-negotiable.
 
 ## 3. Minimum Information Required
 To provide a viable submission strategy, please provide:
@@ -38,8 +38,8 @@ To provide a viable submission strategy, please provide:
 * **Technical Constraints:** Presence of atria, high-rise (over 23m/30m triggers), or deep basements.
 
 ## 4. Enhanced Submission Components
-* **FLS Strategy Report:** A dedicated **SBC 501** compliance narrative. This is the "Golden Thread" for Saudi Civil Defence approval.
-* **SBC Compliance Matrix:** A discipline-specific checklist (SBC 201, 301, 501, 601, 801) demonstrating how the design meets the National Committee's standards.
+* **FLS Strategy Report:** A dedicated **SBC 201** and **SBC 801** compliance narrative. This is the golden thread for Saudi Civil Defence approval.
+* **SBC Compliance Matrix:** A discipline-specific checklist (SBC 201, 301, 401, 501 mechanical, 601, 701, 801 fire) demonstrating how the design meets the National Committee's standards.
 * **Calculations & Models:** Structural (SBC 301), Thermal (SBC 601/Mostadam), and Hydraulic (SBC 701) data as required by the specific Baladiya.
 * **Comment Response Shield:** A formal tracker for addressing previous AHJ/Third-Party Reviewer (TPR) comments to prevent iterative rejections.
 

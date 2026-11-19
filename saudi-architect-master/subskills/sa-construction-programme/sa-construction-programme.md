@@ -62,7 +62,7 @@ See `references/sa-construction-sequence-swimlanes.md` for lane diagrams.
 Freeze before tender / IFC issue where programme critical:
 - Façade system and bracket layout
 - MEP plant room equipment selections
-- Lift cores and fire stair widths (SBC 501)
+- Lift cores and fire stair widths (SBC 201)
 - Structural transfer levels
 
 ## 5. Interface rules

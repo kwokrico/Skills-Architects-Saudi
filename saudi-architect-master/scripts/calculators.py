@@ -15,7 +15,7 @@ def _egress_diagonal_proxy(data: dict[str, Any]) -> dict[str, Any]:
     result: dict[str, Any] = {
         "calc_type": "egress_1004_7",
         "diagonal_proxy_m": round(diagonal, 3),
-        "note": "Geometric proxy only — not path travel distance per SBC 501",
+        "note": "Geometric proxy only — not path travel distance per SBC 201",
     }
     limit = data.get("limit_m")
     if limit is not None:
@@ -104,7 +104,7 @@ def _layout_sort(data: Any) -> dict[str, Any]:
     return {"calc_type": "layout_sort", "sorted": sorted_items}
 
 
-# SBC 501 Table 1004.1.2 style occupant load factors (proxy — verify edition)
+# SBC 201 occupant-load factors (proxy — verify edition)
 _OCCUPANCY_LOAD_FACTORS: dict[str, float] = {
     "assembly": 1.4,  # m² per person (proxy)
     "business": 9.3,
@@ -135,7 +135,7 @@ def _occupancy_load(data: dict[str, Any]) -> dict[str, Any]:
         "use_type": use,
         "load_factor_m2_per_person": factor,
         "occupant_load_persons": occupants,
-        "note": "Proxy factors — verify against current SBC 501 / stamped fire strategy",
+        "note": "Proxy factors — verify against current SBC 201 and SBC 801 / stamped fire strategy",
     }
 
 

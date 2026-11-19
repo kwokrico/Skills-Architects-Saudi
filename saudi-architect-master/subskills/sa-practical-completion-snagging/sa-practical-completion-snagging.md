@@ -1,7 +1,7 @@
 ---
 name: sa-practical-completion-snagging
 description: >
-  Expert guidance on KSA Handover & Closeout: Navigating SBC 501/Civil Defence compliance, 
+  Expert guidance on KSA Handover & Closeout: Navigating SBC 801/Civil Defence compliance, 
   FIDIC-based Taking-Over Certificates (TOC), and high-intensity snagging for Saudi giga-projects.
 user-invocable: true
 disable-model-invocation: true
@@ -24,7 +24,7 @@ disable-model-invocation: true
 # KSA Practical Completion & Snagging
 
 ## 1. Critical Path to Handover (The "No-Go" Blockers)
-- **Life Safety & Saudi Civil Defence (SCD):** Ensuring all active/passive systems meet SBC 501. Handover cannot occur without the SCD Inspection and subsequent NOC for Occupancy.
+- **Life Safety & Saudi Civil Defence (SCD):** Ensuring all active/passive systems meet SBC 801. Handover cannot occur without the SCD Inspection and subsequent NOC for Occupancy.
 - **SBC Compliance Documentation:** Verification of the "Golden Thread"—Material Approval Requests (MARs), Inspection Requests (IRs), and test reports required for the final Building Completion Certificate (BCC) through the Baladiya/SBPS portal.
 - **MEP Commissioning & Extreme Climate Performance:** Verification that HVAC systems handle peak summer loads and that façade integrity prevents sand/dust ingress (SBC 601/SBC 301).
 

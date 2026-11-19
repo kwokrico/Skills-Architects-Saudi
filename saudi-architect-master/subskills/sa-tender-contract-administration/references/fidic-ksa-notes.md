@@ -9,7 +9,7 @@ Use with `sa-tender-contract-administration`. **Advisory only** — not legal in
 
 ## Architectural touchpoints
 
-- Employer's Requirements aligned to SBC 501 / 601 clauses
+- Employer's Requirements aligned to SBC 801 / 601 clauses
 - Variations triggering re-approval (fire, occupancy, envelope)
 - Defects notification and TOC linkage
 

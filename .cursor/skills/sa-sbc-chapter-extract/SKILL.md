@@ -23,7 +23,7 @@ Halt and ask. Do not invent missing items.
 
 | Input | Halt if missing | Notes |
 |-------|-----------------|-------|
-| Source | Yes | `@`-attached chapter extract or equivalent path. Never extract from an SBC number/chapter name alone. |
+| Source | Yes | `@`-attached chapter, Arabic or English, or an equivalent path. Never extract from an SBC number or chapter name alone. Arabic official text is a valid source: cite the section label printed in that file (باب, فصل, or the مادة number). Do not renumber it into an English chapter title or an IBC section from memory. Do not merge it into an existing English matrix of the same chapter without a section-number check. When both an official Arabic volume and an official English volume of the same year exist, cite only the attached file. A text-layer PDF is sufficient. Unclear scan digits, broken tables, and footnotes stay **Verify source** and are not design values. |
 | Inspecting model | Yes | The model used for this run. Becomes the filename suffix. |
 | Occupancy / typology | No | **Default: `Group B` / `Office`.** Use that when the user omits occupancy. Halt only if the user named a different group incompletely (e.g. “residential” without R-1 vs R-2). |
 | AHJ / city, sprinkler, mixed use, storeys | No | If unknown, keep the matrix source-only and list gaps in the decision register. |

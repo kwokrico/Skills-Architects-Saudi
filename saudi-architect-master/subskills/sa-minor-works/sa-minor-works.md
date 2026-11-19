@@ -2,7 +2,7 @@
 name: sa-minor-works
 description: >
   Expert guidance on KSA renovation, fit-out, and change-of-occupancy (ChOO). 
-  Covers SBC 201/501 compliance, Baladiya/SBPS workflows, Saudi Civil Defence (SCD) integration, and giga-project authority (NEOM, RSG, DGDA) nuances.
+  Covers SBC 201 and SBC 801 compliance, Baladiya/SBPS workflows, Saudi Civil Defence (SCD) integration, and giga-project authority (NEOM, RSG, DGDA) nuances.
 user-invocable: true
 disable-model-invocation: true
 ---
@@ -28,13 +28,13 @@ In the Saudi market, "minor works" are frequently scrutinized as strictly as new
 
 The technical baseline must establish:
 * **Approved Design Basis:** The original permitted use vs. current **SBC 201** classifications.
-* **SBC 501 Trigger Points:** Any modification to fire compartments, travel distances, or suppression systems.
+* **SBC 801 Trigger Points:** Any modification to fire compartments, travel distances, or suppression systems.
 * **Authority Jurisdiction:** Identification if the project falls under standard **Baladiya (Municipality)** via SBPS, or a **Giga-Project Authority** (e.g., NEOM, Red Sea Global, Diriyah) which may have bespoke "Design Guidelines" alongside the SBC.
 
 ## 2. Technical Triggers for Authority Review
 Any of the following necessitates a formal **Building Permit (Restoration/Renovation)** or **Change of Occupancy** filing:
 * **Occupancy Reclassification:** e.g., converting Business (B) to Assembly (A-2) for a F&B unit, triggering higher occupant load factors and ventilation requirements.
-* **Egress Geometry:** Any change to exit widths, travel distances, or the introduction of "dead-end" corridors beyond **SBC 501** limits.
+* **Egress Geometry:** Any change to exit widths, travel distances, or the introduction of "dead-end" corridors beyond **SBC 801** limits.
 * **Fire Engineering Systems:** Relocation of more than 5-10 sprinkler heads or any fire alarm device modification typically requires **SCD-licensed engineer** sign-off.
 * **Structural Loading:** New heavy finishes (e.g., stone cladding/flooring) or mezzanine additions requiring **SBC 301/201** structural validation.
 * **SBC 601 (Energy):** Alterations to the thermal envelope or significant lighting density increases.
@@ -42,7 +42,7 @@ Any of the following necessitates a formal **Building Permit (Restoration/Renova
 ## 3. The "Saudi-Ready" Submission Package
 To avoid repetitive "Incomplete" status on the SBPS portal, the package must include:
 * **Red/Blue/Black Layouts:** Clear demolition (Red), New (Blue), and Existing-to-Remain (Black) drawings.
-* **SBC Compliance Matrix:** A concise table demonstrating adherence to relevant SBC chapters (notably **SBC 501 Chapter 10** for Means of Egress).
+* **SBC Compliance Matrix:** A concise table demonstrating adherence to relevant SBC chapters (notably **SBC 201 Chapter 10** for Means of Egress).
 * **SCD Licensed Consultant Endorsement:** Required for all fire-related drawings and the **Fire Safety Strategy Note**.
 * **Material Certificates:** Data sheets proving **UL/FM** listing or **SASO** compliance for all interior finishes (Flame Spread/Smoke Developed indices).
 * **Asset Owner NOC:** Formal letter from the Landlord/Developer verifying the fit-out meets the base-build's MEP capacity and structural limits.
@@ -51,14 +51,14 @@ To avoid repetitive "Incomplete" status on the SBPS portal, the package must inc
 | Feature | Option A: Interior Refresh (Fast-Track) | Option B: Major Retrofit / ChOO |
 | :--- | :--- | :--- |
 | **Scope** | Cosmetic, non-structural, no fire strategy change. | Structural mods, occupancy change, MEP overhaul. |
-| **SBC Impact** | Minimal; focus on **SBC 601/1001**. | High; full **SBC 501/201** compliance required. |
+| **SBC Impact** | Minimal; focus on **SBC 601** and **SBC 201** Chapter 11. | High; full **SBC 801** and **SBC 201** compliance required. |
 | **Authority Route** | Simple renovation permit (Baladiya). | Full Building Permit / Change of Occupancy. |
 | **SCD Involvement** | Maintenance-level notification. | Full Technical Review and Site Inspection. |
 | **Recommendation** | Use for retail/office "plug-and-play" fit-outs. | Essential for repurposing older assets for Vision 2030. |
 
 ## 5. Commercial & Programme Realities
 * **The "SCD Bottleneck":** Allow 4–6 weeks for SCD approvals in peak periods. Factor this into the "Long Lead" procurement for fire-rated doors and MEP equipment.
-* **SBC 1001 (Accessibility):** Renovations often trigger "Path of Travel" upgrades to ensure the main entrance and restrooms are KSA-disability compliant.
+* **SBC 201 Chapter 11 (Accessibility):** Renovations often trigger "Path of Travel" upgrades to ensure the main entrance and restrooms are KSA-disability compliant.
 * **Summer/Ramadan/Hajj Slumps:** Be mindful of site labor restrictions and authority working hours during these periods which can extend the "Handover & Defects" phase.
 
 ## 6. Immediate Information Requirements

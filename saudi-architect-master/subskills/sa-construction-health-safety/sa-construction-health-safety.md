@@ -12,7 +12,7 @@ disable-model-invocation: true
 | Question type | This skill | Use instead |
 |---------------|------------|-------------|
 | Site safety plan, risk assessment, construction H&S, accident report, HSE audit | `sa-construction-health-safety` | — |
-| Building fire strategy, SBC 501, SCD NOC design | `sa-fire-life-safety` | — |
+| Building fire strategy, SBC 801, SCD NOC design | `sa-fire-life-safety` | — |
 | Site supervision, deviations, architect inspection | `sa-site-supervision` | — |
 | Mobilisation, hoarding, TMP | `sa-site-establishment` | — |
 | Project delivery plan, disputes | `sa-project-management` | — |
@@ -27,7 +27,7 @@ disable-model-invocation: true
 
 ## 1. Scope
 
-Construction-phase H&S advisory for architect / lead consultant appointments. Covers site safety strategy, risk assessments, regulatory liaison, and accident response — **distinct from** SBC 501 fire engineering.
+Construction-phase H&S advisory for architect / lead consultant appointments. Covers site safety strategy, risk assessments, regulatory liaison, and accident response — **distinct from** SBC 801 fire engineering.
 
 ## 2. H&S strategy
 
