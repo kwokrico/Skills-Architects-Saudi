@@ -1,8 +1,8 @@
 ---
 name: sa-alterations-additions
 description: >
-  Strategic management of KSA asset interventions: navigating SBC 201/501 compliance triggers, 
-  Saudi Civil Defence (SCD) re-certification, and fast-track execution within occupied 
+  Strategic management of KSA asset interventions: navigating SBC 201/801 compliance triggers,
+  Saudi Civil Defence (SCD) re-certification, and fast-track execution within occupied
   Giga-project or urban contexts.
 user-invocable: true
 disable-model-invocation: true
@@ -27,7 +27,7 @@ disable-model-invocation: true
 
 ## 1. Regulatory & Compliance Baseline
 - **Permit Audit:** Verify the "As-Built" status against the original **Building Completion Certificate (Occupancy Permit)**. Identify any unauthorized deviations that must be regularized via the **SBPS (Saudi Building Permit System)**.
-- **SBC 501 Triggers:** Define if the scope constitutes a "Change of Use" or "Substantial Alteration" under **SBC 501 (Fire Protection)**, which may mandate upgrading the entire life-safety system to 2026 standards.
+- **Alteration/change-of-use basis:** Confirm classification, applicable existing-building/general-building/fire provisions and required upgrade extent with the AHJ. Do not assume every alteration requires whole-building upgrades to the latest calendar-year standard.
 - **Structural Integrity:** Assess if proposed loads exceed the original design intent of **SBC 201**, requiring carbon-fiber reinforcement or structural steel bracing.
 
 ## 2. High-Risk Technical Factors in KSA

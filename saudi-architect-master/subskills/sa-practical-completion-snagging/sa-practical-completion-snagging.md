@@ -1,7 +1,7 @@
 ---
 name: sa-practical-completion-snagging
 description: >
-  Expert guidance on KSA Handover & Closeout: Navigating SBC 501/Civil Defence compliance, 
+  Expert guidance on KSA Handover & Closeout: Navigating SBC 801/Civil Defence compliance,
   FIDIC-based Taking-Over Certificates (TOC), and high-intensity snagging for Saudi giga-projects.
 user-invocable: true
 disable-model-invocation: true
@@ -24,15 +24,15 @@ disable-model-invocation: true
 # KSA Practical Completion & Snagging
 
 ## 1. Critical Path to Handover (The "No-Go" Blockers)
-- **Life Safety & Saudi Civil Defence (SCD):** Ensuring all active/passive systems meet SBC 501. Handover cannot occur without the SCD Inspection and subsequent NOC for Occupancy.
+- **Life Safety & Saudi Civil Defence (SCD):** Ensuring all active/passive systems meet SBC 801. Verify required fire acceptance before occupation. Assess contractual taking-over separately against the executed contract; do not infer automatic TOC entitlement or prohibition from a generic label.
 - **SBC Compliance Documentation:** Verification of the "Golden Thread"—Material Approval Requests (MARs), Inspection Requests (IRs), and test reports required for the final Building Completion Certificate (BCC) through the Baladiya/SBPS portal.
 - **MEP Commissioning & Extreme Climate Performance:** Verification that HVAC systems handle peak summer loads and that façade integrity prevents sand/dust ingress (SBC 601/SBC 301).
 
 ## 2. Strategic Snagging & Closeout Methodology
-- **Tiered Categorization:** 1. **Type A (Operational/Safety):** Must be cleared for TOC (e.g., life safety, water-tightness, MEP functionality).
-    2. **Type B (Cosmetic/Minor):** Logged for the Defects Liability Period (DLP) under Clause 11 of FIDIC.
+- **Tiered Categorization:** 1. **Type A (Operational/Safety):** Identify occupation/fire blockers and assess taking-over consequences against the executed contract (e.g., life safety, water-tightness, MEP functionality); do not conflate the two decisions.
+    2. **Type B (Cosmetic/Minor):** Logged for the defects period and closure duties specified in the executed contract.
 - **Zone-Based Handover:** Implementing a "staggered" closeout (e.g., floor-by-floor in high-rise) to manage subcontractor resources effectively under fast-track pressures.
-- **De-snagging Cadence:** Established 48-hour turnarounds for re-inspections to maintain momentum during the "Pre-Commissioning" phase.
+- **De-snagging Cadence:** Agree project-specific turnaround and witness availability for re-inspections to maintain momentum during the "Pre-Commissioning" phase.
 
 ## 3. Required Project Data for Analysis
 - **Contractual Framework:** Is this FIDIC Red Book (1999/2017) with KSA Particular Conditions, or a bespoke EPC/Turnkey contract?
@@ -41,8 +41,8 @@ disable-model-invocation: true
 - **Snagging Data:** Access to the Common Data Environment (CDE) or snagging software (e.g., Procore, Aconex, Dalux) for trend analysis.
 
 ## 4. Risks & Mitigations
-- **DLP Management:** Planning for 365-day (or 730-day) maintenance cycles considering the harsh Saudi environment (thermal expansion/corrosion).
-- **Decennial Liability:** Addressing the 10-year structural guarantee requirements under Saudi Law.
+- **DLP Management:** Confirming the contractual defects period and maintenance obligations considering the harsh Saudi environment (thermal expansion/corrosion).
+- **Decennial Liability:** Refer statutory liability duration, scope and interaction with the contract to qualified local legal review.
 
 ## References
 

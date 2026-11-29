@@ -87,11 +87,15 @@ In KSA giga-projects these stages often **overlap**; authority cycles and client
 Rule of thumb: determine the **primary AHJ** first, then align submission packaging accordingly.
 
 ### 1.3 Codes and standards map (use at part-level unless verified)
-- **SBC 501**: Fire protection / life safety.
+- **SBC 201**: General building provisions; verify occupancy, egress and accessibility requirements in the adopted edition.
+- **SBC 501**: Mechanical systems.
+- **SBC 801**: Fire protection / life safety.
 - **SBC 601**: Energy conservation / envelope performance.
-- **SBC 1001**: Accessibility.
+- **SBC 1001**: Green buildings. Accessibility: verify applicable SBC 201 provisions and referenced standards.
 
 If you tell me the city/authority and occupancy type, I’ll focus on the right SBC parts and submission expectations.
+
+Source: [Saudi Building Code catalog](https://www.sbc.gov.sa/En/Pages/default.aspx), checked 2026-11-07. This code-family map takes precedence over conflicting legacy labels in sub-skills. Verify the adopted edition and exact provisions before using any clause or threshold.
 
 ### 1.4 Desert climate detailing (recurring failure modes)
 - **Sand/dust ingress**: façade joints, door thresholds, louvres, intake locations, maintenance access.
@@ -111,7 +115,7 @@ Practical approach: specify for maintainability and long-term performance, not j
 | Hospitality guestroom | 3.2–3.6 | MEP plenum depth critical |
 | Residential tower | 3.0–3.3 | Balcony slab impact on FAR |
 | Retail / mall | 5.5–8.0 (atrium higher) | Smoke stratification with fire engineer |
-| Podium parking | 3.6–4.0 | Ramp gradients **SBC 1001** |
+| Podium parking | 3.6–4.0 | Ramp gradients: verify applicable SBC 201 and planning requirements |
 
 ### 1.7 Development intensity (C.2)
 - **FAR**, **site coverage**, and **height envelope** from organizational survey / masterplan — not building code alone.
@@ -127,13 +131,13 @@ Practical approach: specify for maintainability and long-term performance, not j
 | Topic | Primary SBC part | Sub-skill |
 |-------|------------------|-----------|
 | Occupancy / heights | SBC 201 | `sa-building-codes` |
-| Fire / egress | SBC 501 | `sa-fire-life-safety` |
+| Fire / egress | SBC 801 | `sa-fire-life-safety` |
 | Energy / envelope | SBC 601 | `sa-building-sustainability` |
-| Accessibility | SBC 1001 | `sa-accessibility-design` |
+| Accessibility | SBC 201 and referenced standards | `sa-accessibility-design` |
 | Structural | SBC 301 | `sa-structural-systems` |
 
 ### 1.10 Means of escape quick numbers (C.5 — proxy only)
-- Travel distance, exit width, corridor width: **verify against stamped fire strategy** and current **SBC 501** edition.
+- Travel distance, exit width, corridor width: **verify against stamped fire strategy** and current **SBC 801** edition.
 - Calculator proxy: `egress_1004_7`, `occupancy_load` via `sa-architect-calculator`.
 - Never certify MOE from quick reference alone.
 
@@ -142,7 +146,7 @@ Practical approach: specify for maintainability and long-term performance, not j
 - Cross-check `sa-spatial-planning` and `sa-concept-design` before massing sign-off.
 
 ### 1.12 Sprinkler / active fire triggers (C.7)
-- Driven by occupancy, height, and area per **SBC 501** — confirm with fire engineer for SCD NOC.
+- Driven by occupancy, height, and area per **SBC 801** — confirm with fire engineer for SCD NOC.
 - Route depth: `sa-fire-life-safety`.
 
 ### 1.13 Typology-specific limits (C.8)
@@ -244,7 +248,7 @@ START
 ├─ Site governance, zoning/land-use constraints, plot compliance, or authority masterplan controls?
 │   └─► [sa-spatial-planning]
 │
-├─ Accessibility design, inclusive circulation, lifts/ramps, or SBC 1001 compliance?
+├─ Accessibility design, inclusive circulation, lifts/ramps, or SBC accessibility requirements?
 │   └─► [sa-accessibility-design]
 │
 ├─ Building typology strategy (residential, mixed-use, office, hospitality, giga-project archetypes)?
@@ -376,6 +380,5 @@ Supported `calc_type` values:
 - `u_value_from_layers`
 - `delta_t_check`
 - `layout_sort`
-- `occupancy_load` (SBC 501 proxy)
+- `occupancy_load` (user-supplied factor; not code verification)
 - `far_check` (plot intensity)
-

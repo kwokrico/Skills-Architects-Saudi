@@ -18,7 +18,7 @@ disable-model-invocation: true
 
 ## Halt conditions
 
-- Stop and request data if **AHJ**, occupancy, or approval status is unknown (see `../../references/compliance.md`).
+- If **AHJ**, occupancy, or approval status is unknown, defer project-specific regulatory conclusions and authority-release advice; request the missing inputs (see `../../references/compliance.md`). Continue with a generic issue-pack checklist and indicative roles, subject to the appointment and project approval matrix.
 - Do not assert regulatory compliance without verified code edition and authority pathway.
 - Authority submissions require registered professional sign-off — provide templates and checklists only.
 
@@ -44,7 +44,7 @@ Stage gate shell: [`../../references/templates/stage-gate-checklist.md`](../../r
 | PMO (giga-project) | Gate reviews | Client portal + transmittal |
 | AOR / QSCP | Permit stages | SBPS-ready sets |
 | SCD / fire consultant | DD onward | Fire strategy + drawings |
-| Contractor / CM | Tender onward | IFC + specs |
+| Contractor / CM | Tender onward | Tender package or separately authorised construction package + specs |
 | QS | DD, tender, construction | BoQ-linked indices |
 | Landlord / asset manager | Handover | O&M + as-built index |
 
@@ -54,21 +54,27 @@ Stage gate shell: [`../../references/templates/stage-gate-checklist.md`](../../r
 |-------|-------------------|------------------|
 | 0–1 | Brief, SOA, options | Feasibility services load |
 | 2 | Concept report, massing | Early structural/MEP schematics |
-| 3 | Schematic plans, elevations | Coordinated sections, plant strategy |
-| 4 | DD plans, specs outline | SBC 601 narrative, fire report inputs |
-| 5 | IFC drawings, spec | Tender BoQ alignment, SBPS index |
-| 6 | Site issue sketches, MAR | Inspection reports, snag support |
-| 7 | As-built, O&M index | BCC / Is'har support pack |
+| 3 — Spatial Coordination | Coordinated layouts, elevations and sections | Coordinated structure, plant and services strategies |
+| 4 — Technical Design | Technical drawings, schedules and specifications | Specialist interfaces, calculations and coordinated technical information |
+| 5 — Manufacturing and Construction | Site clarifications and controlled design changes | Submittal reviews, inspections and construction records |
+| 6 — Handover | Record-information review and handover support | O&M information, commissioning and closeout evidence |
+| 7 — Use | In-use review and feedback | Performance evaluation and asset-management information |
+
+Stage names follow the [RIBA Plan of Work 2020 Overview](https://www.riba.org/media/syneeeto/2020ribaplanofworkoverviewpdf.pdf). Deliverables above are indicative: the appointment defines scope and ownership. Confirm what the project means by “DD”; do not equate a DD freeze with completion of Stage 4. Tender timing follows procurement, and permit/IFC release requires its own project checks and authorisation.
 
 ## 3. Status codes
 
-| Code | Meaning | Use |
-|------|---------|-----|
-| **S1** | Work in progress | Internal only |
-| **S2** | Client review | Not for permit |
-| **S3** | Coordinated issue | Inter-discipline sign-off |
-| **S4** | Issued for construction / permit | SBPS upload eligible |
-| **S5** | As-built / record | Handover |
+Use the approved project document-control/BIM standard for status codes and their meanings. Do not invent an S1–S5 mapping or treat a code as proof of portal eligibility, authority approval or construction authorisation. If the scheme is missing, request it and describe the intended use in plain language pending assignment of the agreed code.
+
+| Purpose of issue | Release check |
+|------------------|---------------|
+| Review / coordination | Identify reviewers, scope and outstanding items |
+| Tender | Confirm tender scope, exclusions and delegated tender-release approval |
+| Permit submission | Confirm applicable authority package, professional signatories and submission requirements; submission is not approval |
+| Construction / IFC | Confirm technical release, applicable approvals and contractual authorisation for the specific works |
+| Record / as-built | Confirm record basis and review responsibility |
+
+Keep purpose, revision, review status and authority approval status distinct. Client DD acceptance does not itself authorise permit submission or construction.
 
 ## 4. Drawing scales (metric — KSA practice)
 
@@ -84,17 +90,20 @@ State scale bar and north point on every sheet; Arabic/English title block per c
 
 ## 5. Lead consultant coordination
 
-### 5.1 RACI (default pattern)
+### 5.1 RACI (indicative allocation — confirm appointments)
 
-| Activity | Lead architect | Structural | MEP | Client |
-|----------|----------------|------------|-----|--------|
-| Issue pack approval | A | C | C | I |
-| Stage freeze | A | C | C | A |
-| SBPS submission index | A | C | C | I |
-| SCD NOC package | C | I | C | I |
-| VM workshop | C | C | C | A |
+Assign one accountable role and at least one responsible role per activity. Split technical release and client acceptance into separate decisions; do not infer statutory signing authority from this matrix.
 
-A = Accountable, C = Consulted, I = Informed.
+| Activity | Responsible (R) | Accountable (A) | Consulted (C) | Informed (I) |
+|----------|-----------------|-----------------|---------------|--------------|
+| Assemble pack / transmittal | Package coordinator / document control | Lead consultant | Discipline leads | Client PM |
+| Check discipline content | Assigned discipline checker | Respective discipline lead | Interface disciplines | Lead consultant |
+| Approve coordinated technical release | Coordination lead | Authorised lead-consultant signatory | Discipline leads | Client PM / document control |
+| Accept DD stage freeze | Lead consultant prepares recommendation | Authorised client representative | Discipline leads, QS, PM | Document control |
+| Prepare authority submission index | Package coordinator | Appointed submission lead / AOR | Discipline leads | Client PM |
+| Prepare fire submission package | Fire design team | Appointed fire design lead | Architect, MEP, AOR | Client PM |
+
+R = performs the work; A = owns the decision; C = consulted; I = informed. For the transmittal, record **prepared by** (package coordinator), **checked by** (discipline/coordination reviewers) and **approved by** (authorised release signatory). Document control transmits after approval; its administrative issue is not technical approval. Record client stage acceptance in the gate minutes separately. Confirm statutory signatories against the actual authority pathway and professional appointments.
 
 ### 5.2 Meeting cadence
 
@@ -106,7 +115,8 @@ A = Accountable, C = Consulted, I = Informed.
 
 - Freeze registers: parameter, value, date, approver.
 - Post-freeze changes → DCN / variation pathway (`sa-alterations-additions`, `sa-tender-contract-administration`).
-- Never reissue S4 sets without revision clouding and transmittal.
+- Reissue controlled packages with the agreed revision/change identification and transmittal, using the project's status scheme.
+- Distinguish circulation for gate review from final approved release; record the gate decision and any restrictions before releasing the freeze baseline.
 
 ### 5.4 VM integration
 
@@ -121,6 +131,8 @@ VE options documented with SBC / SCD / Mostadam impact before client decision (T
 - Exclusions and pending items
 
 ## 7. Output checklist
+
+Every issue-pack answer includes a short **purpose-of-issue distinction** naming review, tender, permit submission and construction release. State which purpose is requested, what its approval covers, and that DD/client acceptance alone does not authorize the other releases.
 
 - [ ] Recipient group and stage identified
 - [ ] Status code applied consistently

@@ -18,7 +18,7 @@ disable-model-invocation: true
 
 ## Halt conditions
 
-- Stop and request data if **AHJ**, occupancy, or approval status is unknown (see `../../references/compliance.md`).
+- Halt project-specific compliance conclusions and approval/readiness recommendations if **AHJ**, occupancy, or approval status is unknown (see `../../references/compliance.md`). Request the missing inputs; a clearly provisional, generic internal checklist may still be provided.
 - Do not assert regulatory compliance without verified code edition and authority pathway.
 - Do not apply UK RIBA PSC or UK Building Regulations by default — substitute KSA authorities and SBC.
 
@@ -28,6 +28,7 @@ disable-model-invocation: true
 
 - **RIBA Stages 0–7** provide the neutral workstage spine; **KSA delivery** overlays SBPS/Baladiya gates, SCD NOC cycles, and giga-project PMO gateways.
 - Fast-track programmes **overlap stages** — document which gates are frozen vs concurrent.
+- Stage names follow the [RIBA Plan of Work 2020 overview](https://www.riba.org/media/syneeeto/2020ribaplanofworkoverviewpdf.pdf). The KSA overlays below are planning prompts, not universal statutory milestones. Tender timing depends on procurement route; Stage 4 is Technical Design and Stage 5 is Manufacturing and Construction.
 - Full per-stage checklists: `references/sa-pow-stages-0-7.md`. Stage-gate shell: `../../references/templates/stage-gate-checklist.md`.
 
 ## 2. Stage mapping (RIBA ↔ KSA ↔ deliverables)
@@ -36,12 +37,12 @@ disable-model-invocation: true
 |------|------------------|------------------------------|---------------|
 | **0** Strategic Definition | Business case, AHJ confirmation | Client / land authority | `sa-project-management` |
 | **1** Preparation & Brief | SOA, code basis, procurement route | Internal + `sa-building-programming` | `sa-building-codes` |
-| **2** Concept Design | Preliminary massing, SCD in-principle | Baladiya / special entity | `sa-concept-design` |
-| **3** Spatial Coordination | Schematic lock, Mostadam brief | SBPS preliminary | `sa-spatial-planning` |
-| **4** Technical Design | DD coordination, SBC 601 lock | SCD conceptual NOC | `sa-construction-documentation` |
-| **5** Manufacturing & Construction | IFC, PtC / building permit | SBPS full BP | `sa-op-submission-strategy` |
-| **6** Handover | TOC, snagging, utility energization | SCD + Baladiya | `sa-practical-completion-snagging` |
-| **7** Use | DLP, BCC / Is'har, Safety License | SCD closeout | `sa-scd-licensing-compliance` |
+| **2** Concept Design | Preliminary massing, fire strategy | Early engagement per confirmed AHJ pathway | `sa-concept-design` |
+| **3** Spatial Coordination | Spatial coordination freeze, sustainability brief | Submission milestones per confirmed pathway | `sa-spatial-planning` |
+| **4** Technical Design | Coordinated technical design, applicable energy basis, tender package where scheduled | Fire/NOC application, comments and approval status evidenced against verified requirements | `sa-construction-documentation` |
+| **5** Manufacturing & Construction | Construction release, manufacture and site works | Applicable permits/clearances verified before the activities they authorize | `sa-op-submission-strategy` |
+| **6** Handover | Contractual completion, commissioning, handover and operational-readiness evidence | Required completion/occupancy and fire approvals before occupation or operation | `sa-practical-completion-snagging` |
+| **7** Use | Operation, maintenance, performance evaluation and defects follow-up | Maintain applicable licences and approvals; no deferral of pre-occupation requirements | `sa-scd-licensing-compliance` |
 
 ## 3. KSA substitution guide (never apply UK defaults)
 
@@ -49,9 +50,9 @@ disable-model-invocation: true
 |---------|----------------|
 | Building Control Full Plans | SBPS building permit / special-authority design gate |
 | Planning permission | Municipal masterplan / subdivision / organizational survey |
-| FSO / Approved Doc B | SBC 501 + SCD NOC |
-| Part L | SBC 601 + Mostadam |
-| CC (completion certificate) | Is'har / BCC + SCD Safety License |
+| FSO / Approved Doc B | Applicable SBC 201 / SBC 801 provisions and verified fire-authority pathway |
+| Part L | Applicable SBC energy code and project-mandated Mostadam requirements |
+| CC (completion certificate) | Verify local completion/occupancy certificate and fire licensing requirements; no automatic one-to-one equivalence |
 
 ## 4. Stage gate procedure
 
@@ -65,20 +66,20 @@ disable-model-invocation: true
 
 | Role | Stages 0–2 | Stages 3–4 | Stages 5–6 | Stage 7 |
 |------|------------|------------|------------|---------|
-| Lead consultant | Brief, RACI | Coordination freeze | IFC quality | Handover index |
-| Architect / AOR | Concept, code basis | DD, submissions | Site supervision | As-built / BCC pack |
+| Lead consultant | Brief, RACI | Coordination freeze | Construction information quality, handover index | Performance review |
+| Architect / AOR | Concept, code basis | Technical design, submissions | Site supervision, as-built/completion evidence | Defect and change follow-up |
 | PM | Programme, risk | Gateway workshops | Construction reporting | DLP admin |
 | QS | Feasibility budget | Cost plan update | Valuations | Final account |
-| Fire engineer | Early strategy | SCD NOC package | IST support | Safety License |
+| Fire engineer | Early strategy | Verified fire submission / approval pathway | IST support, required fire approval evidence before operation | Ongoing fire compliance support |
 
 ## 6. Per-stage KSA reminders
 
 - **Stage 2:** Lock FAR/coverage against organizational survey or masterplan — not planning alone on lease plots (`sa-lease-compliance`).
-- **Stage 3:** SBC 501 workshop before façade freeze; sand/dust detailing (`sa-building-envelope`).
-- **Stage 4:** Mostadam credit register aligned with SBC 601 envelope targets.
-- **Stage 5:** Golden Thread MAR trail starts; SASO long-leads on order.
-- **Stage 6:** Partial OP only where AHJ permits; never conflate contractual PC with Is'har.
-- **Stage 7:** SCD Safety License is separate from architectural snagging closeout.
+- **Stage 3:** Applicable SBC 201 / SBC 801 fire coordination workshop before façade freeze; sand/dust detailing (`sa-building-envelope`).
+- **Stage 4:** Verify applicable SBC energy code/edition (including SBC 601 where applicable); align envelope targets and any mandated Mostadam credits. Record tender design completeness and outstanding specialist design responsibilities by procurement route.
+- **Stage 5:** Continue the design-to-construction evidence chain through MAR/IR records and product conformity evidence. Verify required permits before each affected activity; a tender release is not construction authorization.
+- **Stage 6:** Keep contractual PC/TOC separate from statutory occupation/operation approval. Record required commissioning, inspections, approved as-builts and certificates before the relevant use; do not move unresolved required approvals into Stage 7 merely to meet a date.
+- **Stage 7:** Maintain applicable licences, operating records and fire systems; follow up defects and building performance.
 
 ## 7. Giga-project overrides
 

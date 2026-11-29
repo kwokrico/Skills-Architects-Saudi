@@ -17,7 +17,7 @@ disable-model-invocation: true
 
 ## Halt conditions
 
-- Stop and request data if **AHJ**, occupancy, or approval status is unknown (see `../../references/compliance.md`).
+- Request missing **AHJ**, occupancy and approval evidence before project-specific compliance conclusions. Continue with conditional checklists or draft artifacts, clearly labelled advisory (see `../../references/compliance.md`).
 - Do not assert regulatory compliance without verified code edition and authority pathway.
 
 
@@ -35,20 +35,20 @@ To provide a precise compliance roadmap, the following must be defined:
 - **Current Milestone:** Concept (Pre-consultation), Schematic (Preliminary Approval), or Detailed Design (Final Building Permit).
 
 ## 3. Core SBC Regulatory Framework
-*All submissions must reference the latest SBC editions:*
-- **SBC 201 (Architectural/Structural):** Focus on occupancy, heights, and area limitations.
-- **SBC 501 (Fire Protection):** The critical path. Integration of **Saudi Civil Defence** requirements and NFPA-aligned life safety.
+*Confirm the project-adopted SBC edition and applicable transition rules with the AHJ; latest publication does not by itself establish the project basis.*
+- **SBC 201 (General Building):** Focus on occupancy, heights, and area limitations.
+- **SBC 801 (Fire Protection):** Coordinate with the approved fire strategy. Integration of **Saudi Civil Defence** requirements and NFPA-aligned life safety.
 - **SBC 601 (Energy):** Envelope performance, U-value compliance, and integration with **Mostadam** or LEED requirements.
-- **SBC 1001 (Accessibility):** Universal design compliance, critical for MoMRAH (Ministry of Municipalities and Housing) audits.
+- **SBC 201 accessibility provisions (Accessibility):** Universal design compliance, critical for MoMRAH (Ministry of Municipalities and Housing) audits.
 
 ## 4. Professional Delivery Workflow
 1. **AHJ Pre-Consultation:** Validate the "Code Basis" with the AHJ before finishing Schematic Design. Avoid "designing in a vacuum."
-2. **Unified Code Narrative:** Generate a single **Statement of Compliance** document. Architecture, MEP, and Structure must sign off on the same fire/life safety strategy to avoid "siloed" SBC 801 vs. SBC 501 conflicts.
+2. **Unified Code Narrative:** Generate a single **Statement of Compliance** document. Architecture, MEP, and Structure must sign off on the same fire/life safety strategy to avoid conflicting architectural, mechanical (SBC 501) and fire (SBC 801) assumptions.
 3. **SBPS Portal Management:** Ensure the **Qualified Saudi Consultant (Local Consultant)** is engaged early for the portal upload to avoid administrative bottlenecks.
 4. **Change Management:** Any Design Change (Variation) must be re-vetted against the issued **Preliminary Approval** to ensure the Building Permit remains valid.
 
 ## 5. Sub-Specialty Routing
-- **Life Safety & Fire Engineering:** → `sa-fire-life-safety` (Focus on SBC 501, smoke management, and Civil Defence NOCs).
+- **Life Safety & Fire Engineering:** → `sa-fire-life-safety` (Focus on SBC 801, smoke management, and Civil Defence NOCs).
 - **Sustainability & Energy:** → `sa-building-sustainability` (Focus on SBC 601 and Mostadam certification).
 - **Permit Sequencing:** → `sa-op-submission-strategy` (Managing phased permits: Excavation & Shoring vs. Full Building Permit).
 

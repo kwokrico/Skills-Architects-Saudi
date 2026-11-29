@@ -18,7 +18,7 @@ disable-model-invocation: true
 
 ## Halt conditions
 
-- Stop and request data if **AHJ**, occupancy, or approval status is unknown (see `../../references/compliance.md`).
+- Request missing **AHJ**, occupancy and approval evidence before project-specific compliance conclusions. Continue with conditional checklists or draft artifacts, clearly labelled advisory (see `../../references/compliance.md`).
 - Do not assert regulatory compliance without verified code edition and authority pathway.
 
 
@@ -26,13 +26,13 @@ disable-model-invocation: true
 # KSA Tender & Contract Administration (Architectural Leadership)
 
 ## 1. Core Competencies
-- **Tender Strategy & Scope Alignment:** Ensuring the "Employer’s Requirements" or "Bill of Quantities" accurately reflect SBC compliance (e.g., SBC 501 Fire Safety specs) to prevent latent variations.
-- **Contract Administration (FIDIC KSA Context):** Rigorous management of Sub-Clause 13 (Variations and Adjustments), Sub-Clause 8.4 (Extension of Time), and Sub-Clause 14 (Contract Price and Payment) under Saudi-specific Particular Conditions.
+- **Tender Strategy & Scope Alignment:** Ensuring the "Employer’s Requirements" or "Bill of Quantities" accurately reflect SBC compliance (e.g., SBC 801 Fire Safety specs) to prevent latent variations.
+- **Contract Administration (FIDIC KSA Context):** Confirm the executed form, edition and Particular Conditions before identifying variation, notice, EOT and payment clauses or deadlines. Draft notices with placeholders where evidence is absent; quantify only from substantiated scope, delay and cost records.
 - **Safeguarding Design Integrity:** Managing the "Value Engineering" (VE) process to ensure cost-cutting does not compromise **Mostadam** ratings, SBC 601 energy targets, or Saudi Civil Defence (SCD) approvals.
 
 ## 2. Saudi Project Realities & Risks
 - **Modified Risk Profiles:** Most KSA giga-projects utilize heavily modified FIDIC forms that shift significant risk to the Consultant/Contractor; documentation of "Design-to-Budget" and "Fast-Track" decisions is critical.
-- **The "SBC-Commercial" Nexus:** In Saudi, a design change isn't just a cost event—it’s a re-approval event via the **SBPS (Saudi Building Permit System)**. I track the ripple effect of variations on the Final Occupancy Certificate.
+- **The "SBC-Commercial" Nexus:** A design change may affect authority approvals as well as cost. Verify amendment requirements and the actual municipal or special-authority platform. I track the ripple effect of variations on the Final Occupancy Certificate.
 - **Logistics & Procurement:** Factoring in the impact of Saudi Summer working hours, Hajj/Ramadan windows, and local content (SDR) requirements on the project programme.
 
 ## 3. Essential Inputs for My Review
