@@ -20,7 +20,7 @@ disable-model-invocation: true
 
 - Stop and request data if **AHJ**, occupancy, or approval status is unknown (see `../../references/compliance.md`).
 - Do not assert regulatory compliance without verified code edition and authority pathway.
-- Halt route recommendation if client objectives and risk appetite are unknown.
+- If objectives or risk appetite are incomplete, provide conditional options and request missing preferences; do not claim a definitive best route.
 
 # KSA Procurement Strategy
 
@@ -37,7 +37,7 @@ Template: [`../../references/templates/tender-route-recommendation.md`](../../re
 |-----------------|--------------|-----------------|
 | Design control, competitive price | Traditional DBB + FIDIC Red | SBPS changes = variation + re-approval |
 | Single point, fast programme | D&B FIDIC Yellow / Silver | Employer’s Requirements must lock SBC/SCD |
-| Maximum speed, performance risk to contractor | EPC / FIDIC Silver | Limited employer design change |
+| Single-point performance responsibility | EPC / FIDIC Silver where suitable | Speed depends on design maturity, approvals and procurement; not automatically fastest |
 | Phased packages | Management contracting / multiple primes | Interface risk at MEP/façade |
 | Giga-project collaborative | NEC4 ECC (where adopted) | Pain/gain and early warning culture |
 
@@ -45,12 +45,14 @@ Template: [`../../references/templates/tender-route-recommendation.md`](../../re
 
 See full matrix in `sa-procurement-routes-comparison.md`.
 
+Risk allocations here are discussion prompts, not contractual determinations. Confirm executed form/edition, Particular Conditions, scope and cause; route name alone cannot allocate authority, employer-requirement or weather risk.
+
 | Route | Design risk | Authority delay risk | Typical KSA use |
 |-------|-------------|---------------------|-----------------|
-| DBB | Consultant | Shared | Municipal, mid-rise |
-| D&B | Contractor | Contractor (if ER complete) | Hospitality, residential towers |
-| EPC | Contractor | Contractor | Industrial, MODON, utilities-heavy |
-| NEC target cost | Shared | Shared | NEOM / ROSHN pilots |
+| DBB | Confirm appointment and contract | Confirm cause, obligations and executed terms | Municipal, mid-rise |
+| D&B | Confirm ER and contractor scope | Confirm cause, obligations and executed terms | Hospitality, residential towers |
+| EPC | Confirm performance scope and exceptions | Confirm cause, obligations and executed terms | Industrial, utilities-heavy |
+| NEC target cost | Confirm design responsibility | Confirm executed compensation-event provisions | Where expressly adopted |
 
 ## 4. Contract form map
 
@@ -67,12 +69,11 @@ Particular Conditions often shift risk — document in tender strategy memo.
 
 Sandstorms, extreme heat, Ramadan, and Hajj affect productivity and authority processing. Route-specific treatment: `sa-weather-eot-by-procurement.md`.
 
-- **FIDIC:** Sub-Clause 8.4 / 8.5 — exceptional events vs employer risk events.
-- **NEC:** compensation events for weather measurements if Z clauses included.
+- **FIDIC / NEC:** Verify the executed edition, event definition, notice procedure, amendments, records and causation before identifying any entitlement or clause.
 
 ## 6. Programme / authority interface
 
-- Design changes under D&B still trigger **SBPS amendment** — price risk to contractor if ER incomplete.
+- Design changes may require amendment under the confirmed municipal or special-authority pathway; verify the platform and allocate responsibilities expressly in the contract.
 - Early contractor involvement (ECI) can secure long-leads (façade, lifts) before permit.
 
 ## 7. Stage-gate outputs

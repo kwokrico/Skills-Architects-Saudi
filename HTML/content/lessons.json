@@ -1,0 +1,1108 @@
+[
+  {
+    "id": "reading-a-project-brief",
+    "title": "Reading a project brief",
+    "primaryTopicId": "sa-building-programming",
+    "relatedTopicIds": [
+      "sa-architect-foundations",
+      "sa-building-typology"
+    ],
+    "stageIds": [
+      0,
+      1
+    ],
+    "objective": "Turn a list of rooms into decisions about who uses them and how they connect.",
+    "explanation": [
+      {
+        "heading": "Start with people and activities",
+        "text": "A brief records what the client needs the building to do. Before you draw rooms, ask who arrives, what they bring, which rooms they need and what has to remain private. In a Saudi hospitality project, visitors, staff and deliveries may need different routes. Check how the operator actually intends to run them."
+      },
+      {
+        "heading": "Make the room list useful",
+        "text": "A Schedule of Accommodation is the project’s list of rooms. Record how many rooms are needed, roughly how large they should be, how many people will use them and what equipment they need. Then sketch which rooms should be near each other. Check your list against the site and the client’s needs."
+      },
+      {
+        "heading": "Keep open decisions visible",
+        "text": "Draw the route a visitor, staff member or delivery takes from the street to their destination. When two routes clash, write down who can resolve it and check the next sketch against the brief. Ask the design team which building rules apply and how people with different mobility needs will use the building."
+      }
+    ],
+    "example": {
+      "title": "A neighbourhood visitor centre",
+      "text": "The brief calls for a reception, waiting room, workshop and equipment store. The community expects a shaded arrival and a usable route for visitors with different mobility needs.",
+      "steps": [
+        "Put reception where staff can see visitors arrive.",
+        "Test access from the shaded entrance to the workshop and waiting area.",
+        "Give the equipment store a practical service path without sending deliveries through the queue."
+      ]
+    },
+    "termIds": [
+      "soa",
+      "ahj"
+    ],
+    "sourceIds": [
+      "briefing",
+      "code-map"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "reading-a-project-brief-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What do you add to a room schedule to make it useful for layout decisions?",
+        "reveal": "Add people and activities, the routes they use, spaces that need to be close and activities that need separation. Record constraints and open decisions.",
+        "sourceIds": [
+          "briefing"
+        ]
+      },
+      {
+        "id": "reading-a-project-brief-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A sketch puts the equipment store beside reception, and the delivery path crosses the waiting queue. What should the team do first?",
+        "choices": [
+          {
+            "id": "increase",
+            "text": "Increase every room area by the same amount."
+          },
+          {
+            "id": "trace",
+            "text": "Trace visitor and delivery flows and update the room adjacencies."
+          },
+          {
+            "id": "submit",
+            "text": "Ask for a permit review before clarifying the brief."
+          }
+        ],
+        "correctChoiceId": "trace",
+        "reasoning": "The brief should explain how the building works. Comparing the two flows exposes the conflict, and the adjacency list can record a clear design response.",
+        "wrongChoiceFeedback": {
+          "increase": "More floor area can leave the two paths crossing.",
+          "submit": "Reviewing an unclear brief leaves the basic operational decision unresolved."
+        },
+        "sourceIds": [
+          "briefing",
+          "code-map"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "why-building-form-matters",
+    "title": "Why building form matters",
+    "primaryTopicId": "sa-concept-design",
+    "relatedTopicIds": [
+      "sa-design-theory"
+    ],
+    "stageIds": [
+      2,
+      3
+    ],
+    "objective": "Compare early form options for shade, privacy and movement.",
+    "explanation": [
+      {
+        "heading": "Begin with the site and the brief",
+        "text": "Massing is the overall arrangement of building volumes and open space. Start with how people arrive, where the site gets sun, who can see into rooms and how deliveries reach the building. A courtyard, a screened edge and a recessed entrance answer different parts of that brief."
+      },
+      {
+        "heading": "Compare at the same level of detail",
+        "text": "Sketch options with the same room needs and group them around likely pedestrian routes. Show where a visitor stands during the hot part of the day, how a service door opens and which rooms need privacy. Check circulation and the likely fire service and authority questions before developing the chosen option."
+      },
+      {
+        "heading": "Record the trade-off",
+        "text": "A deeply shaded route may give welcome relief outside and reduce daylight inside adjacent rooms. Point to the affected rooms and test a second version using the same site conditions. Document assumptions about the weather, orientation and the actual client programme."
+      }
+    ],
+    "example": {
+      "title": "Two community-centre sketches",
+      "text": "A front-facing courtyard can be seen from reception but leaves the afternoon queue exposed. A side courtyard makes shading easier and changes the delivery route.",
+      "steps": [
+        "Compare the same arrival, room and service needs on both sketches.",
+        "Mark afternoon shade and the privacy boundary.",
+        "Take unresolved access and authority questions into the next review."
+      ]
+    },
+    "termIds": [
+      "ahj"
+    ],
+    "sourceIds": [
+      "concept",
+      "code-map"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "why-building-form-matters-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What is one useful way to compare two massing options?",
+        "reveal": "Draw the same user route and afternoon shade on each. Keep assumptions and room needs comparable.",
+        "sourceIds": [
+          "concept"
+        ]
+      },
+      {
+        "id": "why-building-form-matters-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "One courtyard option shades the entry but blocks a service path. What makes the comparison useful?",
+        "choices": [
+          {
+            "id": "shade",
+            "text": "Choose the most shaded option immediately."
+          },
+          {
+            "id": "compare",
+            "text": "Draw shade and the delivery route for both options, then log the trade-off."
+          },
+          {
+            "id": "finish",
+            "text": "Choose the finish palette first."
+          }
+        ],
+        "correctChoiceId": "compare",
+        "reasoning": "A common comparison makes the access and climate effects visible while the design can still change.",
+        "wrongChoiceFeedback": {
+          "shade": "Shade solves one part of the brief. The delivery route still needs a feasible answer.",
+          "finish": "Finishes can be developed after the important circulation and form questions are tested."
+        },
+        "sourceIds": [
+          "concept",
+          "code-map"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "who-has-jurisdiction",
+    "title": "Who has jurisdiction?",
+    "primaryTopicId": "sa-op-submission-strategy",
+    "relatedTopicIds": [
+      "sa-building-codes"
+    ],
+    "stageIds": [
+      0,
+      1
+    ],
+    "objective": "Identify the evidence that establishes which authority and review route apply.",
+    "explanation": [
+      {
+        "heading": "Identify the decision before opening a portal",
+        "text": "The Authority Having Jurisdiction (AHJ) is the body responsible for the decision you need. Start with the plot, project location, approved and proposed use, size and stage. A location name alone can miss a special development boundary or a different body’s responsibility for an individual approval."
+      },
+      {
+        "heading": "Distinguish the route from the fire interface",
+        "text": "The Saudi suite teaches a municipal example using Baladiya and the Saudi Building Permit System (SBPS) terminology. A special-authority area can have its own submission channel, project reviews and evidence requirements. Saudi Civil Defence (SCD) appears in the suite’s fire-review pathways. Record how the verified route handles that interface and which party submits the evidence."
+      },
+      {
+        "heading": "Carry over the structure of the work where useful",
+        "text": "A drawing index or comment log can be a useful format on another project. Review the scope, revisions, forms, signatories and actual approval route against the new project before relying on them. When the authority or occupancy is unknown, preserve the question and explain the generic workflow."
+      }
+    ],
+    "example": {
+      "title": "A hotel site changes",
+      "text": "A concept team has an old municipal checklist. The new plot is described as inside a special development area, with boundary and approved use still unconfirmed.",
+      "steps": [
+        "Gather the plot reference and current approved use.",
+        "Ask the appointed local team to confirm who handles each decision.",
+        "Update the filing, signatory, date and evidence fields once the route is verified."
+      ]
+    },
+    "termIds": [
+      "ahj",
+      "baladiya",
+      "sbps",
+      "scd-noc"
+    ],
+    "sourceIds": [
+      "permits",
+      "code-basis",
+      "compliance"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "who-has-jurisdiction-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What are the first facts you need to establish a pathway?",
+        "reveal": "Confirm the site and jurisdiction, existing and intended use, scope and stage. Then verify the appropriate filing and review route.",
+        "sourceIds": [
+          "permits"
+        ]
+      },
+      {
+        "id": "who-has-jurisdiction-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A client wants to transfer a municipal permit checklist to a plot whose special-authority status is unknown. What should the designer do?",
+        "choices": [
+          {
+            "id": "reuse",
+            "text": "Send the checklist as a confirmed filing route."
+          },
+          {
+            "id": "verify",
+            "text": "Confirm the plot and approved use, then check the authority, route and fire interface."
+          },
+          {
+            "id": "omit",
+            "text": "Remove every fire-review step from the checklist."
+          }
+        ],
+        "correctChoiceId": "verify",
+        "reasoning": "Jurisdiction and occupancy determine what further code and authority checks are needed. The index format can be reused with a refreshed project basis.",
+        "wrongChoiceFeedback": {
+          "reuse": "A useful checklist format gives no evidence that its earlier requirements apply to a different site.",
+          "omit": "Fire review depends on the confirmed pathway. Removing it before checking leaves a material question unanswered."
+        },
+        "sourceIds": [
+          "permits",
+          "code-basis",
+          "compliance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "when-a-fit-out-changes-the-use",
+    "title": "When a fit-out changes the use",
+    "primaryTopicId": "sa-minor-works",
+    "relatedTopicIds": [
+      "sa-alterations-additions"
+    ],
+    "stageIds": [
+      2,
+      3
+    ],
+    "objective": "Spot when a refurbishment needs a check of the approved use and life-safety basis.",
+    "explanation": [
+      {
+        "heading": "Compare approved and proposed use",
+        "text": "Before deciding how a fit-out should be filed, obtain the available approved drawings and use records. Compare them with the proposed activities and room arrangement. The size of the work is only one fact. A small conversion can change how many people use the space, how they escape and what ventilation and services are needed."
+      },
+      {
+        "heading": "Follow the areas affected by the change",
+        "text": "Mark what is retained, removed and added. Review escape routes, separation between spaces, accessibility, equipment loads and services affected by the proposed use. Bring affected disciplines into the review. Different uses in the same building can share systems, so also trace impacts beyond the tenancy boundary."
+      },
+      {
+        "heading": "Ask for the applicable route",
+        "text": "Confirm the jurisdiction and code basis with the local project team. Use a comparison drawing and an evidence list to identify which approvals have been confirmed and what needs checking. Hold any conclusion about change-of-use requirements when the approved use or applicable route remains uncertain."
+      }
+    ],
+    "example": {
+      "title": "Office to café",
+      "text": "A fictional tenant proposes a café in a former office unit. The dividing walls largely stay, but the kitchen equipment, visitor pattern and opening hours change.",
+      "steps": [
+        "Obtain the approved floor plan and occupancy record.",
+        "Compare use, cooking exhaust, escape and accessible approach with the proposed layout.",
+        "Bring the evidence to the design, fire and authority review as applicable."
+      ]
+    },
+    "termIds": [
+      "ahj",
+      "scd-noc",
+      "ishar"
+    ],
+    "sourceIds": [
+      "fit-out",
+      "alterations",
+      "compliance"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "when-a-fit-out-changes-the-use-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "Why might a small fit-out need authority review?",
+        "reveal": "The proposed use and its impact on escape, accessibility, structure or systems can matter even when little building fabric changes.",
+        "sourceIds": [
+          "fit-out"
+        ]
+      },
+      {
+        "id": "when-a-fit-out-changes-the-use-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "The tenant calls an office-to-café conversion minor because most walls are retained. Which first step best addresses that claim?",
+        "choices": [
+          {
+            "id": "decorate",
+            "text": "Issue a finish schedule and treat the use as unchanged."
+          },
+          {
+            "id": "compare",
+            "text": "Compare the approved use with the proposed use and ask what the confirmed authority requires."
+          },
+          {
+            "id": "fees",
+            "text": "Choose an application solely by the construction cost."
+          }
+        ],
+        "correctChoiceId": "compare",
+        "reasoning": "The approved and proposed activities and their effects are the starting evidence. The relevant authority and appointed team can confirm the filing implications.",
+        "wrongChoiceFeedback": {
+          "decorate": "A finish schedule misses escape, occupancy and services changes.",
+          "fees": "Construction cost alone leaves the use and authority requirements unresolved."
+        },
+        "sourceIds": [
+          "fit-out",
+          "alterations",
+          "compliance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "detailing-for-heat-dust-and-coastal-exposure",
+    "title": "Detailing for heat, dust and coastal exposure",
+    "primaryTopicId": "sa-building-envelope",
+    "relatedTopicIds": [
+      "sa-material-selection",
+      "sa-building-services"
+    ],
+    "stageIds": [
+      3,
+      4
+    ],
+    "objective": "Identify which façade interfaces need study for the actual climate and maintenance regime.",
+    "explanation": [
+      {
+        "heading": "Think in layers and joints",
+        "text": "A façade separates outside weather from the room while letting the building move. Trace its shade, insulation, air barrier and drainage paths across corners and transitions. Long cladding runs and their supports can move at different rates as temperatures change. A typical wall detail needs an explicit answer at an opening, slab edge or connection."
+      },
+      {
+        "heading": "Test the exposure",
+        "text": "In an illustrative inland setting, direct sun and wind-driven dust make shading, joint continuity and intake positions important. In a coastal setting, salt exposure increases attention to fixings, dissimilar metals, drainage and maintenance. Real exposure depends on site, weather, assembly and maintenance access."
+      },
+      {
+        "heading": "Check evidence and access together",
+        "text": "Record what product or system evidence applies to the actual assembly. Ask how a gasket, louvre or concealed fixing can be checked, cleaned or replaced. Bring building-services and façade teams together where vents and intakes cross the building boundary."
+      }
+    ],
+    "example": {
+      "title": "A louvre above a screened wall",
+      "text": "A façade team reuses an inland louvre arrangement on a fictional coastal site. The intake is now exposed to salt spray and the replacement access is awkward.",
+      "steps": [
+        "Trace the air, drainage and maintenance paths on a section.",
+        "Check the exposure and evidence for the louvre, its fixings and its interface.",
+        "Agree who inspects the joints and records the installed assembly."
+      ]
+    },
+    "termIds": [
+      "mar",
+      "ir"
+    ],
+    "sourceIds": [
+      "envelope",
+      "materials",
+      "services"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "detailing-for-heat-dust-and-coastal-exposure-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "Which details should you revisit when a façade moves from inland to coastal exposure?",
+        "reveal": "Revisit fixings and dissimilar metals, drainage, joints and maintenance access. Check the actual exposure and evidence for the proposed assembly.",
+        "sourceIds": [
+          "envelope"
+        ]
+      },
+      {
+        "id": "detailing-for-heat-dust-and-coastal-exposure-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A coastal team proposes a concealed metal fixing because it worked inland. What should the reviewer ask for?",
+        "choices": [
+          {
+            "id": "finish",
+            "text": "A colour sample of the fixing."
+          },
+          {
+            "id": "evidence",
+            "text": "Evidence for the actual exposure and assembly, with an inspection and maintenance approach."
+          },
+          {
+            "id": "skip",
+            "text": "A record of the indoor room temperature only."
+          }
+        ],
+        "correctChoiceId": "evidence",
+        "reasoning": "Durability depends on the actual exposure and the installed system. Inspection and maintenance access belong in the detail review.",
+        "wrongChoiceFeedback": {
+          "finish": "A colour sample says little about corrosion resistance or assembly performance.",
+          "skip": "Room temperature leaves outdoor exposure and installation conditions untested."
+        },
+        "sourceIds": [
+          "envelope",
+          "materials",
+          "services"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "energy-evidence-and-mostadam",
+    "title": "Energy evidence and Mostadam",
+    "primaryTopicId": "sa-building-sustainability",
+    "relatedTopicIds": [
+      "sa-building-envelope"
+    ],
+    "stageIds": [
+      3,
+      4
+    ],
+    "objective": "Trace a façade design change through energy and rating evidence.",
+    "explanation": [
+      {
+        "heading": "Track energy and rating evidence separately",
+        "text": "The Saudi Building Code catalogue lists SBC 601 as the nonresidential energy volume and SBC 602 as the residential energy volume. Check which volume and edition apply to the project, along with the climate zone and compliance route. Mostadam is a separate sustainability rating. Check the registered scheme and what the client or project authority requires."
+      },
+      {
+        "heading": "Connect the decision to the design records",
+        "text": "Window area, exterior shade, glass properties, wall insulation and leakage all affect the energy story. A replacement glass type can change solar gain while leaving another property close to the old value. Link design assumptions to drawings, product data and energy or rating evidence, so a reviewer can see which items need revision."
+      },
+      {
+        "heading": "Follow the choice to installation",
+        "text": "A reviewed specification records intended performance. Product approvals, installed-work records and tests establish whether that intent has carried through. Where a rating credit or code threshold matters, use the current project-specific evidence and approved criteria."
+      }
+    ],
+    "example": {
+      "title": "A shaded training centre",
+      "text": "A supplier proposes a different glazed façade for a fictional training centre to meet a lead time. The shading lines stay fixed, but the proposed glazing data differs.",
+      "steps": [
+        "Record the old and new assembly and glazing data.",
+        "Ask the energy and sustainability leads which analyses and evidence need revision.",
+        "Trace the accepted decision to a coordinated specification, material approval and site records."
+      ]
+    },
+    "termIds": [
+      "sbc-601",
+      "sbc-602",
+      "mostadam",
+      "mar"
+    ],
+    "sourceIds": [
+      "sustainability",
+      "code-map"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "energy-evidence-and-mostadam-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What are the two evidence tracks in this lesson?",
+        "reveal": "Evidence against the adopted project energy-code basis and evidence against the registered Mostadam scheme where it applies.",
+        "sourceIds": [
+          "sustainability"
+        ]
+      },
+      {
+        "id": "energy-evidence-and-mostadam-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A proposed glass has the same nominal heat-transfer value. What should the team check before accepting it?",
+        "choices": [
+          {
+            "id": "single",
+            "text": "Accept it on that number alone."
+          },
+          {
+            "id": "trace",
+            "text": "Check solar gain and assembly effects against energy and applicable rating evidence."
+          },
+          {
+            "id": "rating",
+            "text": "Assume the rating is confirmed by the supplier brochure."
+          }
+        ],
+        "correctChoiceId": "trace",
+        "reasoning": "A single product metric is one input. Compare the full performance and evidence required by the project’s energy and rating pathways.",
+        "wrongChoiceFeedback": {
+          "single": "Matching one value leaves solar gain and other performance evidence untested.",
+          "rating": "Rating evidence comes from the registered scheme and coordinated project records."
+        },
+        "sourceIds": [
+          "sustainability",
+          "code-map"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "what-a-fire-strategy-coordinates",
+    "title": "What a fire strategy coordinates",
+    "primaryTopicId": "sa-fire-life-safety",
+    "relatedTopicIds": [
+      "sa-building-services"
+    ],
+    "stageIds": [
+      2,
+      4
+    ],
+    "objective": "Recognise how escape, compartmentation and building systems work together.",
+    "explanation": [
+      {
+        "heading": "Follow people and follow smoke",
+        "text": "A fire strategy sets out the coordinated approach to keeping people safe and limiting fire and smoke spread. Trace how occupants get to an exit, how partitions and doors maintain separation and how alerting or smoke-control systems support the design. A change in one drawing can affect each of these questions."
+      },
+      {
+        "heading": "Read the adopted basis with the plans",
+        "text": "The story begins with approved and proposed use, the Authority Having Jurisdiction, the adopted code basis and the applicable fire review. The suite points to Saudi Building Code general-building and fire provisions to be checked for the project. The fire specialist and design team should coordinate drawings, systems and evidence around the same basis."
+      },
+      {
+        "heading": "Plan the evidence",
+        "text": "Ask how each interface will be inspected. For example, a duct passing through a rated wall needs an agreed detail and an installation record appropriate to the intended assembly. Integrated Systems Testing checks how systems respond together against the verified cause-and-effect plan."
+      }
+    ],
+    "example": {
+      "title": "A duct crosses a rated corridor wall",
+      "text": "A services route in a fictional hotel crosses a wall used for fire separation. The architectural drawing and the services model show different locations.",
+      "steps": [
+        "Bring the architecture, services and fire teams together around one coordinated detail.",
+        "Check how product and installation evidence will be traced before work is covered.",
+        "Keep approved changes and applicable test evidence tied to the same location and revision."
+      ]
+    },
+    "termIds": [
+      "ahj",
+      "scd-noc",
+      "ist",
+      "ir"
+    ],
+    "sourceIds": [
+      "fire-design",
+      "services",
+      "compliance"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "what-a-fire-strategy-coordinates-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What is compartmentation in plain language?",
+        "reveal": "It is the arrangement of construction that separates spaces to limit fire or smoke spread as part of the approved strategy.",
+        "sourceIds": [
+          "fire-design"
+        ]
+      },
+      {
+        "id": "what-a-fire-strategy-coordinates-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A services drawing adds a duct through a wall relied on for fire separation. What should happen next?",
+        "choices": [
+          {
+            "id": "install",
+            "text": "Install it and leave any question for the final inspection."
+          },
+          {
+            "id": "coordinate",
+            "text": "Coordinate and record the detail with the fire and services teams and plan inspection evidence."
+          },
+          {
+            "id": "remove",
+            "text": "Remove the wall from the architectural record."
+          }
+        ],
+        "correctChoiceId": "coordinate",
+        "reasoning": "The wall and crossing must be understood together in the applicable approved strategy. Then the detail and installation can be traced.",
+        "wrongChoiceFeedback": {
+          "install": "Waiting can hide the construction and leave the agreed detail unresolved.",
+          "remove": "Erasing the wall from one record creates an inconsistency and leaves the safety basis unclear."
+        },
+        "sourceIds": [
+          "fire-design",
+          "services",
+          "compliance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "three-questions-at-handover",
+    "title": "Three questions at handover",
+    "primaryTopicId": "sa-practical-completion-snagging",
+    "relatedTopicIds": [
+      "sa-scd-licensing-compliance",
+      "sa-certificate-of-compliance"
+    ],
+    "stageIds": [
+      6,
+      7
+    ],
+    "objective": "Separate handing over the work, confirming fire safety and getting permission to open.",
+    "explanation": [
+      {
+        "heading": "What does handover mean?",
+        "text": "Handover is when the project team prepares to pass the completed work and its records to the owner or operator. The signed contract sets out when the owner can take over the work. Fire safety has its own checks, and permission to let people use the building is a separate authority decision."
+      },
+      {
+        "heading": "Check that the records describe what was built",
+        "text": "Start with the approved drawing. If something changed during construction, find the written record of the change. Then match the approved materials, installation checks and test results to that part of the building and the right version of the drawing. This gives the reviewer a way to tell which work each test covers."
+      },
+      {
+        "heading": "Know what a snag list tells you",
+        "text": "A snag list records unfinished work or defects, such as a door that needs adjusting. Read it alongside the contract. For fire safety, look for the approved fire plan, records of any escape-route changes and tests showing how systems work together. The team can then check what the relevant authority needs before the building can open."
+      }
+    ],
+    "example": {
+      "title": "Fictional hotel handover",
+      "text": "A fictional hotel wants to open next week. The builder has a signed list of unfinished work, but a route to an exit changed during construction. The team still needs to confirm fire approval and find the smoke-control test record.",
+      "steps": [
+        "Ask the contract lead what the signed agreement requires for taking over the work.",
+        "Ask the architect and fire specialist to compare the escape route with the approved drawing and check how the change must be recorded.",
+        "Find the approved materials, installation checks and test results for the affected area."
+      ]
+    },
+    "termIds": [
+      "toc",
+      "scd-noc",
+      "bcc",
+      "ishar",
+      "ist",
+      "mar",
+      "ir"
+    ],
+    "sourceIds": [
+      "contract-handover",
+      "fire-testing",
+      "occupancy-records",
+      "compliance",
+      "templates"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "three-questions-at-handover-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What are the three questions at handover?",
+        "reveal": "What is due under the contract? What fire evidence and acceptance are in place? What evidence supports building completion and permission to occupy?",
+        "sourceIds": [
+          "contract-handover"
+        ]
+      },
+      {
+        "id": "three-questions-at-handover-scenario",
+        "revision": 2,
+        "type": "scenario",
+        "prompt": "What should the team do before saying the hotel is ready to open?",
+        "setup": "The hotel owner wants to welcome guests next week. The builder has a signed list of unfinished work. Open the three records below to see what has been checked and what is still missing.",
+        "choices": [
+          {
+            "id": "snags",
+            "text": "Treat the signed snag list as proof the hotel can open."
+          },
+          {
+            "id": "trace",
+            "text": "Check the contract, confirm fire approval and tests, and verify permission to open."
+          },
+          {
+            "id": "partial",
+            "text": "Open on the planned date while the team looks for the missing records."
+          }
+        ],
+        "correctChoiceId": "trace",
+        "reasoning": "Keep the opening on hold in this case. The signed list records unfinished work and defects. The team needs separate evidence for each of these three decisions.",
+        "checks": [
+          {
+            "title": "Contract handover",
+            "text": "Ask the contract lead to review the signed terms. Hold any recommendation that the project is ready for a Taking-Over Certificate while the fire evidence is unresolved. The signed contract determines whether the owner is entitled to take over the work."
+          },
+          {
+            "title": "Fire safety",
+            "text": "The architect and fire specialist should confirm the stamped fire plan and Saudi Civil Defence No Objection Certificate (NOC) status, then check how to record the changed escape route. The testing team needs records showing what the alarms and smoke-control systems should do and that they work together. Hold any Safety License readiness recommendation until these gaps are resolved."
+          },
+          {
+            "title": "Permission to open",
+            "text": "Check which authority decides whether guests can use the hotel. Match the approved materials, installation checks and test records to the affected work before recommending that the hotel is ready to admit guests."
+          }
+        ],
+        "wrongChoiceFeedback": {
+          "snags": "A signature confirms what the list records. The fire approval, escape-route change and smoke-control test are still open.",
+          "partial": "The planned date tells the team when the owner wants to open. The permission and test records still need to be checked."
+        },
+        "sourceIds": [
+          "compliance",
+          "contract-handover",
+          "fire-testing",
+          "occupancy-records",
+          "templates"
+        ],
+        "evidenceCards": [
+          {
+            "title": "Signed list of unfinished work",
+            "text": "The builder and site team signed the snag list, which records unfinished work and defects found during their visit. The contract lead still needs to check what the signed contract requires before the owner can take over."
+          },
+          {
+            "title": "Changed escape route",
+            "text": "A route guests would use to reach an exit differs from the approved drawing. The hotel file has no approved record of the change."
+          },
+          {
+            "title": "Fire approval and smoke-control tests",
+            "text": "The team has yet to confirm the stamped fire plan and clearance from Saudi Civil Defence. There is no test record showing that the alarms and smoke-control systems respond together as planned."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "what-technical-design-produces",
+    "title": "What Technical Design produces",
+    "primaryTopicId": "sa-deliverables-workstages",
+    "relatedTopicIds": [
+      "sa-plan-of-work",
+      "sa-construction-documentation"
+    ],
+    "stageIds": [
+      4
+    ],
+    "objective": "Read a coordinated stage issue and identify what its recipient may use it for.",
+    "explanation": [
+      {
+        "heading": "Read drawings, details and schedules together",
+        "text": "Technical Design develops the information needed for the intended issue. Read the plan, relevant section, detail, schedule and specification as a set. A drawing locating a ceiling access panel is only part of the answer. The service drawing tells you which equipment needs access, and the detail tells you how the panel fits the ceiling."
+      },
+      {
+        "heading": "Read the issue purpose before using the drawings",
+        "text": "Start with the cover, the approved status description, revision and sheet index. Check that architectural and specialist files carry the coordinated information and that open compliance or design gaps appear with an owner. A tender issue describes what bidders price. Permit and construction releases each need the checks and authorisation applicable to the agreed project route."
+      },
+      {
+        "heading": "Place the stage in the project programme",
+        "text": "Stage 4 is Technical Design in the suite’s Plan of Work. The procurement route, authority review and client gates influence which package is issued and when. Fast-track projects can run overlapping activities. Keep tender timing, approval and permission to build visible as distinct events."
+      }
+    ],
+    "example": {
+      "title": "A hotel ceiling package",
+      "text": "The technical drawings are coordinated for tender. A contractor asks whether to use the same set for installation because an equipment opening needs to be cast soon.",
+      "steps": [
+        "Check the issue status and associated transmittal.",
+        "Compare architect and services revisions for the opening.",
+        "Refer installation to the designated construction release and check applicable permissions."
+      ]
+    },
+    "termIds": [
+      "ifc",
+      "ahj"
+    ],
+    "sourceIds": [
+      "issue-packs",
+      "stages"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "what-technical-design-produces-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "Which three release purposes should you keep distinct?",
+        "reveal": "Tender, authority or permit review, and authorised construction. Check the actual status, scope and authorisation attached to the issue.",
+        "sourceIds": [
+          "issue-packs"
+        ]
+      },
+      {
+        "id": "what-technical-design-produces-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "The cover says “For tender.” Site wants to install from the drawing tomorrow. Which check matters first?",
+        "choices": [
+          {
+            "id": "stamp",
+            "text": "Use the drawing because every discipline is listed."
+          },
+          {
+            "id": "purpose",
+            "text": "Check the separately authorised construction issue, scope and relevant permissions."
+          },
+          {
+            "id": "rename",
+            "text": "Rename the tender file 'For construction' and file it."
+          }
+        ],
+        "correctChoiceId": "purpose",
+        "reasoning": "Coordination and authorisation answer different questions. Check the controlled construction issue, the approved scope and any permissions applicable to that package.",
+        "wrongChoiceFeedback": {
+          "stamp": "A complete drawing list records coordination. The release purpose still controls how it can be used.",
+          "rename": "A title change leaves the underlying approval and document-control record unresolved."
+        },
+        "sourceIds": [
+          "issue-packs",
+          "stages"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "recording-a-change-on-site",
+    "title": "Recording a change on site",
+    "primaryTopicId": "sa-construction-documentation",
+    "relatedTopicIds": [
+      "sa-site-supervision",
+      "sa-alterations-additions"
+    ],
+    "stageIds": [
+      5,
+      6
+    ],
+    "objective": "Follow the record of a site change from its cause to acceptance evidence.",
+    "explanation": [
+      {
+        "heading": "Record what changed and why",
+        "text": "Take a location and revision reference from the approved drawing, photograph or note what has been found and record the question for the designer. A Request for Information can clarify the design. If the answer changes the design or affects approvals, use the controlled change route appropriate to the project."
+      },
+      {
+        "heading": "Keep the new drawing and site evidence together",
+        "text": "Identify the previous revision, the proposed revision and who must review it. Check whether the change affects access, fire separation, structure, energy or a separate release. Where approval action is needed, trace it alongside the revision so the record shows what was accepted."
+      },
+      {
+        "heading": "Close the loop on the installed change",
+        "text": "Record the material and inspection evidence for the relevant area and match it to the approved intent. Test where applicable. Update the record information for handover. A photograph, instruction and test each establish different facts."
+      }
+    ],
+    "example": {
+      "title": "A lobby access panel moves",
+      "text": "A contractor wants to move a panel in a hotel lobby ceiling because a pipe conflicts with its opening. The ceiling work is about to be covered.",
+      "steps": [
+        "Log the conflict and check which drawings and equipment are affected.",
+        "Record the accepted revision and who checked access and any fire implications.",
+        "Inspect the installed position while it can still be seen and file the result against the revision."
+      ]
+    },
+    "termIds": [
+      "ifc",
+      "mar",
+      "ir"
+    ],
+    "sourceIds": [
+      "documentation",
+      "supervision",
+      "alterations",
+      "issue-packs"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "recording-a-change-on-site-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What connects an inspection record to an approved change?",
+        "reveal": "An area or item reference and the accepted drawing revision, with the relevant product or test evidence.",
+        "sourceIds": [
+          "documentation"
+        ]
+      },
+      {
+        "id": "recording-a-change-on-site-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A site chat says a relocated access panel is acceptable. The controlled drawing and inspection record still show the old location. What action fits?",
+        "choices": [
+          {
+            "id": "photo",
+            "text": "Use the chat as final proof of all approvals."
+          },
+          {
+            "id": "record",
+            "text": "Record the accepted change in the controlled set and link inspection evidence to it."
+          },
+          {
+            "id": "ignore",
+            "text": "Close the issue because the panel can be opened."
+          }
+        ],
+        "correctChoiceId": "record",
+        "reasoning": "Future reviewers need the authorised instruction and evidence of the installed condition, linked by location and revision.",
+        "wrongChoiceFeedback": {
+          "photo": "The chat can prompt a review. Its scope and authority need to be established.",
+          "ignore": "A working panel is one fact. It does not reconcile the approved and installed positions."
+        },
+        "sourceIds": [
+          "documentation",
+          "supervision",
+          "alterations",
+          "issue-packs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "who-takes-design-responsibility",
+    "title": "Who takes design responsibility?",
+    "primaryTopicId": "sa-procurement-strategy",
+    "relatedTopicIds": [
+      "sa-project-management"
+    ],
+    "stageIds": [
+      1,
+      4
+    ],
+    "objective": "Recognise how delivery models shape design coordination and responsibility.",
+    "explanation": [
+      {
+        "heading": "Start from the procurement question",
+        "text": "Procurement describes how the client appoints design and construction teams and buys the work. In a typical Design–Bid–Build example, the client commissions the design and separately appoints the builder. Some specialist design can still be allocated under the construction contract."
+      },
+      {
+        "heading": "Read the scope of the combined appointments",
+        "text": "In Design and Build, a contractor commonly coordinates design and construction against the employer’s requirements. Engineering, Procurement and Construction (EPC) commonly combines engineering, buying and construction, sometimes with specified performance responsibilities. Check the precise boundaries of the real agreement, including design already done, specialist work and retained client decisions."
+      },
+      {
+        "heading": "Place approvals in the programme",
+        "text": "Ask who coordinates each design decision, who supplies or signs the supporting evidence, and who can authorise procurement and construction packages. Early packages still need coordination and whatever permissions apply. The route name cannot tell you by itself who owns approval delays or a changed design obligation."
+      }
+    ],
+    "example": {
+      "title": "A fast-track hospitality package",
+      "text": "A fictional owner wants early plant orders. The employer’s requirements and authority evidence are still under discussion.",
+      "steps": [
+        "Compare where performance criteria, specialist design and approval coordination sit in the candidate routes.",
+        "Record the decisions and assumptions that affect the order date.",
+        "Confirm responsibility and release conditions in the project agreements."
+      ]
+    },
+    "termIds": [
+      "ahj",
+      "fidic"
+    ],
+    "sourceIds": [
+      "procurement",
+      "issue-packs"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "who-takes-design-responsibility-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What should you look at after learning the route name?",
+        "reveal": "Read the appointments, scope and signed terms to confirm responsibilities for design, interfaces, performance and approvals.",
+        "sourceIds": [
+          "procurement"
+        ]
+      },
+      {
+        "id": "who-takes-design-responsibility-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "The owner chooses Design and Build and assumes every permit risk transfers on that basis. What is the best response?",
+        "choices": [
+          {
+            "id": "transfer",
+            "text": "Accept that the route name settles all approval risk."
+          },
+          {
+            "id": "read",
+            "text": "Check the executed obligations, scope and confirmed approval pathway before assigning responsibilities."
+          },
+          {
+            "id": "date",
+            "text": "Use the tender date to allocate all design responsibility."
+          }
+        ],
+        "correctChoiceId": "read",
+        "reasoning": "Procurement describes a delivery model. The signed scope and applicable project pathway establish the actual responsibilities.",
+        "wrongChoiceFeedback": {
+          "transfer": "The label leaves retained duties, specialist roles and approval conditions unresolved.",
+          "date": "An issue date explains timing. It leaves scope and risk allocation unanswered."
+        },
+        "sourceIds": [
+          "procurement",
+          "issue-packs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "what-to-check-before-a-contract-notice",
+    "title": "What to check before a contract notice",
+    "primaryTopicId": "sa-tender-contract-administration",
+    "relatedTopicIds": [
+      "sa-cost-consultancy"
+    ],
+    "stageIds": [
+      5
+    ],
+    "objective": "Find the executed terms and evidence needed to assess a potential notice.",
+    "explanation": [
+      {
+        "heading": "Find the governing documents",
+        "text": "Start with the executed contract, including the form, edition, Particular Conditions and precedence of documents. FIDIC forms are used in some Saudi projects and can be amended. Similar project titles and earlier standard forms are weak evidence about how the real notice should be sent."
+      },
+      {
+        "heading": "Record the event before interpreting it",
+        "text": "Identify when the event happened, who issued the instruction, what work is affected and what the current programme and cost records show. Separate a field observation from an agreed change. Preserve dated instructions, correspondence, drawings and site records. Some changes also require design coordination or a verified authority amendment."
+      },
+      {
+        "heading": "Put the right people on the decision",
+        "text": "Bring the executed terms and chronology to the party responsible for contract administration. Confirm recipient, format and any deadline under the actual terms. Keep uncertain dates and scope visible for confirmation. The learner’s task is to find evidence, rather than determine entitlement or legal effect."
+      }
+    ],
+    "example": {
+      "title": "A revised slab opening",
+      "text": "A fictional project receives a revised opening and the contractor anticipates delay. The team has an older standard form saved, but the signed amendments are in a separate file.",
+      "steps": [
+        "Record the instruction, when it was received and the affected revision.",
+        "Locate the executed form, edition and Particular Conditions.",
+        "Gather programme and impact records for review by the contract lead."
+      ]
+    },
+    "termIds": [
+      "fidic",
+      "ifc"
+    ],
+    "sourceIds": [
+      "contract-notices",
+      "documentation"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "what-to-check-before-a-contract-notice-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What documents help you identify the correct notice route?",
+        "reveal": "The executed contract, the form and edition, Particular Conditions, plus the record of the event and its timing.",
+        "sourceIds": [
+          "contract-notices"
+        ]
+      },
+      {
+        "id": "what-to-check-before-a-contract-notice-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A colleague suggests copying a deadline from a standard form used on a previous job. What should the team do first?",
+        "choices": [
+          {
+            "id": "copy",
+            "text": "Copy the previous deadline and decide entitlement."
+          },
+          {
+            "id": "verify",
+            "text": "Confirm the executed terms and build a dated record of the event for the contract lead."
+          },
+          {
+            "id": "wait",
+            "text": "Wait for the final account to record the issue."
+          }
+        ],
+        "correctChoiceId": "verify",
+        "reasoning": "The executed terms govern the actual notice route. Dated evidence gives the contract lead a basis for reviewing the event.",
+        "wrongChoiceFeedback": {
+          "copy": "The earlier form may have a different edition or amendments and provides no reliable deadline for this project.",
+          "wait": "Waiting loses contemporaneous evidence and may affect the applicable notice process."
+        },
+        "sourceIds": [
+          "contract-notices",
+          "documentation"
+        ]
+      }
+    ]
+  }
+]

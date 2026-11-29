@@ -101,6 +101,8 @@ Volume identities follow the Saudi Building Code National Committee (SBCNC, ال
 
 If you tell me the city, the authority, the occupancy, and the code edition on the permit, I will use that edition rather than assuming 2024.
 
+Source: [Saudi Building Code catalog](https://www.sbc.gov.sa/En/Pages/default.aspx), checked 2026-11-07. This code-family map takes precedence over conflicting legacy labels in sub-skills. Verify the adopted edition and exact provisions before using any clause or threshold.
+
 ### 1.4 Desert climate detailing (recurring failure modes)
 - **Sand/dust ingress**: façade joints, door thresholds, louvres, intake locations, maintenance access.
 - **Thermal movement**: long-span cladding, expansion joints, sealant selection, differential movement between structure/façade.
@@ -108,8 +110,8 @@ If you tell me the city, the authority, the occupancy, and the code edition on t
 
 Practical approach: specify for maintainability and long-term performance, not just compliance.
 
-### 1.5 Sustainability (Mostadam + SBC 601)
-- Use **Mostadam** as the project rating framework (where required by client/authority) and align the envelope/energy strategy with **SBC 601**.
+### 1.5 Sustainability (Mostadam and the applicable SBC energy code)
+- Use **Mostadam** as the project rating framework (where required by client/authority) and align the envelope and energy strategy with the applicable **SBC 601 / SBC 602** provisions.
 - Lock in early decisions: massing/orientation, glazing ratios, shading strategy, envelope U-values, and commissioning approach.
 
 ### 1.6 Floor-to-floor heights (C.1 — indicative vs SBC minimum)
@@ -119,7 +121,7 @@ Practical approach: specify for maintainability and long-term performance, not j
 | Hospitality guestroom | 3.2–3.6 | MEP plenum depth critical |
 | Residential tower | 3.0–3.3 | Balcony slab impact on FAR |
 | Retail / mall | 5.5–8.0 (atrium higher) | Smoke stratification with fire engineer |
-| Podium parking | 3.6–4.0 | Ramp gradients **SBC 201** Chapter 11 |
+| Podium parking | 3.6–4.0 | Ramp gradients: verify applicable SBC 201 and planning requirements |
 
 ### 1.7 Development intensity (C.2)
 - **FAR**, **site coverage**, and **height envelope** from organizational survey / masterplan — not building code alone.
@@ -143,7 +145,7 @@ Practical approach: specify for maintainability and long-term performance, not j
 | Existing / historical | SBC 901 / SBC 902 | `sa-alterations-additions`, `sa-heritage-conservation` |
 
 ### 1.10 Means of escape quick numbers (C.5 — proxy only)
-- Travel distance, exit width, corridor width: **verify against the stamped fire strategy**, **SBC 201** Chapter 10, and the current edition.
+- Travel distance, exit width and corridor width: verify the applicable means-of-egress provisions of the adopted SBC 201 edition and the stamped fire strategy.
 - Calculator proxy: `egress_1004_7`, `occupancy_load` via `sa-architect-calculator`.
 - Never certify MOE from quick reference alone.
 
@@ -160,7 +162,7 @@ Practical approach: specify for maintainability and long-term performance, not j
 - Mixed-use: apply most stringent occupancy per floor.
 
 ### 1.14 Environmental performance (C.9)
-- **SBC 601**: U-value, SHGC, air leakage; **Mostadam** credits where mandated.
+- **SBC 601 / SBC 602**, as applicable: U-value, SHGC and air leakage. Track **Mostadam** credits where the project requires them separately.
 - Desert envelope: dust, thermal movement (`sa-building-envelope`).
 
 ### 1.15 Design culture quick reference (C.10)
@@ -254,7 +256,7 @@ START
 ├─ Site governance, zoning/land-use constraints, plot compliance, or authority masterplan controls?
 │   └─► [sa-spatial-planning]
 │
-├─ Accessibility design, inclusive circulation, lifts/ramps, or SBC 201 Chapter 11 compliance?
+├─ Accessibility design, inclusive circulation, lifts/ramps, or SBC accessibility requirements?
 │   └─► [sa-accessibility-design]
 │
 ├─ Building typology strategy (residential, mixed-use, office, hospitality, giga-project archetypes)?
@@ -386,6 +388,5 @@ Supported `calc_type` values:
 - `u_value_from_layers`
 - `delta_t_check`
 - `layout_sort`
-- `occupancy_load` (SBC 201 proxy)
+- `occupancy_load` (user-supplied factor; not code verification)
 - `far_check` (plot intensity)
-

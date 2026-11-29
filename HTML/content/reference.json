@@ -1,0 +1,758 @@
+{
+  "sources": [
+    {
+      "id": "briefing",
+      "title": "Building programming",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1–3",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Map rooms and circulation in a schedule of accommodation. Test the public and service flows against the client brief, site context and project constraints.",
+      "inputPath": "subskills/sa-building-programming/sa-building-programming.md",
+      "inputSha256": "761c25c8644f3e83f47cd6d70a58f29dfabd65c03666eae09dd095891ba3812a"
+    },
+    {
+      "id": "stages",
+      "title": "Saudi Plan of Work",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 2 and 4",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "RIBA stages 0–7 organise roles and deliverables. Saudi approvals and procurement releases sit alongside the stages and can overlap.",
+      "inputPath": "subskills/sa-plan-of-work/sa-plan-of-work.md",
+      "inputSha256": "79e5482e826b9b72aba2a8ab801fb33b5e28465c6e222e7d0ab1c3fe3e458049"
+    },
+    {
+      "id": "issue-packs",
+      "title": "Deliverables by workstage",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 0, 2 and 3",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "A coordinated technical issue needs a revision, an agreed purpose, a complete drawing index and tracked compliance gaps. The project controls separate releases.",
+      "inputPath": "subskills/sa-deliverables-workstages/sa-deliverables-workstages.md",
+      "inputSha256": "976eed1bde2e6a7c91f807ad8d53fd944a55c9ef1bc1c5f9cd962e5503695c81"
+    },
+    {
+      "id": "contract-handover",
+      "title": "Practical completion and snagging",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1–3",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Distinguish contract documentation, outstanding work and operational evidence. Review taking-over against the signed contract.",
+      "inputPath": "subskills/sa-practical-completion-snagging/sa-practical-completion-snagging.md",
+      "inputSha256": "a8ab20c76a969b6d75f7bda32b885c2243b255d6a950929fef57bbd577363643"
+    },
+    {
+      "id": "fire-testing",
+      "title": "SCD licensing and closeout",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 2–4",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Trace stamped fire strategy and NOC status, installation and change records, cause-and-effect logic and integrated testing through the verified pathway.",
+      "inputPath": "subskills/sa-scd-licensing-compliance/sa-scd-licensing-compliance.md",
+      "inputSha256": "97f0ec81f9469ac7c6aae83e8fc76d7ca69261d039c74bfa4a7a9a5e08d39941"
+    },
+    {
+      "id": "occupancy-records",
+      "title": "Building completion and occupancy records",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 2–4",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Compare approved and installed works, close evidence gaps and verify the actual completion and occupation pathway with the applicable authority.",
+      "inputPath": "subskills/sa-certificate-of-compliance/sa-certificate-of-compliance.md",
+      "inputSha256": "b53f65f2a4e60dab357d955c81c4e91629b9d7ed02d6d4ef62b179b560878627"
+    },
+    {
+      "id": "compliance",
+      "title": "Saudi suite compliance rules",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "KSA domain pack, rules 1, 2 and 4",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Treat the authority, occupancy and evidence status as essential context. Open fire and evidence issues prevent a readiness recommendation.",
+      "inputPath": "references/compliance.md",
+      "inputSha256": "ed61ed4818b8ee18e68f7e2d7bee2fd98e3cedada4aa226e07df746ba9995720"
+    },
+    {
+      "id": "terms",
+      "title": "Saudi architecture glossary",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "AHJ, SCD, NOC, Is’har, SBC601, SBC602, MAR, IR and TOC entries",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Working definitions and acronyms used by the Saudi Architect skill. Project meanings and adoption must be confirmed where relevant.",
+      "inputPath": "references/domain_terms.json",
+      "inputSha256": "8bf358ed86753a8562c327271ef7e9965383cae43e3e75e874ae5a805a9c1e45"
+    },
+    {
+      "id": "templates",
+      "title": "Saudi deliverables catalogue",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Index and templates T-03, T-07, T-09, T-11, T-13, T-14, T-19 and T-24",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "The catalogue describes example documents for design coordination, project decisions and traceable closeout.",
+      "inputPath": "references/templates/deliverables.md",
+      "inputSha256": "9c22d0e2fa5958ccd4403c31b990030b819af5b2861db5c5907cdb9d474a58e7"
+    },
+    {
+      "id": "code-map",
+      "title": "Saudi Architect master quick reference",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1.1–1.5 and 1.16",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "The suite’s orientation to Saudi stages, authority interfaces, Saudi Building Code families, climate, energy and completion evidence.",
+      "inputPath": "SKILL.md",
+      "inputSha256": "a2db28ccf1b5e6ebfff5606cf4468f003572a2ed2c3daa3852fa267627eaccbd",
+      "officialUrl": "https://sbc.gov.sa/en/bc/pages/buildingcode/BC.aspx?year=2024"
+    },
+    {
+      "id": "concept",
+      "title": "Saudi concept design",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1–2",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Compare massing and layout against place, climate, privacy, access and early authority coordination.",
+      "inputPath": "subskills/sa-concept-design/sa-concept-design.md",
+      "inputSha256": "63a30fea8abee5bb5859dc12105c908fd7fb6def2896d71b760aabf0a4acedc6"
+    },
+    {
+      "id": "permits",
+      "title": "Saudi authority submissions",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 2–4",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Confirm whether the municipal or special-authority route applies. Identify the portal, roles, evidence and fire-review interface through the applicable project pathway.",
+      "inputPath": "subskills/sa-op-submission-strategy/sa-op-submission-strategy.md",
+      "inputSha256": "693fcbb3296d00aea62b41b54322df34d7f79520d5ecc3cb6764490ebc5aeedf"
+    },
+    {
+      "id": "code-basis",
+      "title": "Building codes and authority compliance",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 2–4",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Establish project location, use, building type, stage and the adopted code basis before drawing a detailed compliance conclusion.",
+      "inputPath": "subskills/sa-building-codes/sa-building-codes.md",
+      "inputSha256": "8dc6b2ffc97ea8f27a4cd36cbe723e34755fdbba453acd5ad164c20219099b17"
+    },
+    {
+      "id": "fit-out",
+      "title": "Minor works and change of use",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1–3",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Compare the approved existing use and layout with the proposed use. Consider changes to fire safety, building services, structure and accessibility.",
+      "inputPath": "subskills/sa-minor-works/sa-minor-works.md",
+      "inputSha256": "d9dddac5751c047e58fd5aa13d301f735b25624e1ac5c931c0bdfd7c0e17a25b"
+    },
+    {
+      "id": "alterations",
+      "title": "Alterations and additions",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1–3",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Review existing records and the implications of changes to the building and approvals through the actual authority.",
+      "inputPath": "subskills/sa-alterations-additions/sa-alterations-additions.md",
+      "inputSha256": "48ece817892170dc93fb1dda7ace2ec87ab61dae068b74c7e2cdf8259bdc7017"
+    },
+    {
+      "id": "envelope",
+      "title": "Building envelope",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1–3",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Coordinate heat, sand and dust, thermal movement, water and coastal corrosion at the interfaces of the façade system.",
+      "inputPath": "subskills/sa-building-envelope/sa-building-envelope.md",
+      "inputSha256": "84a698364b495304352c0f9ff831f274234bfb8dd2016e289e55cc37d9fddbe4"
+    },
+    {
+      "id": "materials",
+      "title": "Material selection",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1–4",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Select an assembly for the actual exposure, trace evidence about intended performance and consider installation and maintenance.",
+      "inputPath": "subskills/sa-material-selection/sa-material-selection.md",
+      "inputSha256": "b3803f0d68db2b1dea6a4eed73f6454e83807773f7cfc4fc95715558e5cc38f3"
+    },
+    {
+      "id": "sustainability",
+      "title": "Saudi Building Code energy evidence and Mostadam",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1–3",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Identify the energy code part that applies to the project and track its evidence separately from the registered Mostadam rating requirements. Coordinate design changes and keep their supporting records.",
+      "inputPath": "subskills/sa-building-sustainability/sa-building-sustainability.md",
+      "inputSha256": "b390edeed858834503f0a75b22da3a62ab9a7f471523a690259dccbe54a9fde7"
+    },
+    {
+      "id": "fire-design",
+      "title": "Fire and Life Safety",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1–4",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Fire planning connects escape, passive separation and service systems to the project basis, drawings and review evidence.",
+      "inputPath": "subskills/sa-fire-life-safety/sa-fire-life-safety.md",
+      "inputSha256": "e148713276106da797d6da8713ed52afc5f98d9795951dec51f75c3ebc72ebf7"
+    },
+    {
+      "id": "services",
+      "title": "Building services coordination",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1–2",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Coordinate routes, shafts, intakes and plant space with access, façade and life-safety considerations.",
+      "inputPath": "subskills/sa-building-services/sa-building-services.md",
+      "inputSha256": "763225188855d7560d0043874db38bc7a4b05a3a9c1305bfaa2384f99864fe04"
+    },
+    {
+      "id": "documentation",
+      "title": "Construction Documentation",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 2–3",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Coordinate details and issue controlled revisions so the site and authority can trace the change.",
+      "inputPath": "subskills/sa-construction-documentation/sa-construction-documentation.md",
+      "inputSha256": "8784b59208ce67412daa8f318cbacf440e87ee8aa4fa2cc768f19430f03ac52e"
+    },
+    {
+      "id": "supervision",
+      "title": "Site supervision",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1–3",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Track what was installed, inspected and accepted. Ask for the approved information and inspection evidence appropriate to the work.",
+      "inputPath": "subskills/sa-site-supervision/sa-site-supervision.md",
+      "inputSha256": "dbf1149a94701b78286ddfa902c08171dc4a1893a294e4f8dd7c481bca83baf8"
+    },
+    {
+      "id": "procurement",
+      "title": "Procurement strategy",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 2–4",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Compare delivery models and their coordination and interface risks. Verify design, approval and programme obligations in the actual agreements.",
+      "inputPath": "subskills/sa-procurement-strategy/sa-procurement-strategy.md",
+      "inputSha256": "5d4d2c8f914064b36ef7b4ea564aa723be9edc294c376203a392c984269e36ba"
+    },
+    {
+      "id": "contract-notices",
+      "title": "Tender and Contract Administration",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1–3",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Confirm the executed form, edition and Particular Conditions before applying notice or change obligations to actual project facts.",
+      "inputPath": "subskills/sa-tender-contract-administration/sa-tender-contract-administration.md",
+      "inputSha256": "1b011f088d10f18f3e9798d2946ff746a915af6d7e4fa76afef232ebf9e7322a"
+    },
+    {
+      "id": "consents",
+      "title": "Consent scheduling",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Skill reference",
+      "section": "Sections 1–2",
+      "scope": "Saudi architecture learning reference",
+      "jurisdiction": "Saudi Arabia, subject to project authority and scope",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Track approvals as dependencies, with clear owners and evidence. Review the programme against the verified authority pathway.",
+      "inputPath": "subskills/sa-consent-scheduling/sa-consent-scheduling.md",
+      "inputSha256": "1806fecff3c9938a1240cf76a4f1839e3476b87bea814d4f23cee6d581b346f9"
+    }
+  ],
+  "terms": [
+    {
+      "id": "soa",
+      "title": "Schedule of Accommodation",
+      "aliases": [
+        "SOA",
+        "room schedule"
+      ],
+      "explanation": "A list of required spaces, their intended use and the room needs the design must accommodate.",
+      "sourceIds": [
+        "briefing"
+      ]
+    },
+    {
+      "id": "ahj",
+      "title": "Authority Having Jurisdiction",
+      "aliases": [
+        "AHJ",
+        "reviewing authority"
+      ],
+      "explanation": "The body with authority over the specific decision. Confirm it for the site, scope and approval involved.",
+      "sourceIds": [
+        "terms",
+        "compliance"
+      ]
+    },
+    {
+      "id": "baladiya",
+      "title": "Baladiya",
+      "aliases": [
+        "municipality",
+        "البلدية"
+      ],
+      "explanation": "Municipality. Confirm the local authority and applicable submission channel for the project.",
+      "sourceIds": [
+        "terms",
+        "code-map"
+      ]
+    },
+    {
+      "id": "sbps",
+      "title": "Saudi Building Permit System",
+      "aliases": [
+        "SBPS",
+        "building permit portal"
+      ],
+      "explanation": "Permit-system terminology used by the Saudi skill. Confirm the actual portal and filing process for the confirmed authority.",
+      "sourceIds": [
+        "terms",
+        "code-map"
+      ]
+    },
+    {
+      "id": "scd-noc",
+      "title": "Saudi Civil Defence and No Objection Certificate",
+      "aliases": [
+        "SCD",
+        "SCD NOC",
+        "Saudi Civil Defence",
+        "الدفاع المدني",
+        "NOC",
+        "fire approval"
+      ],
+      "explanation": "Saudi Civil Defence (SCD) is the fire authority discussed in the suite. A No Objection Certificate (NOC) is an authority clearance whose scope and status must be checked.",
+      "sourceIds": [
+        "terms"
+      ]
+    },
+    {
+      "id": "ist",
+      "title": "Integrated Systems Testing",
+      "aliases": [
+        "IST",
+        "smoke-control test",
+        "cause and effect"
+      ],
+      "explanation": "Testing how systems respond together. A cause-and-effect record sets out which systems should react to each event.",
+      "sourceIds": [
+        "terms",
+        "fire-testing"
+      ]
+    },
+    {
+      "id": "ishar",
+      "title": "Is’har",
+      "aliases": [
+        "Is'har",
+        "Ishar",
+        "occupation",
+        "occupancy certificate"
+      ],
+      "explanation": "An occupation-certificate term used in the Saudi skill. Confirm names, evidence and approval status with the actual authority.",
+      "sourceIds": [
+        "terms",
+        "occupancy-records"
+      ]
+    },
+    {
+      "id": "toc",
+      "title": "Taking-Over Certificate",
+      "aliases": [
+        "TOC",
+        "taking over",
+        "practical completion"
+      ],
+      "explanation": "A contract milestone document. Its triggers and effect depend on the executed contract.",
+      "sourceIds": [
+        "terms",
+        "contract-handover"
+      ]
+    },
+    {
+      "id": "bcc",
+      "title": "Building Completion Certificate",
+      "aliases": [
+        "BCC",
+        "completion"
+      ],
+      "explanation": "A completion document discussed in the suite. Check the applicable completion and occupancy process with the project authority.",
+      "sourceIds": [
+        "terms",
+        "occupancy-records"
+      ]
+    },
+    {
+      "id": "mar",
+      "title": "Material Approval Request",
+      "aliases": [
+        "MAR",
+        "submittal"
+      ],
+      "explanation": "A product or system submittal in the evidence chain. Bid, submission, approval and installed condition are separate facts.",
+      "sourceIds": [
+        "terms",
+        "templates"
+      ]
+    },
+    {
+      "id": "ir",
+      "title": "Inspection Request",
+      "aliases": [
+        "IR",
+        "inspection"
+      ],
+      "explanation": "A request or record used to trace examination of an installed item or area to the relevant revision.",
+      "sourceIds": [
+        "terms",
+        "templates"
+      ]
+    },
+    {
+      "id": "sbc-601",
+      "title": "SBC 601",
+      "aliases": [
+        "SBC601",
+        "Saudi Building Code",
+        "energy conservation"
+      ],
+      "explanation": "The nonresidential energy volume in the Saudi Building Code catalogue. Confirm the applicable code part, adopted edition and project pathway before making a compliance assessment.",
+      "sourceIds": [
+        "terms",
+        "code-map"
+      ]
+    },
+    {
+      "id": "sbc-602",
+      "title": "SBC 602",
+      "aliases": [
+        "SBC602",
+        "residential energy"
+      ],
+      "explanation": "The residential energy volume in the Saudi Building Code catalogue. Check whether the building falls within its scope and confirm the adopted edition.",
+      "sourceIds": [
+        "terms",
+        "code-map"
+      ]
+    },
+    {
+      "id": "mostadam",
+      "title": "Mostadam",
+      "aliases": [
+        "green building rating",
+        "مستدام"
+      ],
+      "explanation": "Saudi green building rating framework. Verify the registered scheme and project or authority conditions.",
+      "sourceIds": [
+        "terms",
+        "code-map"
+      ]
+    },
+    {
+      "id": "ifc",
+      "title": "Issued for construction",
+      "aliases": [
+        "IFC",
+        "construction issue"
+      ],
+      "explanation": "A package specifically authorised for the intended site use under the project’s release controls.",
+      "sourceIds": [
+        "terms",
+        "issue-packs"
+      ]
+    },
+    {
+      "id": "fidic",
+      "title": "FIDIC contract forms",
+      "aliases": [
+        "FIDIC",
+        "particular conditions"
+      ],
+      "explanation": "Standard contract forms used in some Saudi projects. The executed edition and amendments determine the actual obligations.",
+      "sourceIds": [
+        "terms"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "brief-schedule",
+      "title": "Schedule of Accommodation",
+      "purpose": "Set out what spaces the project needs and how they should relate.",
+      "typicalOwner": "Client and architect",
+      "stageIds": [
+        1
+      ],
+      "evidenceLinks": [
+        "design-report"
+      ],
+      "sourceIds": [
+        "briefing"
+      ],
+      "templateIds": []
+    },
+    {
+      "id": "programme",
+      "title": "Consent programme brief",
+      "purpose": "Describe when the team needs approval decisions and the evidence behind them.",
+      "typicalOwner": "Project manager or authority lead",
+      "stageIds": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "evidenceLinks": [
+        "design-report"
+      ],
+      "sourceIds": [
+        "templates",
+        "stages"
+      ],
+      "templateIds": [
+        "T-11"
+      ]
+    },
+    {
+      "id": "design-report",
+      "title": "Stage design report",
+      "purpose": "Summarise the design, its open issues and the purpose of the issue.",
+      "typicalOwner": "Lead consultant",
+      "stageIds": [
+        2,
+        3,
+        4
+      ],
+      "evidenceLinks": [
+        "fire-summary",
+        "energy-narrative"
+      ],
+      "sourceIds": [
+        "issue-packs",
+        "templates"
+      ],
+      "templateIds": [
+        "T-19"
+      ]
+    },
+    {
+      "id": "fire-summary",
+      "title": "Fire strategy summary",
+      "purpose": "Record how the design coordinates escape, separation and fire systems and its review basis.",
+      "typicalOwner": "Fire specialist with the design team",
+      "stageIds": [
+        2,
+        4,
+        6
+      ],
+      "evidenceLinks": [
+        "inspection",
+        "closeout"
+      ],
+      "sourceIds": [
+        "fire-testing",
+        "templates"
+      ],
+      "templateIds": [
+        "T-07"
+      ]
+    },
+    {
+      "id": "energy-narrative",
+      "title": "Mostadam and energy narrative",
+      "purpose": "Log the energy design and evidence supporting the applicable rating and code criteria.",
+      "typicalOwner": "Sustainability lead with the design team",
+      "stageIds": [
+        3,
+        4
+      ],
+      "evidenceLinks": [
+        "material-request"
+      ],
+      "sourceIds": [
+        "code-map",
+        "templates"
+      ],
+      "templateIds": [
+        "T-09"
+      ]
+    },
+    {
+      "id": "material-request",
+      "title": "Material Approval Request",
+      "purpose": "Link proposed material or system evidence to the applicable specification and assembly.",
+      "typicalOwner": "Contractor and reviewing consultant as appointed",
+      "stageIds": [
+        4,
+        5,
+        6
+      ],
+      "evidenceLinks": [
+        "inspection"
+      ],
+      "sourceIds": [
+        "templates",
+        "terms"
+      ],
+      "templateIds": [
+        "T-13"
+      ]
+    },
+    {
+      "id": "inspection",
+      "title": "Site inspection record",
+      "purpose": "Identify the work inspected and the information and evidence used.",
+      "typicalOwner": "Supervision consultant or other appointed reviewer",
+      "stageIds": [
+        5,
+        6
+      ],
+      "evidenceLinks": [
+        "material-request",
+        "closeout"
+      ],
+      "sourceIds": [
+        "templates",
+        "terms"
+      ],
+      "templateIds": [
+        "T-14"
+      ]
+    },
+    {
+      "id": "punch-list",
+      "title": "Handover punch-list",
+      "purpose": "Record outstanding work, ownership and evidence of closure.",
+      "typicalOwner": "Contract or handover team",
+      "stageIds": [
+        6,
+        7
+      ],
+      "evidenceLinks": [
+        "closeout"
+      ],
+      "sourceIds": [
+        "contract-handover",
+        "templates"
+      ],
+      "templateIds": [
+        "T-03"
+      ]
+    },
+    {
+      "id": "closeout",
+      "title": "Completion and occupancy evidence index",
+      "purpose": "Find approved revisions, installed work records and acceptance evidence.",
+      "typicalOwner": "Project closeout lead",
+      "stageIds": [
+        6
+      ],
+      "evidenceLinks": [
+        "punch-list",
+        "fire-summary",
+        "inspection"
+      ],
+      "sourceIds": [
+        "occupancy-records",
+        "templates"
+      ],
+      "templateIds": [
+        "T-24"
+      ]
+    }
+  ]
+}

@@ -307,11 +307,9 @@ This statement summarizes the **intended** compliance basis at [stage]. Final co
 
 **Project:** [ ] · **Target BP date:** [ ] · **Target TOC:** [ ]
 
-### Critical path (authority-led)
+### Critical path (project-specific)
 
-```text
-[Krooki / land] → [Concept SCD] → [SBPS OP/prelim] → [DD freeze] → [Full BP] → [Construction] → [SCD final / Safety License] → [BCC / Is’har] → [TOC]
-```
+Record the confirmed AHJ, submission platform, required approvals and dependencies in the milestone table. Establish work-package and occupancy release prerequisites from actual approval conditions; do not assume a universal Concept SCD / OP sequence. Track contractual TOC separately from statutory completion, fire and occupancy approvals.
 
 ### Milestone table
 
@@ -490,7 +488,7 @@ This statement summarizes the **intended** compliance basis at [stage]. Final co
 ### Coordination risks
 
 - [ ] Structural deflection limits for brittle cladding  
-- [ ] Fire-rated façade interfaces per SBC 801  
+- [ ] Fire-rated façade interfaces per SBC 801
 - [ ] Mock-up / FM approval required before bulk production
 
 ### Assumptions

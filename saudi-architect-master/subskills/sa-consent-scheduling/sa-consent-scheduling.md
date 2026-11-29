@@ -23,20 +23,20 @@ disable-model-invocation: true
 # KSA Approvals Scheduling & Programme Protection
 
 ## 1. Regulatory Governance & Critical Path
-In the Saudi context, the 'Critical Path' is almost always dictated by the **SBC 801 (Fire Protection)** review cycle and the **Saudi Civil Defence (SCD)** NOC.
+Identify the project's actual critical path, including fire review under applicable **SBC 201 / SBC 801** provisions and the **Saudi Civil Defence (SCD)** pathway where relevant.
 - **Authority Jurisdiction:** Identify if the project falls under a Municipality (Riyadh, Jeddah, DMA) or a Special Entity (NEOM, Red Sea Global, Diriyah, Royal Commission). Special entities often have accelerated but more technically demanding internal 'Building Departments'.
-- **The SBPS Portal:** All submissions must now align with the centralized Saudi Building Permit System. 
-- **Sequential Dependencies:** Structural permits cannot typically be finalized without preliminary architectural approval and SCD conceptual "In-Principle" clearance.
+- **Submission platform:** Confirm the portal and responsible body with the AHJ; do not assume every special-authority submission uses SBPS.
+- **Sequential Dependencies:** Record verified dependencies and approval conditions. Do not assume a universal SCD conceptual clearance prerequisite for every structural permit.
 
 ## 2. Strategic scheduling (programme protection)
-To avoid the common "Riyadh Bottleneck," we utilize a tiered submission gate strategy:
-- **Phase 1: Concept/Schematic Approval:** Securing the 'Preliminary Design Approval' to freeze massing and site utilization.
-- **Phase 2: Technical Coordination:** Concurrent submission for **SBC 601 (Energy)** and **Mostadam** (Sustainability) credits to ensure the façade and MEP systems are locked before Tender.
-- **Phase 3: The 'Permit to Construct' (PtC):** Final integration of Civil, the structural volumes (SBC 301-312), SBC 201, and fire protection (SBC 801). 
+Use the following planning headings, subject to the confirmed project pathway:
+- **Concept/Schematic:** Record required design reviews and the client massing freeze; verify whether preliminary authority approval applies.
+- **Technical Coordination:** Coordinate the applicable SBC 601 / SBC 602 energy provisions and any mandated Mostadam evidence; schedule submissions and tender maturity according to procurement.
+- **Construction release:** Verify building permit scope and any separately required PtC or activity clearance. Coordinate general building (SBC 201), applicable structural parts, and fire (SBC 801) evidence. An issued permit does not automatically release crane erection or utility works.
 - **Long-Lead Items:** Early identification of equipment requiring **SASO** certification (elevators, switchgear, fire pumps) to prevent Handover/Occupancy Certificate delays.
 
 ## 3. Mitigating Typical Saudi Project Bottlenecks
-- **Fire Strategy Fragmentation:** Late changes to compartmentation or smoke management logic under **SBC 801** can trigger a full resubmission. We mandate a "Fire & Life Safety" workshop at 30% Design Development.
+- **Fire Strategy Fragmentation:** Review compartmentation and smoke-management changes with the fire consultant against the approved strategy and applicable SBC 201 / SBC 801 provisions; confirm amendment requirements. Schedule coordination before affected design/procurement freezes rather than prescribing a universal percentage.
 - **Data Mismatch:** Inconsistency between the Architectural IFC set and the MEP/SCD narratives is the #1 cause for rejection in the Baladiya portal.
 - **The "Last Mile" Handover:** Failure to maintain the **'Golden Thread'** of documentation leads to delays in the Final Occupancy Certificate and utility connections (SEC/NWC).
 

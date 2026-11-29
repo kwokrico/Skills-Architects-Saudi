@@ -1,0 +1,399 @@
+{
+  "groups": [
+    {
+      "id": "design",
+      "title": "Architecture basics and design"
+    },
+    {
+      "id": "permits",
+      "title": "Land, permits and existing buildings"
+    },
+    {
+      "id": "systems",
+      "title": "Building systems, climate and accessibility"
+    },
+    {
+      "id": "fire",
+      "title": "Fire safety, completion and occupancy"
+    },
+    {
+      "id": "delivery",
+      "title": "Project stages, documentation and construction"
+    },
+    {
+      "id": "practice",
+      "title": "Procurement, contracts and practice"
+    }
+  ],
+  "topics": [
+    {
+      "id": "sa-architect-foundations",
+      "groupId": "design",
+      "title": "Architect Foundations",
+      "question": "What does an architect do across a project?"
+    },
+    {
+      "id": "sa-design-theory",
+      "groupId": "design",
+      "title": "Design Theory",
+      "question": "How do you explain the idea behind a design?"
+    },
+    {
+      "id": "sa-building-programming",
+      "groupId": "design",
+      "title": "Building Programming",
+      "question": "What spaces does the building need?"
+    },
+    {
+      "id": "sa-building-typology",
+      "groupId": "design",
+      "title": "Building Typology",
+      "question": "How does the building’s use shape the design?"
+    },
+    {
+      "id": "sa-concept-design",
+      "groupId": "design",
+      "title": "Concept Design",
+      "question": "How do site and climate shape the first design?"
+    },
+    {
+      "id": "sa-spatial-planning",
+      "groupId": "permits",
+      "title": "Spatial Planning",
+      "question": "What can be built on this plot?"
+    },
+    {
+      "id": "sa-lease-compliance",
+      "groupId": "permits",
+      "title": "Lease Compliance",
+      "question": "What does the land agreement require?"
+    },
+    {
+      "id": "sa-building-codes",
+      "groupId": "permits",
+      "title": "Building Codes",
+      "question": "How do you establish the code basis?"
+    },
+    {
+      "id": "sa-op-submission-strategy",
+      "groupId": "permits",
+      "title": "Authority Submissions and Permitting",
+      "question": "Who reviews the project and what do they need?"
+    },
+    {
+      "id": "sa-consent-scheduling",
+      "groupId": "permits",
+      "title": "Consent Scheduling",
+      "question": "Which approvals affect the programme?",
+      "readingSourceId": "consents"
+    },
+    {
+      "id": "sa-minor-works",
+      "groupId": "permits",
+      "title": "Minor Works",
+      "question": "When might a fit-out need authority review?"
+    },
+    {
+      "id": "sa-alterations-additions",
+      "groupId": "permits",
+      "title": "Alterations and Additions",
+      "question": "How does a change affect the existing building?"
+    },
+    {
+      "id": "sa-unauthorised-building-works",
+      "groupId": "permits",
+      "title": "Unauthorised Building Works",
+      "question": "What should you check when work differs from approved records?"
+    },
+    {
+      "id": "sa-heritage-conservation",
+      "groupId": "permits",
+      "title": "Heritage Conservation",
+      "question": "How can new work respect a protected place?"
+    },
+    {
+      "id": "sa-accessibility-design",
+      "groupId": "systems",
+      "title": "Accessibility Design",
+      "question": "How do people make a continuous accessible journey?"
+    },
+    {
+      "id": "sa-building-sustainability",
+      "groupId": "systems",
+      "title": "Building Sustainability",
+      "question": "What evidence supports energy performance and Mostadam?"
+    },
+    {
+      "id": "sa-building-envelope",
+      "groupId": "systems",
+      "title": "Building Envelope",
+      "question": "How does the façade handle Saudi climates?"
+    },
+    {
+      "id": "sa-building-services",
+      "groupId": "systems",
+      "title": "Building Services",
+      "question": "Where do structure, services and architecture meet?"
+    },
+    {
+      "id": "sa-structural-systems",
+      "groupId": "systems",
+      "title": "Structural Systems",
+      "question": "How does the structure change the plan?"
+    },
+    {
+      "id": "sa-acoustic-design",
+      "groupId": "systems",
+      "title": "Acoustic Design",
+      "question": "How can you control noise between spaces?"
+    },
+    {
+      "id": "sa-daylighting-design",
+      "groupId": "systems",
+      "title": "Daylighting Design",
+      "question": "How do you admit daylight while controlling glare?"
+    },
+    {
+      "id": "sa-material-selection",
+      "groupId": "systems",
+      "title": "Material Selection",
+      "question": "What makes a material suitable for its exposure?"
+    },
+    {
+      "id": "sa-mic-dfma",
+      "groupId": "systems",
+      "title": "MiC/DfMA",
+      "question": "What changes when parts of the building are made off site?"
+    },
+    {
+      "id": "sa-architect-calculator",
+      "groupId": "systems",
+      "title": "Architect Calculator",
+      "question": "Which early estimates need later verification?"
+    },
+    {
+      "id": "sa-fire-life-safety",
+      "groupId": "fire",
+      "title": "Fire and Life Safety",
+      "question": "What does a fire strategy coordinate?"
+    },
+    {
+      "id": "sa-scd-licensing-compliance",
+      "groupId": "fire",
+      "title": "SCD Licensing Compliance",
+      "question": "What evidence supports fire acceptance?",
+      "readingSourceId": "fire-testing"
+    },
+    {
+      "id": "sa-certificate-of-compliance",
+      "groupId": "fire",
+      "title": "Certificate of Compliance",
+      "question": "What supports certification and occupation?",
+      "readingSourceId": "occupancy-records"
+    },
+    {
+      "id": "sa-practical-completion-snagging",
+      "groupId": "fire",
+      "title": "Practical Completion and Snagging",
+      "question": "Which records matter at handover?"
+    },
+    {
+      "id": "sa-plan-of-work",
+      "groupId": "delivery",
+      "title": "Plan of Work",
+      "question": "What does each project stage produce?",
+      "readingSourceId": "stages"
+    },
+    {
+      "id": "sa-deliverables-workstages",
+      "groupId": "delivery",
+      "title": "Deliverables by Workstage",
+      "question": "What can you tell from a drawing issue pack?"
+    },
+    {
+      "id": "sa-construction-documentation",
+      "groupId": "delivery",
+      "title": "Construction Documentation",
+      "question": "How do you document a change or clarify a detail?"
+    },
+    {
+      "id": "sa-project-management",
+      "groupId": "delivery",
+      "title": "Project Management",
+      "question": "Who owns the decisions and open risks?"
+    },
+    {
+      "id": "sa-site-establishment",
+      "groupId": "delivery",
+      "title": "Site Establishment",
+      "question": "What must be in place before site work begins?"
+    },
+    {
+      "id": "sa-construction-programme",
+      "groupId": "delivery",
+      "title": "Construction Programme",
+      "question": "How do site activities depend on each other?"
+    },
+    {
+      "id": "sa-site-supervision",
+      "groupId": "delivery",
+      "title": "Site Supervision",
+      "question": "What does an inspection record establish?"
+    },
+    {
+      "id": "sa-construction-health-safety",
+      "groupId": "delivery",
+      "title": "Construction Health and Safety",
+      "question": "How is a site activity planned and controlled?"
+    },
+    {
+      "id": "sa-procurement-strategy",
+      "groupId": "practice",
+      "title": "Procurement Strategy",
+      "question": "Who takes design responsibility?"
+    },
+    {
+      "id": "sa-tender-contract-administration",
+      "groupId": "practice",
+      "title": "Tender and Contract Administration",
+      "question": "Which records support a contract notice?"
+    },
+    {
+      "id": "sa-cost-consultancy",
+      "groupId": "practice",
+      "title": "Cost Consultancy",
+      "question": "How is the project cost tracked?"
+    },
+    {
+      "id": "sa-fee-proposal-strategy",
+      "groupId": "practice",
+      "title": "Fee Proposal Strategy",
+      "question": "What work is covered by the fee?"
+    },
+    {
+      "id": "sa-cashflow-debt-recovery",
+      "groupId": "practice",
+      "title": "Cashflow and Debt Recovery",
+      "question": "How do invoice dates and milestones affect cash flow?"
+    },
+    {
+      "id": "sa-professional-indemnity",
+      "groupId": "practice",
+      "title": "Professional Indemnity",
+      "question": "What professional risks should the appointment address?"
+    },
+    {
+      "id": "sa-project-resource-levelling",
+      "groupId": "practice",
+      "title": "Project Resource Levelling",
+      "question": "How does a team plan capacity around submissions?"
+    }
+  ],
+  "stages": [
+    {
+      "id": 0,
+      "title": "Strategic Definition",
+      "decisions": "Set the project purpose and establish who controls the site.",
+      "parties": "Client, project manager and land or planning advisers",
+      "overlay": "Confirm the approval context before assuming a route.",
+      "documentIds": [
+        "programme"
+      ],
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Preparation and Brief",
+      "decisions": "Translate the client’s needs into spaces, flows and priorities.",
+      "parties": "Client, users, architect and specialists",
+      "overlay": "Record scope and investigate the authority and code basis.",
+      "documentIds": [
+        "brief-schedule"
+      ],
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Concept Design",
+      "decisions": "Choose the approach to form, access, climate and early safety coordination.",
+      "parties": "Architect, client, structural, building-services and fire teams",
+      "overlay": "Ask which parties should review the concept on this project.",
+      "documentIds": [
+        "fire-summary"
+      ],
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Spatial Coordination",
+      "decisions": "Resolve layouts, structure, circulation and building-services space.",
+      "parties": "Architect and discipline leads",
+      "overlay": "Link planned submissions and energy evidence to the coordinated design.",
+      "documentIds": [
+        "energy-narrative"
+      ],
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Technical Design",
+      "decisions": "Coordinate drawings, specifications, schedules and specialist interfaces.",
+      "parties": "Design team and document control, with designated reviewers",
+      "overlay": "Record whether each issue is for tender, authority review or another agreed purpose.",
+      "documentIds": [
+        "design-report"
+      ],
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Manufacturing and Construction",
+      "decisions": "Release authorised packages and track changes, product submissions and site work.",
+      "parties": "Contractor, architect and supervision team",
+      "overlay": "Match activity releases to applicable permissions and inspect installed work.",
+      "documentIds": [
+        "inspection"
+      ],
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Handover",
+      "decisions": "Collect commissioned systems, record information and outstanding items.",
+      "parties": "Contract admin team, fire and commissioning specialists, operators and authorities as applicable",
+      "overlay": "Track contractual completion, fire acceptance and occupancy in separate lanes.",
+      "documentIds": [
+        "closeout"
+      ],
+      "sourceIds": [
+        "stages"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Use",
+      "decisions": "Operate and maintain the building, capture performance and follow up on defects.",
+      "parties": "Operator, facilities team and appointed project team",
+      "overlay": "Check applicable licences, maintenance and contractual follow-up.",
+      "documentIds": [
+        "punch-list"
+      ],
+      "sourceIds": [
+        "stages"
+      ]
+    }
+  ],
+  "starterLessonId": "reading-a-project-brief"
+}
