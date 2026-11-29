@@ -1,0 +1,792 @@
+[
+  {
+    "id": "from-brief-to-use",
+    "title": "From brief to use",
+    "intro": "Follow the project stages and select a decision to inspect its evidence. Saudi authority reviews, package releases and commissioning can run in parallel.",
+    "defaultContextId": "overview",
+    "contexts": [
+      {
+        "id": "overview",
+        "title": "Project stages",
+        "summary": "The stage order helps organise work. Each package and approval has its own timing."
+      }
+    ],
+    "lanes": [
+      {
+        "id": "design",
+        "title": "Design and delivery stages"
+      },
+      {
+        "id": "authority",
+        "title": "Authority"
+      },
+      {
+        "id": "procurement",
+        "title": "Procurement and construction"
+      },
+      {
+        "id": "commissioning",
+        "title": "Commissioning"
+      }
+    ],
+    "selections": [
+      {
+        "id": "stage-0",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "design",
+        "label": "0 · Strategic Definition",
+        "explanation": "Set the project purpose and establish who controls the site. Confirm the approval context before assuming a route.",
+        "party": "Client, project manager and land or planning advisers",
+        "evidence": [
+          "Plot and project brief",
+          "Preliminary authority question"
+        ],
+        "sourceIds": [
+          "stages"
+        ],
+        "destination": {
+          "id": "who-has-jurisdiction",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "stage-1",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "design",
+        "label": "1 · Preparation and Brief",
+        "explanation": "Translate the client’s needs into spaces, flows and priorities. Record scope and investigate the authority and code basis.",
+        "party": "Client, users, architect and specialists",
+        "evidence": [
+          "Room and adjacency schedule",
+          "Confirmed project scope"
+        ],
+        "sourceIds": [
+          "stages"
+        ],
+        "destination": {
+          "id": "reading-a-project-brief",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "stage-2",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "design",
+        "label": "2 · Concept Design",
+        "explanation": "Choose the approach to form, access, climate and early safety coordination. Ask which parties should review the concept on this project.",
+        "party": "Architect, client, structural, building-services and fire teams",
+        "evidence": [
+          "Concept drawings",
+          "Early access, environmental and safety review basis"
+        ],
+        "sourceIds": [
+          "stages"
+        ],
+        "destination": {
+          "id": "why-building-form-matters",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "stage-3",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "design",
+        "label": "3 · Spatial Coordination",
+        "explanation": "Resolve layouts, structure, circulation and building-services space. Link planned submissions and energy evidence to the coordinated design.",
+        "party": "Architect and discipline leads",
+        "evidence": [
+          "Coordinated plans and sections",
+          "Open coordination and submission decisions"
+        ],
+        "sourceIds": [
+          "stages"
+        ],
+        "destination": {
+          "id": "energy-evidence-and-mostadam",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "stage-4",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "design",
+        "label": "4 · Technical Design",
+        "explanation": "Coordinate drawings, specifications, schedules and specialist interfaces. Record whether each issue is for tender, authority review or another agreed purpose.",
+        "party": "Design team and document control, with designated reviewers",
+        "evidence": [
+          "Drawings, schedules and specifications",
+          "Issue and revision index",
+          "Open design or compliance items"
+        ],
+        "sourceIds": [
+          "stages"
+        ],
+        "destination": {
+          "id": "what-technical-design-produces",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "stage-5",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "design",
+        "label": "5 · Manufacturing and Construction",
+        "explanation": "Release authorised packages and track changes, product submissions and site work. Match activity releases to applicable permissions and inspect installed work.",
+        "party": "Contractor, architect and supervision team",
+        "evidence": [
+          "Controlled site revision",
+          "Applicable release evidence",
+          "Inspection record"
+        ],
+        "sourceIds": [
+          "stages"
+        ],
+        "destination": {
+          "id": "recording-a-change-on-site",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "stage-6",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "design",
+        "label": "6 · Handover",
+        "explanation": "Collect commissioned systems, record information and outstanding items. Track contractual completion, fire acceptance and occupancy in separate lanes.",
+        "party": "Contract admin team, fire and commissioning specialists, operators and authorities as applicable",
+        "evidence": [
+          "Record information",
+          "Testing and acceptance records",
+          "Outstanding actions"
+        ],
+        "sourceIds": [
+          "stages"
+        ],
+        "destination": {
+          "id": "three-questions-at-handover",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "stage-7",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "design",
+        "label": "7 · Use",
+        "explanation": "Operate and maintain the building, capture performance and follow up on defects. Check applicable licences, maintenance and contractual follow-up.",
+        "party": "Operator, facilities team and appointed project team",
+        "evidence": [
+          "Maintenance and operation information",
+          "Defects and performance records"
+        ],
+        "sourceIds": [
+          "stages"
+        ],
+        "destination": {
+          "id": "three-questions-at-handover",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "permit-review",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "authority",
+        "label": "Authority submission and permit decision",
+        "explanation": "Confirm the jurisdiction and the actual review pathway. A submission issue and a received decision are separate events.",
+        "party": "Authority lead and competent reviewers",
+        "evidence": [
+          "Scope and submission index",
+          "Approval status and conditions"
+        ],
+        "sourceIds": [
+          "permits",
+          "consents"
+        ],
+        "destination": {
+          "id": "who-has-jurisdiction",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "tender-release",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "procurement",
+        "label": "Tender release",
+        "explanation": "Release the agreed tender scope for pricing on the procurement programme. The timing depends on the procurement route and available design evidence.",
+        "party": "Client, procurement team and lead designer",
+        "evidence": [
+          "Tender purpose and drawing index",
+          "Procurement timetable"
+        ],
+        "sourceIds": [
+          "issue-packs",
+          "stages"
+        ],
+        "destination": {
+          "id": "what-technical-design-produces",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "construction-release",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "procurement",
+        "label": "Construction release",
+        "explanation": "Confirm the controlled issue authorised for the specific construction package and the permissions that cover that work.",
+        "party": "Appointed release authority and construction team",
+        "evidence": [
+          "Authorised issue and revision",
+          "Applicable permits or clearances"
+        ],
+        "sourceIds": [
+          "issue-packs",
+          "stages"
+        ],
+        "destination": {
+          "id": "what-technical-design-produces",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "commissioning-evidence",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "commissioning",
+        "label": "Commissioning evidence",
+        "explanation": "Plan tests and witnesses from the project strategy and commissioning plan. Track results against the installation and approved scope.",
+        "party": "Commissioning and fire specialists",
+        "evidence": [
+          "Cause-and-effect record",
+          "Integrated tests and outstanding issues"
+        ],
+        "sourceIds": [
+          "fire-testing"
+        ],
+        "destination": {
+          "id": "three-questions-at-handover",
+          "kind": "lesson"
+        }
+      }
+    ]
+  },
+  {
+    "id": "who-reviews-what",
+    "title": "Who reviews what?",
+    "intro": "Explore three fictional review contexts. Select a role or an evidence step to see what still needs confirming.",
+    "defaultContextId": "authority-unknown",
+    "contexts": [
+      {
+        "id": "authority-unknown",
+        "title": "Authority unknown",
+        "summary": "Start with the generic workflow. This example leaves the deciding authority and building use open.",
+        "missing": [
+          "Authority Having Jurisdiction for the plot and scope",
+          "Approved and proposed building use"
+        ]
+      },
+      {
+        "id": "municipal-example",
+        "title": "Municipal example",
+        "summary": "This fictional community building is assumed to sit in a municipal context. Verify the actual municipal route and fire interface."
+      },
+      {
+        "id": "special-authority-example",
+        "title": "Special-authority example",
+        "summary": "This fictional arts building is assumed to sit within a special development area. Confirm its designated authority and submission channel."
+      }
+    ],
+    "lanes": [
+      {
+        "id": "pathway",
+        "title": "Review steps"
+      }
+    ],
+    "selections": [
+      {
+        "id": "verify-route",
+        "contextIds": [
+          "authority-unknown"
+        ],
+        "laneId": "pathway",
+        "label": "Confirm site and approved use",
+        "explanation": "Gather the plot, existing approvals, intended use and scope. The project team can use these facts to identify who decides and which code basis applies.",
+        "party": "Appointed local architect and project authority contact",
+        "evidence": [
+          "Plot reference and boundary",
+          "Existing approval record and proposed use"
+        ],
+        "sourceIds": [
+          "compliance",
+          "code-basis"
+        ],
+        "destination": {
+          "id": "who-has-jurisdiction",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "municipal-permit",
+        "contextIds": [
+          "municipal-example"
+        ],
+        "laneId": "pathway",
+        "label": "Municipal permit review",
+        "explanation": "Check the relevant municipal reviewer, applicable submission channel and required package. Baladiya and SBPS are terms used in the Saudi skill.",
+        "party": "Municipal reviewer and project submission lead",
+        "evidence": [
+          "Confirmed municipal filing route",
+          "Drawing index and approved use"
+        ],
+        "sourceIds": [
+          "permits",
+          "code-map"
+        ],
+        "destination": {
+          "id": "who-has-jurisdiction",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "municipal-fire",
+        "contextIds": [
+          "municipal-example"
+        ],
+        "laneId": "pathway",
+        "label": "Fire review interface",
+        "explanation": "Establish the fire review role, accepted package and status for the proposed use. Record the evidence that comes back from that review.",
+        "party": "Fire specialist and designated reviewer",
+        "evidence": [
+          "Coordinated fire strategy",
+          "Review comments and clearance status"
+        ],
+        "sourceIds": [
+          "permits",
+          "fire-design"
+        ],
+        "destination": {
+          "id": "what-a-fire-strategy-coordinates",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "special-channel",
+        "contextIds": [
+          "special-authority-example"
+        ],
+        "laneId": "pathway",
+        "label": "Confirm the special-authority channel",
+        "explanation": "Ask which planning or building body handles the decision, which forms and signatories it uses, and which project-gate reviews overlap.",
+        "party": "Special development authority contact and local team",
+        "evidence": [
+          "Boundary and authority confirmation",
+          "Applicable submission and signing rules"
+        ],
+        "sourceIds": [
+          "permits",
+          "consents"
+        ],
+        "destination": {
+          "id": "permits",
+          "kind": "source"
+        }
+      },
+      {
+        "id": "special-fire",
+        "contextIds": [
+          "special-authority-example"
+        ],
+        "laneId": "pathway",
+        "label": "Confirm the special-area fire interface",
+        "explanation": "Check with the designated authority how fire strategy, specialist evidence and final acceptance are handled for this context.",
+        "party": "Fire specialist and confirmed reviewing body",
+        "evidence": [
+          "Applicable fire pathway",
+          "Project-specific fire and closeout evidence"
+        ],
+        "sourceIds": [
+          "permits",
+          "fire-design"
+        ],
+        "destination": {
+          "id": "what-a-fire-strategy-coordinates",
+          "kind": "lesson"
+        }
+      }
+    ]
+  },
+  {
+    "id": "how-the-facade-deals-with-climate",
+    "title": "How the façade deals with climate",
+    "intro": "Compare the same four façade details under illustrative inland and coastal exposure. Choose each detail to see the design question.",
+    "defaultContextId": "inland",
+    "contexts": [
+      {
+        "id": "inland",
+        "title": "Inland exposure",
+        "summary": "The example focuses on direct sun, temperature changes, and wind-driven dust."
+      },
+      {
+        "id": "coastal",
+        "title": "Coastal exposure",
+        "summary": "The example adds salt exposure and moisture to the assembly and maintenance questions."
+      }
+    ],
+    "lanes": [
+      {
+        "id": "facade",
+        "title": "Façade details"
+      }
+    ],
+    "selections": [
+      {
+        "id": "shading-inland",
+        "contextIds": [
+          "inland"
+        ],
+        "laneId": "facade",
+        "label": "External shading",
+        "explanation": "Study where the screen shades the occupied area and how it affects daylight, glare and cleaning.",
+        "party": "Façade and building-services teams as applicable",
+        "evidence": [
+          "Site exposure and assembly detail",
+          "Product or installed-system evidence",
+          "Maintenance and inspection access"
+        ],
+        "sourceIds": [
+          "envelope"
+        ],
+        "destination": {
+          "id": "detailing-for-heat-dust-and-coastal-exposure",
+          "kind": "lesson"
+        },
+        "feature": "shading"
+      },
+      {
+        "id": "shading-coastal",
+        "contextIds": [
+          "coastal"
+        ],
+        "laneId": "facade",
+        "label": "External shading",
+        "explanation": "Check wind and salt exposure at the screen and supporting connections, alongside shading and access.",
+        "party": "Façade and building-services teams as applicable",
+        "evidence": [
+          "Site exposure and assembly detail",
+          "Product or installed-system evidence",
+          "Maintenance and inspection access"
+        ],
+        "sourceIds": [
+          "envelope"
+        ],
+        "destination": {
+          "id": "detailing-for-heat-dust-and-coastal-exposure",
+          "kind": "lesson"
+        },
+        "feature": "shading"
+      },
+      {
+        "id": "joint-inland",
+        "contextIds": [
+          "inland"
+        ],
+        "laneId": "facade",
+        "label": "Movement joint",
+        "explanation": "Trace differential movement, sand exposure and air or water continuity at adjacent panels.",
+        "party": "Façade and building-services teams as applicable",
+        "evidence": [
+          "Site exposure and assembly detail",
+          "Product or installed-system evidence",
+          "Maintenance and inspection access"
+        ],
+        "sourceIds": [
+          "envelope"
+        ],
+        "destination": {
+          "id": "detailing-for-heat-dust-and-coastal-exposure",
+          "kind": "lesson"
+        },
+        "feature": "joint"
+      },
+      {
+        "id": "joint-coastal",
+        "contextIds": [
+          "coastal"
+        ],
+        "laneId": "facade",
+        "label": "Movement joint",
+        "explanation": "Check movement, drainage and how the joint dries. Check access for renewing seals.",
+        "party": "Façade and building-services teams as applicable",
+        "evidence": [
+          "Site exposure and assembly detail",
+          "Product or installed-system evidence",
+          "Maintenance and inspection access"
+        ],
+        "sourceIds": [
+          "envelope"
+        ],
+        "destination": {
+          "id": "detailing-for-heat-dust-and-coastal-exposure",
+          "kind": "lesson"
+        },
+        "feature": "joint"
+      },
+      {
+        "id": "air-intake-inland",
+        "contextIds": [
+          "inland"
+        ],
+        "laneId": "facade",
+        "label": "Air intake",
+        "explanation": "Trace the intake location, dust exposure, filtration and access for cleaning.",
+        "party": "Façade and building-services teams as applicable",
+        "evidence": [
+          "Site exposure and assembly detail",
+          "Product or installed-system evidence",
+          "Maintenance and inspection access"
+        ],
+        "sourceIds": [
+          "services"
+        ],
+        "destination": {
+          "id": "detailing-for-heat-dust-and-coastal-exposure",
+          "kind": "lesson"
+        },
+        "feature": "air-intake"
+      },
+      {
+        "id": "air-intake-coastal",
+        "contextIds": [
+          "coastal"
+        ],
+        "laneId": "facade",
+        "label": "Air intake",
+        "explanation": "Trace salt and moisture exposure and how the louvre, filter and drainage can be maintained.",
+        "party": "Façade and building-services teams as applicable",
+        "evidence": [
+          "Site exposure and assembly detail",
+          "Product or installed-system evidence",
+          "Maintenance and inspection access"
+        ],
+        "sourceIds": [
+          "services"
+        ],
+        "destination": {
+          "id": "detailing-for-heat-dust-and-coastal-exposure",
+          "kind": "lesson"
+        },
+        "feature": "air-intake"
+      },
+      {
+        "id": "fixing-inland",
+        "contextIds": [
+          "inland"
+        ],
+        "laneId": "facade",
+        "label": "Panel fixing",
+        "explanation": "Check repeated temperature movement, substrate connection and inspection before concealment.",
+        "party": "Façade and building-services teams as applicable",
+        "evidence": [
+          "Site exposure and assembly detail",
+          "Product or installed-system evidence",
+          "Maintenance and inspection access"
+        ],
+        "sourceIds": [
+          "materials"
+        ],
+        "destination": {
+          "id": "detailing-for-heat-dust-and-coastal-exposure",
+          "kind": "lesson"
+        },
+        "feature": "fixing"
+      },
+      {
+        "id": "fixing-coastal",
+        "contextIds": [
+          "coastal"
+        ],
+        "laneId": "facade",
+        "label": "Panel fixing",
+        "explanation": "Confirm actual corrosion exposure, compatibility of connected materials and assembly evidence.",
+        "party": "Façade and building-services teams as applicable",
+        "evidence": [
+          "Site exposure and assembly detail",
+          "Product or installed-system evidence",
+          "Maintenance and inspection access"
+        ],
+        "sourceIds": [
+          "materials"
+        ],
+        "destination": {
+          "id": "detailing-for-heat-dust-and-coastal-exposure",
+          "kind": "lesson"
+        },
+        "feature": "fixing"
+      }
+    ]
+  },
+  {
+    "id": "what-evidence-supports-handover",
+    "title": "What evidence supports handover?",
+    "intro": "Read the three lanes side by side. Each asks a different question about the fictional hotel.",
+    "defaultContextId": "overview",
+    "contexts": [
+      {
+        "id": "overview",
+        "title": "Handover evidence",
+        "summary": "The executed terms and the applicable authority pathway determine how the lanes relate."
+      }
+    ],
+    "lanes": [
+      {
+        "id": "contract-completion",
+        "title": "Contract completion"
+      },
+      {
+        "id": "fire-acceptance-licensing",
+        "title": "Fire acceptance and licensing"
+      },
+      {
+        "id": "building-completion-occupation",
+        "title": "Building completion and occupation"
+      }
+    ],
+    "selections": [
+      {
+        "id": "contract-record",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "contract-completion",
+        "label": "Executed contract and snag list",
+        "explanation": "Assess the contractual milestone against executed terms. Keep the snag list and open evidence visible to the appointed contract team.",
+        "party": "Contract administrator and project team",
+        "evidence": [
+          "Executed terms and Particular Conditions",
+          "T-03 handover punch-list example"
+        ],
+        "sourceIds": [
+          "contract-handover",
+          "templates"
+        ],
+        "destination": {
+          "id": "three-questions-at-handover",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "fire-strategy-record",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "fire-acceptance-licensing",
+        "label": "Fire strategy, NOC and changes",
+        "explanation": "Verify the stamped fire strategy and NOC status. Reconcile the escape route with the approved drawings and confirm the scope of any required amendment.",
+        "party": "Architect, fire specialist and designated authorities",
+        "evidence": [
+          "Approved escape drawings",
+          "Accepted change record",
+          "T-07 fire strategy executive summary example"
+        ],
+        "sourceIds": [
+          "fire-testing",
+          "compliance",
+          "templates"
+        ],
+        "destination": {
+          "id": "three-questions-at-handover",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "fire-test-record",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "fire-acceptance-licensing",
+        "label": "Integrated tests and fire acceptance",
+        "explanation": "Resolve the missing smoke-control result and cause-and-effect evidence with the commissioning team before making a readiness recommendation.",
+        "party": "Fire and commissioning specialists",
+        "evidence": [
+          "Cause-and-effect record",
+          "Witnessed integrated tests and resultant actions"
+        ],
+        "sourceIds": [
+          "fire-testing",
+          "compliance"
+        ],
+        "destination": {
+          "id": "three-questions-at-handover",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "evidence-trace",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "building-completion-occupation",
+        "label": "Design → material → inspection → test",
+        "explanation": "Trace the accepted design to the Material Approval Request, then to the installation inspection and test evidence for the relevant assembly and revision.",
+        "party": "Project closeout lead and appointed supervision team",
+        "evidence": [
+          "Design intent",
+          "Material Approval Request",
+          "Inspection Request",
+          "Test record"
+        ],
+        "sourceIds": [
+          "occupancy-records",
+          "templates"
+        ],
+        "destination": {
+          "id": "three-questions-at-handover",
+          "kind": "lesson"
+        }
+      },
+      {
+        "id": "occupancy-record",
+        "contextIds": [
+          "overview"
+        ],
+        "laneId": "building-completion-occupation",
+        "label": "Completion and occupation record",
+        "explanation": "Confirm the applicable completion and occupation pathway and check what evidence remains missing. Keep the contract and fire lanes visible while the authority records are reviewed.",
+        "party": "Authority lead and project closeout team",
+        "evidence": [
+          "T-24 closeout pack example",
+          "Applicable completion and occupation decision"
+        ],
+        "sourceIds": [
+          "occupancy-records",
+          "compliance",
+          "templates"
+        ],
+        "destination": {
+          "id": "occupancy-records",
+          "kind": "source"
+        }
+      }
+    ]
+  }
+]
