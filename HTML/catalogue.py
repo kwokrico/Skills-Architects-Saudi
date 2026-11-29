@@ -24,6 +24,10 @@ def read_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def source_fingerprint(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
 def index(records, name, numeric=False):
     result = {}
     for record in records:
@@ -192,7 +196,7 @@ def load_catalogue(content_dir: Path, suite_dir: Path, *, release: bool = False)
         path = (suite_dir / source["inputPath"]).resolve()
         if not path.is_relative_to(suite_dir) or not path.is_file():
             raise ValueError(f"{source['id']}: source locator is outside the suite or missing")
-        if source["inputSha256"] != hashlib.sha256(path.read_bytes()).hexdigest():
+        if source["inputSha256"] != source_fingerprint(path):
             affected = ", ".join(sorted(dependents[source["id"]]))
             raise ValueError(f"{source['id']}: source changed since review. Dependent records: {affected}")
 

@@ -41,6 +41,28 @@ class CatalogueTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, message):
                     load_catalogue(content, SUITE)
 
+    def test_review_fingerprints_accept_checkout_line_endings(self):
+        content = HTML / "content"
+        sources = json.loads((content / "reference.json").read_text(encoding="utf-8"))["sources"]
+        for ending in (b"\n", b"\r\n"):
+            with self.subTest(ending=ending), tempfile.TemporaryDirectory() as folder:
+                checkout_suite = Path(folder)
+                for module in (SUITE / "subskills").iterdir():
+                    if module.is_dir():
+                        (checkout_suite / "subskills" / module.name).mkdir(parents=True)
+                for source in sources:
+                    relative = source["inputPath"]
+                    target = checkout_suite / relative
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    canonical = (SUITE / relative).read_bytes().replace(b"\r\n", b"\n")
+                    target.write_bytes(canonical.replace(b"\n", ending))
+                data = load_catalogue(content, checkout_suite, release=True)
+                self.assertEqual(len(data["lessons"]), 12)
+                edited = checkout_suite / sources[0]["inputPath"]
+                edited.write_bytes(edited.read_bytes() + ending + b"Unreviewed text.")
+                with self.assertRaisesRegex(ValueError, "briefing: source changed since review"):
+                    load_catalogue(content, checkout_suite, release=True)
+
     def test_release_requires_exact_lesson_inventory(self):
         data = load_catalogue(HTML / "content", SUITE, release=True)
         expected = {

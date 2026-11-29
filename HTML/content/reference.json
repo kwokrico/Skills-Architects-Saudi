@@ -12,7 +12,7 @@
       "reviewStatus": "reviewed",
       "summary": "Map rooms and circulation in a schedule of accommodation. Test the public and service flows against the client brief, site context and project constraints.",
       "inputPath": "subskills/sa-building-programming/sa-building-programming.md",
-      "inputSha256": "d7103c7f855c91ffcfc01498aea5c5ae7a058c6f335e030e9bd965b2f3d684dd"
+      "inputSha256": "d16d089ecb8e34b4484713eb3b82fc620c46f5588130affffe600d4e7811394a"
     },
     {
       "id": "stages",
@@ -26,7 +26,7 @@
       "reviewStatus": "reviewed",
       "summary": "RIBA stages 0–7 organise roles and deliverables. Saudi approvals and procurement releases sit alongside the stages and can overlap.",
       "inputPath": "subskills/sa-plan-of-work/sa-plan-of-work.md",
-      "inputSha256": "963dc37ff8e0771c116db65323e7ac12f010a946decdee2f73e702fafa3bf71d"
+      "inputSha256": "fc1cf587516a9138b0fe2f0f0fdd51f06c7da211ee16e98a8faed96f83285304"
     },
     {
       "id": "issue-packs",
@@ -40,7 +40,7 @@
       "reviewStatus": "reviewed",
       "summary": "A coordinated technical issue needs a revision, an agreed purpose, a complete drawing index and tracked compliance gaps. The project controls separate releases.",
       "inputPath": "subskills/sa-deliverables-workstages/sa-deliverables-workstages.md",
-      "inputSha256": "f69f5b6b7847e29b0397c59156310c9ca18986750a79f283c553404577a6a3f6"
+      "inputSha256": "976eed1bde2e6a7c91f807ad8d53fd944a55c9ef1bc1c5f9cd962e5503695c81"
     },
     {
       "id": "contract-handover",
@@ -54,7 +54,7 @@
       "reviewStatus": "reviewed",
       "summary": "Distinguish contract documentation, outstanding work and operational evidence. Review taking-over against the signed contract.",
       "inputPath": "subskills/sa-practical-completion-snagging/sa-practical-completion-snagging.md",
-      "inputSha256": "f1a8e1eacbe83028fea0983713856c44d622ab8e9346ffa0aab4e50c91f48fbd"
+      "inputSha256": "040ea8a0ce8e7fe4b49095501a30a5f1dfe488bf77be151a6423616327ba0f99"
     },
     {
       "id": "fire-testing",
@@ -68,7 +68,7 @@
       "reviewStatus": "reviewed",
       "summary": "Trace stamped fire strategy and NOC status, installation and change records, cause-and-effect logic and integrated testing through the verified pathway.",
       "inputPath": "subskills/sa-scd-licensing-compliance/sa-scd-licensing-compliance.md",
-      "inputSha256": "274e884e33d3af7f3055b5daac2073f40b52f67152c46a67a72525073caf2de6"
+      "inputSha256": "39cbf31cb246f62be924132da5952bc6522477876cda7e087ba85f6d9b2128ac"
     },
     {
       "id": "occupancy-records",
@@ -82,7 +82,7 @@
       "reviewStatus": "reviewed",
       "summary": "Compare approved and installed works, close evidence gaps and verify the actual completion and occupation pathway with the applicable authority.",
       "inputPath": "subskills/sa-certificate-of-compliance/sa-certificate-of-compliance.md",
-      "inputSha256": "1f462f696730405b9b872c7ddd3eb1fa6275e90117ec49b539714b1bec0a660a"
+      "inputSha256": "b53f65f2a4e60dab357d955c81c4e91629b9d7ed02d6d4ef62b179b560878627"
     },
     {
       "id": "compliance",
@@ -96,7 +96,7 @@
       "reviewStatus": "reviewed",
       "summary": "Treat the authority, occupancy and evidence status as essential context. Open fire and evidence issues prevent a readiness recommendation.",
       "inputPath": "references/compliance.md",
-      "inputSha256": "e62f9efd1e0797cce6fbaf04538d8cb42eb018ec5f6f57288c548140b9f7b193"
+      "inputSha256": "ed61ed4818b8ee18e68f7e2d7bee2fd98e3cedada4aa226e07df746ba9995720"
     },
     {
       "id": "terms",
@@ -110,7 +110,7 @@
       "reviewStatus": "reviewed",
       "summary": "Working definitions and acronyms used by the Saudi Architect skill. Project meanings and adoption must be confirmed where relevant.",
       "inputPath": "references/domain_terms.json",
-      "inputSha256": "1b4b2285feccb1dec7b649d1b48adfd4a4161a4a9f04ade28b7541b91404e20d"
+      "inputSha256": "c72d12c6e38a9042449abcc6961d57bebfd97870e4571aab4d8a5316761d48df"
     },
     {
       "id": "templates",
@@ -124,7 +124,7 @@
       "reviewStatus": "reviewed",
       "summary": "The catalogue describes example documents for design coordination, project decisions and traceable closeout.",
       "inputPath": "references/templates/deliverables.md",
-      "inputSha256": "7e2fcd562145dc501a43fbfa925d1c0a884da168433073bc97380d8c6a9e11a7"
+      "inputSha256": "ba15b057333cb09d77041473cbddc0042d055aeec3a4be02a5bf1c44c9f229d2"
     },
     {
       "id": "code-map",
@@ -138,7 +138,7 @@
       "reviewStatus": "reviewed",
       "summary": "The suite’s orientation to Saudi stages, authority interfaces, Saudi Building Code families, climate, energy and completion evidence.",
       "inputPath": "SKILL.md",
-      "inputSha256": "294b8a9bc544f6846e393bd394930f70c4e1a20882a2458d55855b4aa9c490fe"
+      "inputSha256": "47ffa5531c317b5eec102b9699301d0225bfdc4eed645c63da8f88e217baeca4"
     },
     {
       "id": "concept",
@@ -152,7 +152,7 @@
       "reviewStatus": "reviewed",
       "summary": "Compare massing and layout against place, climate, privacy, access and early authority coordination.",
       "inputPath": "subskills/sa-concept-design/sa-concept-design.md",
-      "inputSha256": "8643564ba6a73028491ca3b404ba1dc5c92d870c4b1405fa5af2d85b7da3b87e"
+      "inputSha256": "a02fdd93bcdbfd3f0ad1852b157cd1ac3fbea54cb22b06b8dc5da45eb11a8b24"
     },
     {
       "id": "permits",
@@ -166,7 +166,7 @@
       "reviewStatus": "reviewed",
       "summary": "Confirm whether the municipal or special-authority route applies. Identify the portal, roles, evidence and fire-review interface through the applicable project pathway.",
       "inputPath": "subskills/sa-op-submission-strategy/sa-op-submission-strategy.md",
-      "inputSha256": "58c209fbcd0c74fe8615d5c0d4f7a11047b3acae6d93af9600299c763599e84b"
+      "inputSha256": "ca8a458ca965dd160c08da2dd3d59cfbea5cb168e18c03d20d83d990724eb89c"
     },
     {
       "id": "code-basis",
@@ -180,7 +180,7 @@
       "reviewStatus": "reviewed",
       "summary": "Establish project location, use, building type, stage and the adopted code basis before drawing a detailed compliance conclusion.",
       "inputPath": "subskills/sa-building-codes/sa-building-codes.md",
-      "inputSha256": "9498496262718bafd10e5cb5b7ce341e77598e99230e803be2665ea9d64037e5"
+      "inputSha256": "de744e63be8b0bcf571f072fab3248ccb0f1395b46f7d42a322e5110317d78bb"
     },
     {
       "id": "fit-out",
@@ -194,7 +194,7 @@
       "reviewStatus": "reviewed",
       "summary": "Compare the approved existing use and layout with the proposed use. Consider changes to fire safety, building services, structure and accessibility.",
       "inputPath": "subskills/sa-minor-works/sa-minor-works.md",
-      "inputSha256": "a69b0247f0fb9bdd080459f1d9bf86e70c4a68b68aa41a382198cb9e9ebb64b7"
+      "inputSha256": "8b36ad8ef930b73d8409e4d00e36bb733ed7219716c14a9bd9bc8ee55e6423b1"
     },
     {
       "id": "alterations",
@@ -208,7 +208,7 @@
       "reviewStatus": "reviewed",
       "summary": "Review existing records and the implications of changes to the building and approvals through the actual authority.",
       "inputPath": "subskills/sa-alterations-additions/sa-alterations-additions.md",
-      "inputSha256": "3f8df8817c4a9001ad80a9885a5d445c3ff2d0ab5b983b86215ed5f528268ea5"
+      "inputSha256": "4b923322f154eef16d5a2679cd3b5bb61ee3e9df7225d4a4ab5d791dcf839a8c"
     },
     {
       "id": "envelope",
@@ -222,7 +222,7 @@
       "reviewStatus": "reviewed",
       "summary": "Coordinate heat, sand and dust, thermal movement, water and coastal corrosion at the interfaces of the façade system.",
       "inputPath": "subskills/sa-building-envelope/sa-building-envelope.md",
-      "inputSha256": "ca143da41c74f8993b555371f4df1a2d118c063ad095aa2e569746dfb16f3143"
+      "inputSha256": "84a698364b495304352c0f9ff831f274234bfb8dd2016e289e55cc37d9fddbe4"
     },
     {
       "id": "materials",
@@ -236,7 +236,7 @@
       "reviewStatus": "reviewed",
       "summary": "Select an assembly for the actual exposure, trace evidence about intended performance and consider installation and maintenance.",
       "inputPath": "subskills/sa-material-selection/sa-material-selection.md",
-      "inputSha256": "0721897e8fc082def77629f66553491ff386dfcc98443dce2aeef0e1a636fb7a"
+      "inputSha256": "7fae395aeaa54d2b5a21d91d0383a95c8ca4f46dce3565d887018575c81621fc"
     },
     {
       "id": "sustainability",
@@ -250,7 +250,7 @@
       "reviewStatus": "reviewed",
       "summary": "Track the adopted energy compliance basis and registered rating requirements as distinct evidence streams. Coordinate changes and keep their supporting records.",
       "inputPath": "subskills/sa-building-sustainability/sa-building-sustainability.md",
-      "inputSha256": "9eb64be3c752d23816b15312493e47fc6f5063e2d8f399ae0e3cc7587b69a2a6"
+      "inputSha256": "1abbb3c99f27a4ba20914878b3e141586447b83c43052938421367642a8dd86a"
     },
     {
       "id": "fire-design",
@@ -264,7 +264,7 @@
       "reviewStatus": "reviewed",
       "summary": "Fire planning connects escape, passive separation and service systems to the project basis, drawings and review evidence.",
       "inputPath": "subskills/sa-fire-life-safety/sa-fire-life-safety.md",
-      "inputSha256": "6bb7a02eed9f79a8b69795e47aac405ebd396e28be5d58777fd8712b1c3d8bff"
+      "inputSha256": "3d6949398364af045303b281df6b2186939917c98e63681cecc89e678c1eb8e0"
     },
     {
       "id": "services",
@@ -278,7 +278,7 @@
       "reviewStatus": "reviewed",
       "summary": "Coordinate routes, shafts, intakes and plant space with access, façade and life-safety considerations.",
       "inputPath": "subskills/sa-building-services/sa-building-services.md",
-      "inputSha256": "b44cf83e4067348275df526b6f346e5f2f30050a65d6994e07e5f924c3b80b98"
+      "inputSha256": "beb6586156c58ab3730ea793ebea50843dfa32eb817996b434123c711c03b3c6"
     },
     {
       "id": "documentation",
@@ -292,7 +292,7 @@
       "reviewStatus": "reviewed",
       "summary": "Coordinate details and issue controlled revisions so the site and authority can trace the change.",
       "inputPath": "subskills/sa-construction-documentation/sa-construction-documentation.md",
-      "inputSha256": "b8290fd4afa717137c8240cdfafc4f03a97e23e1b51cf335df7a9fb8348b5648"
+      "inputSha256": "fa2cf539d197087869a088a991e230fee04fec3d8c6778706a384da41434cd9a"
     },
     {
       "id": "supervision",
@@ -306,7 +306,7 @@
       "reviewStatus": "reviewed",
       "summary": "Track what was installed, inspected and accepted. Ask for the approved information and inspection evidence appropriate to the work.",
       "inputPath": "subskills/sa-site-supervision/sa-site-supervision.md",
-      "inputSha256": "1570c67569c4f65f6fca66c00b4d2cdb86abac5730f29b20be9ce00b0ab73d95"
+      "inputSha256": "7b246c6b742d49886b7ccbef01c66224d3d68702a20c8519c6b9164dbd077b8e"
     },
     {
       "id": "procurement",
@@ -320,7 +320,7 @@
       "reviewStatus": "reviewed",
       "summary": "Compare delivery models and their coordination and interface risks. Verify design, approval and programme obligations in the actual agreements.",
       "inputPath": "subskills/sa-procurement-strategy/sa-procurement-strategy.md",
-      "inputSha256": "9dbbdde38e894740560d97757dcc5df1b918b65be54d73c26a55981039317a5d"
+      "inputSha256": "5d4d2c8f914064b36ef7b4ea564aa723be9edc294c376203a392c984269e36ba"
     },
     {
       "id": "contract-notices",
@@ -334,7 +334,7 @@
       "reviewStatus": "reviewed",
       "summary": "Confirm the executed form, edition and Particular Conditions before applying notice or change obligations to actual project facts.",
       "inputPath": "subskills/sa-tender-contract-administration/sa-tender-contract-administration.md",
-      "inputSha256": "49ed4099a1b7cbfedb07c2c8c58b6569e429c5c1113163fbf8c560b42c8699b0"
+      "inputSha256": "1b011f088d10f18f3e9798d2946ff746a915af6d7e4fa76afef232ebf9e7322a"
     },
     {
       "id": "consents",
@@ -348,7 +348,7 @@
       "reviewStatus": "reviewed",
       "summary": "Track approvals as dependencies, with clear owners and evidence. Review the programme against the verified authority pathway.",
       "inputPath": "subskills/sa-consent-scheduling/sa-consent-scheduling.md",
-      "inputSha256": "0373d3d85d3d992632830bb74dad4ee013c148807f03c96e176351f25e117e28"
+      "inputSha256": "183d5bb1a4ccfed30f3afff20645951343d4cd06390970b78b7af309def0ac18"
     }
   ],
   "terms": [
