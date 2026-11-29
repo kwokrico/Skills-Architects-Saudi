@@ -26,10 +26,10 @@ disable-model-invocation: true
 To produce a fully coordinated, **SBC-compliant** package that facilitates seamless **Building Permit** issuance via the SBPS portal and minimizes site-based Variations (VOs) caused by misalignment between MEP, Fire Safety, and Architectural envelopes.
 
 ## 2. Critical Coordination Pillars (KSA Context)
-* **SBC 501 (Fire Protection) Integration:** Mandatory inclusion of SCD-approved fire life safety strategies. Documentation must show clear fire-rated partitioning, egress widths, and travel distances, cross-referenced with active system shop drawings.
+* **SBC 801 (Fire Protection) Integration:** Mandatory inclusion of SCD-approved fire life safety strategies. Documentation must show clear fire-rated partitioning, egress widths, and travel distances, cross-referenced with active system shop drawings.
 * **Building Envelope & SBC 601:** Façade details must explicitly address thermal bridging, high-performance U-values, and **dust/sand ingress prevention** (essential for Riyadh/Eastern Province). Movement joints must account for the extreme thermal expansion ranges typical of the Central Region.
-* **Vertical Transportation & MEP Risers:** Finalized shaft dimensions and plant room layouts to avoid late-stage structural penetrations, which are heavily scrutinized during **SBC 201 (Structural)** inspections.
-* **Universal Access (SBC 1001):** Dedicated accessibility sheets showing ramp gradients, tactile paving, and clearance zones to satisfy both Saudi Building Code and **Quality of Life** program mandates.
+* **Vertical Transportation & MEP Risers:** Finalized shaft dimensions and plant room layouts to avoid late-stage structural penetrations, which are heavily scrutinized during **SBC 201 (general building code)** inspections.
+* **Universal Access (SBC 201 Chapter 11):** Dedicated accessibility sheets showing ramp gradients, tactile paving, and clearance zones to satisfy both Saudi Building Code and **Quality of Life** program mandates.
 
 ## 3. Authority Submission & Document Control
 * **Status Management:** Rigid adherence to status coding: **S1** (For Coordination), **S2** (For Information), **S3** (For Review/Approval), **S4** (For Stage Approval/Building Permit), and **IFC** (Issued for Construction).

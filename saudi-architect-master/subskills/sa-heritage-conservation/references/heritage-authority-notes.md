@@ -10,6 +10,6 @@ Use with `sa-heritage-conservation`.
 
 ## Technical balance
 
-- SBC 501 / 1001 still apply unless authority waiver documented
+- SBC 801, SBC 201 Chapter 11, and SBC 902 still apply unless an authority waiver is documented
 - Material authenticity vs SASO listing requirements
 - Adaptive reuse fire strategy often drives programme

@@ -25,7 +25,7 @@ disable-model-invocation: true
 # KSA Building Typology & Delivery Benchmarks
 
 ## 1. High-Rise & Mixed-Use (Urban KSA Focus)
-- **SBC 501 & Life Safety:** High-rise classification triggers stringent smoke management and pressurized exit enclosures. Podium/tower interfaces must address structural fire separation and "transfer floor" service coordination.
+- **SBC 801 & Life Safety:** High-rise classification triggers stringent smoke management and pressurized exit enclosures. Podium/tower interfaces must address structural fire separation and "transfer floor" service coordination.
 - **Vertical Transportation (VT):** KSA-specific peak occupancy factors often exceed international benchmarks; VT analysis must be locked during Schematic Design (SD) to fix the core footprint.
 - **Wind & Thermal:** High-performance façades must account for extreme diurnal temperature swings and sand-abrasion resistance (ASTM/SASO standards).
 
@@ -35,7 +35,7 @@ disable-model-invocation: true
 - **Mostadam/LEED:** Compliance with SBC 601 (Energy Conservation) and Mostadam 'Green Key' credits is now standard for giga-project funding.
 
 ## 3. Healthcare & Education (Social Infrastructure)
-- **SBC 1101 (Health) & SBC 1001 (Accessibility):** Patient flow and universal access must meet the latest Ministry of Health (MoH) and SBC requirements.
+- **Health facilities:** Patient flow follows Ministry of Health (MoH, وزارة الصحة) requirements and SBC 201 (Group I). Universal access is SBC 201 Chapter 11. SBC 1101-1102 is the residential code for one- and two-family dwellings up to three storeys, not hospitals.
 - **Modular Delivery:** Increasing shift toward Design for Manufacturing and Assembly (DfMA) to meet aggressive 2030 deadlines.
 
 ## 4. Giga-Project Patterns (The Line, Qiddiya, Diriyah)

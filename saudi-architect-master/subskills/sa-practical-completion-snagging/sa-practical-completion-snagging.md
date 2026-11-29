@@ -24,7 +24,7 @@ disable-model-invocation: true
 # KSA Practical Completion & Snagging
 
 ## 1. Critical Path to Handover (The "No-Go" Blockers)
-- **Life Safety & Saudi Civil Defence (SCD):** Ensuring all active/passive systems meet SBC 801. Verify required fire acceptance before occupation. Assess contractual taking-over separately against the executed contract; do not infer automatic TOC entitlement or prohibition from a generic label.
+- **Life Safety & Saudi Civil Defence (SCD):** Verify active and passive fire safety evidence against applicable SBC 201 and SBC 801 provisions and confirm the required fire acceptance before occupation. Assess contractual taking-over separately against the executed contract.
 - **SBC Compliance Documentation:** Verification of the "Golden Thread"—Material Approval Requests (MARs), Inspection Requests (IRs), and test reports required for the final Building Completion Certificate (BCC) through the Baladiya/SBPS portal.
 - **MEP Commissioning & Extreme Climate Performance:** Verification that HVAC systems handle peak summer loads and that façade integrity prevents sand/dust ingress (SBC 601/SBC 301).
 

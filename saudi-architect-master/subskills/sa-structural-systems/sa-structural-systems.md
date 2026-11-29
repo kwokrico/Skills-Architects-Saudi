@@ -23,10 +23,10 @@ disable-model-invocation: true
 # KSA Structural Systems: Architectural Leadership & Coordination
 
 ## 1. Core Coordination Pillars
-- **Grid Optimization:** Balancing SBC 1001 (Accessibility) parking requirements with residential/commercial spans to minimize costly transfer slabs in high-rise podiums.
+- **Grid Optimization:** Balancing SBC 201 Chapter 11 (Accessibility) parking requirements with residential/commercial spans to minimize costly transfer slabs in high-rise podiums.
 - **Movement & Thermal Strategy:** Defining structural expansion joints (SEJs) for long-plan assets (e.g., malls, industrial hubs) to mitigate extreme diurnal temperature swings ($\Delta T$ of up to 50°C).
 - **Façade Interface:** Managing deflection limits and tolerances for high-performance curtain walls under Saudi wind loads and sandstorm pressures.
-- **Civil Defence Integration:** Coordinating structural fire protection (SBC 501/801) for primary members and ensuring integrity of pressurized smoke-controlled cores.
+- **Civil Defence Integration:** Coordinating structural fire protection (SBC 201 and SBC 801) for primary members and ensuring integrity of pressurized smoke-controlled cores.
 
 ## 2. KSA-Specific Regulatory & Technical Realities
 - **SBC 201 & 301 Compliance:** Ensuring structural logic supports the Building Permit System (SBPS) workflow and Baladiya structural vetting.

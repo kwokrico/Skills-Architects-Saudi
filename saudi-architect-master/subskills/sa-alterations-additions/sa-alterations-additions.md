@@ -27,7 +27,7 @@ disable-model-invocation: true
 
 ## 1. Regulatory & Compliance Baseline
 - **Permit Audit:** Verify the "As-Built" status against the original **Building Completion Certificate (Occupancy Permit)**. Identify any unauthorized deviations that must be regularized via the **SBPS (Saudi Building Permit System)**.
-- **Alteration/change-of-use basis:** Confirm classification, applicable existing-building/general-building/fire provisions and required upgrade extent with the AHJ. Do not assume every alteration requires whole-building upgrades to the latest calendar-year standard.
+- **Alteration/change-of-use basis:** Check scope and classification against applicable SBC 901 existing-building provisions, alongside SBC 201 and SBC 801 for general building and fire requirements. Confirm the adopted editions and required extent of upgrades with the AHJ before applying any whole-building requirements.
 - **Structural Integrity:** Assess if proposed loads exceed the original design intent of **SBC 201**, requiring carbon-fiber reinforcement or structural steel bracing.
 
 ## 2. High-Risk Technical Factors in KSA

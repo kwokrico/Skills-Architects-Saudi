@@ -30,16 +30,19 @@ This module governs the technical alignment of design deliverables with the **SB
 ## 2. Essential Project Parameters
 To provide a precise compliance roadmap, the following must be defined:
 - **Location & AHJ:** Is this a standard Municipality (Riyadh, Jeddah, DMA) or a Special Authority (NEOM, RSG, DGDA, Royal Commission)?
-- **Occupancy Classification:** Primary and secondary uses per **SBC 201/801** (e.g., Assembly A-3, Business B, High-Rise Residential R-2).
+- **Occupancy Classification:** Primary and secondary uses per **SBC 201** (e.g., Assembly A-3, Business B, High-Rise Residential R-2).
 - **Construction Type:** (e.g., Type I-A Fire-Resistive) and total built-up area (BUA).
 - **Current Milestone:** Concept (Pre-consultation), Schematic (Preliminary Approval), or Detailed Design (Final Building Permit).
 
 ## 3. Core SBC Regulatory Framework
-*Confirm the project-adopted SBC edition and applicable transition rules with the AHJ; latest publication does not by itself establish the project basis.*
-- **SBC 201 (General Building):** Focus on occupancy, heights, and area limitations.
-- **SBC 801 (Fire Protection):** Coordinate with the approved fire strategy. Integration of **Saudi Civil Defence** requirements and NFPA-aligned life safety.
-- **SBC 601 (Energy):** Envelope performance, U-value compliance, and integration with **Mostadam** or LEED requirements.
-- **SBC 201 accessibility provisions (Accessibility):** Universal design compliance, critical for MoMRAH (Ministry of Municipalities and Housing) audits.
+*Confirm the edition named on the permit and applicable transition rules with the AHJ. The 2024 catalogue in [the statutory source register](../../references/statutory/source-register.md) identifies the volumes. Verify clause text in the official adopted edition.*
+- **SBC 201 (general building code):** Occupancy, heights and areas, construction type, means of egress, passive fire and smoke features, and accessibility (Chapter 11).
+- **SBC 801 (fire protection):** The fire-code critical path for Saudi Civil Defence (SCD, الدفاع المدني). Egress geometry stays in SBC 201.
+- **SBC 501 (mechanical), SBC 401 (electrical), SBC 701 (plumbing):** Discipline codes. Do not call SBC 501 the fire code.
+- **SBC 601 / SBC 602 (energy):** Nonresidential and residential envelope performance, coordinated with Mostadam (مستدام) where the project requires that rating.
+- **SBC 1001 (green building):** The green code. It is not the accessibility volume.
+- **SBC 901 / SBC 902:** Existing buildings and historical buildings.
+- **SBC 301:** Loads, seismic, and wind. Member design is SBC 302–312.
 
 ## 4. Professional Delivery Workflow
 1. **AHJ Pre-Consultation:** Validate the "Code Basis" with the AHJ before finishing Schematic Design. Avoid "designing in a vacuum."

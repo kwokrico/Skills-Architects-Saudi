@@ -106,10 +106,12 @@ test("search variants, filter reset and return to the invoking result", async ()
   for (const [value, result] of [
     ["SCD NOC", "Saudi Civil Defence and No Objection Certificate"],
     ["SBC601", "SBC 601"], ["SBC 601", "SBC 601"], ["Is'har", "Is’har"], ["Is’har", "Is’har"],
+    ["SBC602", "SBC 602"], ["SBC 602", "SBC 602"],
   ]) {
     await query.fill(value);
     await page.locator("[data-search-results]").getByRole("link", { name: result, exact: true }).waitFor();
   }
+  await query.fill("Is’har");
   await page.locator('select[name="stage"]').selectOption("0");
   await page.getByText("No results. Clear filters or try another term.").waitFor();
   await page.getByRole("button", { name: "Clear filters" }).click();

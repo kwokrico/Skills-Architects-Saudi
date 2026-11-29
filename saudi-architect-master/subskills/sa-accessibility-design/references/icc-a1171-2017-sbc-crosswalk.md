@@ -2,7 +2,7 @@
 
 Advisory only. Verify every cited dimension and scoping rule against the **licensed** ICC A117.1-2017 PDF (`reference/private/icc-a117.1-2017.pdf`) and the project **SBC edition / AHJ**. Do not assert compliance without those checks — see [`../../../references/compliance.md`](../../../references/compliance.md).
 
-**Editions:** ICC A117.1-2017 (Accessible and Usable Buildings and Facilities). KSA practice in this suite is framed as **SBC 1001** (accessibility / universal design). Where the SBC building volume uses an IBC-style **Chapter 11** accessibility chapter, treat that chapter as the scoping host that points into A117.1 technical criteria — confirm the project’s adopted edition before locking design.
+**Editions:** ICC A117.1-2017 (Accessible and Usable Buildings and Facilities). Accessibility scoping in this suite is **SBC 201 Chapter 11**. Where the SBC building volume uses an IBC-style **Chapter 11** accessibility chapter, treat that chapter as the scoping host that points into A117.1 technical criteria — confirm the project’s adopted edition before locking design.
 
 **Content rule:** This file is a section map and short paraphrase for skill routing. It is **not** a substitute for the copyrighted standard. Do not paste verbatim ICC text into the skill pack.
 
@@ -24,7 +24,7 @@ Advisory only. Verify every cited dimension and scoping rule against the **licen
 
 ## Hotspot crosswalk (skill → A117.1)
 
-| Skill / SBC 1001 focus | Typical A117.1 sections | Design note (paraphrase) |
+| Skill / SBC 201 Chapter 11 focus | Typical A117.1 sections | Design note (paraphrase) |
 |------------------------|-------------------------|---------------------------|
 | Continuous accessible path (site → entrance → floors) | Ch. 2 scoping; **402–403** accessible routes / walking surfaces | Unbroken route; confirm exceptions and multi-story scoping with AHJ |
 | Clear width / passing / headroom | **403**; protruding objects **307** | Route width and overhead clearance; coordinate FHC / thermostats / signage |
@@ -45,11 +45,11 @@ Advisory only. Verify every cited dimension and scoping rule against the **licen
 
 ## Dimensional companion
 
-Use [`accessibility-dims-quickref.md`](accessibility-dims-quickref.md) for practice mm values with section citations. Prefer project SBC 1001 figures where they differ from A117.1 after AHJ confirmation.
+Use [`accessibility-dims-quickref.md`](accessibility-dims-quickref.md) for practice mm values with section citations. Prefer project SBC 201 Chapter 11 figures where they differ from A117.1 after AHJ confirmation.
 
 ## Workflow
 
 1. Confirm AHJ, occupancy, and SBC edition.
-2. Scope with SBC 1001 / Chapter 11 host requirements.
+2. Scope with SBC 201 Chapter 11 / Chapter 11 host requirements.
 3. Detail technical geometry against A117.1 sections above (licensed PDF).
 4. Record gaps in T-18 Accessibility compliance statement ([`templates/deliverables.md`](../../../references/templates/deliverables.md)).

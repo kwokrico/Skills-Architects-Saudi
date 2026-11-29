@@ -42,7 +42,7 @@ Full QS service on architectural commissions: feasibility through final account.
 
 ## 4. Risk & VM
 
-- VM workshops with architect — document SBC 501, SCD, Mostadam impacts (T-16).
+- VM workshops with architect — document SBC 801, SCD, Mostadam impacts (T-16).
 - Option costing for modular vs in-situ (`sa-mic-dfma`).
 
 ## 5. Cost plans, cash flow & BoQ

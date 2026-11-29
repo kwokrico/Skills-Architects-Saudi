@@ -18,7 +18,7 @@ Use with `sa-site-establishment`. Confirm current requirements with project AHJ.
 
 1. Site location plan and haul route map
 2. Phasing diagrams (before / during / after)
-3. Pedestrian diversion and accessibility (SBC 1001 on public realm)
+3. Pedestrian diversion and accessibility (SBC 201 Chapter 11 on public realm)
 4. Bus stop / taxi rank relocations
 5. Signage and lighting plan
 6. Emergency vehicle access maintained

@@ -27,7 +27,7 @@ Use this file when the user needs a **named artifact** (memo, log, matrix, stage
 | T-15 | RFI response (architect) | Design clarification to contractor | `sa-construction-documentation` |
 | T-16 | VE review memo | Cost option — code / SCD / Mostadam impact | `sa-building-codes` |
 | T-17 | Façade & envelope performance brief | Desert climate — dust, thermal movement, SBC 601 | `sa-building-envelope` |
-| T-18 | Accessibility compliance statement | SBC 201 accessibility provisions — audit-ready summary | `sa-accessibility-design` |
+| T-18 | Accessibility compliance statement | SBC 201 Chapter 11 — audit-ready summary | `sa-accessibility-design` |
 | T-19 | Stage design report | Concept → schematic → DD → tender gateway | `sa-concept-design` |
 | T-20 | Tender evaluation (architect) | DBB / D&B bid technical scoring | `sa-tender-contract-administration` |
 | T-21 | FIDIC determination draft | Architect / Engineer advisory position | `sa-tender-contract-administration` |
@@ -139,13 +139,15 @@ Use this file when the user needs a **named artifact** (memo, log, matrix, stage
 
 | SBC part | Topic | Key requirement | Design response | Ref sheet |
 |----------|-------|-----------------|-----------------|-----------|
-| SBC 201 | Occupancy / type | | | |
-| SBC 301 | Structure interface | | | |
-| SBC 801 | Fire (coord. FLS) | | | |
-| SBC 601 | Energy / envelope | | | |
+| SBC 201 | Occupancy, egress, accessibility (Chapter 11) | | | |
+| SBC 301 | Loads / structural interface | | | |
+| SBC 401 | Electrical interface | | | |
+| SBC 501 | Mechanical | | | |
+| SBC 601 / 602 | Energy / envelope | | | |
 | SBC 701 | Plumbing interface | | | |
-| SBC 501 | Mechanical / shafts | | | |
-| SBC 201 accessibility provisions | Accessibility | | | |
+| SBC 801 | Fire protection | | | |
+| SBC 901 / 902 | Existing / historical | | | |
+| SBC 1001 | Green building | | | |
 
 ### Authority-specific supplements
 
@@ -495,7 +497,7 @@ Record the confirmed AHJ, submission platform, required approvals and dependenci
 
 ---
 
-## T-18 — Accessibility compliance statement (SBC 201 accessibility provisions)
+## T-18 — Accessibility compliance statement (SBC 201 Chapter 11)
 
 **Project:** [ ] · **Occupancy:** [ ] · **Audit context:** [ ] MoMRAH · [ ] Client · [ ] Handover
 

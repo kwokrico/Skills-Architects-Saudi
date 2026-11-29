@@ -39,7 +39,7 @@ In my experience, the "Golden Thread" in Saudi projects requires:
 
 ## 3. Critical Handover & Occupancy Killers
 We must proactively manage these "SCD Red Flags":
-- **Passive Fire Integrity:** Unsealed MEP penetrations or non-compliant fire-stopping in shafts (verify the adopted code and approved fire strategy).
+- **Passive Fire Integrity:** Verify fire-stopping at shafts and MEP penetrations against the adopted SBC 201 passive fire provisions and the approved fire strategy.
 - **Egress Deviations:** Site changes to travel distances or exit widths not reflected in the **As-Built** amendment via SBPS.
 - **Smoke Management:** Failure of the smoke extract/pressurization systems to meet the specific air-change rates or pressure differentials during live SCD testing.
 - **Documentation Gaps:** Missing **Civil Defence Contractor Licenses** for the installers or incomplete maintenance contracts (a prerequisite for the Safety License).

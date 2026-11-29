@@ -38,8 +38,8 @@ To provide a viable submission strategy, please provide:
 * **Technical Constraints:** Presence of atria, height measured under the adopted code definition (verify any high-rise trigger), or deep basements.
 
 ## 4. Enhanced Submission Components
-* **FLS Strategy Report:** A dedicated **SBC 801** compliance narrative. This is the "Golden Thread" for Saudi Civil Defence approval.
-* **SBC Compliance Matrix:** A discipline-specific checklist (SBC 201, relevant structural parts, SBC 501 mechanical, applicable energy parts and SBC 801 fire) demonstrating how the design meets the National Committee's standards.
+* **FLS Strategy Report:** A dedicated **SBC 201** and **SBC 801** compliance narrative. This is the golden thread for Saudi Civil Defence approval.
+* **SBC Compliance Matrix:** A discipline-specific checklist (applicable parts of SBC 201, 301 and relevant structural volumes, 401, 501 mechanical, 601 / 602 energy, 701 and 801 fire) demonstrating how the design meets the National Committee's standards.
 * **Calculations & Models:** Structural (SBC 301), Thermal (SBC 601/Mostadam), and Hydraulic (SBC 701) data as required by the specific Baladiya.
 * **Comment Response Shield:** A formal tracker for addressing previous AHJ/Third-Party Reviewer (TPR) comments to prevent iterative rejections.
 

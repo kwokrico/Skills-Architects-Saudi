@@ -2,7 +2,7 @@
 name: sa-heritage-conservation
 description: >
   Expert guidance on KSA heritage conservation and adaptive reuse. Focuses on balancing 
-  preservation with SBC compliance (SBC 501/1001), Diriyah/RCU design guidelines, 
+  preservation with SBC compliance (SBC 801, SBC 201 Chapter 11, SBC 902), Diriyah/RCU design guidelines, 
   and navigating the 'MoC/Heritage Commission' approval workflows.
 user-invocable: true
 disable-model-invocation: true
@@ -26,7 +26,7 @@ disable-model-invocation: true
 
 ## 1. Conservation Philosophy & Regulatory Alignment
 - **Significance Mapping:** Define the 'Statement of Significance.' Identify Grade A (untouchable fabric/Sadu motifs/traditional masonry) vs. Grade C (reversible modern interventions).
-- **SBC Integration:** Developing "Equivalency Strategies" for **SBC 501 (Fire)** and **SBC 1001 (Accessibility)** where traditional geometries (e.g., narrow 'Sikkas' or steep stairs) conflict with modern life safety.
+- **SBC Integration:** Developing "Equivalency Strategies" for **SBC 801 (Fire)** and **SBC 201 Chapter 11 (Accessibility)** where traditional geometries (e.g., narrow 'Sikkas' or steep stairs) conflict with modern life safety.
 - **Authority Liaison:** Managing the interface between the **Ministry of Culture (Heritage Commission)**, **Saudi Civil Defence**, and regional giga-project authorities (DGDA, RCU, Soudah Development).
 
 ## 2. Technical & Climate Resilience

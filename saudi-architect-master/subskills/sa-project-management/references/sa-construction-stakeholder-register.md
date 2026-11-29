@@ -40,7 +40,7 @@ Reference for `sa-project-management` and `sa-site-establishment`. Verify curren
 |------|--------------|------|
 | AOR | SCE | Statutory architectural submissions |
 | Structural engineer | SCE | SBC 301 design |
-| MEP / fire consultant | SCE / specialist | SBC 801, SCD package |
+| MEP / fire consultant | SCE / specialist | SBC 501 mechanical, SBC 801 fire, SCD package |
 | QS | SCE / HKIS practice | Cost, BoQ, valuations |
 | PM / CM | Client appointment | Programme, site logistics |
 

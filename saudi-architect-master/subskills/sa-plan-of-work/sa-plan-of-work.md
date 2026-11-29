@@ -76,9 +76,9 @@ disable-model-invocation: true
 
 - **Stage 2:** Lock FAR/coverage against organizational survey or masterplan — not planning alone on lease plots (`sa-lease-compliance`).
 - **Stage 3:** Applicable SBC 201 / SBC 801 fire coordination workshop before façade freeze; sand/dust detailing (`sa-building-envelope`).
-- **Stage 4:** Verify applicable SBC energy code/edition (including SBC 601 where applicable); align envelope targets and any mandated Mostadam credits. Record tender design completeness and outstanding specialist design responsibilities by procurement route.
+- **Stage 4:** Verify applicable SBC energy code/edition (SBC 601 / SBC 602, as applicable); align envelope targets and any mandated Mostadam credits. Record tender design completeness and outstanding specialist design responsibilities by procurement route.
 - **Stage 5:** Continue the design-to-construction evidence chain through MAR/IR records and product conformity evidence. Verify required permits before each affected activity; a tender release is not construction authorization.
-- **Stage 6:** Keep contractual PC/TOC separate from statutory occupation/operation approval. Record required commissioning, inspections, approved as-builts and certificates before the relevant use; do not move unresolved required approvals into Stage 7 merely to meet a date.
+- **Stage 6:** Keep contractual PC/TOC separate from statutory occupation/operation approval. Confirm with the AHJ before planning any partial occupation. Record required commissioning, inspections, approved as-builts and certificates before the relevant use; do not move unresolved required approvals into Stage 7 merely to meet a date.
 - **Stage 7:** Maintain applicable licences, operating records and fire systems; follow up defects and building performance.
 
 ## 7. Giga-project overrides

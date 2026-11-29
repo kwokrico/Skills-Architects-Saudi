@@ -12,7 +12,7 @@
       "reviewStatus": "reviewed",
       "summary": "Map rooms and circulation in a schedule of accommodation. Test the public and service flows against the client brief, site context and project constraints.",
       "inputPath": "subskills/sa-building-programming/sa-building-programming.md",
-      "inputSha256": "d16d089ecb8e34b4484713eb3b82fc620c46f5588130affffe600d4e7811394a"
+      "inputSha256": "761c25c8644f3e83f47cd6d70a58f29dfabd65c03666eae09dd095891ba3812a"
     },
     {
       "id": "stages",
@@ -26,7 +26,7 @@
       "reviewStatus": "reviewed",
       "summary": "RIBA stages 0–7 organise roles and deliverables. Saudi approvals and procurement releases sit alongside the stages and can overlap.",
       "inputPath": "subskills/sa-plan-of-work/sa-plan-of-work.md",
-      "inputSha256": "fc1cf587516a9138b0fe2f0f0fdd51f06c7da211ee16e98a8faed96f83285304"
+      "inputSha256": "79e5482e826b9b72aba2a8ab801fb33b5e28465c6e222e7d0ab1c3fe3e458049"
     },
     {
       "id": "issue-packs",
@@ -54,7 +54,7 @@
       "reviewStatus": "reviewed",
       "summary": "Distinguish contract documentation, outstanding work and operational evidence. Review taking-over against the signed contract.",
       "inputPath": "subskills/sa-practical-completion-snagging/sa-practical-completion-snagging.md",
-      "inputSha256": "040ea8a0ce8e7fe4b49095501a30a5f1dfe488bf77be151a6423616327ba0f99"
+      "inputSha256": "a8ab20c76a969b6d75f7bda32b885c2243b255d6a950929fef57bbd577363643"
     },
     {
       "id": "fire-testing",
@@ -68,7 +68,7 @@
       "reviewStatus": "reviewed",
       "summary": "Trace stamped fire strategy and NOC status, installation and change records, cause-and-effect logic and integrated testing through the verified pathway.",
       "inputPath": "subskills/sa-scd-licensing-compliance/sa-scd-licensing-compliance.md",
-      "inputSha256": "39cbf31cb246f62be924132da5952bc6522477876cda7e087ba85f6d9b2128ac"
+      "inputSha256": "97f0ec81f9469ac7c6aae83e8fc76d7ca69261d039c74bfa4a7a9a5e08d39941"
     },
     {
       "id": "occupancy-records",
@@ -103,14 +103,14 @@
       "title": "Saudi architecture glossary",
       "issuer": "Saudi Architect skill suite",
       "type": "Skill reference",
-      "section": "AHJ, SCD, NOC, Is’har, SBC601, MAR, IR and TOC entries",
+      "section": "AHJ, SCD, NOC, Is’har, SBC601, SBC602, MAR, IR and TOC entries",
       "scope": "Saudi architecture learning reference",
       "jurisdiction": "Saudi Arabia, subject to project authority and scope",
       "reviewedOn": "2026-11-30",
       "reviewStatus": "reviewed",
       "summary": "Working definitions and acronyms used by the Saudi Architect skill. Project meanings and adoption must be confirmed where relevant.",
       "inputPath": "references/domain_terms.json",
-      "inputSha256": "c72d12c6e38a9042449abcc6961d57bebfd97870e4571aab4d8a5316761d48df"
+      "inputSha256": "8bf358ed86753a8562c327271ef7e9965383cae43e3e75e874ae5a805a9c1e45"
     },
     {
       "id": "templates",
@@ -124,7 +124,7 @@
       "reviewStatus": "reviewed",
       "summary": "The catalogue describes example documents for design coordination, project decisions and traceable closeout.",
       "inputPath": "references/templates/deliverables.md",
-      "inputSha256": "ba15b057333cb09d77041473cbddc0042d055aeec3a4be02a5bf1c44c9f229d2"
+      "inputSha256": "9c22d0e2fa5958ccd4403c31b990030b819af5b2861db5c5907cdb9d474a58e7"
     },
     {
       "id": "code-map",
@@ -138,7 +138,8 @@
       "reviewStatus": "reviewed",
       "summary": "The suite’s orientation to Saudi stages, authority interfaces, Saudi Building Code families, climate, energy and completion evidence.",
       "inputPath": "SKILL.md",
-      "inputSha256": "47ffa5531c317b5eec102b9699301d0225bfdc4eed645c63da8f88e217baeca4"
+      "inputSha256": "a2db28ccf1b5e6ebfff5606cf4468f003572a2ed2c3daa3852fa267627eaccbd",
+      "officialUrl": "https://sbc.gov.sa/en/bc/pages/buildingcode/BC.aspx?year=2024"
     },
     {
       "id": "concept",
@@ -152,7 +153,7 @@
       "reviewStatus": "reviewed",
       "summary": "Compare massing and layout against place, climate, privacy, access and early authority coordination.",
       "inputPath": "subskills/sa-concept-design/sa-concept-design.md",
-      "inputSha256": "a02fdd93bcdbfd3f0ad1852b157cd1ac3fbea54cb22b06b8dc5da45eb11a8b24"
+      "inputSha256": "63a30fea8abee5bb5859dc12105c908fd7fb6def2896d71b760aabf0a4acedc6"
     },
     {
       "id": "permits",
@@ -166,7 +167,7 @@
       "reviewStatus": "reviewed",
       "summary": "Confirm whether the municipal or special-authority route applies. Identify the portal, roles, evidence and fire-review interface through the applicable project pathway.",
       "inputPath": "subskills/sa-op-submission-strategy/sa-op-submission-strategy.md",
-      "inputSha256": "ca8a458ca965dd160c08da2dd3d59cfbea5cb168e18c03d20d83d990724eb89c"
+      "inputSha256": "693fcbb3296d00aea62b41b54322df34d7f79520d5ecc3cb6764490ebc5aeedf"
     },
     {
       "id": "code-basis",
@@ -180,7 +181,7 @@
       "reviewStatus": "reviewed",
       "summary": "Establish project location, use, building type, stage and the adopted code basis before drawing a detailed compliance conclusion.",
       "inputPath": "subskills/sa-building-codes/sa-building-codes.md",
-      "inputSha256": "de744e63be8b0bcf571f072fab3248ccb0f1395b46f7d42a322e5110317d78bb"
+      "inputSha256": "8dc6b2ffc97ea8f27a4cd36cbe723e34755fdbba453acd5ad164c20219099b17"
     },
     {
       "id": "fit-out",
@@ -194,7 +195,7 @@
       "reviewStatus": "reviewed",
       "summary": "Compare the approved existing use and layout with the proposed use. Consider changes to fire safety, building services, structure and accessibility.",
       "inputPath": "subskills/sa-minor-works/sa-minor-works.md",
-      "inputSha256": "8b36ad8ef930b73d8409e4d00e36bb733ed7219716c14a9bd9bc8ee55e6423b1"
+      "inputSha256": "d9dddac5751c047e58fd5aa13d301f735b25624e1ac5c931c0bdfd7c0e17a25b"
     },
     {
       "id": "alterations",
@@ -208,7 +209,7 @@
       "reviewStatus": "reviewed",
       "summary": "Review existing records and the implications of changes to the building and approvals through the actual authority.",
       "inputPath": "subskills/sa-alterations-additions/sa-alterations-additions.md",
-      "inputSha256": "4b923322f154eef16d5a2679cd3b5bb61ee3e9df7225d4a4ab5d791dcf839a8c"
+      "inputSha256": "48ece817892170dc93fb1dda7ace2ec87ab61dae068b74c7e2cdf8259bdc7017"
     },
     {
       "id": "envelope",
@@ -236,7 +237,7 @@
       "reviewStatus": "reviewed",
       "summary": "Select an assembly for the actual exposure, trace evidence about intended performance and consider installation and maintenance.",
       "inputPath": "subskills/sa-material-selection/sa-material-selection.md",
-      "inputSha256": "7fae395aeaa54d2b5a21d91d0383a95c8ca4f46dce3565d887018575c81621fc"
+      "inputSha256": "b3803f0d68db2b1dea6a4eed73f6454e83807773f7cfc4fc95715558e5cc38f3"
     },
     {
       "id": "sustainability",
@@ -248,9 +249,9 @@
       "jurisdiction": "Saudi Arabia, subject to project authority and scope",
       "reviewedOn": "2026-11-30",
       "reviewStatus": "reviewed",
-      "summary": "Track the adopted energy compliance basis and registered rating requirements as distinct evidence streams. Coordinate changes and keep their supporting records.",
+      "summary": "Identify the energy code part that applies to the project and track its evidence separately from the registered Mostadam rating requirements. Coordinate design changes and keep their supporting records.",
       "inputPath": "subskills/sa-building-sustainability/sa-building-sustainability.md",
-      "inputSha256": "1abbb3c99f27a4ba20914878b3e141586447b83c43052938421367642a8dd86a"
+      "inputSha256": "b390edeed858834503f0a75b22da3a62ab9a7f471523a690259dccbe54a9fde7"
     },
     {
       "id": "fire-design",
@@ -264,7 +265,7 @@
       "reviewStatus": "reviewed",
       "summary": "Fire planning connects escape, passive separation and service systems to the project basis, drawings and review evidence.",
       "inputPath": "subskills/sa-fire-life-safety/sa-fire-life-safety.md",
-      "inputSha256": "3d6949398364af045303b281df6b2186939917c98e63681cecc89e678c1eb8e0"
+      "inputSha256": "e148713276106da797d6da8713ed52afc5f98d9795951dec51f75c3ebc72ebf7"
     },
     {
       "id": "services",
@@ -278,7 +279,7 @@
       "reviewStatus": "reviewed",
       "summary": "Coordinate routes, shafts, intakes and plant space with access, façade and life-safety considerations.",
       "inputPath": "subskills/sa-building-services/sa-building-services.md",
-      "inputSha256": "beb6586156c58ab3730ea793ebea50843dfa32eb817996b434123c711c03b3c6"
+      "inputSha256": "763225188855d7560d0043874db38bc7a4b05a3a9c1305bfaa2384f99864fe04"
     },
     {
       "id": "documentation",
@@ -292,7 +293,7 @@
       "reviewStatus": "reviewed",
       "summary": "Coordinate details and issue controlled revisions so the site and authority can trace the change.",
       "inputPath": "subskills/sa-construction-documentation/sa-construction-documentation.md",
-      "inputSha256": "fa2cf539d197087869a088a991e230fee04fec3d8c6778706a384da41434cd9a"
+      "inputSha256": "8784b59208ce67412daa8f318cbacf440e87ee8aa4fa2cc768f19430f03ac52e"
     },
     {
       "id": "supervision",
@@ -306,7 +307,7 @@
       "reviewStatus": "reviewed",
       "summary": "Track what was installed, inspected and accepted. Ask for the approved information and inspection evidence appropriate to the work.",
       "inputPath": "subskills/sa-site-supervision/sa-site-supervision.md",
-      "inputSha256": "7b246c6b742d49886b7ccbef01c66224d3d68702a20c8519c6b9164dbd077b8e"
+      "inputSha256": "dbf1149a94701b78286ddfa902c08171dc4a1893a294e4f8dd7c481bca83baf8"
     },
     {
       "id": "procurement",
@@ -348,7 +349,7 @@
       "reviewStatus": "reviewed",
       "summary": "Track approvals as dependencies, with clear owners and evidence. Review the programme against the verified authority pathway.",
       "inputPath": "subskills/sa-consent-scheduling/sa-consent-scheduling.md",
-      "inputSha256": "183d5bb1a4ccfed30f3afff20645951343d4cd06390970b78b7af309def0ac18"
+      "inputSha256": "1806fecff3c9938a1240cf76a4f1839e3476b87bea814d4f23cee6d581b346f9"
     }
   ],
   "terms": [
@@ -509,7 +510,20 @@
         "Saudi Building Code",
         "energy conservation"
       ],
-      "explanation": "The energy-conservation code family reference used here. Confirm the adopted part, edition and project pathway before making a compliance assessment.",
+      "explanation": "The nonresidential energy volume in the Saudi Building Code catalogue. Confirm the applicable code part, adopted edition and project pathway before making a compliance assessment.",
+      "sourceIds": [
+        "terms",
+        "code-map"
+      ]
+    },
+    {
+      "id": "sbc-602",
+      "title": "SBC 602",
+      "aliases": [
+        "SBC602",
+        "residential energy"
+      ],
+      "explanation": "The residential energy volume in the Saudi Building Code catalogue. Check whether the building falls within its scope and confirm the adopted edition.",
       "sourceIds": [
         "terms",
         "code-map"

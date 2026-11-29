@@ -86,14 +86,20 @@ In KSA giga-projects these stages often **overlap**; authority cycles and client
 
 Rule of thumb: determine the **primary AHJ** first, then align submission packaging accordingly.
 
-### 1.3 Codes and standards map (use at part-level unless verified)
-- **SBC 201**: General building provisions; verify occupancy, egress and accessibility requirements in the adopted edition.
-- **SBC 501**: Mechanical systems.
-- **SBC 801**: Fire protection / life safety.
-- **SBC 601**: Energy conservation / envelope performance.
-- **SBC 1001**: Green buildings. Accessibility: verify applicable SBC 201 provisions and referenced standards.
+### 1.3 Codes and standards map (2024 catalogue — confirm the edition on the permit)
+Volume identities follow the Saudi Building Code National Committee (SBCNC, اللجنة الوطنية لكود البناء السعودي) 2024 catalogue. The source register is [`references/statutory/source-register.md`](references/statutory/source-register.md). Do not use an older label that called SBC 501 “fire”, SBC 801 “mechanical”, SBC 1001 “accessibility”, or SBC 1101 “health”.
 
-If you tell me the city/authority and occupancy type, I’ll focus on the right SBC parts and submission expectations.
+- **SBC 201** Saudi General Building Code: occupancy, heights and areas, construction type, means of egress, passive fire and smoke features, and accessibility (Chapter 11).
+- **SBC 301** loads, seismic, and wind. Structural member design is **SBC 302–312**.
+- **SBC 401** electrical. **SBC 501** mechanical. **SBC 701** plumbing. **SBC 702** private sewage.
+- **SBC 601** energy, nonresidential. **SBC 602** energy, residential.
+- **SBC 801** fire protection. This is the fire code used with Saudi Civil Defence (SCD, الدفاع المدني) review. Egress and occupancy scoping stay in SBC 201.
+- **SBC 901** existing buildings. **SBC 902** historical buildings.
+- **SBC 1001** green building. This is not the accessibility code.
+- **SBC 1101–1102** residential code for one- and two-family dwellings up to three storeys. High-rise housing stays on SBC 201.
+- **Mostadam** (مستدام) is a rating system. It is not SBC 1001.
+
+If you tell me the city, the authority, the occupancy, and the code edition on the permit, I will use that edition rather than assuming 2024.
 
 Source: [Saudi Building Code catalog](https://www.sbc.gov.sa/En/Pages/default.aspx), checked 2026-11-07. This code-family map takes precedence over conflicting legacy labels in sub-skills. Verify the adopted edition and exact provisions before using any clause or threshold.
 
@@ -104,8 +110,8 @@ Source: [Saudi Building Code catalog](https://www.sbc.gov.sa/En/Pages/default.as
 
 Practical approach: specify for maintainability and long-term performance, not just compliance.
 
-### 1.5 Sustainability (Mostadam + SBC 601)
-- Use **Mostadam** as the project rating framework (where required by client/authority) and align the envelope/energy strategy with **SBC 601**.
+### 1.5 Sustainability (Mostadam and the applicable SBC energy code)
+- Use **Mostadam** as the project rating framework (where required by client/authority) and align the envelope and energy strategy with the applicable **SBC 601 / SBC 602** provisions.
 - Lock in early decisions: massing/orientation, glazing ratios, shading strategy, envelope U-values, and commissioning approach.
 
 ### 1.6 Floor-to-floor heights (C.1 — indicative vs SBC minimum)
@@ -130,14 +136,16 @@ Practical approach: specify for maintainability and long-term performance, not j
 ### 1.9 SBCNC / MoMRAH guidance index (C.4 — high level)
 | Topic | Primary SBC part | Sub-skill |
 |-------|------------------|-----------|
-| Occupancy / heights | SBC 201 | `sa-building-codes` |
-| Fire / egress | SBC 801 | `sa-fire-life-safety` |
-| Energy / envelope | SBC 601 | `sa-building-sustainability` |
-| Accessibility | SBC 201 and referenced standards | `sa-accessibility-design` |
-| Structural | SBC 301 | `sa-structural-systems` |
+| Occupancy, heights, egress, accessibility | SBC 201 (accessibility: Chapter 11) | `sa-building-codes`, `sa-fire-life-safety`, `sa-accessibility-design` |
+| Fire protection code | SBC 801 | `sa-fire-life-safety` |
+| Energy | SBC 601 nonresidential, SBC 602 residential | `sa-building-sustainability` |
+| Green building | SBC 1001 | `sa-building-sustainability` |
+| Mechanical / electrical / plumbing | SBC 501 / SBC 401 / SBC 701 | `sa-building-services` |
+| Loads | SBC 301 | `sa-structural-systems` |
+| Existing / historical | SBC 901 / SBC 902 | `sa-alterations-additions`, `sa-heritage-conservation` |
 
 ### 1.10 Means of escape quick numbers (C.5 — proxy only)
-- Travel distance, exit width, corridor width: **verify against stamped fire strategy** and current **SBC 801** edition.
+- Travel distance, exit width and corridor width: verify the applicable means-of-egress provisions of the adopted SBC 201 edition and the stamped fire strategy.
 - Calculator proxy: `egress_1004_7`, `occupancy_load` via `sa-architect-calculator`.
 - Never certify MOE from quick reference alone.
 
@@ -146,7 +154,7 @@ Practical approach: specify for maintainability and long-term performance, not j
 - Cross-check `sa-spatial-planning` and `sa-concept-design` before massing sign-off.
 
 ### 1.12 Sprinkler / active fire triggers (C.7)
-- Driven by occupancy, height, and area per **SBC 801** — confirm with fire engineer for SCD NOC.
+- Driven by occupancy, height, and area per **SBC 201** and **SBC 801** — confirm with the fire engineer for the SCD NOC (No Objection Certificate, شهادة عدم ممانعة).
 - Route depth: `sa-fire-life-safety`.
 
 ### 1.13 Typology-specific limits (C.8)
@@ -154,7 +162,7 @@ Practical approach: specify for maintainability and long-term performance, not j
 - Mixed-use: apply most stringent occupancy per floor.
 
 ### 1.14 Environmental performance (C.9)
-- **SBC 601**: U-value, SHGC, air leakage; **Mostadam** credits where mandated.
+- **SBC 601 / SBC 602**, as applicable: U-value, SHGC and air leakage. Track **Mostadam** credits where the project requires them separately.
 - Desert envelope: dust, thermal movement (`sa-building-envelope`).
 
 ### 1.15 Design culture quick reference (C.10)

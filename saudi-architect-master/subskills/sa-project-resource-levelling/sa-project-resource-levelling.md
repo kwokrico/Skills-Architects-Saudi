@@ -26,11 +26,11 @@ disable-model-invocation: true
 ## 1. Core Focus Areas
 - **Submission Gate Alignment:** Synchronizing resource spikes with KSA-specific milestones: Preliminary Design Approval, SCD Fire Safety NOC, and Final Building Permit via the SBPS portal.
 - **Critical Role Identification:** Ensuring dedicated "Lead SBC Coordinator" and "Fire & Life Safety (FLS) Interface" roles are staffed early to prevent downstream rework.
-- **Burn vs. Value Progress:** Moving beyond simple hour-tracking to measure "earned value" against technical maturity (e.g., Have the SBC 501/601 requirements been baked into the BIM model before the surge?).
+- **Burn vs. Value Progress:** Moving beyond simple hour-tracking to measure "earned value" against technical maturity (e.g., Have the SBC 801/601 requirements been baked into the BIM model before the surge?).
 - **Mitigating "Review Debt":** Tracking the volume of unaddressed comments from MoM/Authorities that threaten to derail the next submission phase.
 
 ## 2. Practical Delivery Levers
-- **Design Freezes:** Enforcing "hard freezes" on core elements (SBC 201 Structural framing, SBC 501 Egress routes, and Façade modules) prior to the high-intensity Production/Tender stages.
+- **Design Freezes:** Enforcing hard freezes on core elements (structural framing under SBC 301-312, egress under SBC 201, and façade modules) before the high-intensity production and tender stages.
 - **Sprint-Based Delivery:** Transitioning from calendar-based schedules to "Submission Sprints" that align with the rapid iteration cycles typical of NEOM, Red Sea Global, or ROSHN.
 - **Interface Management:** Utilizing dedicated resource pools for "External Authority Coordination" to shield the core design team from the administrative churn of NOC tracking.
 - **Modular Efficiency:** Pivoting resources toward DfMA (Design for Manufacture and Assembly) to reduce on-site supervision intensity and simplify SBC compliance documentation.

@@ -459,7 +459,7 @@
     "explanation": [
       {
         "heading": "Track energy and rating evidence separately",
-        "text": "SBC 601 is the energy code family reference used in this learning material. Check the adopted code basis, climate zone and compliance route for the real project. Mostadam is a sustainability rating framework. Check the registered scheme and what the client or project authority has asked the team to achieve."
+        "text": "The Saudi Building Code catalogue lists SBC 601 as the nonresidential energy volume and SBC 602 as the residential energy volume. Check which volume and edition apply to the project, along with the climate zone and compliance route. Mostadam is a separate sustainability rating. Check the registered scheme and what the client or project authority requires."
       },
       {
         "heading": "Connect the decision to the design records",
@@ -481,6 +481,7 @@
     },
     "termIds": [
       "sbc-601",
+      "sbc-602",
       "mostadam",
       "mar"
     ],

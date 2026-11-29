@@ -26,9 +26,9 @@ disable-model-invocation: true
 
 ## 1. Core Approach: The "Saudi-Ready" Brief
 - **Vision 2030 Alignment:** Mapping client GFA targets against Giga-project mandates (e.g., NEOM, Red Sea Global, or ROSHN design codes).
-- **SBC 1001 & Universal Design:** Integrating Saudi accessibility requirements into the program flow at Day 1 to avoid late-stage spatial re-design.
+- **SBC 201 Chapter 11 & Universal Design:** Integrating Saudi accessibility requirements into the program flow at Day 1 to avoid late-stage spatial re-design.
 - **Operational Logic:** Defining distinct Front-of-House (FOH) and Back-of-House (BOH) flows tailored to Saudi cultural norms, privacy requirements, and extreme climate logistics (e.g., cooled loading bays).
-- **Regulatory Zoning:** Identifying "Use Groups" per SBC 201/501 early to lock in fire separation and egress strategies before Schematic Design.
+- **Regulatory Zoning:** Identifying "Use Groups" per SBC 201 and SBC 801 early to lock in fire separation and egress strategies before Schematic Design.
 
 ## 2. Information Required for Analysis
 - **Project Typology & Key Metrics:** Target keys (Hospitality), unit mix (Residential), or GLA (Retail/Commercial).

@@ -31,7 +31,7 @@ Identify the project's actual critical path, including fire review under applica
 ## 2. Strategic scheduling (programme protection)
 Use the following planning headings, subject to the confirmed project pathway:
 - **Concept/Schematic:** Record required design reviews and the client massing freeze; verify whether preliminary authority approval applies.
-- **Technical Coordination:** Coordinate the applicable energy code and any mandated Mostadam evidence; schedule submissions and tender maturity according to procurement.
+- **Technical Coordination:** Coordinate the applicable SBC 601 / SBC 602 energy provisions and any mandated Mostadam evidence; schedule submissions and tender maturity according to procurement.
 - **Construction release:** Verify building permit scope and any separately required PtC or activity clearance. Coordinate general building (SBC 201), applicable structural parts, and fire (SBC 801) evidence. An issued permit does not automatically release crane erection or utility works.
 - **Long-Lead Items:** Early identification of equipment requiring **SASO** certification (elevators, switchgear, fire pumps) to prevent Handover/Occupancy Certificate delays.
 

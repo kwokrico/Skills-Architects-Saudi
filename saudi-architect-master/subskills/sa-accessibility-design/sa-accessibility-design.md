@@ -2,7 +2,7 @@
 name: sa-accessibility-design
 description: >
   Expert guidance on KSA Universal Design: aligning international inclusive design standards 
-  with SBC 1001 requirements for Saudi Building Permit (SBPS) approval and MoMRAH 
+  with SBC 201 Chapter 11 requirements for Saudi Building Permit (SBPS) approval and MoMRAH 
   compliance across Giga-projects and urban developments.
 user-invocable: true
 disable-model-invocation: true
@@ -12,7 +12,7 @@ disable-model-invocation: true
 
 | Question type | This skill | Use instead |
 |---------------|------------|-------------|
-| Inclusive circulation, ramps, lifts, SBC 1001 | `sa-accessibility-design` | `sa-building-codes` |
+| Inclusive circulation, ramps, lifts, SBC 201 Chapter 11 | `sa-accessibility-design` | `sa-building-codes` |
 | General SBC occupancy matrix only | `sa-building-codes` | — |
 | Fire egress / SCD NOC | `sa-fire-life-safety` | — |
 
@@ -26,17 +26,17 @@ disable-model-invocation: true
 
 | File | Use |
 |------|-----|
-| [`references/icc-a1171-2017-sbc-crosswalk.md`](references/icc-a1171-2017-sbc-crosswalk.md) | SBC 1001 / Ch.11 topics → A117.1-2017 section map |
+| [`references/icc-a1171-2017-sbc-crosswalk.md`](references/icc-a1171-2017-sbc-crosswalk.md) | SBC 201 Chapter 11 topics → A117.1-2017 section map |
 | [`references/accessibility-dims-quickref.md`](references/accessibility-dims-quickref.md) | Practice mm values with A117.1 citations |
 | Licensed PDF (gitignored) | `reference/private/icc-a117.1-2017.pdf` — drop official purchase here; see `reference/private/README.md` |
 
-# KSA Accessibility Design (SBC 1001 & Universal Design)
+# KSA Accessibility Design (SBC 201 Chapter 11 & Universal Design)
 
 ## 1. Core Compliance Pillars
-- **SBC 1001 Technical Rigor:** Ensuring all "Accessible Routes" meet the minimum clear width of 915mm and slope gradients (max 1:12 for ramps) per Chapter 4.
+- **SBC 201 Chapter 11 Technical Rigor:** Ensuring all "Accessible Routes" meet the minimum clear width of 915mm and slope gradients (max 1:12 for ramps) per the accessible-route criteria adopted from SBC 201 Chapter 11 and its referenced standard.
 - **The "Continuous Path":** Prioritizing an uninterrupted accessible journey from the site boundary (parking/drop-off) through the "Principal Entrance" to all functional floor areas.
-- **Sanitary Facilities (Chapter 6):** Precise coordination of lateral transfer spaces, grab bar heights (840mm-915mm), and turning circles ($1525mm$ diameter) for SBC-compliant WCs.
-- **Vertical Circulation:** Ensuring lift car dimensions and call button placements align with both SBC 1001 and Saudi Civil Defence evacuation requirements.
+- **Sanitary facilities (confirm the edition SBC 201 Chapter 11 adopts):** Precise coordination of lateral transfer spaces, grab bar heights (840mm-915mm), and turning circles ($1525mm$ diameter) for SBC-compliant WCs.
+- **Vertical Circulation:** Ensuring lift car dimensions and call button placements align with both SBC 201 Chapter 11 and Saudi Civil Defence evacuation requirements.
 
 ## 2. Critical Saudi-Specific Challenges
 - **Threshold Management:** Avoiding the "20mm trap" where floor finish transitions at balconies or entrances exceed SBC limits, often requiring recessed sub-slabs.
@@ -50,7 +50,7 @@ disable-model-invocation: true
 - **Ramp Over-reliance:** Designing long ramps that meet the 1:12 gradient but lack the required 1525mm level landings every 9 meters of horizontal run.
 
 ## 4. Required Inputs for Review
-- **Building Typology:** (e.g., Assembly, Business, Mercantile) to determine the "Scoping" requirements under SBC 1001 Chapter 2.
+- **Building Typology:** (e.g., Assembly, Business, Mercantile) to determine the "Scoping" requirements under SBC 201 Chapter 11.
 - **GA Plans & Site Plan:** Showing the path from the disabled parking stalls to the primary entrance.
 - **Vertical Transport Strategy:** Lift schedules and stair nosing details.
 - **Current Project Stage:** (Concept, Schematic, or Detailed Design for SBPS submission).

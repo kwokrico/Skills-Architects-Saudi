@@ -11,7 +11,7 @@ Use with `sa-fire-life-safety`. Advisory only — stamped fire engineer and SCD 
 
 ## Submission
 
-- [ ] SBC 501 compliance statement from fire engineer
+- [ ] SBC 801 compliance statement from fire engineer
 - [ ] Cause-and-effect matrix outline for IST planning
 - [ ] Civil Defence consultant license on fire drawings
 

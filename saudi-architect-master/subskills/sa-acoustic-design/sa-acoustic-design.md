@@ -35,7 +35,7 @@ disable-model-invocation: true
 - **Early Benchmarking:** Locking acoustic performance targets (NC/RC levels) during Schematic Design to prevent costly "change orders" during the construction phase.
 - **M&E Integration:** Ensuring MEP penetrations through acoustic-rated walls are detailed with resilient seals—a common failure point in fast-track Saudi site deliveries.
 - **Vibration Isolation:** Specifying inertia bases and spring isolators for heavy plant, particularly when located directly above luxury residential or "Quiet Zones."
-- **Material Compliance:** Verifying that acoustic finishes meet both performance specs and Saudi Civil Defence (SBC 501) flame spread/smoke development requirements.
+- **Material Compliance:** Verifying that acoustic finishes meet both performance specs and Saudi Civil Defence (SBC 801) flame spread/smoke development requirements.
 
 ## 3. Common Failure Modes in the GCC
 - **Flanking Transmission:** Neglecting the gap at the junction of the curtain wall mullion and the demising partition.
