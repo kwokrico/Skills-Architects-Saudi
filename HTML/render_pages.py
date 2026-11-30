@@ -131,7 +131,7 @@ class Site:
 
     def lessons_for_topic(self, topic_id):
         return [lesson for lesson in self.lessons.values()
-                if topic_id in [lesson["primaryTopicId"], *lesson["relatedTopicIds"]]]
+                if topic_id == lesson["primaryTopicId"] or topic_id in lesson["relatedTopicIds"]]
 
     def shell(self, page, content):
         title, body, kind, modules = content
@@ -208,7 +208,14 @@ Progress is temporary in this browser and will be lost when you reload or leave 
 <span class="status {topic['coverage']}">{label}</span><p>{e(topic['question'])}</p></li>""")
                 lessons = self.lessons_for_topic(topic["id"])
                 reading = topic.get("readingSourceId")
-                available = self.lesson_links(topic_page, lessons) if lessons else ""
+                primary = [lesson for lesson in lessons if lesson["primaryTopicId"] == topic["id"]]
+                related = [lesson for lesson in lessons if lesson["primaryTopicId"] != topic["id"]]
+                available = ""
+                if primary:
+                    heading = "Topic lesson" if len(primary) == 1 else "Topic lessons"
+                    available = f"<h2>{heading}</h2>{self.lesson_links(topic_page, primary)}"
+                if related:
+                    available += f"<h2>Related lessons</h2>{self.lesson_links(topic_page, related)}"
                 if reading:
                     available += f"<h2>Reading</h2>{self.citations(topic_page, [reading])}"
                 if not available:
@@ -267,8 +274,11 @@ Progress is temporary in this browser and will be lost when you reload or leave 
                 for topic in [lesson["primaryTopicId"], *lesson["relatedTopicIds"]]
             ] + [self.link(page, route("stages", stage), self.stages[stage]["title"])
                  for stage in lesson["stageIds"]]
-            terms = lines(self.link(page, route("reference/glossary", term), self.terms[term]["title"])
-                          for term in lesson["termIds"])
+            glossary = ""
+            if lesson["termIds"]:
+                terms = lines(self.link(page, route("reference/glossary", term), self.terms[term]["title"])
+                              for term in lesson["termIds"])
+                glossary = f"<h2>Glossary</h2>{terms}"
             map_for_lesson = {
                 "three-questions-at-handover": "what-evidence-supports-handover",
                 "what-technical-design-produces": "from-brief-to-use",
@@ -302,7 +312,7 @@ Progress is temporary in this browser and will be lost when you reload or leave 
 <p data-lesson-practice="{key}"></p>
 {next_step}
 </article><aside class="lesson-aside"><h2>Sources</h2>{self.citations(page, lesson['sourceIds'])}
-<h2>Related study</h2>{lines(related_links)}{map_link}<h2>Glossary</h2>{terms}</aside>
+<h2>Related study</h2>{lines(related_links)}{map_link}{glossary}</aside>
 </div>""", kind="lesson")
 
     def add_source_pages(self):

@@ -1,9 +1,11 @@
 
 # Saudi Architecture Revision Atlas
 
-A static study site with 12 lessons, 24 practice items, four maps and an index of 43 Saudi Architect subskills. The [specification](SPEC.md) describes the learner journeys. The [implementation plan](IMPLEMENTATION-PLAN.md) describes the catalogue and verification milestones.
+A static study site with a dedicated lesson for each of its 43 Saudi Architect topics, 86 practice items and four maps. Topic pages list their own lesson first, followed by related lessons where available. The [specification](SPEC.md) describes the learner journeys. The [implementation plan](IMPLEMENTATION-PLAN.md) records the original pilot.
 
 Open the [public Saudi Architecture Revision Atlas](https://saudi-architecture-revision-atlas.aedas-hk-1316.chatgpt.site/).
+
+The [lesson review](LESSON-REVIEW.md) records which source sections were checked and what changed in each lesson.
 
 ## Build and preview
 
@@ -20,7 +22,7 @@ Open [the local atlas](http://127.0.0.1:8767/). Serve the site over HTTP so sear
 
 Publish the contents of the generated public directory on a static host. Links also work when the atlas lives in a project subdirectory.
 
-## Check the pilot
+## Check the Atlas
 
 Use Node 20 or newer for the browser tooling. After building the release export, run these commands from HTML.
 

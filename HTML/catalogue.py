@@ -160,12 +160,16 @@ def load_catalogue(content_dir: Path, suite_dir: Path, *, release: bool = False)
                     require_fields({**item, "id": question["id"]}, ["title", "text"])
 
     if release:
-        difference = PILOT_LESSONS.symmetric_difference(lesson_index)
-        if difference:
-            raise ValueError("pilot lesson inventory differs: " + ", ".join(sorted(difference)))
-        distribution = Counter(topics[lesson["primaryTopicId"]]["groupId"] for lesson in lessons)
+        missing = PILOT_LESSONS - lesson_index.keys()
+        if missing:
+            raise ValueError("missing pilot lessons: " + ", ".join(sorted(missing)))
+        distribution = Counter(topics[lesson_index[key]["primaryTopicId"]]["groupId"] for key in PILOT_LESSONS)
         if distribution != {key: 2 for key in groups}:
             raise ValueError("pilot lesson inventory requires two lessons in each subject group")
+        primary_topics = {lesson["primaryTopicId"] for lesson in lessons}
+        uncovered = sorted(topics.keys() - primary_topics)
+        if uncovered:
+            raise ValueError("topics without a dedicated reviewed lesson: " + ", ".join(uncovered))
 
     selections = validate_maps(maps, lesson_index, sources, release)
     for term in terms.values():

@@ -57,13 +57,13 @@ class CatalogueTest(unittest.TestCase):
                     canonical = (SUITE / relative).read_bytes().replace(b"\r\n", b"\n")
                     target.write_bytes(canonical.replace(b"\n", ending))
                 data = load_catalogue(content, checkout_suite, release=True)
-                self.assertEqual(len(data["lessons"]), 12)
+                self.assertTrue(all(topic["coverage"] == "lesson" for topic in data["topics"]))
                 edited = checkout_suite / sources[0]["inputPath"]
                 edited.write_bytes(edited.read_bytes() + ending + b"Unreviewed text.")
                 with self.assertRaisesRegex(ValueError, "briefing: source changed since review"):
                     load_catalogue(content, checkout_suite, release=True)
 
-    def test_release_requires_exact_lesson_inventory(self):
+    def test_release_covers_every_topic_and_preserves_the_pilot(self):
         data = load_catalogue(HTML / "content", SUITE, release=True)
         expected = {
             "reading-a-project-brief", "why-building-form-matters", "who-has-jurisdiction",
@@ -73,8 +73,11 @@ class CatalogueTest(unittest.TestCase):
             "recording-a-change-on-site", "who-takes-design-responsibility",
             "what-to-check-before-a-contract-notice",
         }
-        self.assertEqual({lesson["id"] for lesson in data["lessons"]}, expected)
-        self.assertEqual(sum(len(lesson["questions"]) for lesson in data["lessons"]), 24)
+        self.assertTrue(expected <= {lesson["id"] for lesson in data["lessons"]})
+        self.assertEqual({lesson["primaryTopicId"] for lesson in data["lessons"]},
+                         {topic["id"] for topic in data["topics"]})
+        self.assertEqual(len(data["lessons"]), 43)
+        self.assertEqual(sum(len(lesson["questions"]) for lesson in data["lessons"]), 86)
 
     def test_release_requires_four_complete_maps(self):
         data = load_catalogue(HTML / "content", SUITE, release=True)
@@ -101,10 +104,16 @@ class CatalogueTest(unittest.TestCase):
                     load_catalogue(content, SUITE)
 
     def test_release_rejects_missing_lesson_and_invalid_evidence(self):
+        def remove_foundations_lesson(lessons):
+            lessons[:] = [lesson for lesson in lessons if lesson["primaryTopicId"] != "sa-architect-foundations"]
+
         changes = {
-            "missing lesson": (lambda lessons: lessons.pop(), "what-to-check-before-a-contract-notice"),
-            "extra scenario": (lambda lessons: lessons[0]["questions"].append(
-                {**lessons[0]["questions"][1], "id": "extra-scenario"}), "reading-a-project-brief"),
+            "missing pilot lesson": (lambda lessons: lessons.pop(1), "missing pilot lessons: why-building-form-matters"),
+            "related lesson only": (remove_foundations_lesson, "without a dedicated reviewed lesson: sa-architect-foundations"),
+            "extra recall": (lambda lessons: lessons[0]["questions"].append(
+                {**lessons[0]["questions"][0], "id": "extra-recall"}), "reading-a-project-brief"),
+            "missing scenario": (lambda lessons: lessons[0].update(
+                questions=[lessons[0]["questions"][0]]), "reading-a-project-brief"),
             "unreviewed answer source": (lambda lessons: lessons[0]["questions"][0].update(
                 sourceIds=["unreviewed"]), "reading-a-project-brief.*unreviewed"),
             "missing stage": (lambda lessons: lessons[0].update(stageIds=[]), "reading-a-project-brief.*stageIds"),

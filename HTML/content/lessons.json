@@ -24,6 +24,10 @@
       {
         "heading": "Keep open decisions visible",
         "text": "Draw the route a visitor, staff member or delivery takes from the street to their destination. When two routes clash, write down who can resolve it and check the next sketch against the brief. Ask the design team which building rules apply and how people with different mobility needs will use the building."
+      },
+      {
+        "heading": "Reconcile the room list with the area target",
+        "text": "Suppose the visitor centre adds a second 40 m² workshop. That adds 40 m² to the scheduled room area. Trace the extra circulation, storage and services before forecasting the change in gross floor area. Keep the original target beside the revised schedule and record who requested the extra room. The client can then decide whether to enlarge the scheme or change another part of the brief."
       }
     ],
     "example": {
@@ -111,6 +115,10 @@
       {
         "heading": "Record the trade-off",
         "text": "A deeply shaded route may give welcome relief outside and reduce daylight inside adjacent rooms. Point to the affected rooms and test a second version using the same site conditions. Document assumptions about the weather, orientation and the actual client programme."
+      },
+      {
+        "heading": "Test access before fixing the massing",
+        "text": "Overlay an emergency vehicle approach on each courtyard option. Mark the gate, the tightest turn, overhead obstructions and the delivery bay in use. A shaded canopy that improves the visitor queue can also occupy that vehicle route. Ask the fire specialist which vehicle and access assumptions apply to this site. Keep both layouts open until the team has checked the conflict against the project basis."
       }
     ],
     "example": {
@@ -197,6 +205,10 @@
       {
         "heading": "Carry over the structure of the work where useful",
         "text": "A drawing index or comment log can be a useful format on another project. Review the scope, revisions, forms, signatories and actual approval route against the new project before relying on them. When the authority or occupancy is unknown, preserve the question and explain the generic workflow."
+      },
+      {
+        "heading": "Answer a review comment across the submission",
+        "text": "Suppose a reviewer asks which stair serves the hotel lobby. Give the comment a reference and locate the stair on both the floor plan and the fire strategy drawing. Ask the design and fire leads to reconcile the two if they differ. Put the revised sheet references and a short answer in the response log, then check that the submission index identifies those same revisions. Track the reviewer’s response after resubmission."
       }
     ],
     "example": {
@@ -296,6 +308,7 @@
       "steps": [
         "Obtain the approved floor plan and occupancy record.",
         "Compare use, cooking exhaust, escape and accessible approach with the proposed layout.",
+        "Give the services engineer the kitchen equipment schedule. Ask the landlord for the available electrical supply, cooling capacity and exhaust route. Mark any shortfall on the comparison drawing before fixing the kitchen layout.",
         "Bring the evidence to the design, fire and authority review as applicable."
       ]
     },
@@ -379,6 +392,10 @@
       {
         "heading": "Check evidence and access together",
         "text": "Record what product or system evidence applies to the actual assembly. Ask how a gasket, louvre or concealed fixing can be checked, cleaned or replaced. Bring building-services and façade teams together where vents and intakes cross the building boundary."
+      },
+      {
+        "heading": "Trace the fixing through the insulation",
+        "text": "A metal bracket can carry heat past insulation at a slab edge. Follow one bracket from the shaded screen back to its support. Mark where it crosses the insulation and air barrier, where the seal can be installed and where the joint must move. Have the façade, structural and energy designers review the support and thermal detail together before repeating it along the elevation."
       }
     ],
     "example": {
@@ -468,6 +485,10 @@
       {
         "heading": "Follow the choice to installation",
         "text": "A reviewed specification records intended performance. Product approvals, installed-work records and tests establish whether that intent has carried through. Where a rating credit or code threshold matters, use the current project-specific evidence and approved criteria."
+      },
+      {
+        "heading": "Build a second evidence trail for water",
+        "text": "Suppose the landscape plan assumes irrigation with treated water. Ask the utility and landscape teams to confirm the source, available supply and irrigation demand before the rating team counts a saving. Keep the supply confirmation, planting schedule and water calculation together under the relevant rating objective. If supply is uncertain, show the alternative demand and leave the claimed saving open."
       }
     ],
     "example": {
@@ -549,6 +570,10 @@
       {
         "heading": "Follow people and follow smoke",
         "text": "A fire strategy sets out the coordinated approach to keeping people safe and limiting fire and smoke spread. Trace how occupants get to an exit, how partitions and doors maintain separation and how alerting or smoke-control systems support the design. A change in one drawing can affect each of these questions."
+      },
+      {
+        "heading": "Trace the part of the route everyone shares",
+        "text": "On the life-safety plan, start at an occupied room and follow the walk around partitions and through doors. Mark where a person first has a genuine choice of routes to different exits. Ask the fire engineer to check the shared portion and any corridor with only one way out against the project criteria. Use a section to see whether a nearby stair or atrium links smoke zones on different levels, then compare the drawings with the fire strategy."
       },
       {
         "heading": "Read the adopted basis with the plans",
@@ -648,7 +673,7 @@
       },
       {
         "heading": "Know what a snag list tells you",
-        "text": "A snag list records unfinished work or defects, such as a door that needs adjusting. Read it alongside the contract. For fire safety, look for the approved fire plan, records of any escape-route changes and tests showing how systems work together. The team can then check what the relevant authority needs before the building can open."
+        "text": "A snag list records unfinished work or defects, such as a door that needs adjusting. Read it alongside the contract. For fire safety, look for the approved fire plan, records of any escape-route changes and tests showing how systems work together. The team can then check what the relevant authority needs before the building can open. In the hotel, log a chipped room finish and a door that fails to close on the escape route as separate items. Record the room or door reference, the effect on use, who will correct it and how the repair will be checked. Give the escape-route defect to the fire lead for assessment and track the contract lead’s decision about each item."
       }
     ],
     "example": {
@@ -776,6 +801,10 @@
       {
         "heading": "Place the stage in the project programme",
         "text": "Stage 4 is Technical Design in the suite’s Plan of Work. The procurement route, authority review and client gates influence which package is issued and when. Fast-track projects can run overlapping activities. Keep tender timing, approval and permission to build visible as distinct events."
+      },
+      {
+        "heading": "Find who owns the release",
+        "text": "A set sent to colleagues for coordination tells them where to comment. On the transmittal, identify who prepared the files, who checked the discipline information and who was authorised to release this package. Compare the index with the files received. Record the client’s stage acceptance and any conditions separately, especially if a contractor is waiting to install one item."
       }
     ],
     "example": {
@@ -799,10 +828,10 @@
     "questions": [
       {
         "id": "what-technical-design-produces-recall",
-        "revision": 1,
+        "revision": 2,
         "type": "recall",
-        "prompt": "Which three release purposes should you keep distinct?",
-        "reveal": "Tender, authority or permit review, and authorised construction. Check the actual status, scope and authorisation attached to the issue.",
+        "prompt": "Which four issue purposes should a technical package distinguish?",
+        "reveal": "Coordination or review, tender pricing, permit submission and authorised construction. Check the recipient, scope, revision and person authorised to release the package for that purpose.",
         "sourceIds": [
           "issue-packs"
         ]
@@ -870,8 +899,8 @@
       "title": "A lobby access panel moves",
       "text": "A contractor wants to move a panel in a hotel lobby ceiling because a pipe conflicts with its opening. The ceiling work is about to be covered.",
       "steps": [
-        "Log the conflict and check which drawings and equipment are affected.",
-        "Record the accepted revision and who checked access and any fire implications.",
+        "Locate the panel on the ceiling plan, the services drawing and the detail. Compare all three with the model revision the site team received.",
+        "In the response to the reviewer, name the revised sheet, detail and model reference. Check the issue index for any sheet that still points to the old position, then record who checked access and fire implications.",
         "Inspect the installed position while it can still be seen and file the result against the revision."
       ]
     },
@@ -963,6 +992,7 @@
       "text": "A fictional owner wants early plant orders. The employer’s requirements and authority evidence are still under discussion.",
       "steps": [
         "Compare where performance criteria, specialist design and approval coordination sit in the candidate routes.",
+        "If the owner wants to select the plant model, identify when that decision and the coordinated drawings can reach bidders. For a contractor-selected system, write down the duty, space and access requirements the bidder would price. Compare the two order dates using the information each route still needs.",
         "Record the decisions and assumptions that affect the order date.",
         "Confirm responsibility and release conditions in the project agreements."
       ]
@@ -1042,6 +1072,10 @@
       {
         "heading": "Put the right people on the decision",
         "text": "Bring the executed terms and chronology to the party responsible for contract administration. Confirm recipient, format and any deadline under the actual terms. Keep uncertain dates and scope visible for confirmation. The learner’s task is to find evidence, rather than determine entitlement or legal effect."
+      },
+      {
+        "heading": "Catch differences before the tender closes",
+        "text": "Imagine the drawings show a fire-resisting door assembly while the pricing schedule describes only a timber door. Bidders could allow for different assemblies, so a low price alone says little. Cross-reference the opening, door schedule and specification, ask the design lead to reconcile the requirement, and give bidders the same clarification through the tender procedure. Keep the clarification and revised documents with the award record."
       }
     ],
     "example": {
@@ -1101,6 +1135,2700 @@
         "sourceIds": [
           "contract-notices",
           "documentation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drawing-the-buildable-envelope",
+    "title": "Drawing the buildable envelope",
+    "primaryTopicId": "sa-spatial-planning",
+    "relatedTopicIds": [],
+    "stageIds": [
+      0,
+      1,
+      2
+    ],
+    "objective": "Use a plot survey and its planning controls to sketch where a building could fit.",
+    "explanation": [
+      {
+        "heading": "Read the plot before drawing the building",
+        "text": "A plot boundary tells you what land you are looking at. A setback measures how far the building must stand back from a specified line. An easement may reserve part of the land for access or services. Put each on a copy of the current survey and label the document and revision behind it."
+      },
+      {
+        "heading": "Test the footprint and the height",
+        "text": "Start with the proposed use and identify who makes planning decisions for this plot. Find the applicable site or masterplan controls. A footprint that fits between the setbacks can still exceed a height or floor-area limit. Draw a section as well as a plan, then check whether the proposed entrances, service access and building use still work."
+      },
+      {
+        "heading": "Mark the parts you still need to verify",
+        "text": "A neighbour’s completed building can help you form a question about height or access. Its consent may cover a different plot, use or date. If the survey and the planning documents give different answers, show both on the sketch and take that specific question to the planning lead."
+      }
+    ],
+    "example": {
+      "title": "A library beside a service lane",
+      "text": "In this fictional brief, the site survey shows a narrow lane on the east side. An early sketch places the reading room there to catch morning light. A planning drawing also marks a strip of land along that edge.",
+      "steps": [
+        "Overlay the two records using the same plot corners and label the source of the strip.",
+        "Sketch an alternative with the reading room facing a courtyard and the strip kept clear.",
+        "Draw the proposed emergency vehicle approach and utility corridor on each footprint option. Ask the fire team to test the approach and the utility coordinator to confirm the reserved strip. Keep the option with the larger floor area provisional while those checks are open.",
+        "Ask the planning lead what the strip protects and who can confirm its extent before choosing a footprint."
+      ]
+    },
+    "termIds": [
+      "ahj"
+    ],
+    "sourceIds": [
+      "plot-planning",
+      "code-map"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "drawing-the-buildable-envelope-recall",
+        "type": "recall",
+        "revision": 1,
+        "prompt": "Why draw both a plan and a section when testing a plot?",
+        "reveal": "The plan shows boundaries, setbacks, access and reserved strips. The section lets you compare the proposed height and levels against the applicable planning controls.",
+        "sourceIds": [
+          "plot-planning",
+          "code-map"
+        ]
+      },
+      {
+        "id": "drawing-the-buildable-envelope-scenario",
+        "type": "scenario",
+        "revision": 1,
+        "prompt": "A designer adds two storeys while keeping the same footprint. What should the planning review reopen?",
+        "choices": [
+          {
+            "id": "edge",
+            "text": "Check the setbacks again and retain the existing height note."
+          },
+          {
+            "id": "limits",
+            "text": "Recheck height and total floor area against this plot’s controls."
+          },
+          {
+            "id": "street",
+            "text": "Use the tallest building on the street as the new limit."
+          }
+        ],
+        "correctChoiceId": "limits",
+        "reasoning": "Adding storeys changes the height and floor area even when every external wall stays on the same line.",
+        "wrongChoiceFeedback": {
+          "edge": "The outer footprint is unchanged. Extra storeys introduce height and floor-area questions that the setback check cannot resolve.",
+          "street": "The other building may have a different site designation or approval. Locate the controls that apply to this plot."
+        },
+        "sourceIds": [
+          "plot-planning",
+          "code-map"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reading-the-land-agreement-and-survey",
+    "title": "Reading the land agreement alongside the survey",
+    "primaryTopicId": "sa-lease-compliance",
+    "relatedTopicIds": [],
+    "stageIds": [
+      0,
+      1,
+      2
+    ],
+    "objective": "Translate a condition in the land agreement into a question the design team can locate on the plot.",
+    "explanation": [
+      {
+        "heading": "Match the parcel and the documents",
+        "text": "Ask the client for the executed lease or land grant and its current plan attachments. Match the parcel identifier, plot dimensions and orientation to the site allocation plan or organisational survey, often called the Krooki. A presentation plan can illustrate a proposal while leaving the agreed extent or conditions unclear."
+      },
+      {
+        "heading": "Look below ground as well as above it",
+        "text": "Read the clauses and plan notes for permitted use, access rights and utility easements. An easement can affect a basement or a ramp even when the ground-floor outline appears clear. Mark the clause or attachment beside the affected area so the client’s land adviser can trace a question back to its source."
+      },
+      {
+        "heading": "Bring a precise question to the right person",
+        "text": "List what the lease appears to allow and what the planning documents allow. A project needs to address both. If their boundaries or terms differ, identify the drawing revision and the design decision it affects. Ask the client or land adviser to confirm the agreement and the relevant planning or utility contact to confirm their requirements."
+      }
+    ],
+    "example": {
+      "title": "A basement under the service yard",
+      "text": "A fictional workshop lease includes a plan showing a utility strip along its rear boundary. The design team has kept the yard open at ground level and drawn a basement beneath it.",
+      "steps": [
+        "Lay the basement outline over the lease attachment and the survey.",
+        "Mark where the basement wall crosses the strip and find the lease wording that refers to it.",
+        "Keep an alternative basement edge on the sketch while the client and utility contact clarify the restriction."
+      ]
+    },
+    "termIds": [
+      "ahj"
+    ],
+    "sourceIds": [
+      "land-records",
+      "code-map"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "reading-the-land-agreement-and-survey-recall",
+        "type": "recall",
+        "revision": 1,
+        "prompt": "Which drawing could reveal an easement clash that the ground-floor plan misses?",
+        "reveal": "Overlay the basement or excavation outline on the survey and the easement attachment. Check the dimensions, levels and associated wording with the relevant parties.",
+        "sourceIds": [
+          "land-records",
+          "code-map"
+        ]
+      },
+      {
+        "id": "reading-the-land-agreement-and-survey-scenario",
+        "type": "scenario",
+        "revision": 1,
+        "prompt": "The site allocation plan and the lease attachment show the rear boundary in different positions. What should the architect do before fixing the basement edge?",
+        "choices": [
+          {
+            "id": "larger",
+            "text": "Adopt the larger outline to preserve the client’s parking target."
+          },
+          {
+            "id": "average",
+            "text": "Use a line halfway between the two drawings."
+          },
+          {
+            "id": "reconcile",
+            "text": "Identify both revisions and ask the client’s land adviser and survey team to reconcile them."
+          }
+        ],
+        "correctChoiceId": "reconcile",
+        "reasoning": "The two records affect where the building can sit. A marked comparison lets the responsible parties resolve the discrepancy before it is built into the design.",
+        "wrongChoiceFeedback": {
+          "larger": "A parking target cannot establish which boundary applies to the agreement.",
+          "average": "Averaging produces a third line with no basis in either record."
+        },
+        "sourceIds": [
+          "land-records",
+          "code-map"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scheduling-an-approval-decision",
+    "title": "Scheduling an approval decision",
+    "primaryTopicId": "sa-consent-scheduling",
+    "relatedTopicIds": [],
+    "stageIds": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "objective": "Show how a review decision affects a named package of work on the project programme.",
+    "explanation": [
+      {
+        "heading": "Name the decision a team needs",
+        "text": "A programme entry marked ‘approval’ can hide several different events. Name the activity waiting to start, the decision it depends on, the responsible reviewer and the particular drawings or reports to be reviewed. Confirm the reviewer and submission route for the city, use and project area."
+      },
+      {
+        "heading": "Follow the review from issue to response",
+        "text": "Build in the time to coordinate a package, submit it, answer comments and record the decision. Distinguish a target date, proof of submission and a documented decision in the programme. A portal receipt can establish when a package was submitted. Look at the reviewer’s response and conditions to see which work it covers."
+      },
+      {
+        "heading": "Find the dependency that matters",
+        "text": "Trace the sequence backwards from work that needs the decision. Some design or procurement tasks can progress in parallel. Identify what each depends on, who owns the open information and how a change affects the next release. Verify review durations and any activity-specific permissions for the project."
+      },
+      {
+        "heading": "Work backwards from the order date",
+        "text": "Suppose the supplier is ready to release a smoke-control fan, but the fire drawings and equipment schedule show different smoke zones. Ask the fire and services leads to reconcile the revisions and confirm whether the change needs further review. Show that review before the fan order on the programme. Give the supplier a decision date based on the delivery lead time, and identify which other orders can proceed independently."
+      }
+    ],
+    "example": {
+      "title": "A clinic delivery booked for the street frontage",
+      "text": "In a fictional clinic programme, a plant delivery needs temporary use of part of the road. The building permit is recorded as issued. The delivery team has pencilled in a date with the supplier.",
+      "steps": [
+        "Put the delivery, the proposed road use and the decision about that use on separate programme lines.",
+        "Ask the coordination lead to confirm who reviews the street arrangement and what information they need.",
+        "Link the booking to the verified street arrangements and update the supplier when the decision is recorded."
+      ]
+    },
+    "termIds": [
+      "ahj",
+      "sbps"
+    ],
+    "sourceIds": [
+      "consents"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "scheduling-an-approval-decision-recall",
+        "type": "recall",
+        "revision": 1,
+        "prompt": "What should sit beside an approval date so the team can use it to plan work?",
+        "reveal": "Name the package and activity, reviewer, information needed, current submission or decision status, and any conditions that affect the next activity.",
+        "sourceIds": [
+          "consents"
+        ]
+      },
+      {
+        "id": "scheduling-an-approval-decision-scenario",
+        "type": "scenario",
+        "revision": 1,
+        "prompt": "A submission receipt arrives for a revised package. The programme marks the review complete and releases the affected activity. What should the coordinator check?",
+        "choices": [
+          {
+            "id": "response",
+            "text": "Check the decision and conditions for this revision."
+          },
+          {
+            "id": "receipt",
+            "text": "Attach the receipt to the programme and retain the release date."
+          },
+          {
+            "id": "allowance",
+            "text": "Add the usual review allowance to the submission date and release then."
+          }
+        ],
+        "correctChoiceId": "response",
+        "reasoning": "Release depends on what the reviewer decided about this revision and activity. The programme should carry the actual status until that evidence is available.",
+        "wrongChoiceFeedback": {
+          "receipt": "The receipt confirms delivery of the submission. It contains no evidence here of the reviewer’s decision.",
+          "allowance": "An elapsed allowance is a forecast. The decision and its scope still need confirmation."
+        },
+        "sourceIds": [
+          "consents"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "investigating-a-deviation-from-approved-work",
+    "title": "Investigating a deviation from approved work",
+    "primaryTopicId": "sa-unauthorised-building-works",
+    "relatedTopicIds": [],
+    "stageIds": [
+      5,
+      6
+    ],
+    "objective": "Build a record that lets the appointed team assess a discrepancy and decide how to resolve it.",
+    "explanation": [
+      {
+        "heading": "Describe the difference in terms someone can verify",
+        "text": "Identify the location and the approved drawing revision. Record what the site team can see with a dated photograph, dimension or marked-up plan. Check the instruction and change records for a later authorised revision. A site photograph and a drawing together show the difference more clearly than a note saying ‘changed on site’."
+      },
+      {
+        "heading": "Find out what else the change affects",
+        "text": "Ask the relevant designers to trace the consequence. Moving a door can affect escape, access and adjacent fittings. A service opening can interrupt an assembly designed to resist fire. Identify the approved strategy, details and inspection evidence needed for an assessment. Escalate safety-sensitive discrepancies promptly to the responsible site and design leads."
+      },
+      {
+        "heading": "Keep the item open through the decision",
+        "text": "Record who will confirm whether rectification or a design amendment is needed and whether the authority must review it. Link the authorised response, evidence of the work and any required inspection to the original observation. The as-built drawing records the final condition after those decisions."
+      }
+    ],
+    "example": {
+      "title": "An unexpected opening in a shaft wall",
+      "text": "A fictional office inspection finds a new cable opening in a wall shown as fire-resisting on the approved drawings. The cable installer has a photograph and a verbal instruction to use that route.",
+      "steps": [
+        "Identify the wall and opening on the approved drawing and preserve the installation photographs.",
+        "Refer the opening and the instruction to the responsible designers and fire specialist to assess the assembly and proposed treatment.",
+        "Track the resulting decision, any authority amendment, and inspection evidence before closing the item."
+      ]
+    },
+    "termIds": [
+      "ir",
+      "scd-noc"
+    ],
+    "sourceIds": [
+      "site-deviations",
+      "compliance"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "investigating-a-deviation-from-approved-work-recall",
+        "type": "recall",
+        "revision": 1,
+        "prompt": "What should a deviation record connect before the issue can be closed?",
+        "reveal": "Connect the approved baseline and observed condition to the technical assessment, authorised decision, any required authority response and evidence that the resulting work was inspected.",
+        "sourceIds": [
+          "site-deviations",
+          "compliance"
+        ]
+      },
+      {
+        "id": "investigating-a-deviation-from-approved-work-scenario",
+        "type": "scenario",
+        "revision": 1,
+        "prompt": "A floor plan shows a corridor door in a different location from the approved escape plan. A client representative emails that the new position is convenient. What is the next step?",
+        "choices": [
+          {
+            "id": "file",
+            "text": "File the client email as the approval for the revised route."
+          },
+          {
+            "id": "overlay",
+            "text": "Mark the two door positions and refer the escape-route change to the appointed architect and fire specialist."
+          },
+          {
+            "id": "record",
+            "text": "Issue the as-built plan and move the question to the next maintenance visit."
+          }
+        ],
+        "correctChoiceId": "overlay",
+        "reasoning": "The marked difference gives the reviewers a specific change to assess against the approved fire strategy. Keep the issue open while the amendment and inspection questions are resolved.",
+        "wrongChoiceFeedback": {
+          "file": "The client has expressed a preference. The team still needs evidence of the effect on the approved escape strategy and any review required.",
+          "record": "Recording a position cannot establish that the change has been assessed or accepted. The escape-route issue needs attention now."
+        },
+        "sourceIds": [
+          "site-deviations",
+          "compliance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adapting-a-heritage-building",
+    "title": "Finding room for a new use in a heritage building",
+    "primaryTopicId": "sa-heritage-conservation",
+    "relatedTopicIds": [],
+    "stageIds": [
+      1,
+      2,
+      3
+    ],
+    "objective": "Compare ways to introduce a new use while protecting the parts of a building that carry its significance.",
+    "explanation": [
+      {
+        "heading": "Identify what gives the place its value",
+        "text": "Start with the asset’s location, protection status, measured survey and the proposed use. A statement of significance explains why particular fabric, spaces or relationships matter. Mark those features on a plan. Distinguish recorded information from questions that need a conservation specialist or the authority responsible for the asset."
+      },
+      {
+        "heading": "Trace the interventions the use would need",
+        "text": "Walk the visitor route and the routes for air, water and power. A gallery might fit within an existing room while its ductwork would cut through a decorated ceiling. Trace each option in plan and section. Consider what would be lost, how it could be maintained, and how much original material would remain if it were removed."
+      },
+      {
+        "heading": "Compare options before disturbing the fabric",
+        "text": "Ask the conservation, structural, access and fire specialists to review the affected features and routes. Document the condition and any uncertainty about concealed construction. Confirm which bodies review the proposal and what evidence they require before making an irreversible change."
+      },
+      {
+        "heading": "Test how a repair changes the old wall",
+        "text": "A new lining can conceal a damp patch while changing the way moisture enters or leaves traditional masonry. Record the wall material, existing finish and signs of deterioration. Ask the conservation specialist to assess the moisture source and the proposed repair’s compatibility. Agree a trial location and what to observe before extending the treatment over original fabric."
+      }
+    ],
+    "example": {
+      "title": "A courtyard house becomes an exhibition space",
+      "text": "In this fictional reuse study, visitors would pass through an original carved doorway. A later service wing offers a second possible entrance, but its floor is at a different level.",
+      "steps": [
+        "Mark the doorway, floor levels and the later addition on the survey and identify what is known about each.",
+        "Sketch a visitor journey through each entrance and show where level changes or alterations would occur.",
+        "Take both sketches to the conservation and access reviewers with questions about fabric loss, usability and approval."
+      ]
+    },
+    "termIds": [
+      "ahj"
+    ],
+    "sourceIds": [
+      "heritage-fabric"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "adapting-a-heritage-building-recall",
+        "type": "recall",
+        "revision": 1,
+        "prompt": "Why draw the service routes at the same time as the proposed new rooms?",
+        "reveal": "A room layout can fit while ducts, pipes or access panels damage significant fabric. Drawing the full route reveals interventions the team needs to compare and review.",
+        "sourceIds": [
+          "heritage-fabric"
+        ]
+      },
+      {
+        "id": "adapting-a-heritage-building-scenario",
+        "type": "scenario",
+        "revision": 1,
+        "prompt": "A café fit-out proposes a duct through an original painted ceiling. A longer route through a later addition looks possible. Which study best informs the decision?",
+        "choices": [
+          {
+            "id": "shortest",
+            "text": "Select the shortest route to minimise duct length and energy losses."
+          },
+          {
+            "id": "colour",
+            "text": "Match the grille colour to the ceiling and keep the original route."
+          },
+          {
+            "id": "compare",
+            "text": "Draw both routes, identify what each disturbs, and review their serviceability and heritage impact."
+          }
+        ],
+        "correctChoiceId": "compare",
+        "reasoning": "Showing each intervention on the survey helps the conservation and services teams weigh the effect on the building alongside operation and maintenance.",
+        "wrongChoiceFeedback": {
+          "shortest": "Duct length is one consideration. The proposal also affects recorded fabric and needs a coordinated review.",
+          "colour": "A matching finish leaves the physical loss from cutting the opening unresolved."
+        },
+        "sourceIds": [
+          "heritage-fabric"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tracing-an-accessible-journey",
+    "title": "Tracing an accessible journey",
+    "primaryTopicId": "sa-accessibility-design",
+    "relatedTopicIds": [],
+    "stageIds": [
+      2,
+      3,
+      4
+    ],
+    "objective": "Follow a first-time visitor from drop-off to a destination and find where a drawing leaves their route unresolved.",
+    "explanation": [
+      {
+        "heading": "Walk through the drawings",
+        "text": "A visitor arrives at the drop-off, crosses a pavement, enters a lobby and takes a lift to an appointment. Trace that particular journey on the site and floor plans. For each door, consider how someone approaches the handle, opens the door, moves through and identifies the next turn. Include the return trip. A door that is easy to push on the way in may be difficult to pull on the way out."
+      },
+      {
+        "heading": "Draw the change in level",
+        "text": "A line on a plan can run straight across a step. Take a section from the pavement to the finished lobby floor. Mark thresholds, changes in finish and the mat used to catch sand. Compare levels on the landscape and building drawings. Record who will coordinate the junction and which drawing will carry the agreed detail."
+      },
+      {
+        "heading": "Check the route with the building in use",
+        "text": "Place the reception queue, furniture, door swings and projecting fixtures on the route drawing. Check the approach to the lift controls and the destination itself. The project team needs the building use, relevant authority and adopted design criteria before it can judge dimensions. Record the criteria beside the checks so the next reviewer can repeat them."
+      },
+      {
+        "heading": "Test what the visitor can do at the destination",
+        "text": "At the clinic toilet, draw the door swing, fixtures, transfer space beside the WC and turning space on the same plan. Locate the grab bars and controls in elevation. A visitor can reach the room and still be unable to use it if a bin or dispenser occupies the space needed to transfer. Test the fitted layout against the project’s adopted criteria and carry that arrangement into the fit-out drawings."
+      }
+    ],
+    "example": {
+      "title": "A mat at a clinic entrance",
+      "text": "A fictional clinic has a flush entrance on the plan. The landscape drawing ends at the outer door, and the interior detail starts beyond a recessed mat.",
+      "steps": [
+        "Lay the two drawings side by side and mark the missing section through the mat and threshold.",
+        "Draw the finished levels and door swings together. Trace the path a visitor takes while opening each door.",
+        "Assign the detail to a named designer. Check the revised entrance from both directions before closing the issue."
+      ]
+    },
+    "termIds": [
+      "ahj"
+    ],
+    "sourceIds": [
+      "accessibility-design",
+      "code-map"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "tracing-an-accessible-journey-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "Why review an entrance in section as well as in plan?",
+        "reveal": "The section exposes changes in finished level, including steps at a threshold or mat. The plan shows whether a visitor can approach, operate and pass each door.",
+        "sourceIds": [
+          "accessibility-design"
+        ]
+      },
+      {
+        "id": "tracing-an-accessible-journey-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A new wall cabinet projects into the vestibule beside the handle of a pull door. The scheduled door width stays the same. What should the design team examine next?",
+        "choices": [
+          {
+            "id": "schedule",
+            "text": "Repeat the door-width measurement in the schedule."
+          },
+          {
+            "id": "approach",
+            "text": "Test a visitor’s approach, reach and door swing beside the cabinet."
+          },
+          {
+            "id": "sign",
+            "text": "Add a direction sign above the cabinet."
+          }
+        ],
+        "correctChoiceId": "approach",
+        "reasoning": "A clear opening is one part of the journey. The cabinet can obstruct the visitor before they reach that opening. Testing the manoeuvre identifies which element needs to move.",
+        "wrongChoiceFeedback": {
+          "schedule": "The scheduled width leaves the approach to the handle and the swing untested.",
+          "sign": "A sign can help someone find the entrance. It cannot give them the room they need to open the door."
+        },
+        "sourceIds": [
+          "accessibility-design",
+          "code-map"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coordinating-a-column-grid",
+    "title": "Coordinating a column grid",
+    "primaryTopicId": "sa-structural-systems",
+    "relatedTopicIds": [],
+    "stageIds": [
+      2,
+      3,
+      4
+    ],
+    "objective": "Use a plan overlay and a section to show what happens when a column upstairs has no support directly below.",
+    "explanation": [
+      {
+        "heading": "Follow one column down",
+        "text": "A structural grid gives the team shared reference lines for columns and walls. Put a hotel bedroom floor over its parking floor, using the same grid and scale. A good column position upstairs may block a vehicle aisle below. Mark the supports that line up, the ones that change position and the clear spaces each floor needs to keep."
+      },
+      {
+        "heading": "See the space a transfer uses",
+        "text": "Where supports change position, the structural engineer may propose a beam or slab that transfers load to different supports below. Ask the engineer to sketch the likely zone in section. Add ducts, ceilings, doors and the space people or vehicles need underneath. An arrangement that works on plan can leave too little usable height."
+      },
+      {
+        "heading": "Compare two workable layouts",
+        "text": "Try moving the room partition or revising the parking layout before committing to a transfer. Keep each option on the same grid, record which functions it affects and ask the structural engineer to assess the resulting load path. The comparison gives the client a concrete choice about space, cost and coordination."
+      },
+      {
+        "heading": "Check what happens at the edge of the floor",
+        "text": "If the transfer option changes the support beneath the façade, add the slab edge and cladding connection to the section. Ask the structural engineer for the expected movement and the façade specialist how much movement the joint can accommodate. Show any allowance they agree on the coordinated detail. A frame that fits when first installed also needs room for the movement expected in use."
+      }
+    ],
+    "example": {
+      "title": "Bedrooms over a car park",
+      "text": "In a fictional hotel, a bedroom column lands at a turn in the car park. A supply duct already crosses the ceiling above the turn.",
+      "steps": [
+        "Mark the conflicting column and the vehicle turn on the overlay of both floors.",
+        "Sketch an aligned-column option and a transfer option with the structural engineer.",
+        "At the turn, draw a section through the structure, duct and vehicle clearance. Record which parts of each layout need revision."
+      ]
+    },
+    "termIds": [],
+    "sourceIds": [
+      "structural-systems"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "coordinating-a-column-grid-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What two drawings reveal an offset support and its effect on usable space?",
+        "reveal": "Overlay adjacent floor plans on the same grid to find the offset. Cut a section through it to compare the space for structure, services and users below.",
+        "sourceIds": [
+          "structural-systems"
+        ]
+      },
+      {
+        "id": "coordinating-a-column-grid-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A proposed transfer beam clears the parking bays in plan. Its underside and the main duct both occupy the same zone above the entrance ramp. What would help the team choose a layout?",
+        "choices": [
+          {
+            "id": "bays",
+            "text": "Confirm the parking-bay count and freeze the ramp layout."
+          },
+          {
+            "id": "width",
+            "text": "Widen the ramp at the column line."
+          },
+          {
+            "id": "section",
+            "text": "Compare both layouts in a coordinated ramp section."
+          }
+        ],
+        "correctChoiceId": "section",
+        "reasoning": "The conflict is vertical. A coordinated section lets both engineers compare viable positions while the architect checks how each option affects the ramp and rooms.",
+        "wrongChoiceFeedback": {
+          "bays": "The bay count leaves the ramp headroom and duct conflict unresolved.",
+          "width": "More width does not establish the space available beneath the beam and duct."
+        },
+        "sourceIds": [
+          "structural-systems"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "following-sound-between-rooms",
+    "title": "Following sound between rooms",
+    "primaryTopicId": "sa-acoustic-design",
+    "relatedTopicIds": [],
+    "stageIds": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "objective": "Trace how speech or machinery noise can reach a quiet room, and identify the drawing that would explain the path.",
+    "explanation": [
+      {
+        "heading": "Start with the listener",
+        "text": "Describe the activity the adjoining rooms must support. A guest trying to sleep needs quiet from the plant room next door. Two consultation rooms may need speech privacy even when both feel quiet. Mark the noisy activity, the listener and the time they overlap. Agree a performance target with the client and acoustic adviser before selecting a wall."
+      },
+      {
+        "heading": "Look around the partition",
+        "text": "Sound can pass through the partition, around its ends or through openings made for services. A route that bypasses the separating wall is called a flanking path. At a glazed façade, examine where the partition meets the frame. Above the ceiling, trace shared duct branches through both rooms. A wall product rating describes one element of this arrangement."
+      },
+      {
+        "heading": "Give each path an owner",
+        "text": "Draw the junctions large enough to show what closes each gap. Ask the services engineer about sound carried through ducts and vibration carried from machinery into the structure. Agree with the acoustic adviser how to test the completed rooms. Record the locations and conditions so a failed check can be traced back to a detail."
+      },
+      {
+        "heading": "Match the treatment to the sound problem",
+        "text": "Listen from inside a room as well as from the room next door. If a speaker’s words run together inside a hard-surfaced hall, investigate how long sound lingers after the speaker stops. An acoustic adviser can assess reverberation and where absorption would help. If speech is intelligible in the next room, investigate transmission through walls, junctions and ducts. The two complaints lead to different details and tests."
+      }
+    ],
+    "example": {
+      "title": "Two rooms share a conversation",
+      "text": "In a fictional hotel mock-up, a listener can make out words from the room next door. The wall boards match the schedule, and both rooms have ventilation grilles beside the bed.",
+      "steps": [
+        "Mark both listening positions, grilles and the separating partition on one plan.",
+        "Follow the duct branches and inspect the partition ends and service openings with the acoustic adviser.",
+        "Record the suspected path, agree a corrective detail and repeat the listening or performance test under comparable conditions."
+      ]
+    },
+    "termIds": [],
+    "sourceIds": [
+      "acoustic-design"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "following-sound-between-rooms-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What is a flanking path, and where would you look for one?",
+        "reveal": "It is a route around the separating element. Examples include a gap where a partition meets the façade or a continuous construction path past the end of the wall.",
+        "sourceIds": [
+          "acoustic-design"
+        ]
+      },
+      {
+        "id": "following-sound-between-rooms-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "Speech is clearest at the ventilation grille between two consultation rooms. Which detail should the team investigate first?",
+        "choices": [
+          {
+            "id": "duct",
+            "text": "Trace the shared duct between the grilles."
+          },
+          {
+            "id": "finish",
+            "text": "Choose an absorptive finish for the ceiling inside each room."
+          },
+          {
+            "id": "board",
+            "text": "Add another board layer on the corridor face of both rooms."
+          }
+        ],
+        "correctChoiceId": "duct",
+        "reasoning": "Shared ductwork can carry speech between rooms. Tracing the route gives the team evidence for where attenuation may be needed and what to test.",
+        "wrongChoiceFeedback": {
+          "finish": "Absorption can reduce echoes within a room. The strongest clue here points to a path between rooms.",
+          "board": "That change treats a different path. Trace the connection at the grilles before specifying extra material."
+        },
+        "sourceIds": [
+          "acoustic-design"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "checking-daylight-at-the-desk",
+    "title": "Checking daylight at the desk",
+    "primaryTopicId": "sa-daylighting-design",
+    "relatedTopicIds": [],
+    "stageIds": [
+      2,
+      3,
+      4
+    ],
+    "objective": "Use the position of a reader and the time of day to compare shading options for a sunlit room.",
+    "explanation": [
+      {
+        "heading": "Stand where someone works",
+        "text": "Draw the room, the window and the direction a person faces. A bright sky behind a screen can make the screen difficult to read even when the desk receives ample daylight. Mark the occupied hours, the orientation and nearby surfaces that reflect sunlight. These inputs tell the designer when and where to examine glare."
+      },
+      {
+        "heading": "Compare shades with the same room",
+        "text": "High sun can be intercepted by a projecting shade. Low afternoon sun can pass underneath it and reach deep into a west-facing room. Try a second arrangement, such as an external fin, and show the shadows from the same seat at the same hour. Check useful light at the back of the room as well as direct sun at the glass."
+      },
+      {
+        "heading": "Account for the building in use",
+        "text": "Ask the energy team to compare solar gain and daylight-responsive lighting for the same options. Ask the operator how the glazing and shade will be cleaned after dust accumulates. If the brief includes a Mostadam rating, record which assessment evidence the rating team needs for the chosen option."
+      }
+    ],
+    "example": {
+      "title": "A west-facing reading room",
+      "text": "A fictional library has quiet reading desks beside a west window. The morning view looks comfortable, but this part of the library is busiest after school.",
+      "steps": [
+        "Set up a view from a seated reader during a representative occupied afternoon and include the surrounding buildings.",
+        "Compare the existing overhang with a fin arrangement. Record direct sun on the page, glare in the reader’s view and light reaching the inner tables.",
+        "Compare annual daylight maps using the same library opening hours. Spatial daylight autonomy shows where daylight regularly meets the lighting target. Annual sunlight exposure flags areas receiving prolonged direct sun. If either result changes, revisit the affected desks and views.",
+        "Review cooling demand and cleaning access alongside the daylight results before selecting the shade."
+      ]
+    },
+    "termIds": [
+      "mostadam"
+    ],
+    "sourceIds": [
+      "daylighting-design",
+      "sustainability"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "checking-daylight-at-the-desk-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What should stay the same when you compare two shading options?",
+        "reveal": "Keep the room, glazing assumptions, surroundings, viewing position and test times consistent. That lets the team see the effect of changing the shading geometry.",
+        "sourceIds": [
+          "daylighting-design"
+        ]
+      },
+      {
+        "id": "checking-daylight-at-the-desk-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A proposed shade improves the average daylight result for a library, but a photograph shows a bright reflection behind a reader’s screen at four in the afternoon. What would best test the design?",
+        "choices": [
+          {
+            "id": "average",
+            "text": "Use the improved average as the basis for accepting the shade."
+          },
+          {
+            "id": "view",
+            "text": "Compare shades from that seat at four, including the reflection."
+          },
+          {
+            "id": "noon",
+            "text": "Repeat the visual study at solar noon with an empty room."
+          }
+        ],
+        "correctChoiceId": "view",
+        "reasoning": "The report identifies a time, a viewpoint and a source of reflected light. Reproducing those conditions makes the alternatives comparable at the location that matters.",
+        "wrongChoiceFeedback": {
+          "average": "An average across the room can conceal a short period of severe discomfort at one seat.",
+          "noon": "The sunlight direction and the reader’s line of sight both matter. A noon view misses the reported condition."
+        },
+        "sourceIds": [
+          "daylighting-design",
+          "sustainability"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fitting-a-factory-made-pod",
+    "title": "Fitting a factory-made pod",
+    "primaryTopicId": "sa-mic-dfma",
+    "relatedTopicIds": [],
+    "stageIds": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "objective": "Identify which decisions must be shared by the factory and site team before a bathroom pod goes into repeated production.",
+    "explanation": [
+      {
+        "heading": "Draw what arrives and what stays on site",
+        "text": "Design for Manufacture and Assembly (DfMA) means designing the component and how someone will put it in place. A bathroom pod might arrive with its finishes, fixtures and pipework installed. The building still provides the slab, shaft and service connections. Draw a boundary around what the factory supplies and name who designs, installs and checks each connection across it."
+      },
+      {
+        "heading": "Allow for small differences",
+        "text": "A tolerance is the allowed difference between a design dimension and the dimension achieved in production or on site. A pod and a shaft can each be within their own tolerances and still be difficult to connect. Use the same reference point on the factory and site drawings. Check the extremes together, including room for a worker to reach the joint after the pod is in position."
+      },
+      {
+        "heading": "Follow one unit all the way in",
+        "text": "Trace delivery from the road to the final position and identify when the route must remain clear. Compare the module dimensions and lifting plan with the actual openings and sequence. At the first installation, record the fit, service connections and any inspection needed before closing the shaft. Repeating a detail makes an early mistake expensive. Check which revision is issued for construction (IFC) before the factory and site teams adopt the change."
+      }
+    ],
+    "example": {
+      "title": "A hotel repeats one bathroom",
+      "text": "A fictional hotel plans a run of identical bathroom pods. The factory measures the outlet from the pod face. The site team sets out its shaft opening from the structural grid.",
+      "steps": [
+        "Put both drawings on one grid and dimension the pod face, outlet and shaft opening from a common reference.",
+        "With the manufacturer and services team, check the permitted variation on each side and the access to make and inspect the joint.",
+        "Where the connection crosses a fire-resisting shaft wall, draw the wall and the pod outlet at the extreme permitted positions. Ask the fire specialist to check the proposed sealing detail against the project evidence. Identify who installs and inspects it while the joint is accessible.",
+        "Use the first installation to confirm the detail. Feed any agreed revision back to the factory and the site drawing register."
+      ]
+    },
+    "termIds": [
+      "ifc"
+    ],
+    "sourceIds": [
+      "mic-dfma"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "fitting-a-factory-made-pod-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "Why can two parts made within their own tolerances still fail to fit?",
+        "reveal": "Their permitted variations can add together in opposite directions at the connection. Compare the combined range from a common reference and allow space to make the joint.",
+        "sourceIds": [
+          "mic-dfma"
+        ]
+      },
+      {
+        "id": "fitting-a-factory-made-pod-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "The first bathroom pod’s outlet misses the shaft connection, although both teams report that their parts meet the drawing dimensions. What should happen before the next batch?",
+        "choices": [
+          {
+            "id": "site",
+            "text": "Set the remaining shafts out from the edge of the first pod."
+          },
+          {
+            "id": "factory",
+            "text": "Tell the factory to copy its first unit exactly."
+          },
+          {
+            "id": "joint",
+            "text": "Compare both setting-out references and the permitted variations, then agree and test a revised connection."
+          }
+        ],
+        "correctChoiceId": "joint",
+        "reasoning": "The mismatch occurs where the two packages meet. Comparing their references and tolerances identifies a repeatable solution that both teams can check.",
+        "wrongChoiceFeedback": {
+          "site": "One installation cannot establish how the dimensions of the remaining pods and shafts may vary.",
+          "factory": "The first unit already exposes a mismatch. Repeating it preserves the risk."
+        },
+        "sourceIds": [
+          "mic-dfma"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "checking-an-early-area-estimate",
+    "title": "Checking an early area estimate",
+    "primaryTopicId": "sa-architect-calculator",
+    "relatedTopicIds": [],
+    "stageIds": [
+      1,
+      2,
+      3
+    ],
+    "objective": "Calculate two possible floor-area ratios and identify the missing decision that makes the results differ.",
+    "explanation": [
+      {
+        "heading": "Write down what you are counting",
+        "text": "An architect can use an area schedule to estimate how much floor space a scheme contains. Give each area a drawing reference and unit. If someone proposes excluding a space from the total, keep it visible as a separate line with its area and reason. The calculator can apply an exclusion entered by the user. Verifying that exclusion requires the applicable project documents."
+      },
+      {
+        "heading": "Carry the assumption into the result",
+        "text": "Floor-area ratio (FAR) divides the counted floor area by the plot area. Use the same area unit for both. If the plot stays the same, the ratio changes whenever the counted floor area changes. Run the disputed area both ways so the design team can see how much depends on the unresolved rule."
+      },
+      {
+        "heading": "Give the reviewer a way to repeat the check",
+        "text": "Keep the drawing revision, plot boundary, included spaces, disputed spaces and calculation together. Identify who can confirm the applicable planning basis. If a limit is used for comparison, record its source and scope. Once the counting basis is confirmed, update the assumption and rerun the schedule."
+      },
+      {
+        "heading": "Ask what the geometry represents",
+        "text": "The same drawing can yield a precise answer to the wrong question. A rectangular 12 m by 16 m room has a 20 m diagonal. A person walking around partitions and through a door follows a different line. Label the diagonal as a geometric estimate, then trace the actual route on the coordinated plan for the project fire review. A limit entered into a calculator also needs a verified source and scope."
+      }
+    ],
+    "example": {
+      "title": "One store changes the result",
+      "text": "A fictional concept has a 1,000 m² plot, 1,200 m² of agreed counted floor area and a separate 100 m² store. The team has yet to establish how the store is treated.",
+      "steps": [
+        "Count both areas for the first option. The ratio is (1,200 + 100) ÷ 1,000 = 1.30.",
+        "Run the proposed exclusion as a second option. The ratio is 1,200 ÷ 1,000 = 1.20.",
+        "Report both figures with the store marked for verification. Confirm its treatment against the planning documents for this plot before choosing a figure for the submission."
+      ]
+    },
+    "termIds": [
+      "ahj"
+    ],
+    "sourceIds": [
+      "architect-calculator",
+      "code-map",
+      "compliance"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "checking-an-early-area-estimate-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "Two runs use the same plan and plot area but return different floor-area ratios. Which input would you compare first?",
+        "reveal": "Compare the schedule of counted and excluded areas. A single exemption flag changes the numerator even when the plans and plot boundary stay the same.",
+        "sourceIds": [
+          "architect-calculator"
+        ]
+      },
+      {
+        "id": "checking-an-early-area-estimate-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A colleague selects the store’s exemption flag because a neighbouring scheme excluded a similar room. Which result should the concept review show?",
+        "choices": [
+          {
+            "id": "both",
+            "text": "Show both values and identify the disputed exclusion."
+          },
+          {
+            "id": "lower",
+            "text": "Use 1.20 because the neighbouring scheme was accepted."
+          },
+          {
+            "id": "mean",
+            "text": "Use 1.25 until the team receives an answer."
+          }
+        ],
+        "correctChoiceId": "both",
+        "reasoning": "Both calculations can be arithmetically correct. Showing the two cases makes the unresolved assumption visible and tells the reviewer exactly what to verify.",
+        "wrongChoiceFeedback": {
+          "lower": "The neighbouring scheme may have different planning conditions or a different use. Its result alone does not establish the counting basis here.",
+          "mean": "A midpoint corresponds to neither stated counting scenario and obscures which room needs a decision."
+        },
+        "sourceIds": [
+          "architect-calculator",
+          "code-map"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "planning-the-first-site-delivery",
+    "title": "Planning the first site delivery",
+    "primaryTopicId": "sa-site-establishment",
+    "relatedTopicIds": [],
+    "stageIds": [
+      4,
+      5
+    ],
+    "objective": "Use the first vehicle arrival to test site possession, public access and temporary services before mobilisation.",
+    "explanation": [
+      {
+        "heading": "Walk the site boundary on paper",
+        "text": "Mobilisation prepares the site for construction. Start with the site possession record and the scope of the applicable permits or permissions. Mark the proposed hoarding, meaning the temporary fence, the gate, delivery movements and pedestrian routes. Check where the arrangements extend onto a pavement, road or neighbouring plot."
+      },
+      {
+        "heading": "Locate services beneath temporary works",
+        "text": "Place utility information on the same plan as temporary offices, gates, hoarding and excavation. Identify uncertain service locations and agree with the contractor and the responsible utility contact how they will be confirmed and protected. The affected activity stays open in the programme until its required information and permissions are in place."
+      },
+      {
+        "heading": "Use a plan that describes construction traffic",
+        "text": "An earlier transport study may model trips once the building is in use. Deliveries during construction raise different questions about turning, unloading, vehicle queues and how pedestrians pass the gate. Confirm the applicable traffic plan, review arrangements and neighbour access for the planned work."
+      },
+      {
+        "heading": "Check the services the first crew will use",
+        "text": "Plot the welfare area, temporary water and power connections, and the contractor’s planned work area on the logistics drawing. For each service record the application, the person arranging the connection and the expected date it will be available. If a crew is due before water reaches the welfare area, ask the contractor to confirm a workable temporary arrangement or reschedule the activity. Give the site supervisor the revised plan and contact details."
+      }
+    ],
+    "example": {
+      "title": "A gate beside a neighbourhood footpath",
+      "text": "On a fictional infill project, the contractor proposes a gate on the only frontage wide enough for its delivery vehicle. The utility plan also shows a fibre route near the gate posts.",
+      "steps": [
+        "Draw the vehicle turning into the site and trace a pedestrian’s route past the gate during unloading.",
+        "Overlay the utility plan and identify which post locations need field verification and an agreed protection detail.",
+        "Record the named owners and outstanding traffic, utility and possession checks before confirming the delivery slot."
+      ]
+    },
+    "termIds": [
+      "ahj"
+    ],
+    "sourceIds": [
+      "site-mobilisation",
+      "consents"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "planning-the-first-site-delivery-recall",
+        "type": "recall",
+        "revision": 1,
+        "prompt": "Which three records would you compare when a proposed gate affects both a street and buried services?",
+        "reveal": "Compare the proposed site logistics plan, construction traffic arrangements and current utility records. Check them against possession and permission limits for the affected work.",
+        "sourceIds": [
+          "site-mobilisation",
+          "consents"
+        ]
+      },
+      {
+        "id": "planning-the-first-site-delivery-scenario",
+        "type": "scenario",
+        "revision": 1,
+        "prompt": "The traffic plan shows a workable truck turn. Its hoarding post locations overlap a recorded fibre route. Which question still needs an answer before installation?",
+        "choices": [
+          {
+            "id": "verify",
+            "text": "Where is the service on site, and what protection or adjustment has the responsible team agreed?"
+          },
+          {
+            "id": "truck",
+            "text": "Would a smaller truck bring materials closer to the proposed posts?"
+          },
+          {
+            "id": "office",
+            "text": "Has the contractor placed its welfare office on the same drawing?"
+          }
+        ],
+        "correctChoiceId": "verify",
+        "reasoning": "A workable turn addresses vehicle access. The team must also resolve the buried-service conflict at the proposed posts and record what it means for the installation.",
+        "wrongChoiceFeedback": {
+          "truck": "A vehicle change can alter turning space. It does not resolve the potential conflict below the hoarding.",
+          "office": "Welfare provision belongs on the logistics plan. The outstanding issue for these posts is the location and protection of the service."
+        },
+        "sourceIds": [
+          "site-mobilisation",
+          "consents"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reading-a-construction-look-ahead",
+    "title": "Reading a construction look-ahead",
+    "primaryTopicId": "sa-construction-programme",
+    "relatedTopicIds": [
+      "sa-site-supervision"
+    ],
+    "stageIds": [
+      4,
+      5
+    ],
+    "objective": "Use a look-ahead to identify what has to happen before the next trade can start.",
+    "explanation": [
+      {
+        "heading": "Read the sequence backwards",
+        "text": "Start with the next activity that changes what people can see or reach. A ceiling installer will hide the services above a corridor. Work back from that activity to identify which installations, checks and records the project team needs while the ceiling is still open."
+      },
+      {
+        "heading": "Give each dependency an owner",
+        "text": "A look-ahead shows activities coming up soon. Across each work area, record the preceding task, the person who confirms it is complete and the evidence the next trade needs. A hold point is an agreed pause for a check. Look up its release conditions in the project inspection plan."
+      },
+      {
+        "heading": "Update both ends of a handoff",
+        "text": "If a delivery slips, identify the installation, inspection and following trade that depend on it. Ask the contractor’s planner which unaffected areas can progress. Update the forecast and inspection arrangements together so the next crew knows where it can work."
+      },
+      {
+        "heading": "Spot a late item before it reaches site",
+        "text": "A lift can appear on the master programme months before its installation enters the look-ahead. Start with its required delivery and work back through manufacture, supplier drawings and confirmation of the shaft dimensions. Put the next unresolved decision in the current look-ahead with an owner. If the supplier’s forecast changes, check the effect on installation and testing before reporting the revised completion date."
+      }
+    ],
+    "example": {
+      "title": "A corridor ceiling on a fictional hotel",
+      "text": "The east wing appears ready for ceiling work on Monday. The west wing still has a section of ductwork awaiting inspection. Both wings sit on one line of the contractor’s programme.",
+      "steps": [
+        "Split the ceiling activity by wing so the team can see each dependency.",
+        "Check the inspection record for the east wing and name the person who can release the west wing hold point.",
+        "Have the planner record the confirmed work area and the outstanding inspection before assigning the crew."
+      ]
+    },
+    "termIds": [
+      "ir"
+    ],
+    "sourceIds": [
+      "site-programme"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "reading-a-construction-look-ahead-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What turns a planned inspection date into a useful handoff between two trades?",
+        "reveal": "Name the work area and preceding task, confirm the inspection and its release evidence, and identify who passes that information to the next trade.",
+        "sourceIds": [
+          "site-programme"
+        ]
+      },
+      {
+        "id": "reading-a-construction-look-ahead-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "The installer has marked a riser complete. The inspection record required before boxing it in is still open. What should appear in tomorrow’s look-ahead?",
+        "choices": [
+          {
+            "id": "install",
+            "text": "Mark the riser ready using the installer’s completion date."
+          },
+          {
+            "id": "hold",
+            "text": "Show the open inspection, its owner and which follow-on work depends on its release."
+          },
+          {
+            "id": "move",
+            "text": "Shift every fit-out activity on that floor to the following week."
+          }
+        ],
+        "correctChoiceId": "hold",
+        "reasoning": "This gives the planner a specific constraint to resolve and lets the next trade see what evidence will release that part of the work.",
+        "wrongChoiceFeedback": {
+          "install": "Installation status describes the first trade’s work. The open inspection still affects access for checking it.",
+          "move": "Other work areas may be independent. Check the affected sequence before moving their dates."
+        },
+        "sourceIds": [
+          "site-programme"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "following-up-a-site-safety-observation",
+    "title": "Following up a site safety observation",
+    "primaryTopicId": "sa-construction-health-safety",
+    "relatedTopicIds": [
+      "sa-site-supervision"
+    ],
+    "stageIds": [
+      5
+    ],
+    "objective": "Describe a changed site condition clearly enough for the people controlling the work to act.",
+    "explanation": [
+      {
+        "heading": "Read the method for this location",
+        "text": "A risk assessment identifies who could be harmed and how. The contractor’s method statement describes the planned work and its controls. Check which revision and work area they cover. A different delivery route, a new opening or a second trade in the same space can change the conditions on which they rely."
+      },
+      {
+        "heading": "Record what someone can verify",
+        "text": "Describe the time, location, activity and condition you observed. Identify the people exposed and alert the responsible site supervisor and safety lead promptly. Use the site’s immediate escalation arrangements for an imminent danger. Keep the architect’s design or access observations distinct from the contractor’s control of the activity."
+      },
+      {
+        "heading": "Follow the action to closure",
+        "text": "Record who will review the changed method and when the team will check the outcome. A revised sketch can show the new arrangement. A check in the affected area shows whether the change reached the people doing the work."
+      },
+      {
+        "heading": "Investigate why the conflict arose",
+        "text": "If a driver narrowly misses a pedestrian at the relocated gate, follow the site incident procedure. Once the area is safe, retain the route sketch, briefing record and factual witness accounts for the safety lead. The crossing explains where the near miss happened. Check why the gate change reached the site before it reached the delivery crew. Assign someone to update the briefing process and verify the change during a later delivery."
+      }
+    ],
+    "example": {
+      "title": "A delivery route moves during fit-out",
+      "text": "On a fictional clinic project the pedestrian route has moved since the contractor briefed a delivery crew. The access sketch still shows people entering through the old gate.",
+      "steps": [
+        "Point out the discrepancy to the supervisor before the delivery uses the changed route.",
+        "Record the gate, route revision and trades affected for the site safety lead.",
+        "Have the responsible site team confirm the arrangements on the ground and record who was briefed."
+      ]
+    },
+    "termIds": [],
+    "sourceIds": [
+      "site-safety"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "following-up-a-site-safety-observation-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What information makes a site safety observation actionable?",
+        "reveal": "Record the activity, location, time, changed condition and people affected. Identify who received it, who owns the follow-up and how the change will be checked.",
+        "sourceIds": [
+          "site-safety"
+        ]
+      },
+      {
+        "id": "following-up-a-site-safety-observation-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "Before a scheduled delivery, a site walk reveals that a new pedestrian entrance opens onto its planned vehicle route. What is the first useful response?",
+        "choices": [
+          {
+            "id": "raise",
+            "text": "Alert the supervisor and safety lead before the delivery."
+          },
+          {
+            "id": "minutes",
+            "text": "Add the route to the agenda for the next progress meeting."
+          },
+          {
+            "id": "drawing",
+            "text": "Revise the access sketch and circulate it with the next design issue."
+          }
+        ],
+        "correctChoiceId": "raise",
+        "reasoning": "The changed route creates a foreseeable conflict on this shift. Telling the site team promptly enables it to control the activity, update its method and brief everyone affected.",
+        "wrongChoiceFeedback": {
+          "minutes": "The meeting happens after the planned delivery. The people controlling today’s activity need the observation now.",
+          "drawing": "A future drawing helps document a decision. It leaves the people using the two routes without an immediate site response."
+        },
+        "sourceIds": [
+          "site-safety"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "defining-the-work-behind-a-design-fee",
+    "title": "Defining the work behind a design fee",
+    "primaryTopicId": "sa-fee-proposal-strategy",
+    "relatedTopicIds": [
+      "sa-procurement-strategy"
+    ],
+    "stageIds": [
+      0,
+      1
+    ],
+    "objective": "Translate a client’s request into outputs and review assumptions that a team can price.",
+    "explanation": [
+      {
+        "heading": "Write down what the client will receive",
+        "text": "A request for technical design leaves several questions open. Is the team preparing drawings for tender, coordinating a contractor’s proposal or producing an issue for construction? Name the output, its purpose, the expected level of detail and the person responsible for each specialist contribution."
+      },
+      {
+        "heading": "Count the work between issues",
+        "text": "A drawing issue may depend on client choices, a specialist report and time to respond to review comments. Ask which authority and client reviews are expected. State the rounds included in the proposal, the inputs needed from others and how both parties will review a changed brief or an extra package."
+      },
+      {
+        "heading": "Test the fee against the programme",
+        "text": "An early package often needs design coordination before the rest of the information is ready. Trace what the team must decide early, what it may need to revisit, and who can instruct that work. Give the client this breakdown while it can still compare proposals on the same scope."
+      }
+    ],
+    "example": {
+      "title": "An early tender for a fictional library",
+      "text": "A client asks for one technical design fee and a separate early tender for basement works. The structural specialist’s early input is missing from the brief.",
+      "steps": [
+        "List the early tender drawings alongside the later coordinated issue.",
+        "Ask who supplies the early structural information and when the design team can rely on it.",
+        "If the client expects the basement set to support a permit application, identify who will prepare the technical information, who is appointed to submit or sign it and who will respond to comments. Price site review separately where the brief requests it.",
+        "Price the two issues and their assumed review rounds, then explain how later brief changes would be agreed."
+      ]
+    },
+    "termIds": [
+      "ahj",
+      "ifc"
+    ],
+    "sourceIds": [
+      "fee-scope"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "defining-the-work-behind-a-design-fee-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "Which details make an early works package possible to price?",
+        "reveal": "Specify the outputs, intended issue, team responsibilities, dates and inputs, together with the assumed review rounds and arrangements for changes.",
+        "sourceIds": [
+          "fee-scope"
+        ]
+      },
+      {
+        "id": "defining-the-work-behind-a-design-fee-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "Two proposals cover the same building. One includes tender drawings only, and the other also includes construction issues and review responses. What would make their fees comparable?",
+        "choices": [
+          {
+            "id": "total",
+            "text": "Compare their totals after dividing each by the building area."
+          },
+          {
+            "id": "rounds",
+            "text": "Ask only how many review meetings each consultant will attend."
+          },
+          {
+            "id": "schedule",
+            "text": "Compare the outputs and review rounds each fee covers."
+          }
+        ],
+        "correctChoiceId": "schedule",
+        "reasoning": "A shared scope shows which services each fee buys and which dependencies or additional issues could change it.",
+        "wrongChoiceFeedback": {
+          "total": "The areas are identical while the services differ. A rate per square metre leaves the extra work hidden.",
+          "rounds": "Meetings use time, but this still leaves drawing purpose, specialist input and post-tender deliverables undefined."
+        },
+        "sourceIds": [
+          "fee-scope"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tracing-a-milestone-invoice",
+    "title": "Tracing a milestone invoice",
+    "primaryTopicId": "sa-cashflow-debt-recovery",
+    "relatedTopicIds": [
+      "sa-fee-proposal-strategy"
+    ],
+    "stageIds": [
+      3,
+      4,
+      5
+    ],
+    "objective": "Identify the missing record behind an unpaid design invoice and update the cash forecast.",
+    "explanation": [
+      {
+        "heading": "Find the event that triggers billing",
+        "text": "Open the signed appointment and find the payment schedule for the service in question. A stage might be tied to issue of a named drawing package or to a recorded acceptance. Look for the exact event and the evidence the client and consultant agreed to use."
+      },
+      {
+        "heading": "Keep a trail from delivery to receipt",
+        "text": "Record when the package was issued, when any required acceptance arrived, when the invoice was received and what has been paid. Keep a reference to the supporting record at each step. Someone reading the account can then see whether the open task belongs to the design lead, the reviewer or the accounts team."
+      },
+      {
+        "heading": "Forecast from the unresolved step",
+        "text": "List outstanding amounts alongside due dates supported by the agreement, confirmed receipts and queries. Ask the person responsible for the missing step when it can be resolved. Show any forecast receipt date as an estimate until payment arrives. Keep work that changes the agreed scope separately identifiable."
+      },
+      {
+        "heading": "Read the aged balance before choosing a follow-up",
+        "text": "In a fictional account, 60,000 SAR has reached its agreed due date and 20,000 SAR is invoiced for additional work whose authorisation is disputed. The ledger shows 80,000 SAR outstanding. Trace the due balance to its invoice and receipt, and send its payment query to the named accounts contact. Trace the disputed amount to the instruction and fee agreement with the practice lead. Forecast the two amounts separately until their status is clear."
+      }
+    ],
+    "example": {
+      "title": "Two packages on one invoice",
+      "text": "On a fictional arts centre the appointment ties payment to written acceptance of each design package. The project folder contains an acceptance for the gallery drawings and an upload receipt for the café drawings.",
+      "steps": [
+        "Match the invoice lines to their two package references.",
+        "Record the gallery acceptance and ask the nominated reviewer about the café package.",
+        "Ask the commercial lead to confirm the billing position under the appointment and update the expected receipts separately."
+      ]
+    },
+    "termIds": [],
+    "sourceIds": [
+      "milestone-billing"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "tracing-a-milestone-invoice-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "Why record submission, acceptance, invoicing and payment separately?",
+        "reveal": "Each records a different event. Comparing them with the agreed milestone shows which evidence exists, who needs to act and how much cash has actually arrived.",
+        "sourceIds": [
+          "milestone-billing"
+        ]
+      },
+      {
+        "id": "tracing-a-milestone-invoice-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "An invoice query says the client cannot find acceptance of a revised drawing set. The signed appointment uses acceptance as its milestone. Which record should the team trace first?",
+        "choices": [
+          {
+            "id": "age",
+            "text": "Show the number of days since the invoice was prepared."
+          },
+          {
+            "id": "accept",
+            "text": "Trace the acceptance for the invoiced revision."
+          },
+          {
+            "id": "upload",
+            "text": "Resend the upload receipt and move the expected cash into this week."
+          }
+        ],
+        "correctChoiceId": "accept",
+        "reasoning": "A revision-specific acceptance gives accounts and the reviewer a common reference. If it is missing, the team can assign that follow-up and qualify its forecast.",
+        "wrongChoiceFeedback": {
+          "age": "Its age helps prioritise follow-up. It does not settle which drawing revision the reviewer accepted.",
+          "upload": "An upload confirms transmission. The stated milestone requires evidence of the reviewer’s acceptance."
+        },
+        "sourceIds": [
+          "milestone-billing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "checking-who-may-rely-on-a-design",
+    "title": "Checking who may rely on a design",
+    "primaryTopicId": "sa-professional-indemnity",
+    "relatedTopicIds": [
+      "sa-procurement-strategy"
+    ],
+    "stageIds": [
+      1,
+      4
+    ],
+    "objective": "Prepare the facts a practice needs before responding to a third party who wants to rely on its drawings.",
+    "explanation": [
+      {
+        "heading": "Identify the promise being requested",
+        "text": "A client may commission a concept study for one decision. A lender or contractor may later want to use it for a different decision. Ask for the actual proposed wording, name the recipient and record which drawing revision and purpose it covers. A drawing issued for tender can have open design inputs."
+      },
+      {
+        "heading": "Map the design responsibilities",
+        "text": "Check the signed appointment, specialist scopes and drawing issue record. A coordination drawing can contain work by several designers. Identify who designed each relevant part, who reviewed it and which checks remain outstanding. This gives the practice a factual basis for discussing the promise it has been asked to make."
+      },
+      {
+        "heading": "Put the question to the right reviewers",
+        "text": "Professional indemnity concerns a practice’s exposure arising from its professional services. Gather the appointment, request and issue history for the practice’s responsible principal, insurance adviser and legal reviewer as appropriate. The requested promise and any insurance response need review against their actual wording. Underline the verbs in the proposed letter. A promise that an anchorage “will achieve the specified load” commits to an outcome. A statement that the architect “coordinated the anchorage location on drawing A12” describes a particular service. Check which statement the records support and flag any wider promise for review before signature."
+      }
+    ],
+    "example": {
+      "title": "A lender asks for a letter on a fictional hotel",
+      "text": "A lender wants to rely on an architect’s façade package. Its attachment includes a specialist’s preliminary anchorage detail. The issue sheet describes the package as a tender issue.",
+      "steps": [
+        "Identify which detail and issue the lender references and what decision the lender intends to make.",
+        "Separate the architect’s coordination work from the specialist’s design and list the outstanding check.",
+        "Send the proposed letter, issue sheet and relevant appointments to the practice lead for review."
+      ]
+    },
+    "termIds": [
+      "ifc"
+    ],
+    "sourceIds": [
+      "design-liability"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "checking-who-may-rely-on-a-design-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "Which facts belong alongside a third-party reliance request?",
+        "reveal": "Identify the recipient, intended use, exact wording, drawing revision and purpose, responsible designers, outstanding checks and the relevant appointment.",
+        "sourceIds": [
+          "design-liability"
+        ]
+      },
+      {
+        "id": "checking-who-may-rely-on-a-design-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A contractor asks the design coordinator to countersign a guarantee covering a specialist’s preliminary detail. Which response prepares the request for a decision?",
+        "choices": [
+          {
+            "id": "forward",
+            "text": "Refer the wording, appointments and issue history to the practice lead."
+          },
+          {
+            "id": "stamp",
+            "text": "Reissue the coordination drawing with a new date before signing the guarantee."
+          },
+          {
+            "id": "policy",
+            "text": "Send the practice’s insurance certificate as confirmation of the guarantee."
+          }
+        ],
+        "correctChoiceId": "forward",
+        "reasoning": "These records let the responsible reviewers assess the promise against the actual work, agreements and policy before anyone commits the practice.",
+        "wrongChoiceFeedback": {
+          "stamp": "Changing the issue date does not establish the specialist’s scope, completion of checks or the authority to give the requested promise.",
+          "policy": "A certificate alone cannot establish whether the proposed wording is acceptable or which party designed the detail."
+        },
+        "sourceIds": [
+          "design-liability"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "balancing-a-design-team-before-submission",
+    "title": "Balancing a design team before submission",
+    "primaryTopicId": "sa-project-resource-levelling",
+    "relatedTopicIds": [
+      "sa-project-management"
+    ],
+    "stageIds": [
+      2,
+      3,
+      4
+    ],
+    "objective": "Find the skill or decision that limits a submission and adjust the team’s workload around it.",
+    "explanation": [
+      {
+        "heading": "Break the deadline into tasks",
+        "text": "List what each package needs before issue. Model changes, specialist replies, drawing production and a coordinated review may need different people. Work backwards from the agreed date and mark tasks that depend on an unanswered question. Staff hours alone give little insight into which drawings someone can finish today."
+      },
+      {
+        "heading": "Compare demand with usable time",
+        "text": "For each role, add the hours the tasks require in the same period and compare them with the hours that person can actually give. A team may have spare drafting time while its only reviewer is booked twice. Examine whether a qualified colleague can help, whether a ready task can move earlier or whether a decision date needs to change."
+      },
+      {
+        "heading": "Measure what is ready for review",
+        "text": "Record which interfaces are agreed and which comments remain open. Reassign independent work first and reserve time for the outstanding reviews. Show the resulting forecast to the project lead so that any decision to move a promised issue is made with the client’s priorities in view."
+      }
+    ],
+    "example": {
+      "title": "One reviewer, two drawing issues",
+      "text": "In a fictional studio, a façade package and a lobby package each need six hours of the same coordinator’s time this week. The coordinator has eight hours available. The lobby input arrives on Thursday.",
+      "steps": [
+        "Write down twelve hours of review demand against eight available hours. The shortfall is four hours.",
+        "Bring forward the façade review while the team awaits the lobby input.",
+        "Ask the project lead to arrange qualified cover for the remaining four hours or agree a changed issue sequence."
+      ]
+    },
+    "termIds": [
+      "ifc"
+    ],
+    "sourceIds": [
+      "design-capacity"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "balancing-a-design-team-before-submission-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What should you compare before adding people to a team under deadline pressure?",
+        "reveal": "Compare remaining tasks and their dependencies with available hours by role. Identify whether the constraint is production, a decision or specialist review.",
+        "sourceIds": [
+          "design-capacity"
+        ]
+      },
+      {
+        "id": "balancing-a-design-team-before-submission-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "The drawing team has finished the sheets, but the sole coordinator still has unresolved service clashes to review. What change is most likely to improve the issue forecast?",
+        "choices": [
+          {
+            "id": "draft",
+            "text": "Allocate two more drafters to polish the completed sheets."
+          },
+          {
+            "id": "spread",
+            "text": "Divide the outstanding review hours equally among everyone assigned to the project."
+          },
+          {
+            "id": "triage",
+            "text": "Reserve qualified review time for the clashes that block issue."
+          }
+        ],
+        "correctChoiceId": "triage",
+        "reasoning": "The scarce resource is qualified review time. Addressing the clashes and their dependencies gives the team a defensible sequence for the next issue.",
+        "wrongChoiceFeedback": {
+          "draft": "That uses production hours without addressing the unresolved coordination decisions.",
+          "spread": "People with spare time may lack the required role or technical knowledge. Check who can review each interface."
+        },
+        "sourceIds": [
+          "design-capacity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "conducting-the-first-project-review",
+    "title": "Conducting the first project review",
+    "primaryTopicId": "sa-architect-foundations",
+    "relatedTopicIds": [],
+    "stageIds": [
+      0,
+      1
+    ],
+    "objective": "Use a first meeting to establish what the architect can coordinate now and which decisions need more evidence.",
+    "explanation": [
+      {
+        "heading": "Find the decision behind the request",
+        "text": "A client may ask for a drawing when the immediate decision is whether to take a site, appoint specialists or change an existing scheme. Ask who will use the work and what decision they expect it to support. A sketch for a funding meeting and a drawing for an authority submission need different inputs."
+      },
+      {
+        "heading": "Establish the project facts",
+        "text": "Identify the plot, the proposed uses, the approximate scale and the project stage. Ask who has authority over this site and request the latest survey, drawing issue and written review comments where available. Against each fact record the source or the person who can confirm it. This lets the next designer see which assumptions are still open."
+      },
+      {
+        "heading": "Agree the next issue",
+        "text": "The architect brings client decisions, consultant work and authority questions into a common set of drawings. Agree what the next issue will show, who supplies each missing input and which date matters. Revisit that record when the use, location or stage changes. The specialist responsible for a technical question can then assess the right project and revision. Ask how the client will appoint the contractor and designers. An early works package may leave a specialist detail with a different designer from the one preparing the main tender. Name the person responsible for the next issue and the information they still need."
+      }
+    ],
+    "example": {
+      "title": "A drawing for Friday",
+      "text": "A fictional client asks for a gallery layout by Friday. The architect receives an old warehouse plan and a brochure showing two candidate sites.",
+      "steps": [
+        "Ask whether Friday’s meeting will choose a site or commit the client to a layout.",
+        "Match the warehouse plan to its parcel and confirm which building and proposed activities the client wants to study.",
+        "Agree a comparison sketch for the site decision. List the survey, appointment and authority questions to resolve before developing the selected scheme."
+      ]
+    },
+    "termIds": [
+      "ahj"
+    ],
+    "sourceIds": [
+      "discovery-intake",
+      "stages"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "conducting-the-first-project-review-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What should an architect establish before promising the first drawing issue?",
+        "reveal": "Identify the decision, intended reader, site, use and stage. Record the evidence available, the missing inputs and who will supply them.",
+        "sourceIds": [
+          "discovery-intake"
+        ]
+      },
+      {
+        "id": "conducting-the-first-project-review-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "After the first review, the client moves the proposed gallery to a different plot and asks to keep the submission date. What should the architect do first?",
+        "choices": [
+          {
+            "id": "reuse",
+            "text": "Carry the original survey and authority notes forward with a new address."
+          },
+          {
+            "id": "reset",
+            "text": "Recheck the plot, reviewer and inputs behind the promised issue."
+          },
+          {
+            "id": "draft",
+            "text": "Develop the detailed room layouts while the client arranges a new title sheet."
+          }
+        ],
+        "correctChoiceId": "reset",
+        "reasoning": "The site change can alter the evidence and people the submission depends on. Rechecking those inputs gives the architect a basis for discussing the date.",
+        "wrongChoiceFeedback": {
+          "reuse": "Changing an address leaves the original plot assumptions in place.",
+          "draft": "Room layouts can be explored, but they cannot establish the submission scope or date for the new plot."
+        },
+        "sourceIds": [
+          "discovery-intake"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "testing-a-design-idea-through-change",
+    "title": "Testing a design idea through change",
+    "primaryTopicId": "sa-design-theory",
+    "relatedTopicIds": [],
+    "stageIds": [
+      2,
+      3,
+      4
+    ],
+    "objective": "Turn a design intention into an observable test that can guide a cost or material change.",
+    "explanation": [
+      {
+        "heading": "Look for what the precedent achieves",
+        "text": "A reference image might show a timber screen outside a family room. Ask what the screen does for the people on either side. It may let a resident receive visitors near the street while keeping family activity out of view. Check that this relationship matters to the people commissioning this project before borrowing its form."
+      },
+      {
+        "heading": "Write an intention you can test",
+        "text": "Describe the people, the place and the experience the design should provide. For example, a host should be able to greet a guest at the entrance before family rooms come into view. Test that statement on a plan by marking the visitor’s path, open doorways and lines of sight. Someone reviewing the next option can repeat the test."
+      },
+      {
+        "heading": "Decide what can change",
+        "text": "At a cost review, name the experience to protect and the features that can vary. A change of screen material may preserve the view restriction. Moving the entrance can undo it even if the original screen is retained. Include sketches of the original proposal and the alternative with the decision record."
+      }
+    ],
+    "example": {
+      "title": "Two ways to screen an entrance",
+      "text": "In a fictional house the clients ask for a reception room where guests can wait while a family gathering continues in the courtyard. A locally made screen is proposed in place of the bespoke entrance screen.",
+      "steps": [
+        "Draw the view from a guest’s eye position at the open front door to the courtyard seating.",
+        "Overlay the proposed screen and test the view again as the guest moves toward reception.",
+        "Review the sightlines and a sample of the screen with the clients. Record which opening pattern and position preserve the privacy they asked for."
+      ]
+    },
+    "termIds": [],
+    "sourceIds": [
+      "design-principles"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "testing-a-design-idea-through-change-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "How can a precedent guide a design after its original material is replaced?",
+        "reveal": "Identify what the precedent achieves for its users, express that intention as a test and apply it to the replacement in its proposed position.",
+        "sourceIds": [
+          "design-principles"
+        ]
+      },
+      {
+        "id": "testing-a-design-idea-through-change-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A cost review moves the entrance screen to a different wall. Its finish still matches the approved sample. Which evidence best tests the original privacy intention?",
+        "choices": [
+          {
+            "id": "sample",
+            "text": "Inspect the new finish sample beside the approved one under daylight."
+          },
+          {
+            "id": "pattern",
+            "text": "Check that the fabricator copied the original opening pattern and dimensions."
+          },
+          {
+            "id": "view",
+            "text": "Trace the visitor’s sightlines from the door to reception."
+          }
+        ],
+        "correctChoiceId": "view",
+        "reasoning": "The design intention concerns what visitors can see on arrival. The sightline study accounts for the screen’s new location and the viewer’s movement.",
+        "wrongChoiceFeedback": {
+          "sample": "A finish sample can settle colour and texture. It cannot show the view through the entrance.",
+          "pattern": "Matching openings describes the panel. Moving the panel changes which sightlines it interrupts."
+        },
+        "sourceIds": [
+          "design-principles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mapping-peak-journeys-in-a-mixed-use-building",
+    "title": "Mapping peak journeys in a mixed-use building",
+    "primaryTopicId": "sa-building-typology",
+    "relatedTopicIds": [],
+    "stageIds": [
+      1,
+      2,
+      3
+    ],
+    "objective": "Use the operating patterns of two building uses to test what a shared entrance and lift core must handle.",
+    "explanation": [
+      {
+        "heading": "Translate the use into an operating day",
+        "text": "A building type is a starting point for questions about how people use it. A hotel has guest arrivals, luggage and housekeeping trips. An office has concentrated arrivals and visitors who need directions. Ask each operator when people and goods move, which floors they need and who controls access. Record the busiest credible overlap."
+      },
+      {
+        "heading": "Read the core as a shared space",
+        "text": "The core contains lifts, stairs and service shafts that connect floors. Sketch a short journey for each group through the shared entrance, waiting area and lift lobby. Mark where people queue, where a trolley can turn and where access to one use should be controlled. A plan showing separate destinations upstairs may still funnel everyone through one tight spot downstairs."
+      },
+      {
+        "heading": "Test an operating change",
+        "text": "Try a second schedule or layout and trace the journeys again. Give the lift specialist the arrival profiles and floors served so they can study demand. Ask the operator whether a proposed change to delivery times or access arrangements is realistic. Keep the assumptions with the core plan while it is being developed."
+      },
+      {
+        "heading": "Try the same sketch with a different use",
+        "text": "In an outpatient clinic, two appointments at the same time can generate very different trips. One visitor may walk in alone while another needs an escort, a wheelchair and a place to wait. Ask the operator to trace patient, staff and supply movements for a busy session. Use those paths to test waiting space, privacy and lift access before adopting a core layout from a hotel or office."
+      }
+    ],
+    "example": {
+      "title": "An office lobby shares a hotel podium",
+      "text": "In a fictional tower, offices occupy the podium and a hotel occupies the upper floors. The hotel operator expects a coach party during a morning tenant event.",
+      "steps": [
+        "Mark the office registration queue, guest check-in and luggage route on one ground-floor plan.",
+        "Trace a guest with a suitcase, an office visitor and a porter from arrival to their destinations during the overlap.",
+        "Compare a separate luggage route with a revised lobby arrangement. Ask the operators which trips each option resolves and pass the peak assumptions to the lift specialist."
+      ]
+    },
+    "termIds": [],
+    "sourceIds": [
+      "building-uses"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "mapping-peak-journeys-in-a-mixed-use-building-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What should accompany a mixed-use core plan when the lift specialist reviews it?",
+        "reveal": "Include the groups using it, floors served, routes and access restrictions, arrival and service peaks, and the periods when those demands coincide.",
+        "sourceIds": [
+          "building-uses"
+        ]
+      },
+      {
+        "id": "mapping-peak-journeys-in-a-mixed-use-building-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A revised hotel plan adds a meeting suite above offices. Its visitors would use the office lifts. What input would most improve the core review?",
+        "choices": [
+          {
+            "id": "peaks",
+            "text": "The meeting arrival times, visitor numbers and floors served."
+          },
+          {
+            "id": "area",
+            "text": "The combined floor area of the new meeting suite and the office reception."
+          },
+          {
+            "id": "rooms",
+            "text": "The finish schedule and the names the operator proposes for each meeting room."
+          }
+        ],
+        "correctChoiceId": "peaks",
+        "reasoning": "The specialist can compare meeting traffic with office peaks and test the shared lobby and lift demand.",
+        "wrongChoiceFeedback": {
+          "area": "Area helps describe the building. It leaves the timing and destinations of the extra trips unresolved.",
+          "rooms": "Room names can help with signs later. They tell the team little about how visitors reach those rooms."
+        },
+        "sourceIds": [
+          "building-uses"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "building-a-code-basis-register",
+    "title": "Building a code basis register",
+    "primaryTopicId": "sa-building-codes",
+    "relatedTopicIds": [],
+    "stageIds": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "objective": "Give each design check a project assumption, an applicable source and a drawing that can be reviewed.",
+    "explanation": [
+      {
+        "heading": "Record the facts behind the check",
+        "text": "A code basis register records which requirements the team is designing to and why they apply. Start with the site, reviewing authority, proposed activities, building characteristics and permit stage. Identify the edition and record where it was confirmed. A nearby project can suggest questions to ask, but its decisions belong to that project."
+      },
+      {
+        "heading": "Make one row answer one question",
+        "text": "For a shared escape route, record who uses it, the assumption about the activities served, the relevant source and edition, and the plan revision that shows the route. In the 2024 catalogue SBC 201 covers general building matters and SBC 801 covers fire protection. Assign someone to check the applicable provisions and record the evidence and review outcome."
+      },
+      {
+        "heading": "Reopen the rows a change affects",
+        "text": "Ask which assumptions a revised brief has changed. A room previously documented as storage might now host public events. Flag its use, the routes serving it and affected engineering checks. Keep the earlier basis and revision visible so reviewers can follow what changed and why."
+      },
+      {
+        "heading": "Reconcile the discipline drawings",
+        "text": "Suppose the room schedule allows public demonstrations, the fire narrative still assumes a staff store and the ventilation design uses the original headcount. List the three revisions against the same room. Ask the operator to confirm the activity and numbers, then have the fire and services designers check their own assumptions. Close the register entry when the coordinated issue and its review record describe the same use."
+      }
+    ],
+    "example": {
+      "title": "A training room joins a fictional workshop",
+      "text": "An old register describes staff-only storage. The client now wants visitors to attend demonstrations in the same room. The package still carries the original use description.",
+      "steps": [
+        "Ask the operator for the activities, users and anticipated attendance. Mark these as proposed until the brief is confirmed.",
+        "Identify the room and shared route on the revised plan. Assign checks of the occupancy and fire implications against the applicable edition.",
+        "Record the reviewer, decision and drawing revision in the register before reporting those rows as resolved."
+      ]
+    },
+    "termIds": [
+      "ahj"
+    ],
+    "sourceIds": [
+      "code-basis",
+      "code-map"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "building-a-code-basis-register-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What lets another reviewer reproduce a code check?",
+        "reveal": "Record the project facts, applicable edition and provision, drawing revision, responsible reviewer and the evidence for the conclusion. Keep unresolved assumptions visible.",
+        "sourceIds": [
+          "code-basis",
+          "code-map"
+        ]
+      },
+      {
+        "id": "building-a-code-basis-register-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A new public-event brief arrives after the escape layout was reviewed. Where should the next register update begin?",
+        "choices": [
+          {
+            "id": "date",
+            "text": "Change the register date and carry the existing review signatures forward."
+          },
+          {
+            "id": "basis",
+            "text": "Reopen the use assumption and the checks that depend on it."
+          },
+          {
+            "id": "width",
+            "text": "Enter a wider door on the drawing and mark the change resolved."
+          }
+        ],
+        "correctChoiceId": "basis",
+        "reasoning": "The earlier review depended on a particular use. Rechecking its effect on the room, shared route and coordinated systems establishes which drawing decisions need revision.",
+        "wrongChoiceFeedback": {
+          "date": "A fresh date records an edit. It gives the reviewer no evidence that the changed use was assessed.",
+          "width": "Door width addresses one feature and cannot settle how the new activities affect connected spaces."
+        },
+        "sourceIds": [
+          "code-basis",
+          "code-map"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drawing-the-boundary-of-an-extension",
+    "title": "Drawing the boundary of an extension",
+    "primaryTopicId": "sa-alterations-additions",
+    "relatedTopicIds": [],
+    "stageIds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "objective": "Trace how an addition changes the retained building and how the building can function during the work.",
+    "explanation": [
+      {
+        "heading": "Draw the existing condition",
+        "text": "Lay the measured survey beside the approved records. Mark the rooms, supports, services and exits to be retained, and identify anything that could not be surveyed. When an old drawing and the survey disagree, give the discrepancy a location and an owner for investigation."
+      },
+      {
+        "heading": "Follow what crosses the joint",
+        "text": "An extension can add loads to existing supports, connect to occupied escape routes or draw on existing plant. Trace these connections on a section and plan. The 2024 Saudi Existing Building Code covers additions and alterations. Ask the appointed team to establish the applicable edition and scope of assessment, including which retained elements the changes affect."
+      },
+      {
+        "heading": "Draw the temporary arrangement",
+        "text": "Repeat the route check for each construction phase. A usable final entrance can still be blocked while the joint is open and hoarding surrounds the site. Identify which users stay, the services they depend on and who must review the proposed temporary arrangements before the sequence is agreed."
+      },
+      {
+        "heading": "Check the parts that will be concealed",
+        "text": "At the junction between old and new work, mark each proposed service opening on the survey. If a duct crosses an existing fire-resisting wall, ask the fire specialist to review the opening, intended sealing detail and inspection evidence. Where the opening passes through the outer wall, trace the weather and air seals around it. Arrange to see these junctions before the lining conceals them."
+      }
+    ],
+    "example": {
+      "title": "A library adds a reading wing",
+      "text": "In a fictional library, a new reading wing connects through an existing external wall. The proposed hoarding cuts across the route from the retained reading room to the courtyard exit.",
+      "steps": [
+        "Overlay the surveyed wall opening, existing supports, occupied route and proposed site boundary.",
+        "Ask the structural engineer to investigate the opening and the fire and access teams to review the retained routes for each phase.",
+        "Compare a relocated hoarding line with a phased closure. Record who can confirm the chosen arrangement and which evidence is still due."
+      ]
+    },
+    "termIds": [
+      "ahj"
+    ],
+    "sourceIds": [
+      "alterations",
+      "sbc-existing-building-scope"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "drawing-the-boundary-of-an-extension-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "Which two drawings help reveal an extension’s effect on building users?",
+        "reveal": "Overlay the proposed work on the verified existing plan, then draw the temporary conditions for each phase. Check supports, services, escape and access wherever the new work touches retained spaces.",
+        "sourceIds": [
+          "alterations",
+          "sbc-existing-building-scope"
+        ]
+      },
+      {
+        "id": "drawing-the-boundary-of-an-extension-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "In the final plan a clinic extension has clear entrances. During demolition its only shown patient route passes through the enclosed work zone. What should the design team do next?",
+        "choices": [
+          {
+            "id": "phase",
+            "text": "Map the occupied phases and resolve the route with the operator and design team."
+          },
+          {
+            "id": "signs",
+            "text": "Include directional signs in the contractor’s scope and leave the hoarding plan as drawn."
+          },
+          {
+            "id": "final",
+            "text": "Use the completed extension plan to demonstrate that patients will eventually have a clear entrance."
+          }
+        ],
+        "correctChoiceId": "phase",
+        "reasoning": "The unresolved condition occurs during demolition. A phase drawing gives the operator and appointed specialists a specific access and safety arrangement to assess.",
+        "wrongChoiceFeedback": {
+          "signs": "Signs describe a route. First establish a usable route outside the work zone and agree how it is maintained.",
+          "final": "The completed plan omits the temporary work boundary and the people using the retained clinic during demolition."
+        },
+        "sourceIds": [
+          "alterations",
+          "sbc-existing-building-scope"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tracing-a-drain-through-the-ceiling",
+    "title": "Tracing a drain through the ceiling",
+    "primaryTopicId": "sa-building-services",
+    "relatedTopicIds": [],
+    "stageIds": [
+      3,
+      4
+    ],
+    "objective": "Read a gravity drainage route in section and locate the decisions shared by the architect, structural engineer and services engineer.",
+    "explanation": [
+      {
+        "heading": "Follow the pipe to its destination",
+        "text": "A drain serving a group of basins needs a continuous route to the vertical drainage pipe, often called a stack. Trace the branch from its connection to the stack. Ask the services engineer for the proposed route, pipe outside dimensions and required fall. The low end of a long run may occupy more of the ceiling space than a plan suggests."
+      },
+      {
+        "heading": "Draw a section along the run",
+        "text": "Use one level datum for the slab, beams, ceiling and pipe. Mark intermediate crossings, the connection level at the stack and any allowance for fittings, supports and access. Draw the outside of the pipe so the team can see a collision that a single centreline would hide."
+      },
+      {
+        "heading": "Compare changes with the right people",
+        "text": "Moving a basin nearer the stack can shorten the run. Routing around a beam can lengthen it and change the level at the connection. Compare the options with the services engineer and show the effect on the room below. Any proposed change to the structure goes to the structural engineer. Record the agreed levels on the relevant drawings before coordinating the ceiling finish."
+      },
+      {
+        "heading": "Reserve space for air and maintenance",
+        "text": "Apply the same route sketch to a plant-room intake. Follow the air from the façade louvre to the filter and equipment. A decorative screen can reduce the area available for air to pass, even when the opening on the elevation keeps the same dimensions. Ask the services engineer to check the proposed free area and show how staff will reach and remove the filter after the ceiling and screen are installed."
+      }
+    ],
+    "example": {
+      "title": "A basin above a reception desk",
+      "text": "In a fictional office fit-out a new washroom sits above reception. The drainage layout fits between partitions on plan, but a beam crosses the proposed branch on the way to the stack.",
+      "steps": [
+        "Draw a longitudinal section through the basin connection, beam crossing and stack.",
+        "Ask the services engineer to compare a shorter branch from a relocated basin with a route around the beam.",
+        "Mark any local ceiling change against reception headroom and the fittings that need access. Return the chosen route to both the drainage and architectural drawings."
+      ]
+    },
+    "termIds": [],
+    "sourceIds": [
+      "services"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "tracing-a-drain-through-the-ceiling-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "Why should the drain be drawn from its start to the stack on one level datum?",
+        "reveal": "The section shows how the fall, pipe depth, crossings and final connection use the space above the ceiling along the full route.",
+        "sourceIds": [
+          "services"
+        ]
+      },
+      {
+        "id": "tracing-a-drain-through-the-ceiling-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "The drain misses the beam in the revised plan because the designer has added a detour. What check should be made before coordinating the ceiling?",
+        "choices": [
+          {
+            "id": "end",
+            "text": "Check the fall and connection level along the longer route."
+          },
+          {
+            "id": "beam",
+            "text": "Measure the horizontal clearance beside the beam on the revised plan."
+          },
+          {
+            "id": "panel",
+            "text": "Move the ceiling access panel to match the new bend and issue the finish drawing."
+          }
+        ],
+        "correctChoiceId": "end",
+        "reasoning": "A detour changes the distance over which the pipe falls. The services engineer needs to check the whole profile and the connection at the stack.",
+        "wrongChoiceFeedback": {
+          "beam": "Horizontal clearance addresses the original clash. It leaves the downstream level unresolved.",
+          "panel": "The panel location depends on a route that works through to the stack."
+        },
+        "sourceIds": [
+          "services"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reviewing-a-proposed-material-substitution",
+    "title": "Reviewing a proposed material substitution",
+    "primaryTopicId": "sa-material-selection",
+    "relatedTopicIds": [],
+    "stageIds": [
+      3,
+      4,
+      5
+    ],
+    "objective": "Compare an offered substitute with the specified product using evidence for its actual location and maintenance conditions.",
+    "explanation": [
+      {
+        "heading": "Describe the duty at this location",
+        "text": "For an entrance finish, establish who uses it, what is likely to wear it and how the operator cleans it. Windblown grit on a busy entrance floor creates a different duty from light use inside a guestroom. Record the exposure, cleaning method and service expectations beside the specified finish."
+      },
+      {
+        "heading": "Match the evidence to the offered product",
+        "text": "Ask the supplier to identify the exact product, surface finish and intended application. Compare the submitted evidence with the project specification item by item. A sample can establish colour and texture. For expected wear, look for relevant test information for that finish and ask the specifier to assess its applicability. Record any gaps in the material approval request."
+      },
+      {
+        "heading": "Include replacement in the comparison",
+        "text": "Compare lead time, available spare stock and how a damaged piece would be removed. Ask the operator who can gain access and whether replacement would interrupt the entrance. These factors can outweigh a saving in the purchase price. Keep any sample-review decision and technical acceptance tied to the product actually offered."
+      },
+      {
+        "heading": "Check what the tested assembly contains",
+        "text": "A façade substitution can change more than the visible face. Compare the proposed panel, insulation, cavity, joints and fixings with the assembly identified in the submitted fire-performance evidence. Flag each difference for the façade and fire specialists to assess against the project requirements before the substitution decision. At a coastal site, also ask how the proposed fixing and finish will withstand salt exposure over the maintenance interval."
+      }
+    ],
+    "example": {
+      "title": "Two stone finishes at a visitor centre",
+      "text": "A fictional visitor centre expects grit to be tracked in from an outdoor court. A supplier offers a less expensive stone tile in a similar colour and sends wear data for another finish in the same range.",
+      "steps": [
+        "Mark the entrance on the finish schedule and record the cleaning method and expected traffic.",
+        "Check the product and finish identifiers on the sample, quotation and test sheet. Ask for evidence that covers the proposed surface.",
+        "Compare spare tiles and replacement access with the operator. Record the points still open before the substitution decision."
+      ]
+    },
+    "termIds": [
+      "mar"
+    ],
+    "sourceIds": [
+      "materials"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "reviewing-a-proposed-material-substitution-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What information connects a supplier’s performance claim to a proposed substitution?",
+        "reveal": "Match the offered product and finish to the evidence, its application and the project exposure. Record any assumptions, missing evidence and maintenance implications.",
+        "sourceIds": [
+          "materials"
+        ]
+      },
+      {
+        "id": "reviewing-a-proposed-material-substitution-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "The operator approves the colour of a replacement entrance tile. Its test sheet identifies the polished finish, while the supplier offers a textured finish. What should the reviewer request?",
+        "choices": [
+          {
+            "id": "spares",
+            "text": "A larger spare order to compensate for the uncertainty about wear."
+          },
+          {
+            "id": "match",
+            "text": "Wear evidence applicable to the offered textured finish."
+          },
+          {
+            "id": "photo",
+            "text": "A broader photograph comparing the two finishes under the entrance lighting."
+          }
+        ],
+        "correctChoiceId": "match",
+        "reasoning": "The reviewer needs evidence that addresses the surface that will actually take the traffic and cleaning.",
+        "wrongChoiceFeedback": {
+          "spares": "More spares change the replacement allowance. They cannot establish how the offered finish will perform.",
+          "photo": "A photograph can extend the appearance review. It gives no comparable measure of wear."
+        },
+        "sourceIds": [
+          "materials"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tracing-a-fire-test-to-the-licence-record",
+    "title": "Tracing a fire test to the licence record",
+    "primaryTopicId": "sa-scd-licensing-compliance",
+    "relatedTopicIds": [],
+    "stageIds": [
+      4,
+      5,
+      6
+    ],
+    "objective": "Separate an individual equipment test, evidence of an integrated response and the decision on a safety licence.",
+    "explanation": [
+      {
+        "heading": "Start with the intended response",
+        "text": "A cause-and-effect matrix records what should happen when a particular fire signal occurs. Use the applicable stamped strategy and current matrix revision to choose one event. Record the area, initiating signal and devices expected to respond. Confirm the design approval status and outstanding changes with the fire specialist."
+      },
+      {
+        "heading": "Follow the event across systems",
+        "text": "A fan startup sheet shows how the fan behaved during its own test. An integrated test follows a signal across systems and records the actual responses against the agreed sequence. Match the test record to the location and matrix revision. Log an unexpected response, its assigned action and the retest evidence."
+      },
+      {
+        "heading": "Check what the equipment test leaves unseen",
+        "text": "At the point where a duct crosses a fire-resisting wall, the damper can respond correctly while the seal around the opening still needs inspection. Identify the wall and opening on the compartment plan. Link the approved assembly detail, the material record and the location-specific installation inspection. Ask the fire specialist to resolve any mismatch and give the gap its own action alongside the test results."
+      },
+      {
+        "heading": "Check the licensing outcome",
+        "text": "The Civil Defence Salamah portal identifies safety requirements and the licensing journey by commercial activity. Confirm the activity and applicable route with the appointed team. Record technical evidence, inspection observations and the issued licence as distinct records. An unresolved integrated test remains open even if individual equipment sheets have been signed."
+      }
+    ],
+    "example": {
+      "title": "One smoke-control sequence at a fictional shop",
+      "text": "The approved test matrix for this example links a detection event in a stockroom to a damper movement and extract-fan response. The folder contains two equipment startup sheets and an application receipt.",
+      "steps": [
+        "Identify the matrix revision and equipment references on both startup sheets.",
+        "Ask the commissioning lead for the integrated test record showing the initiating event and the observed response of both devices. Record any missing test or retest.",
+        "Ask the licensing coordinator to confirm the applicable activity and the authority’s actual decision. Keep the receipt and the decision under separate entries."
+      ]
+    },
+    "termIds": [
+      "scd-noc",
+      "ist"
+    ],
+    "sourceIds": [
+      "fire-testing",
+      "salamah-safety-licensing",
+      "compliance"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "tracing-a-fire-test-to-the-licence-record-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What record connects a fire alarm signal to the response of equipment in another system?",
+        "reveal": "An integrated test record identifies the initiating event, devices, expected responses from the agreed cause-and-effect matrix, observations and any outstanding actions or retest.",
+        "sourceIds": [
+          "fire-testing",
+          "salamah-safety-licensing",
+          "compliance"
+        ]
+      },
+      {
+        "id": "tracing-a-fire-test-to-the-licence-record-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "The commissioning lead has a passed fan startup test and a Salamah application number. The agreed matrix also calls for a damper response. Which entry remains open?",
+        "choices": [
+          {
+            "id": "receipt",
+            "text": "The fan startup record, until the application number is added to its cover sheet."
+          },
+          {
+            "id": "supplier",
+            "text": "The damper equipment list, until the supplier confirms the specified model."
+          },
+          {
+            "id": "sequence",
+            "text": "The integrated response and the authority’s licensing decision."
+          }
+        ],
+        "correctChoiceId": "sequence",
+        "reasoning": "The file contains neither a record of the response to the initiating event nor an issued licensing decision. Each gap has a different owner and a different closing record.",
+        "wrongChoiceFeedback": {
+          "receipt": "Adding the application reference would improve filing. It would not show whether the damper moved when the signal occurred.",
+          "supplier": "A model confirmation identifies the component. The missing evidence concerns its response during the agreed sequence."
+        },
+        "sourceIds": [
+          "fire-testing",
+          "salamah-safety-licensing",
+          "compliance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reading-the-certificate-in-the-handover-file",
+    "title": "Reading the certificate in the handover file",
+    "primaryTopicId": "sa-certificate-of-compliance",
+    "relatedTopicIds": [],
+    "stageIds": [
+      5,
+      6
+    ],
+    "objective": "Identify what each municipal certificate records and match it to the permit, building and area under review.",
+    "explanation": [
+      {
+        "heading": "Read the document title and purpose",
+        "text": "For the municipal pathway in the Ministry’s guide, the occupancy certificate (شهادة الإشغال) records permission to occupy the building. The building compliance certificate (شهادة امتثال المباني) concerns specified urban appearance requirements, including measures to address visual blight. Use the official document title, issuing body and building reference when indexing the closeout file."
+      },
+      {
+        "heading": "Understand how the records are linked",
+        "text": "For new buildings within the municipal guide’s scope, the building compliance certificate is issued automatically after the occupancy certificate. The guide also describes a process for existing buildings. If the file contains only the compliance certificate, retrieve the occupancy record for the building and use being reviewed. Check the applicable pathway separately on projects under a special authority."
+      },
+      {
+        "heading": "Match the evidence to the building",
+        "text": "Read the permit reference, building identifier and scope on the issued record alongside the approved drawings and authorised changes. Trace an unresolved installation back to its material approval, inspection and test records. Give gaps a named owner and closure evidence. Track any separate activity licence or contractual handover decision under its own title."
+      }
+    ],
+    "example": {
+      "title": "Two buildings share a municipal site",
+      "text": "A fictional operator is preparing the east building for use. Its folder contains an occupancy certificate for the west building, a building compliance certificate for the east building and a list of completed finishes.",
+      "steps": [
+        "Match the permit and building identifiers on both certificates to the approved site plan.",
+        "Record the west building’s occupancy document against the west building. Ask the municipal coordinator to retrieve the issued occupancy record covering the east building and confirm its scope.",
+        "Keep the east building’s compliance certificate in its own entry and the outstanding occupancy check open until the corresponding record has been verified."
+      ]
+    },
+    "termIds": [
+      "ahj",
+      "ir"
+    ],
+    "sourceIds": [
+      "municipal-certificate-definitions",
+      "balady-occupancy-service",
+      "occupancy-records"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "reading-the-certificate-in-the-handover-file-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "Which details should you read before using a certificate as evidence for a particular building?",
+        "reveal": "Read its official title and purpose, issuer, permit reference, building or area covered and issuance status. Match those details to the approved record for the building being reviewed.",
+        "sourceIds": [
+          "municipal-certificate-definitions",
+          "balady-occupancy-service",
+          "occupancy-records"
+        ]
+      },
+      {
+        "id": "reading-the-certificate-in-the-handover-file-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "An operator asks for the occupancy record for Building B. The file has a building compliance certificate for B and an occupancy application receipt for B. What should the coordinator retrieve?",
+        "choices": [
+          {
+            "id": "issued",
+            "text": "The issued occupancy certificate covering Building B."
+          },
+          {
+            "id": "receipt",
+            "text": "A later printout of the receipt showing the same application number."
+          },
+          {
+            "id": "photos",
+            "text": "The exterior inspection photographs supporting the compliance certificate."
+          }
+        ],
+        "correctChoiceId": "issued",
+        "reasoning": "The occupancy certificate addresses the operator’s question. Verify its identity and scope against the approved building record before reporting the status.",
+        "wrongChoiceFeedback": {
+          "receipt": "A receipt can document an application. It does not record the municipal decision on occupancy.",
+          "photos": "The photographs may support the appearance review. They do not identify an issued occupancy decision for Building B."
+        },
+        "sourceIds": [
+          "municipal-certificate-definitions",
+          "balady-occupancy-service",
+          "occupancy-records"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mapping-decisions-across-project-stages",
+    "title": "Mapping decisions across project stages",
+    "primaryTopicId": "sa-plan-of-work",
+    "relatedTopicIds": [
+      "sa-deliverables-workstages"
+    ],
+    "stageIds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "objective": "Follow one design decision through briefing, design, delivery and use, and record what a stage review actually settled.",
+    "explanation": [
+      {
+        "heading": "Follow a decision through the stages",
+        "text": "At Stage 0 a client asks whether there is a case for the project. At Stage 1 the brief records what the building needs to do. Stage 2 explores a design response. Stage 3 brings the layouts of the different disciplines together. At each review, ask which decision the next team can now rely on."
+      },
+      {
+        "heading": "Name the output someone will use next",
+        "text": "At Stage 4 the designers develop technical information. Stage 5 brings that information into manufacture and construction. Stage 6 brings together the handover records and operating information. At Stage 7 the operator can compare the building in use with the original brief. Follow the same requirement through those records to see whether it survived delivery."
+      },
+      {
+        "heading": "Keep a record of the review",
+        "text": "A fast-track team may develop details for one part of the building while another layout is still changing. Record the package, agreed drawing revision, decision maker and outstanding questions. Check the client’s review, procurement release and any applicable authority requirements separately before the next activity depends on them."
+      }
+    ],
+    "example": {
+      "title": "A loading bay for a neighbourhood market",
+      "text": "A fictional market operator wants deliveries to reach the stores while the public entrance is busy. The client agrees the loading bay location while the supplier is still checking the shutter opening.",
+      "steps": [
+        "Trace the delivery need from the brief through the concept sketch to the coordinated route on plan. At the layout review, record the agreed location and leave the shutter size open with its owner.",
+        "Link the supplier’s confirmed size to the door detail and the construction record. At handover, identify the operating information the market manager needs.",
+        "After opening, ask the manager to describe an actual delivery during trading hours. Compare the route and any conflicts with the original brief."
+      ]
+    },
+    "termIds": [],
+    "sourceIds": [
+      "stages"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "mapping-decisions-across-project-stages-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What belongs in a stage review record when one package is further ahead than another?",
+        "reveal": "Identify each package and revision, the decision and its owner, the outstanding inputs and which later activities depend on them.",
+        "sourceIds": [
+          "stages"
+        ]
+      },
+      {
+        "id": "mapping-decisions-across-project-stages-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "The client endorses a theatre’s foyer layout at the spatial coordination review. The seating supplier is still checking the auditorium aisle arrangement. What should the stage record show?",
+        "choices": [
+          {
+            "id": "freeze",
+            "text": "Record a single layout freeze for the entire building and refer later comments to the change log."
+          },
+          {
+            "id": "split",
+            "text": "Record the agreed foyer layout and the open aisle decision separately."
+          },
+          {
+            "id": "defer",
+            "text": "Defer recording the foyer decision until the seating supplier confirms its dimensions."
+          }
+        ],
+        "correctChoiceId": "split",
+        "reasoning": "The record identifies which layout the team can carry forward and who still owes information. The auditorium check can then be tracked without obscuring the foyer decision.",
+        "wrongChoiceFeedback": {
+          "freeze": "A whole-building freeze would hide the unresolved aisle arrangement. Identify the package covered by each decision.",
+          "defer": "The foyer decision is already useful. Record its revision and scope while the auditorium review continues."
+        },
+        "sourceIds": [
+          "stages"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "turning-a-project-risk-into-a-decision",
+    "title": "Turning a project risk into a decision",
+    "primaryTopicId": "sa-project-management",
+    "relatedTopicIds": [
+      "sa-consent-scheduling"
+    ],
+    "stageIds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "objective": "Give an uncertain event an owner, a response and a decision date that the client can act on.",
+    "explanation": [
+      {
+        "heading": "Describe what could happen",
+        "text": "A risk register is useful when the team can tell what event to watch for and why it matters. Replace a broad entry such as “equipment delay” with the missing information, the activity waiting for it and the likely effect on the project. Record which part of that account is still an assumption."
+      },
+      {
+        "heading": "Separate the action from the decision",
+        "text": "One person may obtain a supplier’s dimensions, another may assess the layout, and the client may choose whether to pay for a different option. Name the owner of each action and the person empowered to decide. Work backwards from the first dependent activity to set a date for reporting the options."
+      },
+      {
+        "heading": "Report what changed",
+        "text": "At the next review, compare what actually arrived with what the programme assumed. Give the client the remaining choices, their cost and time implications and the date a choice is needed. Once a decision is recorded, update the affected drawings, actions and programme references so the team can find its basis."
+      }
+    ],
+    "example": {
+      "title": "A choice about a teaching kitchen",
+      "text": "At a fictional training centre, the operator has yet to choose the cooking equipment. The extract route and the roof layout depend on its size.",
+      "steps": [
+        "Record the risk that a late choice could force changes to the roof layout. Identify the roof coordination review as the first affected date.",
+        "Ask the operator to shortlist equipment and the services engineer to assess the two extract routes. Ask the cost consultant to compare the allowances.",
+        "If either extract route affects a fire compartment, give the drawing to the fire specialist and responsible architect. Identify any authority review they need to confirm and its effect on the roof programme. Keep that check open when the client selects the equipment.",
+        "Present the alternatives to the client before the roof review. Record the decision, who will revise the drawings and which assumptions remain open."
+      ]
+    },
+    "termIds": [],
+    "sourceIds": [
+      "project-decisions"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "turning-a-project-risk-into-a-decision-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "Which details turn a risk entry into a decision the team can act on?",
+        "reveal": "Record the uncertain event and consequences, who will gather the evidence, who can decide, the options and the latest useful decision date.",
+        "sourceIds": [
+          "project-decisions"
+        ]
+      },
+      {
+        "id": "turning-a-project-risk-into-a-decision-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A library client must choose between two archive storage systems. The choice changes the floor loading, and the structural layout review is next week. What should the project manager do first?",
+        "choices": [
+          {
+            "id": "report",
+            "text": "Keep the choice on the monthly risks list and update its likelihood after the structural review."
+          },
+          {
+            "id": "model",
+            "text": "Ask both design teams to develop complete layouts before giving the client a decision date."
+          },
+          {
+            "id": "assign",
+            "text": "Assign the comparison and set a client decision date before the structural review."
+          }
+        ],
+        "correctChoiceId": "assign",
+        "reasoning": "The structural review gives the choice a deadline. A named owner can assemble the loading and cost implications in time for the client to decide.",
+        "wrongChoiceFeedback": {
+          "report": "An updated rating after the review comes too late for the structural layout that depends on the choice.",
+          "model": "Two full designs may add work the team does not need. First establish what evidence and timing the decision requires."
+        },
+        "sourceIds": [
+          "project-decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "recording-the-scope-of-a-site-inspection",
+    "title": "Recording the scope of a site inspection",
+    "primaryTopicId": "sa-site-supervision",
+    "relatedTopicIds": [
+      "sa-construction-documentation"
+    ],
+    "stageIds": [
+      5,
+      6
+    ],
+    "objective": "Write an inspection record that a later reviewer can trace to a location, an agreed detail and an observed result.",
+    "explanation": [
+      {
+        "heading": "Identify the work being inspected",
+        "text": "Before going to site, locate the work by floor, grid, room or bay. Bring the current drawing revision, relevant material record and any agreed sample or mock-up. Read the inspection request so the team knows which features it expects to examine and which will later be concealed."
+      },
+      {
+        "heading": "Describe what was visible",
+        "text": "Record the date, location and extent inspected. Label photographs so someone else can match each view to the drawing. State what you observed and which specified check it addresses. If a junction was covered or inaccessible, identify the gap and the evidence the responsible team needs to resolve it."
+      },
+      {
+        "heading": "Link the next inspection to the first",
+        "text": "When an observation requires action, record the responsible party and the agreed follow-up. Keep the original observation. Add the dated response and the result of any reinspection against that same location. Later reviewers can then distinguish a contractor’s report that work was corrected from the inspection evidence that followed. If the waterproofing detail leaves the required return unclear, raise a request for information identifying the drawing and location. If an exposed return differs from a clear approved detail, record the observed difference through the project’s nonconformance process. Link the design clarification or agreed corrective action to the relevant inspection entry."
+      }
+    ],
+    "example": {
+      "title": "Three terrace doorways on one request",
+      "text": "A fictional school contractor requests inspection of waterproofing at three terrace doors. The project drawing shows a membrane return at each threshold. Two returns are exposed and the third has already been covered.",
+      "steps": [
+        "Identify each doorway on the marked-up plan. Take a labelled photograph of each visible return and reference the drawing revision.",
+        "Record what was visible at the first two thresholds. Mark the third as concealed and identify the particular junction that still needs evidence.",
+        "Ask the responsible site team to agree how it will verify that junction. Link the follow-up inspection or other accepted evidence to the third doorway’s original entry."
+      ]
+    },
+    "termIds": [
+      "ir",
+      "mar"
+    ],
+    "sourceIds": [
+      "supervision"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "recording-the-scope-of-a-site-inspection-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What should an inspection record say about a location the inspector could not see?",
+        "reveal": "Identify the location, the feature that could not be checked, the reason, and the outstanding evidence or follow-up assigned to the responsible party.",
+        "sourceIds": [
+          "supervision"
+        ]
+      },
+      {
+        "id": "recording-the-scope-of-a-site-inspection-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "An inspection request covers six façade bays. The inspector saw the fixing type clearly in four. A close-up sent later shows the right fixing but has no bay reference. How should the inspection be recorded?",
+        "choices": [
+          {
+            "id": "locate",
+            "text": "Record the four verified bays and seek identifiable evidence for the other two."
+          },
+          {
+            "id": "sample",
+            "text": "Record the close-up as a representative sample covering the remaining bays."
+          },
+          {
+            "id": "discard",
+            "text": "Replace the inspection record once the contractor issues a complete set of photographs."
+          }
+        ],
+        "correctChoiceId": "locate",
+        "reasoning": "The four observations have traceable locations. The close-up identifies a fixing type but does not establish which bay it belongs to.",
+        "wrongChoiceFeedback": {
+          "sample": "The image could show one of the four bays already inspected. A location or other traceable reference is needed.",
+          "discard": "Preserve the four observations already made. Append the later evidence against the outstanding locations."
+        },
+        "sourceIds": [
+          "supervision"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "explaining-a-change-in-the-cost-plan",
+    "title": "Explaining a change in the cost plan",
+    "primaryTopicId": "sa-cost-consultancy",
+    "relatedTopicIds": [
+      "sa-project-management"
+    ],
+    "stageIds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "objective": "Explain why a design estimate moved by separating a change in quantity, a change in rate and any change in scope.",
+    "explanation": [
+      {
+        "heading": "Read the basis of each estimate",
+        "text": "A cost plan groups estimated costs by building element, such as external walls or internal finishes. Record the drawing revision, measured quantity, unit, price date and what the rate covers. Check that both versions cover the same scope. For example, a rate for supplied stone and a rate for installed stone include different work."
+      },
+      {
+        "heading": "Separate quantity from rate",
+        "text": "Start with the earlier measured quantity and rate. Price the new quantity at the earlier rate to see the effect of the design change. Then apply the updated rate to the new quantity. These two movements reconcile the earlier estimate to the later one when the measurement basis and scope match."
+      },
+      {
+        "heading": "Show what is still uncertain",
+        "text": "Keep a separate line for work whose scope or price is unconfirmed. Record the assumption, who can resolve it and when it will be reviewed. When an allowance is replaced by a measured estimate, reconcile the two entries so the same work appears only once in the forecast."
+      },
+      {
+        "heading": "Carry the estimate into tender and construction",
+        "text": "For the canopy, one bidder includes the support brackets and another excludes them. Identify the omission in the tender comparison and seek clarification before ranking the prices. During construction, match the quantity claimed to the measured work on site and record any agreed scope change separately. Check the appointment and contract for who values the work and who can issue a payment certificate."
+      }
+    ],
+    "example": {
+      "title": "The cost of a longer entrance canopy",
+      "text": "For a fictional community centre, a quantity surveyor initially allows 100 m² of installed canopy at SAR 1,000/m². A revised drawing shows 120 m². A new estimate for the same installation scope is SAR 1,100/m². These figures are for this exercise.",
+      "steps": [
+        "Start from SAR 100,000. The extra 20 m² at the original rate adds SAR 20,000.",
+        "Apply the SAR 100/m² rate increase to all 120 m². This adds SAR 12,000, bringing the estimate to SAR 132,000.",
+        "Report the SAR 32,000 increase in two parts. The client can now see how much came from the longer canopy and how much from the revised rate."
+      ]
+    },
+    "termIds": [],
+    "sourceIds": [
+      "cost-plans"
+    ],
+    "reviewStatus": "reviewed",
+    "questions": [
+      {
+        "id": "explaining-a-change-in-the-cost-plan-recall",
+        "revision": 1,
+        "type": "recall",
+        "prompt": "What should you check before comparing unit rates from two cost plans?",
+        "reveal": "Check the unit, measurement basis, scope covered, price date and assumptions. Then distinguish the quantity movement from the rate movement.",
+        "sourceIds": [
+          "cost-plans"
+        ]
+      },
+      {
+        "id": "explaining-a-change-in-the-cost-plan-scenario",
+        "revision": 1,
+        "type": "scenario",
+        "prompt": "A library roof finish rises from 200 m² at SAR 150/m² to 220 m² at SAR 160/m² on the same basis. Using the original rate to price the added area, how is the increase explained?",
+        "choices": [
+          {
+            "id": "old-area",
+            "text": "SAR 3,000 for the area and SAR 2,000 for the rate."
+          },
+          {
+            "id": "bridge",
+            "text": "SAR 3,000 for the area and SAR 2,200 for the rate."
+          },
+          {
+            "id": "new-rate",
+            "text": "SAR 3,200 for the area and SAR 2,200 for the rate."
+          }
+        ],
+        "correctChoiceId": "bridge",
+        "reasoning": "The extra 20 m² at SAR 150/m² adds SAR 3,000. The SAR 10/m² increase on 220 m² adds SAR 2,200. Together they reconcile SAR 30,000 to SAR 35,200.",
+        "wrongChoiceFeedback": {
+          "old-area": "Applying the new rate only to the original 200 m² misses the rate increase on the extra 20 m².",
+          "new-rate": "Pricing the added area at the new rate already includes SAR 200 of rate movement. Applying the rate increase to all 220 m² counts that portion twice."
+        },
+        "sourceIds": [
+          "cost-plans"
         ]
       }
     ]

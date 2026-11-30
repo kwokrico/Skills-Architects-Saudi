@@ -62,7 +62,25 @@ class SiteTest(unittest.TestCase):
             self.assertIn(base + target, links)
             self.assertTrue((self.output / target).is_file())
         self.assertIn("A neighbourhood visitor centre", self.read(route))
-        self.assertIn("Planned", self.read("topics/sa-architect-calculator/index.html"))
+        self.assertIn("Lesson available", self.read("topics/sa-architect-calculator/index.html"))
+
+    def test_topic_pages_distinguish_dedicated_and_related_lessons(self):
+        topics = json.loads((self.content / "curriculum.json").read_text(encoding="utf-8"))["topics"]
+        lessons = json.loads((self.content / "lessons.json").read_text(encoding="utf-8"))
+        reviewed = [lesson for lesson in lessons if lesson["reviewStatus"] == "reviewed"]
+        for topic in topics:
+            key = topic["id"]
+            with self.subTest(topic=key):
+                page = self.read(f"topics/{key}/index.html")
+                dedicated = [lesson["id"] for lesson in reviewed if lesson["primaryTopicId"] == key]
+                related = [lesson["id"] for lesson in reviewed if key in lesson["relatedTopicIds"]
+                           and lesson["primaryTopicId"] != key]
+                before, heading, after = page.partition("<h2>Related lessons</h2>")
+                self.assertTrue(dedicated)
+                self.assertIn("<h2>Topic lesson", before)
+                self.assertEqual(bool(heading), bool(related))
+                for section, expected in [(before, dedicated), (after, related)]:
+                    self.assertEqual(re.findall(r'id="open-([^"]+)" data-lesson-link', section), expected)
 
     def test_references_export_public_fields_and_reverse_links(self):
         source = self.read("reference/sources/briefing/index.html")
