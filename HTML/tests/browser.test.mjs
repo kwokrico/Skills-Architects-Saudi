@@ -231,6 +231,126 @@ test("blocked storage leaves a usable phone-sized practice session", async () =>
   await page.getByText("0 / 0", { exact: true }).waitFor();
 }));
 
+test("all published lessons keep recall optional and vary the cues to the scored answer", async () => withPage(learner, async page => {
+  const study = JSON.parse(await readFile(resolve(output, "data/study.json"), "utf8"));
+  const scenarios = Object.values(study.questions).filter(question => question.type === "scenario");
+  const positions = new Set();
+  const lengthRanks = new Set();
+  for (const scenario of scenarios) {
+    const lesson = origin + "/lessons/" + scenario.lessonId + "/index.html";
+    await page.goto(lesson);
+    await page.getByRole("link", { name: "Practise this lesson" }).click();
+    await page.getByRole("button", { name: "Reveal answer" }).waitFor();
+
+    await page.goto(lesson);
+    await page.getByText("Reveal answer", { exact: true }).click();
+    await page.getByRole("link", { name: "Practise this lesson" }).click();
+    await page.getByRole("heading", { name: scenario.prompt, exact: true }).waitFor();
+    const choices = await page.getByRole("radio").evaluateAll(inputs => inputs.map(input => ({
+      id: input.value, length: input.parentElement.textContent.length,
+    })));
+    const index = choices.findIndex(choice => choice.id === scenario.correctChoiceId);
+    assert.ok(index >= 0);
+    positions.add(index);
+    lengthRanks.add(choices.filter(choice => choice.length < choices[index].length).length);
+    await page.reload();
+    await page.getByRole("heading", { name: scenario.prompt, exact: true }).waitFor();
+    await page.getByRole("radio").nth(index).check();
+    await page.getByRole("button", { name: "Submit answer" }).click();
+    await page.getByRole("button", { name: "Next question" }).click();
+    await page.getByRole("button", { name: "Reveal answer" }).click();
+    await page.getByRole("button", { name: "Review again" }).click();
+    await page.getByText("1 / 1", { exact: true }).waitFor();
+  }
+  assert.equal(positions.size, 3);
+  assert.equal(lengthRanks.size, 3);
+  await nav(page, "My Revision").click();
+  await main(page).getByRole("link", { name: "Review recall cards (" + scenarios.length + ")" }).waitFor();
+}));
+
+for (const order of ["correct first", "incorrect first", "simultaneous"]) {
+  test("two tabs share the saved answer and feedback · " + order, async () => withPage(learner, async first => {
+    await first.goto(origin + "/practice/index.html?set=case%3Ahandover");
+    await first.getByRole("radio").first().waitFor();
+    const second = await first.context().newPage();
+    second.setDefaultTimeout(5_000);
+    await second.goto(first.url());
+    const correct = /Check the contract, confirm fire approval/;
+    const wrong = /signed snag list/;
+    await first.getByRole("radio", { name: order === "incorrect first" ? wrong : correct }).check();
+    await second.getByRole("radio", { name: order === "incorrect first" ? correct : wrong }).check();
+    const submit = page => page.getByRole("button", { name: "Submit answer" }).click();
+    if (order === "simultaneous") await Promise.all([submit(first), submit(second)]);
+    else {
+      await submit(first);
+      await first.getByRole("button", { name: "See results" }).waitFor();
+      await submit(second);
+    }
+    for (const page of [first, second]) await page.getByRole("button", { name: "See results" }).waitFor();
+    const stale = await first.getByText(/already answered/).count() ? first : second;
+    await stale.getByText(/already answered this question in another tab/).waitFor();
+    const outcome = await first.locator(".feedback h3").textContent();
+    assert.equal(await second.locator(".feedback h3").textContent(), outcome);
+    if (order !== "simultaneous") assert.equal(outcome, order === "correct first" ? "Correct" : "Incorrect");
+    assert.match(await stale.getByText(/^Saved answer:/).textContent(), outcome === "Correct" ? correct : wrong);
+    await stale.getByRole("button", { name: "See results" }).click();
+    await stale.getByText(outcome === "Correct" ? "1 / 1" : "0 / 1", { exact: true }).waitFor();
+  }));
+}
+
+test("returning learner can recover missing Home revision links after a catalogue failure", async () => withPage(learner, async page => {
+  const pattern = "**/data/study.json";
+  await page.route(pattern, route => route.fulfill({ status: 503, body: "Unavailable" }));
+  await page.goto(origin);
+  assert.equal(await page.locator("[data-resume]").isVisible(), false);
+  await page.getByRole("link", { name: "Start with a project brief" }).click();
+  await page.getByRole("button", { name: "Bookmark lesson" }).click();
+  await page.getByRole("button", { name: "Bookmarked" }).waitFor();
+  await page.goto(origin);
+  await page.getByText("Your revision links couldn’t load.").waitFor();
+  assert.equal(await page.getByRole("link", { name: "Start with a project brief" }).isVisible(), true);
+  await page.unroute(pattern);
+  await page.getByRole("button", { name: "Reload page" }).click();
+  await page.locator("[data-resume]").getByRole("link", { name: "Reading a project brief" }).waitFor();
+}));
+
+test("single-tab practice still saves an answer when IndexedDB is unavailable", async () => withPage(learner, async page => {
+  await page.addInitScript(() => Object.defineProperty(window, "indexedDB", {
+    get() { throw new DOMException("Storage disabled", "SecurityError"); },
+  }));
+  await page.goto(origin + "/practice/?set=case%3Ahandover");
+  await page.getByRole("radio", { name: /Check the contract, confirm fire approval/ }).check();
+  await page.getByRole("button", { name: "Submit answer" }).click();
+  await page.getByText(/Use one tab for this practice session/).waitFor();
+  await page.reload();
+  await page.getByText("1 / 1", { exact: true }).waitFor();
+}));
+
+test("unreadable progress survives navigation, temporary answers and a cancelled reset", async () => withPage(phone, async page => {
+  const key = "saudi-atlas-progress";
+  const original = "{incomplete";
+  await page.goto(origin);
+  await page.evaluate(([k, v]) => localStorage.setItem(k, v), [key, original]);
+  for (const url of ["/lessons/reading-a-project-brief/", "/revision/", "/practice/?set=case%3Ahandover"]) {
+    await page.goto(origin + url);
+    await page.getByRole("button", { name: "Reset unreadable progress" }).waitFor();
+    assert.equal(await page.evaluate(k => localStorage.getItem(k), key), original);
+  }
+  await page.getByRole("button", { name: "Skip question" }).click();
+  await page.getByRole("heading", { name: "Session results" }).waitFor();
+  page.once("dialog", dialog => dialog.dismiss());
+  await page.getByRole("button", { name: "Reset unreadable progress" }).click();
+  assert.equal(await page.evaluate(k => localStorage.getItem(k), key), original);
+  page.once("dialog", dialog => dialog.accept());
+  await page.getByRole("button", { name: "Reset unreadable progress" }).click();
+  await page.getByText("This session is unavailable in this browser.").waitFor();
+  assert.equal(await page.evaluate(k => localStorage.getItem(k), key), null);
+  await page.goto(origin + "/lessons/reading-a-project-brief/");
+  await page.getByRole("button", { name: "Bookmark lesson" }).click();
+  await page.reload();
+  await page.getByRole("button", { name: "Bookmarked" }).waitFor();
+}));
+
 test("Home and My Revision refresh when another tab saves progress", async () => withPage(learner, async page => {
   await page.goto(origin);
   const revision = await page.context().newPage();

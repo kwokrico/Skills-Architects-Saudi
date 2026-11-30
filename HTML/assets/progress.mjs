@@ -89,41 +89,108 @@ export function summarize(session) {
   return { ...summary, attempted: summary.correct + summary.incorrect };
 }
 
+// A readwrite transaction sees the preceding tab's committed answer, even
+// when the browser has not yet delivered that tab's localStorage update.
+export function claimFirstAnswer(database, key, answer) {
+  return new Promise((resolve, reject) => {
+    const open = database.open("saudi-atlas-practice", 1);
+    open.onupgradeneeded = () => open.result.createObjectStore("answers");
+    open.onerror = () => reject(open.error);
+    open.onblocked = () => {
+      open.onsuccess = () => open.result.close();
+      reject(new Error("Another tab is blocking practice storage"));
+    };
+    open.onsuccess = () => {
+      const db = open.result;
+      if (!db.objectStoreNames.contains("answers")) {
+        db.close();
+        reject(new Error("Practice answer storage is unavailable"));
+        return;
+      }
+      const transaction = db.transaction("answers", "readwrite");
+      const answers = transaction.objectStore("answers");
+      const lookup = answers.get(key);
+      let saved;
+      lookup.onsuccess = () => {
+        saved = lookup.result;
+        if (!saved) answers.add(answer, key);
+      };
+      transaction.oncomplete = () => {
+        db.close();
+        resolve({ answer: saved || answer, first: !saved });
+      };
+      transaction.onabort = () => {
+        db.close();
+        reject(transaction.error);
+      };
+    };
+  });
+}
+
+const record = value => value !== null && typeof value === "object" && !Array.isArray(value);
+const strings = values => Array.isArray(values) && values.every(value => typeof value === "string");
+const revisionNumber = value => Number.isInteger(value) && value > 0;
+const validQueue = queue => record(queue) && Object.values(queue).every(revisionNumber);
+
+function validSession(session) {
+  return record(session) && typeof session.id === "string" && typeof session.setKey === "string"
+    && Array.isArray(session.items) && Number.isInteger(session.cursor)
+    && session.cursor >= 0 && session.cursor <= session.items.length
+    && session.items.every(item => record(item) && typeof item.questionId === "string"
+      && revisionNumber(item.revision) && (item.outcome === undefined || outcomes.has(item.outcome))
+      && (item.selected === undefined || typeof item.selected === "string"));
+}
+
 function validProgress(state) {
   return state?.version === VERSION
-    && Array.isArray(state.bookmarks) && Array.isArray(state.studied)
-    && state.missed && typeof state.missed === "object"
-    && state.recallReview && typeof state.recallReview === "object"
-    && Array.isArray(state.sessions)
-    && state.sessions.every(session => session && typeof session.id === "string"
-      && Array.isArray(session.items) && session.items.every(item => item && typeof item.questionId === "string"
-        && (!item.outcome || outcomes.has(item.outcome))));
+    && (state.lastLesson === null || typeof state.lastLesson === "string")
+    && strings(state.bookmarks) && strings(state.studied)
+    && validQueue(state.missed) && validQueue(state.recallReview)
+    && Array.isArray(state.sessions) && state.sessions.every(validSession);
 }
 
 export function createProgressStore(storage) {
   let memory = emptyProgress();
   let persistent = Boolean(storage);
+  let unreadable = null;
+  function load() {
+    if (!persistent) return memory;
+    try {
+      const raw = storage.getItem(STORAGE_KEY);
+      if (raw == null) {
+        memory = emptyProgress();
+        unreadable = null;
+      } else {
+        if (raw === unreadable) return memory;
+        let parsed;
+        try { parsed = JSON.parse(raw); } catch { parsed = null; }
+        unreadable = validProgress(parsed) ? null : raw;
+        memory = unreadable === null ? parsed : emptyProgress();
+      }
+    } catch { persistent = false; }
+    return memory;
+  }
   return {
     get persistent() { return persistent; },
-    load() {
-      if (persistent) {
-        try {
-          const text = storage.getItem(STORAGE_KEY);
-          if (text) {
-            let stored;
-            try { stored = JSON.parse(text); } catch { stored = null; }
-            memory = validProgress(stored) ? stored : emptyProgress();
-          } else memory = emptyProgress();
-        } catch { persistent = false; }
-      }
-      return memory;
-    },
+    get unreadable() { return unreadable !== null; },
+    load,
     save(state) {
+      load();
       memory = state;
-      if (persistent) {
+      if (persistent && unreadable === null) {
         try { storage.setItem(STORAGE_KEY, JSON.stringify(state)); }
         catch { persistent = false; }
       }
+    },
+    resetUnreadable() {
+      if (!persistent || unreadable === null) return false;
+      try {
+        if (storage.getItem(STORAGE_KEY) !== unreadable) return false;
+        storage.removeItem(STORAGE_KEY);
+        unreadable = null;
+        memory = emptyProgress();
+        return true;
+      } catch { persistent = false; return false; }
     },
   };
 }

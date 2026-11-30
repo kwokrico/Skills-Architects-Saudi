@@ -141,7 +141,9 @@ class Site:
 <nav aria-label="Main"><ul>{nav}</ul></nav>
 </div></header>
 <main id="main" class="frame"><p class="storage-notice" data-storage-notice role="status" hidden>
-Progress is temporary in this browser and will be lost when you reload or leave this page.</p>{body}</main>
+Progress is temporary in this browser and will be lost when you reload or leave this page.</p>
+<div class="storage-notice" data-unreadable-notice hidden><p role="status">This version of the atlas can’t read your saved progress. Your original record is preserved. New progress is temporary on this page.</p>
+<button type="button" class="button secondary" data-reset-progress>Reset unreadable progress</button></div>{body}</main>
 <footer class="site-footer"><div class="frame"><a href="{self.href(page, 'index.html')}">Saudi Architecture Revision Atlas</a><span>Study guide based on the Saudi Architect skill suite</span></div></footer>
 </body>
 </html>
@@ -274,7 +276,7 @@ Progress is temporary in this browser and will be lost when you reload or leave 
 <div class="study-actions" data-lesson-actions hidden></div>
 {explanation}
 <section class="worked-example"><h2>{e(example['title'])}</h2><p>{e(example['text'])}</p>{lines(map(e, example['steps']), 'ol')}</section>
-<h2>Quick recall</h2><p>{e(recall['prompt'])}</p><details><summary>Reveal answer</summary><p>{e(recall['reveal'])}</p></details>
+<h2>Quick recall</h2><p>{e(recall['prompt'])}</p><details data-lesson-recall><summary>Reveal answer</summary><p>{e(recall['reveal'])}</p></details>
 <p data-lesson-practice="{key}"></p>
 {next_step}
 </article><aside class="lesson-aside"><h2>Sources</h2>{self.citations(page, lesson['sourceIds'])}

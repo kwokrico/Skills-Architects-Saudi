@@ -57,28 +57,28 @@
       },
       {
         "id": "reading-a-project-brief-scenario",
-        "revision": 1,
+        "revision": 2,
         "type": "scenario",
         "prompt": "A sketch puts the equipment store beside reception, and the delivery path crosses the waiting queue. What should the team do first?",
         "choices": [
           {
-            "id": "increase",
-            "text": "Increase every room area by the same amount."
-          },
-          {
             "id": "trace",
-            "text": "Trace visitor and delivery flows and update the room adjacencies."
+            "text": "Trace a delivery and a visitor arrival together before moving either space."
           },
           {
-            "id": "submit",
-            "text": "Ask for a permit review before clarifying the brief."
+            "id": "queue",
+            "text": "Widen the waiting area so deliveries can pass beside the reception queue."
+          },
+          {
+            "id": "schedule",
+            "text": "Reserve an early delivery slot and keep the store beside the reception desk."
           }
         ],
         "correctChoiceId": "trace",
         "reasoning": "The brief should explain how the building works. Comparing the two flows exposes the conflict, and the adjacency list can record a clear design response.",
         "wrongChoiceFeedback": {
-          "increase": "More floor area can leave the two paths crossing.",
-          "submit": "Reviewing an unclear brief leaves the basic operational decision unresolved."
+          "queue": "Extra width might help, but first establish where and when the two routes cross.",
+          "schedule": "A delivery slot depends on how the centre operates. Trace the routes with the operator before relying on a timetable."
         },
         "sourceIds": [
           "briefing",
@@ -143,28 +143,28 @@
       },
       {
         "id": "why-building-form-matters-scenario",
-        "revision": 1,
+        "revision": 2,
         "type": "scenario",
         "prompt": "One courtyard option shades the entry but blocks a service path. What makes the comparison useful?",
         "choices": [
           {
             "id": "shade",
-            "text": "Choose the most shaded option immediately."
+            "text": "Rank both options by shaded arrival time and develop the better-performing courtyard."
+          },
+          {
+            "id": "service",
+            "text": "Rank both options by delivery turning space and price a canopy for the preferred one."
           },
           {
             "id": "compare",
-            "text": "Draw shade and the delivery route for both options, then log the trade-off."
-          },
-          {
-            "id": "finish",
-            "text": "Choose the finish palette first."
+            "text": "Map entry shade and delivery access on both plans at the same scale, then compare trade-offs."
           }
         ],
         "correctChoiceId": "compare",
         "reasoning": "A common comparison makes the access and climate effects visible while the design can still change.",
         "wrongChoiceFeedback": {
-          "shade": "Shade solves one part of the brief. The delivery route still needs a feasible answer.",
-          "finish": "Finishes can be developed after the important circulation and form questions are tested."
+          "shade": "This measures shade consistently but leaves the blocked service path out of the comparison.",
+          "service": "This develops one option before testing whether the other serves both visitors and deliveries."
         },
         "sourceIds": [
           "concept",
@@ -233,28 +233,28 @@
       },
       {
         "id": "who-has-jurisdiction-scenario",
-        "revision": 1,
+        "revision": 2,
         "type": "scenario",
         "prompt": "A client wants to transfer a municipal permit checklist to a plot whose special-authority status is unknown. What should the designer do?",
         "choices": [
           {
-            "id": "reuse",
-            "text": "Send the checklist as a confirmed filing route."
+            "id": "precedent",
+            "text": "Use the filing route for the nearest completed plot and adapt its submission dates."
           },
           {
             "id": "verify",
-            "text": "Confirm the plot and approved use, then check the authority, route and fire interface."
+            "text": "Check the plot boundary and proposed use, then confirm the reviewing authority for this site."
           },
           {
-            "id": "omit",
-            "text": "Remove every fire-review step from the checklist."
+            "id": "scope",
+            "text": "Use the authority named in the consultant’s fee proposal to brief the design team."
           }
         ],
         "correctChoiceId": "verify",
         "reasoning": "Jurisdiction and occupancy determine what further code and authority checks are needed. The index format can be reused with a refreshed project basis.",
         "wrongChoiceFeedback": {
-          "reuse": "A useful checklist format gives no evidence that its earlier requirements apply to a different site.",
-          "omit": "Fire review depends on the confirmed pathway. Removing it before checking leaves a material question unanswered."
+          "precedent": "A neighbouring plot is a useful lead, but its boundary, use and reviewing authority can differ.",
+          "scope": "A proposal records a scope assumption. Check that assumption against the plot and intended use."
         },
         "sourceIds": [
           "permits",
@@ -323,28 +323,28 @@
       },
       {
         "id": "when-a-fit-out-changes-the-use-scenario",
-        "revision": 1,
+        "revision": 2,
         "type": "scenario",
         "prompt": "The tenant calls an office-to-café conversion minor because most walls are retained. Which first step best addresses that claim?",
         "choices": [
           {
-            "id": "decorate",
-            "text": "Issue a finish schedule and treat the use as unchanged."
-          },
-          {
             "id": "compare",
-            "text": "Compare the approved use with the proposed use and ask what the confirmed authority requires."
+            "text": "Compare the approved office use with the café proposal and confirm the review route."
           },
           {
-            "id": "fees",
-            "text": "Choose an application solely by the construction cost."
+            "id": "walls",
+            "text": "Compare the retained walls with the approved plans and classify the work by demolition area."
+          },
+          {
+            "id": "services",
+            "text": "Price the kitchen extract and drainage before selecting a filing route for the fit-out."
           }
         ],
         "correctChoiceId": "compare",
         "reasoning": "The approved and proposed activities and their effects are the starting evidence. The relevant authority and appointed team can confirm the filing implications.",
         "wrongChoiceFeedback": {
-          "decorate": "A finish schedule misses escape, occupancy and services changes.",
-          "fees": "Construction cost alone leaves the use and authority requirements unresolved."
+          "walls": "The retained layout helps describe the works, but it does not establish how the change of activity will be reviewed.",
+          "services": "A services estimate helps define the works. It cannot establish the approved use or the filing route."
         },
         "sourceIds": [
           "fit-out",
@@ -413,28 +413,28 @@
       },
       {
         "id": "detailing-for-heat-dust-and-coastal-exposure-scenario",
-        "revision": 1,
+        "revision": 2,
         "type": "scenario",
         "prompt": "A coastal team proposes a concealed metal fixing because it worked inland. What should the reviewer ask for?",
         "choices": [
           {
-            "id": "finish",
-            "text": "A colour sample of the fixing."
+            "id": "precedent",
+            "text": "Ask for inspection records and photographs from the same fixing on the inland project."
+          },
+          {
+            "id": "sample",
+            "text": "Ask for a full-size mock-up showing how the bracket fits behind the coastal cladding."
           },
           {
             "id": "evidence",
-            "text": "Evidence for the actual exposure and assembly, with an inspection and maintenance approach."
-          },
-          {
-            "id": "skip",
-            "text": "A record of the indoor room temperature only."
+            "text": "Check coastal exposure evidence for the assembled fixing and how it can be inspected in service."
           }
         ],
         "correctChoiceId": "evidence",
         "reasoning": "Durability depends on the actual exposure and the installed system. Inspection and maintenance access belong in the detail review.",
         "wrongChoiceFeedback": {
-          "finish": "A colour sample says little about corrosion resistance or assembly performance.",
-          "skip": "Room temperature leaves outdoor exposure and installation conditions untested."
+          "precedent": "The inland records describe a different exposure. They cannot establish performance on the coast.",
+          "sample": "The mock-up can show fit. Check corrosion evidence and how the concealed fixing will be inspected in service."
         },
         "sourceIds": [
           "envelope",
@@ -503,28 +503,28 @@
       },
       {
         "id": "energy-evidence-and-mostadam-scenario",
-        "revision": 1,
+        "revision": 2,
         "type": "scenario",
         "prompt": "A proposed glass has the same nominal heat-transfer value. What should the team check before accepting it?",
         "choices": [
           {
-            "id": "single",
-            "text": "Accept it on that number alone."
+            "id": "brochure",
+            "text": "Compare the two glass suppliers’ energy certificates and declarations for the product range."
           },
           {
             "id": "trace",
-            "text": "Check solar gain and assembly effects against energy and applicable rating evidence."
+            "text": "Check solar gain and whole-window performance against the energy and rating records."
           },
           {
-            "id": "rating",
-            "text": "Assume the rating is confirmed by the supplier brochure."
+            "id": "model",
+            "text": "Carry the original window inputs into the energy model and update the glass product reference."
           }
         ],
         "correctChoiceId": "trace",
         "reasoning": "A single product metric is one input. Compare the full performance and evidence required by the project’s energy and rating pathways.",
         "wrongChoiceFeedback": {
-          "single": "Matching one value leaves solar gain and other performance evidence untested.",
-          "rating": "Rating evidence comes from the registered scheme and coordinated project records."
+          "brochure": "Product declarations help identify the glass. They do not establish its effect on the assembled façade or the project rating evidence.",
+          "model": "The same nominal heat-transfer value does not establish the same solar gain or whole-window performance."
         },
         "sourceIds": [
           "sustainability",
@@ -593,28 +593,28 @@
       },
       {
         "id": "what-a-fire-strategy-coordinates-scenario",
-        "revision": 1,
+        "revision": 2,
         "type": "scenario",
         "prompt": "A services drawing adds a duct through a wall relied on for fire separation. What should happen next?",
         "choices": [
           {
-            "id": "install",
-            "text": "Install it and leave any question for the final inspection."
+            "id": "schedule",
+            "text": "Add the duct to the penetration schedule and reserve an inspection before the wall closes."
+          },
+          {
+            "id": "data",
+            "text": "Ask the installer for its usual penetration detail and add the product sheet to the package."
           },
           {
             "id": "coordinate",
-            "text": "Coordinate and record the detail with the fire and services teams and plan inspection evidence."
-          },
-          {
-            "id": "remove",
-            "text": "Remove the wall from the architectural record."
+            "text": "Agree the crossing detail with fire and services leads and record how it will be inspected."
           }
         ],
         "correctChoiceId": "coordinate",
         "reasoning": "The wall and crossing must be understood together in the applicable approved strategy. Then the detail and installation can be traced.",
         "wrongChoiceFeedback": {
-          "install": "Waiting can hide the construction and leave the agreed detail unresolved.",
-          "remove": "Erasing the wall from one record creates an inconsistency and leaves the safety basis unclear."
+          "schedule": "Logging the opening helps inspection. The team still needs an agreed detail for this wall and duct under the fire strategy.",
+          "data": "A familiar detail needs checking against this wall, the service crossing and the applicable strategy."
         },
         "sourceIds": [
           "fire-design",
@@ -690,22 +690,22 @@
       },
       {
         "id": "three-questions-at-handover-scenario",
-        "revision": 2,
+        "revision": 3,
         "type": "scenario",
         "prompt": "What should the team do before saying the hotel is ready to open?",
         "setup": "The hotel owner wants to welcome guests next week. The builder has a signed list of unfinished work. Open the three records below to see what has been checked and what is still missing.",
         "choices": [
           {
-            "id": "snags",
-            "text": "Treat the signed snag list as proof the hotel can open."
-          },
-          {
             "id": "trace",
             "text": "Check the contract, confirm fire approval and tests, and verify permission to open."
           },
           {
-            "id": "partial",
-            "text": "Open on the planned date while the team looks for the missing records."
+            "id": "snags",
+            "text": "Use the signed snag list to agree a handover date and schedule outstanding test reviews."
+          },
+          {
+            "id": "inspection",
+            "text": "Arrange a walk-through of the changed escape route and seek the operator’s acceptance."
           }
         ],
         "correctChoiceId": "trace",
@@ -725,8 +725,8 @@
           }
         ],
         "wrongChoiceFeedback": {
-          "snags": "A signature confirms what the list records. The fire approval, escape-route change and smoke-control test are still open.",
-          "partial": "The planned date tells the team when the owner wants to open. The permission and test records still need to be checked."
+          "snags": "The list records defects and unfinished work. It cannot resolve the changed escape route, missing tests or permission to open.",
+          "inspection": "A walk-through can document the route. Operator acceptance alone cannot establish the contract position, fire approval or permission to open."
         },
         "sourceIds": [
           "compliance",
@@ -809,28 +809,28 @@
       },
       {
         "id": "what-technical-design-produces-scenario",
-        "revision": 1,
+        "revision": 2,
         "type": "scenario",
         "prompt": "The cover says “For tender.” Site wants to install from the drawing tomorrow. Which check matters first?",
         "choices": [
           {
-            "id": "stamp",
-            "text": "Use the drawing because every discipline is listed."
+            "id": "compare",
+            "text": "Compare the tender drawing with the last coordination model and use the matching revision."
           },
           {
             "id": "purpose",
-            "text": "Check the separately authorised construction issue, scope and relevant permissions."
+            "text": "Find the authorised construction issue for this package and check the applicable permissions."
           },
           {
-            "id": "rename",
-            "text": "Rename the tender file 'For construction' and file it."
+            "id": "minutes",
+            "text": "Check the tender meeting minutes for design sign-off before sending the drawing to site."
           }
         ],
         "correctChoiceId": "purpose",
         "reasoning": "Coordination and authorisation answer different questions. Check the controlled construction issue, the approved scope and any permissions applicable to that package.",
         "wrongChoiceFeedback": {
-          "stamp": "A complete drawing list records coordination. The release purpose still controls how it can be used.",
-          "rename": "A title change leaves the underlying approval and document-control record unresolved."
+          "compare": "A matching model can confirm coordination. It does not show that the package was released for installation.",
+          "minutes": "Design sign-off records a design decision. Check the controlled release for installation and its scope."
         },
         "sourceIds": [
           "issue-packs",
@@ -900,28 +900,28 @@
       },
       {
         "id": "recording-a-change-on-site-scenario",
-        "revision": 1,
+        "revision": 2,
         "type": "scenario",
         "prompt": "A site chat says a relocated access panel is acceptable. The controlled drawing and inspection record still show the old location. What action fits?",
         "choices": [
           {
-            "id": "photo",
-            "text": "Use the chat as final proof of all approvals."
-          },
-          {
             "id": "record",
-            "text": "Record the accepted change in the controlled set and link inspection evidence to it."
+            "text": "Verify the instruction and link the revised drawing to the inspection at the new location."
           },
           {
-            "id": "ignore",
-            "text": "Close the issue because the panel can be opened."
+            "id": "photo",
+            "text": "File a dated photo with the chat against the inspection and leave the drawing for closeout."
+          },
+          {
+            "id": "asbuilt",
+            "text": "Mark the new position on the handover plan and close the issue against the original inspection."
           }
         ],
         "correctChoiceId": "record",
         "reasoning": "Future reviewers need the authorised instruction and evidence of the installed condition, linked by location and revision.",
         "wrongChoiceFeedback": {
-          "photo": "The chat can prompt a review. Its scope and authority need to be established.",
-          "ignore": "A working panel is one fact. It does not reconcile the approved and installed positions."
+          "photo": "The photo and chat help establish what happened. The team still needs the authorised change and a current controlled drawing.",
+          "asbuilt": "A handover mark-up shows the new position. The old inspection cannot establish what was checked at that location."
         },
         "sourceIds": [
           "documentation",
@@ -989,28 +989,28 @@
       },
       {
         "id": "who-takes-design-responsibility-scenario",
-        "revision": 1,
+        "revision": 2,
         "type": "scenario",
         "prompt": "The owner chooses Design and Build and assumes every permit risk transfers on that basis. What is the best response?",
         "choices": [
           {
-            "id": "transfer",
-            "text": "Accept that the route name settles all approval risk."
+            "id": "programme",
+            "text": "Use the permit milestones in the contractor’s programme to allocate each submission duty."
           },
           {
             "id": "read",
-            "text": "Check the executed obligations, scope and confirmed approval pathway before assigning responsibilities."
+            "text": "Map the duties and retained roles in the signed contract against the confirmed permit route."
           },
           {
-            "id": "date",
-            "text": "Use the tender date to allocate all design responsibility."
+            "id": "matrix",
+            "text": "Adopt the tender responsibility matrix and ask design leads to agree the submission dates."
           }
         ],
         "correctChoiceId": "read",
         "reasoning": "Procurement describes a delivery model. The signed scope and applicable project pathway establish the actual responsibilities.",
         "wrongChoiceFeedback": {
-          "transfer": "The label leaves retained duties, specialist roles and approval conditions unresolved.",
-          "date": "An issue date explains timing. It leaves scope and risk allocation unanswered."
+          "programme": "A programme shows who is expected to act and when. Check those assumptions against the signed scope and authority pathway.",
+          "matrix": "The tender matrix is a starting point. Check which allocations still apply under the executed terms and confirmed pathway."
         },
         "sourceIds": [
           "procurement",
@@ -1075,28 +1075,28 @@
       },
       {
         "id": "what-to-check-before-a-contract-notice-scenario",
-        "revision": 1,
+        "revision": 2,
         "type": "scenario",
         "prompt": "A colleague suggests copying a deadline from a standard form used on a previous job. What should the team do first?",
         "choices": [
           {
             "id": "copy",
-            "text": "Copy the previous deadline and decide entitlement."
+            "text": "Use the previous job’s notice period and ask the planner to confirm the event date."
+          },
+          {
+            "id": "impact",
+            "text": "Finish the cost and programme assessment before asking the contract lead about notice."
           },
           {
             "id": "verify",
-            "text": "Confirm the executed terms and build a dated record of the event for the contract lead."
-          },
-          {
-            "id": "wait",
-            "text": "Wait for the final account to record the issue."
+            "text": "Check the signed notice terms and record the event dates for the contract lead."
           }
         ],
         "correctChoiceId": "verify",
         "reasoning": "The executed terms govern the actual notice route. Dated evidence gives the contract lead a basis for reviewing the event.",
         "wrongChoiceFeedback": {
-          "copy": "The earlier form may have a different edition or amendments and provides no reliable deadline for this project.",
-          "wait": "Waiting loses contemporaneous evidence and may affect the applicable notice process."
+          "copy": "The event date matters, but the earlier job may have used a different edition or amended notice terms.",
+          "impact": "Waiting for quantified impacts could delay the notice review. Preserve dated facts and check the applicable terms now."
         },
         "sourceIds": [
           "contract-notices",

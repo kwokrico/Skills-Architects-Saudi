@@ -72,3 +72,39 @@ test("unavailable storage stays usable in memory", () => {
   assert.equal(store.persistent, false);
   assert.deepEqual(store.load().bookmarks, ["brief"]);
 });
+
+test("unreadable records survive temporary study and require an explicit reset", () => {
+  const key = "saudi-atlas-progress";
+  const map = new Map();
+  const storage = { getItem: k => map.get(k) ?? null, setItem: (k, v) => map.set(k, v), removeItem: k => map.delete(k) };
+  const valid = start(undefined, "older-session");
+  for (const original of ["", "{invalid", "null", JSON.stringify({ ...valid, version: 99 }),
+    JSON.stringify({ ...valid, sessions: [{ id: "broken", items: [] }] })]) {
+    storage.setItem(key, original);
+    const store = createProgressStore(storage);
+    store.save(applyAction(store.load(), { type: "bookmark", lessonId: "brief" }));
+    assert.equal(store.unreadable, true);
+    assert.equal(storage.getItem(key), original);
+    assert.deepEqual(store.load().bookmarks, ["brief"]);
+    assert.equal(store.resetUnreadable(), true);
+    assert.equal(storage.getItem(key), null);
+    assert.deepEqual(store.load().bookmarks, []);
+  }
+  storage.setItem(key, "broken");
+  const store = createProgressStore(storage);
+  store.load();
+  storage.setItem(key, JSON.stringify(valid));
+  assert.equal(store.resetUnreadable(), false);
+  assert.deepEqual(store.load(), valid);
+  assert.equal(store.unreadable, false);
+});
+
+test("a revised scenario retains the original score and leaves the old retry queue", () => {
+  const first = answer(start(undefined, "first"), "first", 0, "incorrect", "snags");
+  const updatedBank = { ...bank, hotel: { ...bank.hotel, revision: 2 } };
+  const state = reconcileProgress(first, updatedBank);
+  assert.equal(summarize(state.sessions[0]).incorrect, 1);
+  assert.equal(state.sessions[0].items[0].availability, "updated");
+  assert.deepEqual(buildSet(updatedBank, state, "missed"), []);
+  assert.deepEqual(buildSet(updatedBank, state, "case:handover"), [{ questionId: "hotel", revision: 2 }]);
+});

@@ -1,5 +1,5 @@
 
-import { applyAction, buildSet, createProgressStore, reconcileProgress, summarize } from "./progress.mjs";
+import { applyAction, buildSet, claimFirstAnswer, createProgressStore, reconcileProgress, summarize } from "./progress.mjs";
 
 const root = new URL(document.body.dataset.root, location.href);
 const url = path => new URL(path, root).href;
@@ -13,9 +13,13 @@ const practicePage = document.querySelector("[data-practice]");
 const revisionPage = document.querySelector("[data-revision]");
 const resumePanel = document.querySelector("[data-resume]");
 const notice = document.querySelector("[data-storage-notice]");
+const temporaryProgressMessage = notice.textContent;
+const unreadableNotice = document.querySelector("[data-unreadable-notice]");
+const outcomeLabels = { incorrect: "Incorrect", correct: "Correct", recalled: "Recalled", review: "Review again", skipped: "Skipped" };
 
 let study;
 let activeId;
+let singleTabOnly = false;
 
 function element(tag, text, attributes = {}) {
   const node = document.createElement(tag);
@@ -37,12 +41,45 @@ function current() {
   return study ? reconcileProgress(state, study.questions) : state;
 }
 
+function refreshStorageNotice() {
+  notice.textContent = singleTabOnly && store.persistent
+    ? "This browser couldn’t coordinate answers across tabs. Use one tab for this practice session."
+    : temporaryProgressMessage;
+  notice.hidden = (store.persistent && !singleTabOnly) || store.unreadable;
+  unreadableNotice.hidden = !store.unreadable;
+}
+
+function withProgressLock(update) {
+  return navigator.locks ? navigator.locks.request("saudi-atlas-progress", update) : update();
+}
+
 function commit(action) {
-  const result = applyAction(current(), action);
-  store.save(result);
-  notice.hidden = store.persistent;
-  updateBookmarkMarks(result);
-  return result;
+  const before = current();
+  const state = applyAction(before, action);
+  const changed = state !== before;
+  if (changed) store.save(state);
+  refreshStorageNotice();
+  updateBookmarkMarks(state);
+  return { state, changed };
+}
+
+function commitAnswer(action) {
+  return withProgressLock(async () => {
+    const session = current().sessions.find(item => item.id === action.id);
+    const item = session?.items[action.index];
+    if (!item || item.outcome || item.availability || !store.persistent || store.unreadable) return commit(action);
+
+    let claim;
+    try {
+      const key = [action.id, action.index, item.questionId, item.revision];
+      claim = await claimFirstAnswer(window.indexedDB, key, { outcome: action.outcome, selected: action.selected });
+    } catch {
+      singleTabOnly = true;
+      return commit(action);
+    }
+    const result = commit({ ...action, ...claim.answer });
+    return { ...result, changed: claim.first };
+  });
 }
 
 function updateBookmarkMarks(state) {
@@ -63,7 +100,18 @@ function renderLesson() {
   const studied = button("Mark studied", () => { commit({ type: "studied", lessonId: id }); refresh(); }, "button secondary");
   actions.append(bookmark, studied);
   actions.hidden = false;
-  document.querySelector("[data-lesson-practice]").append(link("Practise this lesson", practiceUrl("set", "lesson:" + id)));
+  const practice = link("Practise this lesson", practiceUrl("set", "lesson:" + id));
+  document.querySelector("[data-lesson-practice]").append(practice);
+  const recall = lessonPage.querySelector("[data-lesson-recall]");
+  const startWithScenario = () => {
+    if (recall.open) {
+      const target = new URL(practice.href);
+      target.searchParams.set("first", "scenario");
+      practice.href = target.href;
+    }
+  };
+  recall.addEventListener("toggle", startWithScenario);
+  startWithScenario();
   commit({ type: "visit", lessonId: id });
   refresh();
   window.addEventListener("pageshow", refresh);
@@ -187,8 +235,7 @@ function renderSummary(session) {
     } else {
       const question = study.questions[item.questionId];
       const review = element("details");
-      const status = { incorrect: "Incorrect", correct: "Correct", recalled: "Recalled", review: "Review again", skipped: "Skipped" };
-      review.append(element("summary", status[item.outcome] + " · " + question.prompt));
+      review.append(element("summary", outcomeLabels[item.outcome] + " · " + question.prompt));
       review.append(explainAnswer(question, item.selected));
       row.append(review);
     }
@@ -211,14 +258,25 @@ function renderQuestion(session) {
     content.append(details);
   }
 
-  const finish = (outcome, selected) => {
-    const progress = commit({ type: "answer", id: session.id, index, outcome, selected });
-    if (outcome === "correct" || outcome === "incorrect") {
+  let submitting = false;
+  const finish = async (outcome, selected) => {
+    if (submitting) return;
+    submitting = true;
+    const { state, changed } = await commitAnswer({ type: "answer", id: session.id, index, outcome, selected });
+    const answered = state.sessions.find(item => item.id === session.id);
+    const saved = answered?.items[index];
+    if (!saved?.outcome || saved.availability) return renderSession();
+    if (!changed || saved.outcome === "correct" || saved.outcome === "incorrect") {
       const feedback = element("div", null, { class: "feedback", role: "status" });
-      const feedbackTitle = heading(outcome === "correct" ? "Correct" : "Incorrect", 3);
-      const answered = progress.sessions.find(item => item.id === session.id);
-      const nextLabel = answered && incomplete(answered) ? "Next question" : "See results";
-      feedback.append(feedbackTitle, explainAnswer(question, selected), button(nextLabel, renderSession));
+      const feedbackTitle = heading(outcomeLabels[saved.outcome], 3);
+      feedback.append(feedbackTitle);
+      if (!changed) {
+        feedback.append(element("p", "You already answered this question in another tab."));
+        const choice = question.choices?.find(option => option.id === saved.selected);
+        if (choice) feedback.append(element("p", "Saved answer: " + choice.text));
+      }
+      const nextLabel = incomplete(answered) ? "Next question" : "See results";
+      feedback.append(explainAnswer(question, saved.selected), button(nextLabel, renderSession));
       form.remove();
       skip.remove();
       content.append(feedback);
@@ -267,19 +325,23 @@ function renderSession() {
   else renderSummary(session);
 }
 
-function initPractice() {
+async function initPractice() {
   const params = new URL(location.href).searchParams;
   activeId = params.get("session");
   const setKey = params.get("set");
   if (!activeId && setKey) {
     const items = buildSet(study.questions, current(), setKey);
+    if (setKey.startsWith("lesson:") && params.get("first") === "scenario") {
+      const scenario = items.findIndex(item => study.questions[item.questionId].type === "scenario");
+      if (scenario > 0) items.unshift(...items.splice(scenario, 1));
+    }
     if (!items.length) {
       practicePage.replaceChildren(element("p", "No questions in this set."),
         link("Choose another set", url("practice/index.html")));
       return;
     }
     activeId = globalThis.crypto?.randomUUID?.() || (Date.now() + "-" + Math.random().toString(36).slice(2));
-    commit({ type: "start", id: activeId, setKey, items });
+    await withProgressLock(() => commit({ type: "start", id: activeId, setKey, items }));
     history.replaceState(null, "", practiceUrl("session", activeId));
   }
   if (activeId) renderSession();
@@ -291,7 +353,10 @@ function refreshPanels() {
   if (resumePanel) renderResume();
 }
 
-const refreshMarks = () => updateBookmarkMarks(current());
+const refreshMarks = () => {
+  updateBookmarkMarks(current());
+  refreshStorageNotice();
+};
 refreshMarks();
 window.addEventListener("pageshow", event => {
   refreshMarks();
@@ -301,7 +366,16 @@ window.addEventListener("storage", () => {
   refreshMarks();
   refreshPanels();
 });
-notice.hidden = store.persistent;
+unreadableNotice.querySelector("[data-reset-progress]").addEventListener("click", async () => {
+  if (!window.confirm("Delete the unreadable progress and start again in this browser?")) return;
+  const reset = await withProgressLock(() => store.resetUnreadable());
+  if (reset) location.reload();
+  else {
+    refreshMarks();
+    if (!store.persistent) unreadableNotice.querySelector("p").textContent = "Reset failed. Your original record is preserved. Reload to try again.";
+    refreshPanels();
+  }
+});
 if (lessonPage) renderLesson();
 
 if (practicePage || revisionPage || resumePanel) {
@@ -309,13 +383,17 @@ if (practicePage || revisionPage || resumePanel) {
     const data = await fetch(url("data/study.json"));
     if (!data.ok) throw new Error("Study catalogue unavailable");
     study = await data.json();
-    if (practicePage || revisionPage) {
-      store.save(current());
-      notice.hidden = store.persistent;
-    }
-    if (practicePage) initPractice();
+    if (practicePage) await initPractice();
     refreshPanels();
   } catch {
     (practicePage || revisionPage)?.replaceChildren(element("p", "Study data could not load. Reload the page to try again."));
+    if (resumePanel) {
+      const state = store.load();
+      if (state.lastLesson || state.sessions.length || state.bookmarks.length || state.studied.length) {
+        resumePanel.hidden = false;
+        resumePanel.replaceChildren(heading("Continue revision"), element("p", "Your revision links couldn’t load."),
+          button("Reload page", () => location.reload(), "button secondary"));
+      }
+    }
   }
 }
