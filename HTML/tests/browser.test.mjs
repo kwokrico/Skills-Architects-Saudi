@@ -229,6 +229,63 @@ test("all four maps can be selected by touch at phone width", async () => withPa
   }
 }));
 
+test("phone façade markers and labels select the same drawn part and exposure note", async () => withPage(phone, async page => {
+  const parts = [
+    ["shading", "External shading"], ["joint", "Movement joint"],
+    ["air-intake", "Air intake"], ["fixing", "Panel fixing"],
+  ];
+  await page.goto(origin + "/atlas/how-the-facade-deals-with-climate/");
+  await page.locator("#joint-inland.is-selected").waitFor();
+  const drawing = page.locator(".facade-drawing");
+  await drawing.scrollIntoViewIfNeeded();
+  const endpoints = await drawing.locator("[data-line] circle").evaluateAll(circles => circles.map(circle => {
+    const point = new DOMPoint(circle.cx.baseVal.value, circle.cy.baseVal.value).matrixTransform(circle.getScreenCTM());
+    const hit = document.elementsFromPoint(point.x, point.y).find(element => element.closest("[data-part]"));
+    return [circle.parentElement.dataset.line, hit?.closest("[data-part]").dataset.part];
+  }));
+  assert.deepEqual(endpoints.sort(), parts.map(([feature]) => [feature, feature]).sort());
+
+  for (const exposure of ["inland", "coastal"]) {
+    if (exposure === "coastal") {
+      await page.locator('[data-map-context="coastal"]').tap();
+      await page.locator("#fixing-coastal.is-selected").waitFor();
+    }
+    const pins = page.locator(".facade-pins a:visible");
+    const labels = page.locator(".facade-key a:visible");
+    assert.equal(await pins.count(), parts.length);
+    assert.equal(await labels.count(), parts.length);
+    const board = await drawing.boundingBox();
+    assert.ok((await labels.first().boundingBox()).y >= board.y + board.height);
+    for (const group of [pins, labels]) {
+      for (const [i, [feature, name]] of parts.entries()) {
+        const id = feature + "-" + exposure;
+        const control = group.nth(i);
+        const bounds = await control.boundingBox();
+        assert.ok(bounds.width >= 44 && bounds.height >= 44);
+        assert.equal(await control.locator(".facade-number").textContent(), String(i + 1));
+        assert.equal(await pins.nth(i).getAttribute("aria-label"), `Marker ${i + 1}, ${name}`);
+        await control.tap();
+        assert.equal(new URL(page.url()).search + new URL(page.url()).hash, "?context=" + exposure + "#" + id);
+        for (const selector of [".facade-pins", ".facade-key"]) {
+          assert.equal(await page.locator(selector + " a[aria-current]").getAttribute("aria-controls"), id);
+        }
+        assert.equal(await drawing.locator("[data-part].is-selected").getAttribute("data-part"), feature);
+        assert.equal(await drawing.locator("[data-line].is-selected").getAttribute("data-line"), feature);
+        const note = page.locator("[data-selection-panel]:visible");
+        assert.equal(await note.getAttribute("id"), id);
+        assert.equal(await note.locator("h3").innerText(), name);
+        assert.ok(await note.locator("[data-source]").count() > 0);
+        assert.equal(await control.evaluate(link => link === document.activeElement), true);
+      }
+    }
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+  }
+  await page.reload();
+  await page.locator("#fixing-coastal.is-selected").waitFor();
+  await page.goBack();
+  await page.locator("#air-intake-coastal.is-selected").waitFor();
+}));
+
 test("return from a map lesson restores its specific tile", async () => withPage(learner, async page => {
   const mapUrl = origin + "/atlas/from-brief-to-use/index.html?context=overview#stage-4";
   await page.goto(mapUrl);

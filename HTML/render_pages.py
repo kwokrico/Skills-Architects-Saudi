@@ -32,6 +32,27 @@ def e(value):
     return escape(str(value), quote=True)
 
 
+def facade_board(selections, default_context):
+    # Marker centres in the drawing's 320 × 224 viewBox.
+    markers = {"shading": (1, 28, 87), "joint": (2, 279, 26),
+               "air-intake": (3, 29, 193), "fixing": (4, 288, 156)}
+    drawing = (Path(__file__).parent / "templates/facade-section.svg").read_text(encoding="utf-8")
+    pins, labels = [], []
+    for selection in sorted(selections, key=lambda item: markers[item["feature"]][0]):
+        number, x, y = markers[selection["feature"]]
+        context = selection["contextIds"][0]
+        hidden = "" if context == default_context else " hidden"
+        key, label = e(selection["id"]), e(selection["label"])
+        attrs = f'href="?context={e(context)}#{key}" data-select="{key}" aria-controls="{key}"'
+        badge = f'<span class="facade-number" aria-hidden="true">{number}</span>'
+        pins.append(f'<li{hidden} style="left:{100*x/320:g}%;top:{100*y/224:g}%">'
+                    f'<a {attrs} aria-label="Marker {number}, {label}">{badge}</a></li>')
+        labels.append(f'<li{hidden}><a {attrs}>{badge}{label}</a></li>')
+    return (f'<div class="facade-drawing">{drawing}<ul class="facade-pins" aria-label="Numbered markers">'
+            + "".join(pins) + '</ul></div><ol class="facade-key" aria-label="Façade components">'
+            + "".join(labels) + "</ol>")
+
+
 def build_search_index(catalogue: dict) -> list[dict]:
     entries = []
     groups = {group["id"]: group["title"] for group in catalogue["groups"]}
@@ -441,11 +462,11 @@ Progress is temporary in this browser and will be lost when you reload or leave 
             visual_lanes = []
             detail_panels = []
             text_links = []
+            has_facade = any(lane["id"] == "facade" for lane in item["lanes"])
             for lane in item["lanes"]:
                 controls = []
-                for selection in item["selections"]:
-                    if selection["laneId"] != lane["id"]:
-                        continue
+                selections = [entry for entry in item["selections"] if entry["laneId"] == lane["id"]]
+                for selection in selections:
                     select_id = selection["id"]
                     label = selection["label"]
                     target = f'?context={selection["contextIds"][0]}#{select_id}'
@@ -465,19 +486,23 @@ Progress is temporary in this browser and will be lost when you reload or leave 
 <h3 tabindex="-1">{e(label)}</h3><p>{e(selection['explanation'])}</p>{party}
 <h4>Evidence</h4>{lines(map(e, selection['evidence']))}
 <h4>Sources</h4>{self.citations(page, selection['sourceIds'])}<p>{further}</p></section>""")
-                sketch = ""
                 if lane["id"] == "facade":
-                    sketch = ('<div class="facade-sketch" aria-hidden="true"><span class="facade-slab"></span>'
-                              '<span class="facade-wall"></span><span class="facade-shadow"></span>'
-                              '<span class="facade-louvre"></span><span class="facade-fastener"></span></div>')
+                    board = facade_board(selections, item["defaultContextId"])
+                else:
+                    board = lines(controls, class_name="map-nodes")
                 visual_lanes.append(f"""<section data-map-lane class="map-lane"><h3>{e(lane['title'])}</h3>
-<div class="lane-board">{sketch}{lines(controls, class_name='map-nodes')}</div></section>""")
+<div class="lane-board">{board}</div></section>""")
             state = json.dumps({
                 "defaultContextId": item["defaultContextId"],
+                **({"defaultFeature": "joint"} if has_facade else {}),
                 "contexts": [{"id": context["id"]} for context in item["contexts"]],
-                "selections": [{field: option[field] for field in ("id", "contextIds")}
+                "selections": [{field: option[field] for field in ("id", "contextIds", "feature") if field in option}
                                for option in item["selections"]],
             }, ensure_ascii=False).replace("<", "\\u003c")
+            text_map = f'<details class="text-map"><summary>Text list of map entries</summary>{lines(text_links)}</details>'
+            if has_facade:
+                text_map = f"<noscript>{text_map}</noscript>"
+            live = ' aria-live="polite"' if has_facade else ""
             self.save(page, item["title"], f"""<div class="page-head">
 <p>{self.link(page, index_page, 'All maps')}</p><h1>{e(item['title'])}</h1><p>{e(item['intro'])}</p></div>
 <div data-atlas-map data-map-name="{key}">
@@ -485,8 +510,8 @@ Progress is temporary in this browser and will be lost when you reload or leave 
 <div class="map-contexts">{contexts}</div>
 <div class="map-descriptions">{"".join(descriptions)}</div>
 <div class="map-visual" aria-label="Map">{"".join(visual_lanes)}</div>
-<details class="text-map"><summary>Text list of map entries</summary>{lines(text_links)}</details>
-<div class="map-details">{"".join(detail_panels)}</div></div>""", kind="atlas-map", modules=("maps",))
+{text_map}
+<div class="map-details"{live}>{"".join(detail_panels)}</div></div>""", kind="atlas-map", modules=("maps",))
         self.save(index_page, "Visual Atlas", f"""<div class="page-head"><h1>Visual Atlas</h1>
 <p>Explore how stages, approvals, building details and handover evidence fit together.</p></div>
 <ul class="atlas-index">{"".join(cards)}</ul>""", kind="atlas")

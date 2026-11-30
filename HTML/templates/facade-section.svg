@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 224" role="img" aria-labelledby="sketch-title sketch-desc">
+<title id="sketch-title">Façade assembly with four numbered callouts</title>
+<desc id="sketch-desc">A projecting shade sits above an intake louvre. A narrow vertical joint separates the cladding panels. A cutaway on the right exposes the fixing bracket and anchor behind the panel.</desc>
+<defs><pattern id="backing" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#556d5f"/><path d="M-1 1l2 -2m-1 7l6 -6m-1 7l2 -2" stroke="#738879" stroke-width=".6"/></pattern></defs>
+<g transform="matrix(1,-.18,0,1,0,26)">
+  <!-- The panel stops at x206 to expose the support and bracket on the right. -->
+  <path class="face" fill="#6e8275" d="M82 46l22 -12h139l-22 12z"/>
+  <path class="face" fill="url(#backing)" d="M101 37h141v148H101z"/>
+  <path class="face" fill="#435c50" d="M242 37l9 -5v148l-9 5z"/>
+  <path class="face" fill="#91a392" d="M229 39h5v145h-5z"/>
+  <path fill="#142e28" d="M81 46h126v150H81z"/>
+  <g class="face" fill="#79927f">
+    <path d="M82 46h61v73H82z"/><path fill="#8b9f89" d="M148 46h58v73h-58z"/>
+    <path fill="#688573" d="M82 123h61v71H82z"/><path fill="#849a84" d="M148 123h58v71h-58z"/>
+    <path fill="#566f60" d="M206 46l5 -3v73l-5 3z M206 123l5 -3v71l-5 3z"/>
+  </g>
+  <path class="component" data-part="joint" fill="#203b32" d="M143.5 46h4v73h-4z"/>
+  <g class="component" data-part="air-intake">
+    <rect fill="#142e28" x="89" y="134" width="47" height="40"/>
+    <path fill="#aec0a5" d="M92 138h41l-3 3H92z M92 145h41l-3 3H92z M92 152h41l-3 3H92z M92 159h41l-3 3H92z M92 166h41l-3 3H92z"/>
+  </g>
+  <g class="component" data-part="shading">
+    <path fill="#adc1a4" d="M83 108h59l-25 14H58z"/>
+    <path fill="#79927e" d="M58 122h59v4H58z"/><path fill="#506d59" d="M117 122l25 -14v4l-25 14z"/>
+  </g>
+  <g class="component" data-part="fixing">
+    <path fill="#a7b8a3" d="M206 132l19 -10v-10h8v15l-22 12h-5z"/>
+    <circle cx="229" cy="119" r="3.2" fill="#365346"/><path d="M227.5 119h3"/>
+  </g>
+</g>
+<!-- Endpoints use the drawing coordinates after the projection above. -->
+<g class="lead" data-line="shading"><path d="M28 87h18l40 42"/><circle cx="86" cy="129" r="2.6"/></g>
+<g class="lead" data-line="joint"><path d="M279 26h-46l-87.5 51.8"/><circle cx="145.5" cy="77.8" r="2.6"/></g>
+<g class="lead" data-line="air-intake"><path d="M29 193h36l45 -35"/><circle cx="110" cy="158" r="2.6"/></g>
+<g class="lead" data-line="fixing"><path d="M288 156h-21l-38 -52.2"/><circle cx="229" cy="103.8" r="2.6"/></g>
+</svg>

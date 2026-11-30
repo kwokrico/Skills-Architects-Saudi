@@ -175,24 +175,31 @@ select, input { border: 1px solid #798477; background: var(--sheet); color: var(
 .map-detail h3 { margin-top: 0; }
 .map-detail h4 { margin-bottom: .2rem; }
 .map-detail ul { margin-top: .2rem; }
-[data-map-name="how-the-facade-deals-with-climate"] .map-lane { display: block; }
-[data-map-name="how-the-facade-deals-with-climate"] .lane-board { position: relative; isolation: isolate; background: #24453a; }
-[data-map-name="how-the-facade-deals-with-climate"] .map-nodes { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); align-content: space-between; min-height: 15rem; padding: 1rem; }
-[data-map-name="how-the-facade-deals-with-climate"] .map-nodes li:has([data-feature="joint"], [data-feature="fixing"]) { justify-content: end; }
-[data-map-name="how-the-facade-deals-with-climate"] .map-nodes li::before { display: none; }
-[data-map-name="how-the-facade-deals-with-climate"] .map-nodes a:focus-visible { outline-color: var(--ochre); }
-[data-map-name="how-the-facade-deals-with-climate"] .map-nodes a[aria-current] { color: var(--ink); background: var(--ochre); }
-.facade-sketch { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: repeating-linear-gradient(90deg, transparent 0 1.94rem, #dae4d015 1.94rem 2rem); }
-.facade-sketch span { position: absolute; border: 1px solid #b5c9ac; }
-.facade-wall { inset: 10% 39% 9% 43%; background: repeating-linear-gradient(0deg,#537260 0 1.4rem,#9bb99f 1.4rem 1.47rem); }
-.facade-slab { inset: 23% 14% 64% 11%; background: #8ba386; transform: skewY(-4deg); }
-.facade-shadow { inset: 34% 57% 45% 13%; background: #66846f; transform: skewY(-12deg); }
-.facade-louvre { inset: 56% 44% 25% 31%; background: repeating-linear-gradient(12deg,#a9bda4 0 .15rem,#23392f .15rem .5rem); }
-.facade-fastener { width: 11%; height: 7%; top: 62%; left: 51%; background: #ccdfbc; }
-[data-map-name="how-the-facade-deals-with-climate"] .lane-board:has([data-feature="joint"][aria-current]) .facade-wall,
-.lane-board:has([data-feature="shading"][aria-current]) .facade-shadow,
-.lane-board:has([data-feature="air-intake"][aria-current]) .facade-louvre,
-.lane-board:has([data-feature="fixing"][aria-current]) .facade-fastener { outline: 2px solid var(--ochre); }
+[data-map-name="how-the-facade-deals-with-climate"] .map-visual { max-width: 34rem; background: var(--sheet); }
+[data-map-name="how-the-facade-deals-with-climate"] .map-lane { display: block; padding: 0; border: 0; background: transparent; }
+[data-map-name="how-the-facade-deals-with-climate"] .map-lane h3 { margin: 0 0 .65rem; }
+.facade-drawing { position: relative; background: #24453a; }
+.facade-drawing svg { display: block; width: 100%; height: auto; }
+.facade-drawing .face { stroke: #b4c6ad; stroke-width: .85; stroke-linejoin: round; }
+.facade-drawing .component { stroke: #d9e2c8; stroke-width: 1.1; stroke-linejoin: round; }
+.facade-drawing .component.is-selected { stroke: var(--ochre); stroke-width: 2; }
+.facade-drawing .lead { fill: none; stroke: #ccdac1; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+.facade-drawing .lead circle { fill: #24453a; stroke-width: 1.5; }
+.facade-drawing .lead.is-selected { stroke: var(--ochre); stroke-width: 1.8; }
+.facade-drawing .lead.is-selected circle { fill: var(--ochre); }
+.facade-pins, .facade-key { list-style: none; margin: 0; padding: 0; }
+.facade-pins li { position: absolute; transform: translate(-50%, -50%); }
+.facade-pins a { width: 44px; height: 44px; display: grid; place-items: center; text-decoration: none; }
+.facade-pins a:focus-visible { outline-color: var(--ochre); outline-offset: -3px; }
+.facade-number { display: grid; place-items: center; flex: none; width: 25px; height: 25px; border: 1px solid var(--forest); border-radius: 50%; color: var(--forest); font-size: .9rem; font-weight: 700; line-height: 1; }
+.facade-pins .facade-number { background: var(--paper); }
+.facade-pins [aria-current] .facade-number { background: var(--ochre); box-shadow: 0 0 0 2px var(--ochre); }
+.facade-key { margin-top: .75rem; border-top: 1px solid var(--rule); }
+.facade-key a { display: flex; align-items: center; gap: .65rem; min-height: 46px; padding: .55rem .65rem; border-bottom: 1px solid var(--rule); text-decoration: none; }
+.facade-key a:hover { text-decoration: underline; }
+.facade-key [aria-current] { background: #e6ecd9; font-weight: 650; }
+.facade-key [aria-current] .facade-number { background: var(--forest); color: white; }
+.facade-key [aria-current]::after { content: "✓" / ""; margin-left: auto; color: var(--forest); }
 @media (max-width: 55rem) {
   .masthead { align-items: flex-start; flex-direction: column; gap: .3rem; padding-block: .7rem; }
   .lesson-layout { grid-template-columns: 1fr; }

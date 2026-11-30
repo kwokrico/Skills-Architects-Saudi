@@ -1,11 +1,16 @@
 
 export function resolveMapSelection(map, { contextId, selectionId }) {
   const context = map.contexts.some(item => item.id === contextId) ? contextId : map.defaultContextId;
-  const visible = map.selections.filter(item => item.contextIds.includes(context)).map(item => item.id);
+  const visible = map.selections.filter(item => item.contextIds.includes(context));
+  let selected = visible.find(item => item.id === selectionId);
+  if (!selected && map.defaultFeature) {
+    const feature = map.selections.find(item => item.id === selectionId)?.feature || map.defaultFeature;
+    selected = visible.find(item => item.feature === feature);
+  }
   return {
     contextId: context,
-    selectionId: visible.includes(selectionId) ? selectionId : null,
-    visibleSelectionIds: visible,
+    selectionId: selected?.id || null,
+    visibleSelectionIds: visible.map(item => item.id),
   };
 }
 
@@ -16,6 +21,7 @@ function initMap(container) {
   const panels = [...container.querySelectorAll("[data-selection-panel]")];
   const descriptions = [...container.querySelectorAll("[data-context-description]")];
   const lanes = [...container.querySelectorAll("[data-map-lane]")];
+  const drawing = container.querySelector(".facade-drawing");
   let current;
 
   function readUrl() {
@@ -42,8 +48,14 @@ function initMap(container) {
     }
     for (const lane of lanes) lane.hidden = !lane.querySelector("li:not([hidden])");
     for (const panel of panels) {
-      panel.hidden = !visible.has(panel.id);
+      panel.hidden = drawing ? panel.id !== current.selectionId : !visible.has(panel.id);
       panel.classList.toggle("is-selected", panel.id === current.selectionId);
+    }
+    if (drawing) {
+      const feature = map.selections.find(item => item.id === current.selectionId)?.feature;
+      for (const element of drawing.querySelectorAll("[data-part], [data-line]")) {
+        element.classList.toggle("is-selected", (element.dataset.part || element.dataset.line) === feature);
+      }
     }
     if (push) {
       const target = new URL(location.href);
@@ -65,7 +77,7 @@ function initMap(container) {
       render({ contextId: context.dataset.mapContext, selectionId: current.selectionId }, { push: true });
     } else if (control) {
       event.preventDefault();
-      render({ contextId: current.contextId, selectionId: control.dataset.select }, { push: true, focus: true });
+      render({ contextId: current.contextId, selectionId: control.dataset.select }, { push: true, focus: !drawing });
     }
   });
   const restore = () => render(readUrl());
