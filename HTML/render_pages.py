@@ -260,7 +260,7 @@ Progress is temporary in this browser and will be lost when you reload or leave 
                 next_step = f"""<section class="lesson-next">
 <h2>From brief to handover</h2>
 <p>You’ve seen how a project starts. Now see what a hotel team checks before the building can open.</p>
-{self.link(page, route('lessons', handover_id), 'Read what handover means', attrs=' class="button"')}
+{self.link(page, route('lessons', handover_id), 'Read what handover means')}
 </section>"""
             elif key == handover_id:
                 next_step = f"""<section class="lesson-next">
@@ -273,10 +273,11 @@ Progress is temporary in this browser and will be lost when you reload or leave 
 <a hidden data-return>Back to your list</a>
 <p class="trail">{self.link(page, route('topics', lesson['primaryTopicId']), self.topics[lesson['primaryTopicId']]['title'])}</p>
 <h1>{e(lesson['title'])}</h1><p class="intro">{e(lesson['objective'])}</p>
+<a class="recall-jump" href="#quick-recall">Jump to quick recall</a>
 <div class="study-actions" data-lesson-actions hidden></div>
 {explanation}
 <section class="worked-example"><h2>{e(example['title'])}</h2><p>{e(example['text'])}</p>{lines(map(e, example['steps']), 'ol')}</section>
-<h2>Quick recall</h2><p>{e(recall['prompt'])}</p><details data-lesson-recall><summary>Reveal answer</summary><p>{e(recall['reveal'])}</p></details>
+<h2 id="quick-recall">Quick recall</h2><p>{e(recall['prompt'])}</p><details data-lesson-recall><summary>Reveal answer</summary><p>{e(recall['reveal'])}</p></details>
 <p data-lesson-practice="{key}"></p>
 {next_step}
 </article><aside class="lesson-aside"><h2>Sources</h2>{self.citations(page, lesson['sourceIds'])}

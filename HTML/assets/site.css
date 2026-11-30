@@ -100,6 +100,9 @@ p { margin: .55em 0 1.05em; }
 .worked-example li { margin-bottom: .4rem; }
 .lesson-next { border-top: 1px solid var(--rule); margin-top: 1.65rem; padding-top: .9rem; }
 .lesson-next h2 { margin-top: 0; }
+.lesson-next > a { display: inline-flex; align-items: center; min-height: 44px; }
+.recall-jump { display: inline-block; margin-bottom: 1rem; }
+#quick-recall { scroll-margin-top: 1.125rem; }
 summary { cursor: pointer; width: fit-content; }
 select, input { border: 1px solid #798477; background: var(--sheet); color: var(--ink); max-width: 100%; padding: .28rem .5rem; }
 .search-form { max-width: 58rem; background: var(--sheet); border: 1px solid var(--rule); padding: 1.2rem; }
@@ -119,6 +122,10 @@ select, input { border: 1px solid #798477; background: var(--sheet); color: var(
 .study-actions, .practice-pickers, [data-resume] { display: flex; flex-wrap: wrap; gap: .55rem .8rem; align-items: baseline; }
 [data-resume] { padding-top: .5rem; }
 [data-resume] h2 { flex-basis: 100%; }
+.continue-practice { display: grid; justify-items: start; gap: .8rem; margin: 0 0 1.5rem; padding: 0 0 1.5rem; border-bottom: 1px solid var(--rule); }
+.continue-practice h2 { margin: 0; font-size: 2rem; }
+.continue-practice .button, [data-lesson-practice] .button { min-height: 46px; }
+.continue-practice + .hero .hero-button { color: var(--sheet); background: transparent; border: 0; padding-inline: 0; font-weight: 500; text-decoration: underline; }
 .study-actions { margin-bottom: 1.3rem; }
 .study-actions [aria-pressed="true"] { background: var(--light-green); }
 .practice-card { background: var(--sheet); border: 1px solid var(--rule); padding: clamp(.9rem, 2.7vw, 1.5rem); }

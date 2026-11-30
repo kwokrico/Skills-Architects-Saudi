@@ -69,6 +69,62 @@ const lesson = "What Technical Design produces";
 const technicalDesignBookmark = page => page.locator('[data-saved="what-technical-design-produces"]');
 const mapNames = ["from-brief-to-use", "who-reviews-what", "how-the-facade-deals-with-climate", "what-evidence-supports-handover"];
 
+test("phone resumes the same unfinished case ahead of newer lesson practice", async () => withPage(phone, async page => {
+  await page.goto(origin);
+  assert.equal(await page.locator("[data-resume]").isVisible(), false);
+  await page.getByRole("link", { name: "Start with a project brief" }).tap();
+  await nav(page, "Practise").tap();
+  await page.getByRole("link", { name: "Start the hotel handover case" }).tap();
+  const question = page.getByRole("heading", { name: "What should the team do before saying the hotel is ready to open?" });
+  await question.waitFor();
+  const caseUrl = page.url();
+
+  await page.goto(origin + "/lessons/reading-a-project-brief/");
+  await page.getByRole("link", { name: "Practise this lesson" }).tap();
+  await page.getByRole("button", { name: "Reveal answer" }).waitFor();
+  const newerUrl = page.url();
+
+  for (const route of ["/", "/revision/"]) {
+    await page.goto(origin + route);
+    const resume = page.getByRole("link", { name: "Resume hotel handover practice" });
+    await resume.waitFor();
+    const bounds = await resume.boundingBox();
+    assert.ok(bounds.y >= 0 && bounds.y + bounds.height <= phone.viewport.height);
+    assert.ok(bounds.height >= 44);
+    assert.equal(await resume.getAttribute("href"), caseUrl);
+    assert.equal(await main(page).locator("a.button").first().getAttribute("href"), caseUrl);
+    await page.getByRole("link", { name: "Reopen the project brief lesson" }).waitFor();
+    if (route === "/revision/") assert.equal(await main(page).locator("a").filter({ hasText: "Resume Reading a project brief" }).getAttribute("href"), newerUrl);
+    await resume.tap();
+    await question.waitFor();
+    assert.equal(page.url(), caseUrl);
+  }
+  await page.getByRole("button", { name: "Skip question" }).tap();
+  await page.getByRole("heading", { name: "Session results" }).waitFor();
+  await page.goto(origin);
+  const next = page.locator("[data-resume] a.button");
+  await next.waitFor();
+  assert.equal(await next.getAttribute("href"), newerUrl);
+}));
+
+test("phone starts the lesson scenario from the primary action after recall", async () => withPage(phone, async page => {
+  await page.goto(origin + "/lessons/reading-a-project-brief/");
+  await page.getByRole("link", { name: "Jump to quick recall" }).tap();
+  await page.getByText("Reveal answer", { exact: true }).tap();
+  const practice = page.getByRole("link", { name: "Practise this lesson" });
+  const onward = page.getByRole("link", { name: "Read what handover means" });
+  const bounds = await practice.boundingBox();
+  assert.ok(bounds.height >= 44 && bounds.y >= 0 && bounds.y + bounds.height <= phone.viewport.height);
+  const background = link => link.evaluate(node => getComputedStyle(node).backgroundColor);
+  assert.equal(await background(practice), "rgb(23, 60, 50)");
+  assert.equal(await background(onward), "rgba(0, 0, 0, 0)");
+  await practice.tap();
+  await page.getByRole("heading", { name: /delivery path crosses the waiting queue/ }).waitFor();
+  await page.getByRole("radio", { name: /Trace a delivery/ }).tap();
+  await page.getByRole("button", { name: "Submit answer" }).tap();
+  await page.getByRole("heading", { name: "Correct", exact: true }).waitFor();
+}));
+
 test("both routes open the same lesson and share its bookmark", async () => withPage(learner, async page => {
   await page.goto(origin);
   await nav(page, "Topics").click();

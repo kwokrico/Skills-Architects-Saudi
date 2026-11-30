@@ -100,7 +100,7 @@ function renderLesson() {
   const studied = button("Mark studied", () => { commit({ type: "studied", lessonId: id }); refresh(); }, "button secondary");
   actions.append(bookmark, studied);
   actions.hidden = false;
-  const practice = link("Practise this lesson", practiceUrl("set", "lesson:" + id));
+  const practice = link("Practise this lesson", practiceUrl("set", "lesson:" + id), "button");
   document.querySelector("[data-lesson-practice]").append(practice);
   const recall = lessonPage.querySelector("[data-lesson-recall]");
   const startWithScenario = () => {
@@ -129,16 +129,40 @@ function setName(key) {
 
 const incomplete = session => session.cursor < session.items.length;
 
+function primaryPractice(sessions) {
+  return sessions.findLast(session => incomplete(session) && session.setKey.startsWith("case:"))
+    || sessions.findLast(incomplete);
+}
+
+function resumeLink(session, primary = false) {
+  const label = session.setKey === "case:handover" ? "Resume hotel handover practice" : "Resume " + setName(session.setKey);
+  return link(label, practiceUrl("session", session.id), primary ? "button" : "");
+}
+
+function continuePractice(panel, session, lastId) {
+  panel.classList.add("continue-practice");
+  panel.replaceChildren(heading("Continue revision"), resumeLink(session, true));
+  const last = study.lessons[lastId];
+  if (last) {
+    const label = lastId === "reading-a-project-brief" ? "Reopen the project brief lesson" : "Reopen lesson · " + last.title;
+    panel.append(link(label, lessonUrl(lastId)));
+  }
+}
+
 function renderResume() {
   const state = current();
-  const active = state.sessions.findLast(incomplete);
+  const active = primaryPractice(state.sessions);
   const last = study.lessons[state.lastLesson];
+  resumePanel.hidden = !active && !last;
+  if (active) {
+    document.querySelector(".hero").before(resumePanel);
+    continuePractice(resumePanel, active, state.lastLesson);
+  } else {
+    document.querySelector(".guide-grid").after(resumePanel);
+    resumePanel.classList.remove("continue-practice");
     resumePanel.replaceChildren();
-    resumePanel.hidden = !active && !last;
-    if (resumePanel.hidden) return;
-  resumePanel.append(heading("Continue revision"));
-  if (last) resumePanel.append(link(last.title, lessonUrl(state.lastLesson)));
-  if (active) resumePanel.append(link("Resume " + setName(active.setKey), practiceUrl("session", active.id)));
+    if (last) resumePanel.append(heading("Continue revision"), link(last.title, lessonUrl(state.lastLesson)));
+  }
 }
 
 function questionSources(question) {
@@ -178,7 +202,7 @@ function explainAnswer(question, selected) {
 
 function renderRevision() {
   const state = current();
-  const active = state.sessions.filter(incomplete).reverse();
+  const primary = primaryPractice(state.sessions);
   const last = study.lessons[state.lastLesson];
   const foundBookmarks = state.bookmarks.filter(id => study.lessons[id]);
   const topics = new Set(state.studied.flatMap(id => study.lessons[id]?.topicIds || []));
@@ -198,8 +222,16 @@ function renderRevision() {
   };
 
   revisionPage.replaceChildren();
-  if (last) revisionPage.append(link("Resume " + last.title, lessonUrl(state.lastLesson), "button secondary"));
-  section("Unfinished practice", active.map(session => link("Resume " + setName(session.setKey), practiceUrl("session", session.id))), "No unfinished sets.");
+  if (primary) {
+    const panel = element("section");
+    continuePractice(panel, primary, state.lastLesson);
+    revisionPage.append(panel);
+    const others = state.sessions.filter(session => session !== primary && incomplete(session)).reverse();
+    if (others.length) section("Other unfinished practice", others.map(session => resumeLink(session)));
+  } else {
+    if (last) revisionPage.append(link("Resume " + last.title, lessonUrl(state.lastLesson), "button secondary"));
+    section("Unfinished practice", [], "No unfinished sets.");
+  }
   section("Review queues", [
     ...(missed ? [link("Retry missed questions (" + missed + ")", practiceUrl("set", "missed"))] : []),
     ...(recall ? [link("Review recall cards (" + recall + ")", practiceUrl("set", "recall"))] : []),
