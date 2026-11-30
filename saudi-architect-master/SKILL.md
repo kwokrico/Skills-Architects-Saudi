@@ -93,13 +93,15 @@ Volume identities follow the Saudi Building Code National Committee (SBCNC, ال
 - **SBC 301** loads, seismic, and wind. Structural member design is **SBC 302–312**.
 - **SBC 401** electrical. **SBC 501** mechanical. **SBC 701** plumbing. **SBC 702** private sewage.
 - **SBC 601** energy, nonresidential. **SBC 602** energy, residential.
-- **SBC 801** fire protection. This is the fire code used with Saudi Civil Defence (SCD, الدفاع المدني) review. Egress and occupancy scoping stay in SBC 201.
+- **SBC 801** fire protection. This is the fire code used with Saudi Civil Defence (SCD, الدفاع المدني) review. Classify occupancy in SBC 201 and coordinate means of egress under chapter 10 of both SBC 201 and SBC 801.
 - **SBC 901** existing buildings. **SBC 902** historical buildings.
 - **SBC 1001** green building. This is not the accessibility code.
-- **SBC 1101–1102** residential code for one- and two-family dwellings up to three storeys. High-rise housing stays on SBC 201.
+- **SBC 1101–1102** residential code for qualifying detached one- and two-family dwellings and townhouses up to three storeys above grade plane with separate means of egress. See the SBC 201 section 101.2 exception. High-rise housing stays on SBC 201.
 - **Mostadam** (مستدام) is a rating system. It is not SBC 1001.
 
 If you tell me the city, the authority, the occupancy, and the code edition on the permit, I will use that edition rather than assuming 2024.
+
+For the legal basis and edge-by-edge citations, see the [statutory relationship diagrams](references/statutory/statutory-relationships.md).
 
 Source: [Saudi Building Code catalog](https://www.sbc.gov.sa/En/Pages/default.aspx), checked 2026-11-07. This code-family map takes precedence over conflicting legacy labels in sub-skills. Verify the adopted edition and exact provisions before using any clause or threshold.
 

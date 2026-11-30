@@ -32,7 +32,7 @@ Drop an official download into this folder with the filename in the last column.
 | SBC 901 | Existing buildings | `SBC-901-2024.pdf` |
 | SBC 902 | Historical buildings | `SBC-902-2024.pdf` |
 | SBC 1001 | Green building | `SBC-1001-2024.pdf` |
-| SBC 1101–1102 | Residential (one- and two-family, up to three storeys) | `SBC-1101-1102-2024.pdf` |
+| SBC 1101–1102 | Residential (qualifying dwellings and townhouses under the SBC 201 section 101.2 exception) | `SBC-1101-1102-2024.pdf` |
 | SBC 1201 | Fuel gas | `SBC-1201-2024.pdf` |
 | SBC 1401 | Swimming pool and spa | `SBC-1401-2024.pdf` |
 

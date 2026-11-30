@@ -1,5 +1,9 @@
 # Civil Defence design submission
 
+For municipal building permits, article 2(7) makes Civil Defence approval depend on the nature and type of construction licence. [Municipal licensing executive regulation](https://www.uqn.gov.sa/details?p=24611)
+
+The following notes describe a consultation draft. Confirm any form, approval sequence or supervision-contract requirement against the adopted procedure for the specific licence.
+
 The live guide did not download from this environment (the connection closed). Use the official page before relying on this note:
 
 [Design stage and submission of drawings to Civil Defence](https://istitlaa.ncc.gov.sa/ar/Military/998/GuideforRegulating/Pages/Article_005.aspx) (مرحلة التصميم وتقديم المخططات للدفاع المدني), National Competitiveness Center consultation copy, read 2026-11-19.

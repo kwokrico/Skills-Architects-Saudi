@@ -7,6 +7,8 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlencode
 
+from statutory import MAP_ID, VIEWS, write_figures
+
 ASSETS = Path(__file__).resolve().parent / "assets"
 SITE_NAME = "Saudi Architecture Revision Atlas"
 COVERAGE = {"lesson": "Lesson available", "reading": "Reading available", "planned": "Planned"}
@@ -452,6 +454,44 @@ Progress is temporary in this browser and will be lost when you reload or leave 
             "sourceTitles": {key: item["title"] for key, item in self.sources.items()},
         }
 
+    def add_statutory_views(self, item):
+        root = f"atlas/{MAP_ID}"
+        landing = page_path(root)
+        views = item["views"]
+        cards = [
+            f'<li class="atlas-entry"><h2>{self.link(landing, route(root, v["slug"]), v["title"])}</h2>'
+            f'<p>{e(v["description"])}</p></li>' for v in views
+        ]
+        self.save(landing, item["title"], f"""<div class="page-head">
+<p>{self.link(landing, route("atlas"), "All maps")}</p><h1>{e(item["title"])}</h1><p>{e(item["intro"])}</p></div>
+<ul class="atlas-index">{"".join(cards)}</ul>""", kind="atlas-map")
+        for view in views:
+            page = route(root, view["slug"])
+            navigation = lines(
+                self.link(page, route(root, v["slug"]), v["title"],
+                          attrs=' aria-current="page"' if v == view else "")
+                for v in views)
+            labels = {node["id"]: node["label"] for node in view["data"]["nodes"]}
+            entries = []
+            for edge in view["data"]["edges"]:
+                start, end = edge["from"], edge["to"]
+                refs = " · ".join(self.cite(page, "statute-" + key) for key in edge["sourceIds"])
+                note = f'<p>{e(edge["note"])}</p>' if edge.get("note") else ""
+                entries.append(f'<li id="{e(start)}-{e(end)}"><p><strong>{e(labels[start])}</strong> '
+                               f'{e(edge["label"])} <strong>{e(labels[end])}</strong>.</p>{note}'
+                               f'<p class="relationship-sources">{refs}</p></li>')
+            asset = f'assets/statutory/{view["slug"]}.svg'
+            self.save(page, view["title"], f"""<div class="page-head">
+<p>{self.link(page, landing, item["title"])}</p><h1>{e(view["title"])}</h1><p>{e(view["description"])}</p></div>
+<nav class="statutory-nav" aria-label="Statutory views">{navigation}</nav>
+<p><a href="#relationships">Read relationships and sources</a> · {self.link(page, asset, "Open full-size diagram")}</p>
+<figure class="statutory-figure"><input type="checkbox" id="enlarge"><label for="enlarge">Enlarge diagram</label>
+<div class="diagram-window" tabindex="0" role="region" aria-label="Diagram, scroll when enlarged">
+<img src="{self.href(page, asset)}" alt="{e(view["accessibility"])}"></div>
+<figcaption>Read arrows from their origin to the arrowhead. Dashed arrows carry an applicability condition.</figcaption></figure>
+<section class="statutory-text" id="relationships"><h2>Relationships and sources</h2>
+<ul>{"".join(entries)}</ul></section>""", kind="atlas-map")
+
     def add_atlas(self):
         index_page = route("atlas")
         cards = []
@@ -459,6 +499,13 @@ Progress is temporary in this browser and will be lost when you reload or leave 
             key = item["id"]
             page = route("atlas", key)
             cards.append(f"""<li class="atlas-entry"><h2>{self.link(index_page, page, item['title'])}</h2><p>{e(item['intro'])}</p></li>""")
+            if key == MAP_ID:
+                self.add_statutory_views(item)
+                continue
+            related = ""
+            if key == "who-reviews-what" and MAP_ID in self.maps:
+                permit = route(f"atlas/{MAP_ID}", VIEWS["municipal_permit"])
+                related = f'<p>{self.link(page, permit, "Legal basis for municipal building permits")}</p>'
             contexts = lines(
                 f'<a href="?context={context["id"]}#context-{context["id"]}" data-map-context="{context["id"]}">{e(context["title"])}</a>'
                 for context in item["contexts"]
@@ -514,7 +561,7 @@ Progress is temporary in this browser and will be lost when you reload or leave 
                 text_map = f"<noscript>{text_map}</noscript>"
             live = ' aria-live="polite"' if has_facade else ""
             self.save(page, item["title"], f"""<div class="page-head">
-<p>{self.link(page, index_page, 'All maps')}</p><h1>{e(item['title'])}</h1><p>{e(item['intro'])}</p></div>
+<p>{self.link(page, index_page, 'All maps')}</p><h1>{e(item['title'])}</h1><p>{e(item['intro'])}</p>{related}</div>
 <div data-atlas-map data-map-name="{key}">
 <script type="application/json" data-map-json>{state}</script>
 <div class="map-contexts">{contexts}</div>
@@ -552,6 +599,8 @@ def render_site(catalogue: dict, output_dir: Path) -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(site.shell(page, content), encoding="utf-8")
     shutil.copytree(ASSETS, output_dir / "assets", dirs_exist_ok=True)
+    if MAP_ID in site.maps:
+        write_figures(site.maps[MAP_ID]["views"], output_dir / "assets" / "statutory")
     write_payload(output_dir / "search/index.json", build_search_index(catalogue))
     write_payload(output_dir / "data/sources.json", {
         source["id"]: {field: source[field] for field in ("title", "issuer", "section", "summary", "reviewedOn")}

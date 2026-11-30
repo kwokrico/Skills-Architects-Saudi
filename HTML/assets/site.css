@@ -219,3 +219,17 @@ select, input { border: 1px solid #798477; background: var(--sheet); color: var(
   .arrow { display: none; }
   .atlas-index { grid-template-columns: 1fr; }
 }
+.statutory-nav ul { gap: .3rem 1.2rem; padding-block: .55rem; border-block: 1px solid var(--rule); }
+.statutory-nav [aria-current] { font-weight: 700; color: var(--forest); }
+.statutory-figure { margin: 1rem 0 2rem; padding: .7rem; background: var(--sheet); border: 1px solid var(--rule); }
+.statutory-figure img { display: block; width: 100%; max-height: 44rem; object-fit: contain; }
+.statutory-figure label { display: inline-block; padding: .45rem .3rem; cursor: pointer; }
+.diagram-window { overflow: auto; max-height: 70vh; }
+#enlarge:checked ~ .diagram-window img { width: auto; min-width: 100%; max-width: none; max-height: none; }
+.statutory-figure figcaption, .relationship-sources { color: var(--muted); font-size: .92rem; }
+.statutory-figure figcaption { padding: .5rem .4rem 0; }
+.statutory-text { max-width: 76ch; }
+.statutory-text ul { list-style: none; padding: 0; }
+.statutory-text li { padding: .65rem 0; border-top: 1px solid var(--rule); }
+.statutory-text li:target { border-inline-start: .25rem solid var(--forest); padding-inline-start: .8rem; }
+.statutory-text p { margin: .25rem 0; }

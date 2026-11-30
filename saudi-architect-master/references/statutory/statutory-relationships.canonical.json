@@ -1,158 +1,689 @@
 {
   "version": 2,
   "title": "Saudi statutory document relationships",
-  "description": "How the named Saudi building instruments depend on each other. This is a source map, not a permit determination for a plot.",
+  "description": "Trace the legal basis, scope and issuer of Saudi building requirements. Confirm the permit edition and the authority responsible for the site before applying a relationship to a project.",
+  "reviewedOn": "2026-11-30",
+  "sources": {
+    "law": {
+      "title": "Law on Implementation of the Saudi Building Code",
+      "issuer": "Saudi Building Code Center",
+      "section": "M/43 as amended, articles 2–6 and 15",
+      "url": "https://www.sbc.gov.sa/En/BuildingCode/Lists/SBCRuglationsSystems/Attachments/14/law-update.pdf"
+    },
+    "exec": {
+      "title": "Executive Regulation of the Code Law",
+      "issuer": "Umm Al-Qura",
+      "section": "Issue 5158, pp. 5–7, Decision 47150028, 8 May 2026",
+      "url": "https://www.uqn.gov.sa/pdf-download/42"
+    },
+    "violations": {
+      "title": "Classification of Saudi Building Code violations",
+      "issuer": "Umm Al-Qura",
+      "section": "Issue 5034, Decision 78 of 4/11/1445H and attached classification",
+      "url": "https://uqn.gov.sa/wp-content/uploads/2024/5/%D8%A7%D9%84%D8%B9%D8%AF%D8%AF%205034.pdf%D8%A7%D9%84%D8%B9%D8%AF%D8%AF%205034.pdf"
+    },
+    "edition": {
+      "title": "2024 edition notice",
+      "issuer": "Saudi Building Code Center",
+      "section": "Notice citing Ministerial Decision 181 of 31 December 2024",
+      "url": "https://sbc.gov.sa/ar/ContactUS/Documents/GETCODE2025.pdf"
+    },
+    "transition": {
+      "title": "2024 code applicability",
+      "issuer": "Saudi Building Code Center",
+      "section": "FAQ on new projects and the building permit issue date",
+      "url": "https://www.sbc.gov.sa/En/Pages/default.aspx"
+    },
+    "catalogue": {
+      "title": "Saudi Building Code catalogue",
+      "issuer": "Saudi Building Code Center",
+      "section": "2024 catalogue, entries identified by volume number",
+      "url": "https://www.sbc.gov.sa/En/BC/Pages/BuildingCode/BC.aspx?year=2024"
+    },
+    "general": {
+      "title": "Saudi General Building Code contents",
+      "issuer": "Saudi Building Code Center",
+      "section": "SBC 201-CR, 2024, chapters 1, 3, 10 and 11 and appendices",
+      "url": "https://www.sbc.gov.sa/ar/BC/Documents/tableofcontent2024/SBC%20201/SBC201_CR_241224-FA.pdf"
+    },
+    "fire": {
+      "title": "Saudi Fire Protection Code contents",
+      "issuer": "Saudi Building Code Center",
+      "section": "SBC 801-CR, 2024, chapter 10, including sections 1003–1007",
+      "url": "https://sbc.gov.sa/ar/BC/Documents/tableofcontent2024/SBC%20801/SBC801_CR_241224-FA.pdf"
+    },
+    "summary": {
+      "title": "SBC 201 Arabic summary",
+      "issuer": "Saudi Building Code Center",
+      "section": "SBC 201-AR, 2024, introduction and sections 101–102",
+      "url": "https://sbc.gov.sa/ar/BC/Documents/tableofcontent2024/SBC%20201/SBC201_AR2024.pdf"
+    },
+    "dwellings": {
+      "title": "Saudi residential code scope",
+      "issuer": "Saudi Building Code Center",
+      "section": "Saudi Building Code System, SBC 1101–1102 scope",
+      "url": "https://www.sbc.gov.sa/En/MediaCenter/Lists/SBCDigitalLibraryDocuments/Saudi%20Building%20Code%20System.pdf"
+    },
+    "rating": {
+      "title": "Mostadam rating manuals",
+      "issuer": "Sustainable Building",
+      "section": "Mostadam guides by project type and rating stage",
+      "url": "https://mostadam.sa/en/guides"
+    },
+    "municipal": {
+      "title": "Municipalities and Villages Law",
+      "issuer": "Bureau of Experts",
+      "section": "Royal Decree M/5, article 5(1)–(2)",
+      "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/e5f63d07-7de5-4a4d-a02f-a9a700f21187/1"
+    },
+    "licensing": {
+      "title": "Law of Municipal Licensing Procedures",
+      "issuer": "Bureau of Experts",
+      "section": "Article 1, definitions, and article 14, implementing regulation",
+      "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/1dd4c3d4-f4e9-4c15-852f-a9a700f21cab/1"
+    },
+    "permit": {
+      "title": "Municipal licensing executive regulation",
+      "issuer": "Umm Al-Qura",
+      "section": "Articles 1–3, construction licences",
+      "url": "https://www.uqn.gov.sa/details?p=24611"
+    },
+    "balady": {
+      "title": "Issuing a building permit",
+      "issuer": "Ministry of Municipalities and Housing",
+      "section": "Service steps and external approvals for the activity",
+      "url": "https://momah.gov.sa/ar/e-services/issuance-building-license"
+    },
+    "residential": {
+      "title": "Municipal residential building conditions",
+      "issuer": "Ministry of Municipalities and Housing",
+      "section": "2024, section 1 and exclusions in 1-1",
+      "url": "https://i.momah.gov.sa/sites/default/files/2025-07/ashtratat%20a%27nsha%20almbany%20alsknyt%20almnshwrt%20%60ly%20mwq%60%20alwzart%20.pdf"
+    },
+    "civil": {
+      "title": "Civil Defence Law",
+      "issuer": "Bureau of Experts",
+      "section": "Royal Decree M/10, civil defence and fire prevention functions",
+      "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f09eda85-7150-4803-b87a-a9a700f189f3/1"
+    },
+    "environment-law": {
+      "title": "Environmental Law",
+      "issuer": "Bureau of Experts",
+      "section": "Royal Decree M/165, environmental permits for activities",
+      "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/63831ff6-63d9-4212-8b54-abf800e146bd/1"
+    },
+    "water-rules": {
+      "title": "Water connections during property development",
+      "issuer": "Saudi Water Authority via the Saudi Press Agency",
+      "section": "23 February 2026 announcement on developer connections within property boundaries",
+      "url": "https://my.gov.sa/en/news/2151370"
+    },
+    "environment": {
+      "title": "Environmental permits for facilities",
+      "issuer": "National Center for Environmental Compliance",
+      "section": "Environmental permitting and activity classification",
+      "url": "https://www.ncec.gov.sa/ar/OurDomains/Pages/EnvironmentalPermitFacilities.aspx"
+    },
+    "construction": {
+      "title": "Environmental permit for construction",
+      "issuer": "National Center for Environmental Compliance",
+      "section": "Category 1 service, purpose and conditions before implementation",
+      "url": "https://www.ncec.gov.sa/ar/eServices/EservicesDirectory/Pages/Eservice016.aspx"
+    },
+    "waste": {
+      "title": "Waste Management Law",
+      "issuer": "Bureau of Experts",
+      "section": "Royal Decree M/3 of 1443H, waste producers and licensed activities",
+      "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/4d5bda56-cc0d-4b16-a025-ad9d00b281ab/1"
+    },
+    "water": {
+      "title": "Water Law",
+      "issuer": "Bureau of Experts",
+      "section": "Royal Decree M/159, wastewater connections and licensed service provision",
+      "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/57261279-94b7-4ddc-8ad2-abf100d246be/1"
+    },
+    "connection": {
+      "title": "Request a water and sewage connection",
+      "issuer": "National Water Company",
+      "section": "Service application for a new connection",
+      "url": "https://my.gov.sa/en/services/147127"
+    },
+    "plumbing": {
+      "title": "Saudi Plumbing Code contents",
+      "issuer": "Saudi Building Code Center",
+      "section": "SBC 701-CR, 2024, chapter 11, storm drainage",
+      "url": "https://sbc.gov.sa/ar/BC/Documents/tableofcontent2024/SBC%20701/SBC701-CR_241224-FA.pdf"
+    },
+    "storm": {
+      "title": "Riyadh public stormwater network",
+      "issuer": "Riyadh Municipality",
+      "section": "Al-Qirawan and Al-Arid drainage project",
+      "url": "https://www.alriyadh.gov.sa/ar/news/riyadh-news-401"
+    },
+    "traffic": {
+      "title": "Procedure for traffic-impact studies",
+      "issuer": "Ministry of Municipalities and Housing",
+      "section": "Urban development projects, study scope and procedure",
+      "url": "https://momah.gov.sa/ar/node/15050"
+    },
+    "parking": {
+      "title": "Parking design guide",
+      "issuer": "Ministry of Municipalities and Housing",
+      "section": "Parking layout and design",
+      "url": "https://momah.gov.sa/ar/node/14436"
+    },
+    "aviation": {
+      "title": "Civil Aviation Law",
+      "issuer": "Bureau of Experts",
+      "section": "Royal Decree M/44, aviation easements and obstacles",
+      "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/33ef05e2-f53e-4340-b5cb-a9a700f2ead1/1"
+    },
+    "obstacle": {
+      "title": "Obstacle evaluation request",
+      "issuer": "General Authority of Civil Aviation",
+      "section": "Obstacle location, elevation and height fields",
+      "url": "https://gaca.gov.sa/-/media/Files/PDF/LawsAndRegulation/Aviation-Safety-and-Environmental-Sustainability/Forms/Obstacle-Evaluation-Form.pdf"
+    },
+    "heritage": {
+      "title": "Law of Antiquities, Museums and Urban Heritage",
+      "issuer": "Bureau of Experts",
+      "section": "Royal Decree M/3 of 1436H, articles 50–51",
+      "url": "https://laws.boe.gov.sa/Files/Download/?attId=72fb80f1-ae9e-49e6-9b9d-adbb01088bad"
+    },
+    "excavation": {
+      "title": "Excavation licensing regulation",
+      "issuer": "Balady",
+      "section": "Municipal excavation licences, including ordinary excavation",
+      "url": "https://balady.gov.sa/sites/default/files/2025-11/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AA%D8%B1%D8%A7%D8%AE%D9%8A%D8%B5%20%D8%A7%D9%84%D8%AD%D9%81%D8%B1%D9%8A%D8%A7%D8%AA.pdf"
+    },
+    "industrial": {
+      "title": "MODON services guide",
+      "issuer": "Saudi Authority for Industrial Cities and Technology Zones",
+      "section": "Section 4.3, issuing a building permit",
+      "url": "https://www.modon.gov.sa/ar/Systems/Documents/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%202.2.PDF"
+    }
+  },
   "diagrams": [
     {
       "id": "code_stack",
-      "title": "Code Law and the building-code volumes",
-      "description": "The Code Law adopts the Saudi Building Code. Chapter 1 of SBC 201 also adopts the companion volumes, including private sewage, housing up to three storeys, and fuel gas. SBC 313-TG is a technical guide. SBC 902 is a catalogue volume. Mostadam is a rating beside the green-building volume.",
-      "accessibility": "The Code Law points to the executive regulation, the violations classification, and the Saudi Building Code volumes. SBC 201 keeps occupancy, egress, and accessibility. Companions cover fire, structure, a dotted technical guide, electrical, mechanical, plumbing, private sewage, energy, green building, existing buildings, housing up to three storeys, and fuel gas. Historical buildings are a catalogue volume. A conflicting foreign code is prohibited. Mostadam rates a project and is not the green-building code.",
+      "title": "Code law and volumes",
+      "description": "Use the permit issue date to identify the edition, then select the code volumes for the work. The 2024 edition applies to new projects whose permits were issued from 30 June 2025. Confirm the permit basis for older work.",
+      "accessibility": "The Code Law authorizes regulations and requires use of the Saudi Building Code. A separate edition decision leads to selected 2024 volumes. The map also shows overlapping egress provisions and the scope of the residential code.",
       "kind": "flowchart",
       "data": {
-        "direction": "TB",
+        "direction": "LR",
         "nodes": [
           {"id": "code_law", "label": "Code Law M/43"},
-          {"id": "exec_reg", "label": "Executive Regulation 1213"},
-          {"id": "violations", "label": "Violations classification 78"},
-          {"id": "sbc", "label": "SBC 2024 volumes"},
-          {"id": "sbc_201", "label": "SBC 201 general"},
-          {"id": "sbc_801", "label": "SBC 801 fire"},
-          {"id": "sbc_struct", "label": "SBC 301-312 structure"},
-          {"id": "sbc_313", "label": "SBC 313-TG guide"},
-          {"id": "sbc_services", "label": "SBC 401, 501, 701"},
-          {"id": "sbc_702", "label": "SBC 702 private sewage"},
-          {"id": "sbc_energy", "label": "SBC 601 and 602 energy"},
-          {"id": "sbc_1001", "label": "SBC 1001 green building"},
-          {"id": "sbc_901", "label": "SBC 901 existing"},
-          {"id": "sbc_902", "label": "SBC 902 historical"},
-          {"id": "sbc_1101", "label": "SBC 1101/1102 housing"},
-          {"id": "sbc_1201", "label": "SBC 1201 fuel gas"},
+          {"id": "exec_reg", "label": "Executive Regulation 1213, as amended"},
+          {"id": "violations", "label": "Violations Regulation 78"},
+          {"id": "sbc", "label": "Saudi Building Code"},
+          {"id": "edition", "label": "Ministerial Decision 181"},
+          {"id": "volumes", "label": "Selected SBC 2024 volumes"},
+          {"id": "sbc_201", "label": "SBC 201 · general building"},
+          {"id": "sbc_801", "label": "SBC 801 · fire protection"},
+          {"id": "sbc_struct", "label": "SBC 301–312 · loads and structures"},
+          {"id": "sbc_313", "label": "SBC 313-TG · innovative residential systems"},
+          {"id": "sbc_services", "label": "SBC 401, 501 and 701 · electrical, mechanical and plumbing"},
+          {"id": "sbc_702", "label": "SBC 702 · private sewage"},
+          {"id": "sbc_energy", "label": "SBC 601 and 602 · energy"},
+          {"id": "sbc_1001", "label": "SBC 1001 · green building"},
+          {"id": "sbc_901", "label": "SBC 901 · existing buildings"},
+          {"id": "sbc_902", "label": "SBC 902 · historical buildings"},
+          {"id": "sbc_1101", "label": "SBC 1101/1102 · residential buildings"},
+          {"id": "sbc_1201", "label": "SBC 1201 · fuel gas"},
           {"id": "mostadam", "label": "Mostadam rating manuals"},
-          {"id": "foreign", "label": "IBC, IFC, or GBC"}
+          {"id": "foreign", "label": "Another building code"}
         ],
         "edges": [
-          {"from": "code_law", "to": "exec_reg", "label": "enables"},
-          {"from": "code_law", "to": "violations", "label": "classifies breach"},
-          {"from": "code_law", "to": "sbc", "label": "adopts"},
-          {"from": "sbc", "to": "sbc_201", "label": "occupancy, egress, access"},
-          {"from": "sbc", "to": "sbc_801", "label": "fire protection"},
-          {"from": "sbc", "to": "sbc_struct", "label": "loads and members"},
-          {"from": "sbc", "to": "sbc_313", "label": "technical guide", "arrow": "-.->"},
-          {"from": "sbc", "to": "sbc_services", "label": "electrical, mechanical, plumbing"},
-          {"from": "sbc", "to": "sbc_702", "label": "private sewage"},
-          {"from": "sbc", "to": "sbc_energy", "label": "energy"},
-          {"from": "sbc", "to": "sbc_1001", "label": "green code"},
-          {"from": "sbc", "to": "sbc_901", "label": "existing buildings"},
-          {"from": "sbc", "to": "sbc_902", "label": "catalogue volume", "arrow": "-.->"},
-          {"from": "sbc", "to": "sbc_1101", "label": "up to 3 storeys"},
-          {"from": "sbc_201", "to": "sbc_1101", "label": "101.2 exception", "arrow": "-.->"},
-          {"from": "sbc", "to": "sbc_1201", "label": "fuel gas"},
-          {"from": "sbc_201", "to": "sbc_801", "label": "egress stays in 201"},
-          {"from": "mostadam", "to": "sbc_1001", "label": "rating, not the code", "arrow": "-.->"},
-          {"from": "code_law", "to": "foreign", "label": "conflict prohibited", "arrow": "-.->"}
+          {
+            "from": "code_law",
+            "to": "exec_reg",
+            "label": "authorizes",
+            "sourceIds": ["law", "exec"],
+            "note": "Article 15 provides the authority. Decision 47150028 amended the original regulation, effective on publication on 8 May 2026."
+          },
+          {
+            "from": "code_law",
+            "to": "violations",
+            "label": "authorizes",
+            "sourceIds": ["law", "violations"],
+            "note": "Article 15 authorizes the regulation. Decision 78 contains the classification of violations."
+          },
+          {
+            "from": "code_law",
+            "to": "sbc",
+            "label": "requires application of",
+            "sourceIds": ["law"],
+            "note": "Article 2 sets the scope of the duty."
+          },
+          {
+            "from": "code_law",
+            "to": "foreign",
+            "label": "prohibits substitution of",
+            "sourceIds": ["law"],
+            "note": "Article 2(3) governs substitution. SBC provisions determine the extent of incorporated technical standards."
+          },
+          {
+            "from": "sbc",
+            "to": "volumes",
+            "label": "includes the edition shown in",
+            "sourceIds": ["catalogue"],
+            "note": "These are selected entries. The catalogue also includes SBC 1401 for swimming pools and spas."
+          },
+          {
+            "from": "edition",
+            "to": "volumes",
+            "label": "issued the edition shown in",
+            "sourceIds": ["edition", "transition"],
+            "note": "Decision 181 is dated 31 December 2024. The new-project transition turns on the date the competent authority issued the permit."
+          },
+          {
+            "from": "volumes",
+            "to": "sbc_201",
+            "label": "include",
+            "sourceIds": ["catalogue", "general"],
+            "note": "Occupancy classification, means of egress and accessibility appear in chapters 3, 10 and 11."
+          },
+          {
+            "from": "volumes",
+            "to": "sbc_801",
+            "label": "include",
+            "sourceIds": ["catalogue", "fire"]
+          },
+          {
+            "from": "volumes",
+            "to": "sbc_struct",
+            "label": "include",
+            "sourceIds": ["catalogue"],
+            "note": "SBC 301 covers design loads. The series also covers construction, soil, foundations and structural materials."
+          },
+          {
+            "from": "volumes",
+            "to": "sbc_313",
+            "label": "include the technical guide",
+            "sourceIds": ["catalogue"]
+          },
+          {
+            "from": "volumes",
+            "to": "sbc_services",
+            "label": "include",
+            "sourceIds": ["catalogue"]
+          },
+          {
+            "from": "volumes",
+            "to": "sbc_702",
+            "label": "include",
+            "sourceIds": ["catalogue"]
+          },
+          {
+            "from": "volumes",
+            "to": "sbc_energy",
+            "label": "include",
+            "sourceIds": ["catalogue"],
+            "note": "SBC 601 addresses nonresidential buildings and SBC 602 residential buildings."
+          },
+          {
+            "from": "volumes",
+            "to": "sbc_1001",
+            "label": "include",
+            "sourceIds": ["catalogue"]
+          },
+          {
+            "from": "volumes",
+            "to": "sbc_901",
+            "label": "include",
+            "sourceIds": ["catalogue"]
+          },
+          {
+            "from": "volumes",
+            "to": "sbc_902",
+            "label": "include",
+            "sourceIds": ["catalogue"],
+            "note": "Catalogue membership identifies the volume. Applicability depends on the building and proposed works."
+          },
+          {
+            "from": "volumes",
+            "to": "sbc_1101",
+            "label": "include",
+            "sourceIds": ["catalogue", "dwellings"]
+          },
+          {
+            "from": "volumes",
+            "to": "sbc_1201",
+            "label": "include",
+            "sourceIds": ["catalogue"]
+          },
+          {
+            "from": "sbc_201",
+            "to": "sbc_801",
+            "label": "shares egress provisions with",
+            "sourceIds": ["general", "fire"],
+            "note": "Both volumes cover means of egress in chapter 10. Coordinate exit numbers, capacity and travel distance across the applicable provisions."
+          },
+          {
+            "from": "sbc_201",
+            "to": "sbc_1101",
+            "label": "directs qualifying dwellings to",
+            "arrow": "-.->",
+            "sourceIds": ["summary", "dwellings"],
+            "note": "The section 101.2 exception covers detached one- and two-family dwellings and qualifying townhouses up to three storeys above grade plane with separate means of egress. Check the exception for accessory structures."
+          },
+          {
+            "from": "mostadam",
+            "to": "sbc_1001",
+            "label": "provide a project rating alongside",
+            "arrow": "-.->",
+            "sourceIds": ["rating", "catalogue"],
+            "note": "Select the rating manual for the project type and stage where the project requires a rating."
+          }
         ]
       }
     },
     {
       "id": "municipal_permit",
-      "title": "Municipal permit path",
-      "description": "The building permit on Balady joins the licensing regulation, the organizational plan, the use conditions, and Civil Defence approval.",
-      "accessibility": "The Municipalities Law leads to the licensing law and its executive regulation, which issues the Balady building permit. The urban-boundary rules feed the organizational plan, which sets intensity. Use conditions also feed the permit. The Civil Defence Law and SBC 201 with SBC 801 feed Civil Defence approval, which the permit requires. On conflict, the Saudi Building Code prevails over a conditions booklet.",
+      "title": "Municipal building permits",
+      "description": "The Amanah or municipality issues the building permit through Balady. Check the plot’s planning basis, the building use and the category of construction licence.",
+      "accessibility": "Municipal laws establish the issuer and the procedure. Alternative planning bases, applicable use conditions and conditional Civil Defence approval feed the municipal licence.",
       "kind": "flowchart",
       "data": {
         "direction": "LR",
         "nodes": [
-          {"id": "muni_law", "label": "Municipalities Law M/5"},
-          {"id": "licence_law", "label": "Licensing Procedures Law"},
-          {"id": "licence_reg", "label": "Licensing executive regulation"},
-          {"id": "urban", "label": "Urban boundary to 1450H"},
+          {"id": "muni_law", "label": "Municipalities and Villages Law M/5"},
+          {"id": "issuer", "label": "Amanah or municipality"},
+          {"id": "licence_law", "label": "Law of Municipal Licensing Procedures"},
+          {"id": "licence_reg", "label": "Municipal licensing executive regulation"},
+          {"id": "urban", "label": "1450H urban-boundary provisions"},
           {"id": "org_plan", "label": "Approved organizational plan"},
-          {"id": "conditions", "label": "MoMAH use conditions"},
+          {"id": "site_rule", "label": "Site-specific instrument"},
+          {"id": "conditions", "label": "Municipal residential conditions"},
           {"id": "cd_law", "label": "Civil Defence Law M/10"},
           {"id": "fire_codes", "label": "SBC 201 and SBC 801"},
-          {"id": "scd", "label": "SCD approval"},
-          {"id": "permit", "label": "Balady building permit"}
+          {"id": "scd", "label": "Civil Defence approval"},
+          {"id": "permit", "label": "Municipal building permit"},
+          {"id": "balady", "label": "Balady platform"}
         ],
         "edges": [
-          {"from": "muni_law", "to": "licence_law", "label": "municipal authority"},
-          {"from": "licence_law", "to": "licence_reg", "label": "permit procedure"},
-          {"from": "licence_reg", "to": "permit", "label": "issues"},
-          {"from": "urban", "to": "org_plan", "label": "development stage"},
-          {"from": "org_plan", "to": "permit", "label": "intensity and height"},
-          {"from": "conditions", "to": "permit", "label": "use rules"},
-          {"from": "cd_law", "to": "scd", "label": "safety rules"},
-          {"from": "fire_codes", "to": "scd", "label": "design basis"},
-          {"from": "scd", "to": "permit", "label": "required first"},
-          {"from": "conditions", "to": "fire_codes", "label": "SBC prevails", "arrow": "-.->"}
+          {
+            "from": "muni_law",
+            "to": "issuer",
+            "label": "assigns planning and licensing to",
+            "sourceIds": ["municipal"],
+            "note": "Article 5(1)–(2) sets out municipal planning and building-licensing functions."
+          },
+          {
+            "from": "licence_law",
+            "to": "licence_reg",
+            "label": "provides for the",
+            "sourceIds": ["licensing"],
+            "note": "Article 14 provides for the implementing regulation."
+          },
+          {
+            "from": "licence_reg",
+            "to": "permit",
+            "label": "sets procedures for the",
+            "sourceIds": ["permit"],
+            "note": "Articles 1–3 identify the issuer, requirements and application procedure."
+          },
+          {
+            "from": "issuer",
+            "to": "permit",
+            "label": "issues the",
+            "sourceIds": ["permit", "exec"],
+            "note": "See the licensing regulation, article 1(7), and the Code Law executive regulation, article 8."
+          },
+          {
+            "from": "permit",
+            "to": "balady",
+            "label": "is issued through the",
+            "sourceIds": ["balady"]
+          },
+          {
+            "from": "org_plan",
+            "to": "permit",
+            "label": "provides a planning basis for the",
+            "sourceIds": ["permit", "municipal"],
+            "note": "Article 2(3) identifies an approved plan as one route."
+          },
+          {
+            "from": "urban",
+            "to": "permit",
+            "label": "can provide a planning basis for the",
+            "arrow": "-.->",
+            "sourceIds": ["permit"],
+            "note": "Article 2(3) allows the urban-boundary regulation route after approval by the Amin."
+          },
+          {
+            "from": "site_rule",
+            "to": "permit",
+            "label": "can provide a specific basis for the",
+            "arrow": "-.->",
+            "sourceIds": ["permit"],
+            "note": "Article 2(3) also recognizes sites covered by a specific provision."
+          },
+          {
+            "from": "conditions",
+            "to": "permit",
+            "label": "apply within their scope to the",
+            "arrow": "-.->",
+            "sourceIds": ["residential"],
+            "note": "Check section 1 and its exclusions. High-rise towers and hotels are among the exclusions from this residential booklet."
+          },
+          {
+            "from": "cd_law",
+            "to": "scd",
+            "label": "establishes the safety remit behind",
+            "sourceIds": ["civil", "exec"],
+            "note": "Article 9 of the Code Law executive regulation describes Civil Defence fire-protection functions."
+          },
+          {
+            "from": "fire_codes",
+            "to": "scd",
+            "label": "provide a technical basis for",
+            "sourceIds": ["general", "fire", "exec"]
+          },
+          {
+            "from": "scd",
+            "to": "permit",
+            "label": "is required by licence type for the",
+            "arrow": "-.->",
+            "sourceIds": ["permit", "balady"],
+            "note": "Article 2(7) makes approval depend on the nature and type of construction licence."
+          }
         ]
       }
     },
     {
       "id": "parallel_approvals",
-      "title": "Parallel approvals on the same project",
-      "description": "Environment, water, public storm drainage, traffic, aviation, heritage, excavation, and a special authority constrain the project beside the building permit. Building storm drainage stays in SBC 701.",
-      "accessibility": "The Environment Law leads to the construction environmental permit. The Waste Management Law applies when the project manages waste. The Water Law leads to the Saudi Water Authority connection rules and then the water company. Storm drainage goes to the Amanah. The traffic-impact guide and the parking guide constrain access. The Civil Aviation Law constrains height near an airport. The Heritage Law constrains a classified site. The excavation regulation covers road openings. A special-authority manual replaces the municipal default only when that authority is the approval body.",
+      "title": "Other project approvals",
+      "description": "Screen the project for location, activity and infrastructure triggers. Some items are permits, while others are design guidance or service connections. The arrows describe scope rather than a construction sequence.",
+      "accessibility": "Conditional branches cover environmental permits, waste, water and sewerage, building and public drainage, access, aviation, heritage and excavation. MODON is an example of a jurisdiction-specific building permit.",
       "kind": "flowchart",
       "data": {
         "direction": "LR",
         "nodes": [
-          {"id": "env_law", "label": "Environment Law M/165"},
-          {"id": "env_permit", "label": "NCEC construction permit"},
-          {"id": "waste_law", "label": "Waste Management Law M/3"},
+          {"id": "env_law", "label": "Environment Law M/165 and implementing regulations"},
+          {"id": "env_permit", "label": "NCEC environmental permit for construction"},
+          {"id": "waste_law", "label": "Waste Management Law M/3 (1443H)"},
           {"id": "water_law", "label": "Water Law M/159"},
-          {"id": "swa", "label": "SWA connection rules"},
-          {"id": "nwc", "label": "NWC water and sewer"},
-          {"id": "storm", "label": "Amanah storm drainage"},
-          {"id": "traffic", "label": "Traffic-impact guide"},
+          {"id": "swa", "label": "Saudi Water Authority connection rules"},
+          {"id": "provider", "label": "Licensed water and sewerage provider"},
+          {"id": "plumbing", "label": "SBC 701 · plumbing"},
+          {"id": "storm", "label": "Receiving public stormwater network"},
+          {"id": "traffic", "label": "Traffic-impact study guide"},
           {"id": "parking", "label": "Parking design guide"},
           {"id": "gaca", "label": "Civil Aviation Law M/44"},
-          {"id": "heritage", "label": "Heritage Law M/3"},
-          {"id": "excavation", "label": "Excavation licences regulation"},
-          {"id": "special", "label": "Special-authority manual"},
-          {"id": "project", "label": "Project"}
+          {"id": "heritage", "label": "Heritage Law M/3 (1436H)"},
+          {"id": "excavation", "label": "Municipal excavation licensing regulation"},
+          {"id": "special", "label": "MODON industrial-city permit service"},
+          {"id": "project", "label": "Project works"}
         ],
         "edges": [
-          {"from": "env_law", "to": "env_permit", "label": "classifies the activity"},
-          {"from": "env_permit", "to": "project", "label": "construction permit"},
-          {"from": "waste_law", "to": "project", "label": "when waste is managed"},
-          {"from": "water_law", "to": "swa", "label": "connection duty"},
-          {"from": "swa", "to": "nwc", "label": "service provider"},
-          {"from": "nwc", "to": "project", "label": "water and sewer"},
-          {"from": "storm", "to": "project", "label": "public rain and flood"},
-          {"from": "traffic", "to": "project", "label": "access impact"},
-          {"from": "parking", "to": "traffic", "label": "stalls and layout"},
-          {"from": "gaca", "to": "project", "label": "height near an airport"},
-          {"from": "heritage", "to": "project", "label": "classified site"},
-          {"from": "excavation", "to": "project", "label": "road opening"},
-          {"from": "special", "to": "project", "label": "when it is the authority", "arrow": "-.->"}
+          {
+            "from": "env_law",
+            "to": "env_permit",
+            "label": "provide the basis for the",
+            "sourceIds": ["environment-law", "environment", "construction"],
+            "note": "Screen the activity for its environmental category and use the relevant NCEC service."
+          },
+          {
+            "from": "env_permit",
+            "to": "project",
+            "label": "precedes covered",
+            "arrow": "-.->",
+            "sourceIds": ["construction", "environment"],
+            "note": "For example, NCEC describes its category 1 environmental construction permit as a pre-execution check for eligible low-impact activities."
+          },
+          {
+            "from": "waste_law",
+            "to": "project",
+            "label": "governs waste duties arising from",
+            "arrow": "-.->",
+            "sourceIds": ["waste"],
+            "note": "Identify duties of the waste producer and the separate licensing requirements for waste management activities."
+          },
+          {
+            "from": "water_law",
+            "to": "provider",
+            "label": "regulates the",
+            "sourceIds": ["water"],
+            "note": "Confirm network availability, connection requirements and any permitted alternative."
+          },
+          {
+            "from": "swa",
+            "to": "provider",
+            "label": "require developer coordination with the",
+            "arrow": "-.->",
+            "sourceIds": ["water-rules"],
+            "note": "The published developer route covers connections within property boundaries during development. Coordinate early with the licensed provider."
+          },
+          {
+            "from": "provider",
+            "to": "project",
+            "label": "handles connections serving the",
+            "arrow": "-.->",
+            "sourceIds": ["water", "connection"],
+            "note": "NWC provides a water and sewerage connection service. Confirm the licensed provider for the site."
+          },
+          {
+            "from": "plumbing",
+            "to": "project",
+            "label": "governs building storm drainage in",
+            "arrow": "-.->",
+            "sourceIds": ["plumbing"],
+            "note": "Chapter 11 addresses building drainage, including roof drainage and building subdrains."
+          },
+          {
+            "from": "storm",
+            "to": "project",
+            "label": "requires outfall coordination for",
+            "arrow": "-.->",
+            "sourceIds": ["storm", "plumbing"],
+            "note": "Identify the receiving network operator. Riyadh Municipality delivers public stormwater networks in Al-Qirawan and Al-Arid."
+          },
+          {
+            "from": "traffic",
+            "to": "project",
+            "label": "guides impact assessment for",
+            "arrow": "-.->",
+            "sourceIds": ["traffic"],
+            "note": "Determine the applicable study scope for the urban development."
+          },
+          {
+            "from": "parking",
+            "to": "project",
+            "label": "guides parking layout for",
+            "arrow": "-.->",
+            "sourceIds": ["parking"],
+            "note": "Check the parking requirements for the use and local planning controls."
+          },
+          {
+            "from": "gaca",
+            "to": "project",
+            "label": "may constrain heights for",
+            "arrow": "-.->",
+            "sourceIds": ["aviation", "obstacle"],
+            "note": "Check obstacle safeguarding with GACA where site location and proposed elevation trigger review."
+          },
+          {
+            "from": "heritage",
+            "to": "project",
+            "label": "can require approval for",
+            "arrow": "-.->",
+            "sourceIds": ["heritage"],
+            "note": "Articles 50–51 address classified urban heritage, including construction and restoration works."
+          },
+          {
+            "from": "excavation",
+            "to": "project",
+            "label": "can require a road-opening licence for",
+            "arrow": "-.->",
+            "sourceIds": ["excavation"],
+            "note": "Check the road authority and the applicable municipal excavation licence for work in the public right of way."
+          },
+          {
+            "from": "special",
+            "to": "project",
+            "label": "issues building permits for qualifying",
+            "arrow": "-.->",
+            "sourceIds": ["industrial"],
+            "note": "MODON service 4.3 is one example. Establish that the plot and work are within its permitting remit."
+          }
         ]
       }
     },
     {
       "id": "conflict_order",
-      "title": "Which text wins",
-      "description": "SBC 201 does not cancel other government law. It adopts the Chapter 1 companions only to the extent cited, and it beats a cited standard on the same subject. The Arabic summary and the appendices do not charge on their own. Building storm drainage is SBC 701. Public rain and flood drainage stays with the Amanah.",
-      "accessibility": "Other government law is not cancelled by SBC 201. SBC 201 adopts the Section 101.4 companions to the extent cited. SBC 201 beats a cited NFPA or ASHRAE standard on the same subject. A standard named inside that first standard is not imported. The Arabic summary is not the charging text. Appendices apply only when the adopting instrument names them.",
+      "title": "How to resolve conflicting texts",
+      "description": "Identify the adopted edition and the provision that cites a companion code, standard or appendix. The citation determines which provisions apply.",
+      "accessibility": "SBC 201 preserves other government law, incorporates companions and standards within the stated scope, sets precedence in conflicts, and calls for specific adoption of appendices.",
       "kind": "flowchart",
       "data": {
-        "direction": "TB",
+        "direction": "LR",
         "nodes": [
-          {"id": "gov_law", "label": "Other government law"},
-          {"id": "sbc201_en", "label": "SBC 201 English SI"},
-          {"id": "companions", "label": "101.4 companions"},
-          {"id": "standards", "label": "Cited NFPA or ASHRAE"},
-          {"id": "nested", "label": "Standard named inside that standard"},
-          {"id": "arabic_summary", "label": "SBC 201-AR Arabic summary"},
-          {"id": "appendices", "label": "Appendices A-M"}
+          {"id": "sbc201_en", "label": "SBC 201 · English SI requirements"},
+          {"id": "gov_law", "label": "Other applicable government law"},
+          {"id": "companions", "label": "Section 101.4 companion codes"},
+          {"id": "standards", "label": "Referenced codes and standards"},
+          {"id": "arabic_summary", "label": "SBC 201-AR · Arabic summary"},
+          {"id": "appendices", "label": "SBC 201 appendices"}
         ],
         "edges": [
-          {"from": "gov_law", "to": "sbc201_en", "label": "not cancelled by 102.2"},
-          {"from": "sbc201_en", "to": "companions", "label": "adopts to the extent cited"},
-          {"from": "sbc201_en", "to": "standards", "label": "beats on the same subject"},
-          {"from": "standards", "to": "nested", "label": "does not import", "arrow": "-.->"},
-          {"from": "arabic_summary", "to": "sbc201_en", "label": "summary, not the charging text", "arrow": "-.->"},
-          {"from": "appendices", "to": "sbc201_en", "label": "only if adopted", "arrow": "-.->"}
+          {
+            "from": "sbc201_en",
+            "to": "gov_law",
+            "label": "preserves the effect of",
+            "sourceIds": ["summary"],
+            "note": "Section 102.2 preserves other government law."
+          },
+          {
+            "from": "sbc201_en",
+            "to": "companions",
+            "label": "incorporates cited provisions of",
+            "sourceIds": ["summary"],
+            "note": "Section 101.4 limits incorporation to the extent prescribed by each reference."
+          },
+          {
+            "from": "sbc201_en",
+            "to": "standards",
+            "label": "sets precedence over",
+            "sourceIds": ["summary"],
+            "note": "Sections 102.4–102.4.2 address the scope of a reference, a conflict with SBC 201, and matters within SBC 201 or the section 101.4 companions. Check the specific citation and edition."
+          },
+          {
+            "from": "arabic_summary",
+            "to": "sbc201_en",
+            "label": "summarizes the",
+            "sourceIds": ["summary"],
+            "note": "The introduction and sections 101.1.2–101.1.3 identify the English SI text and distinguish requirements, commentary and the Arabic summary."
+          },
+          {
+            "from": "appendices",
+            "to": "sbc201_en",
+            "label": "apply only if specifically adopted with",
+            "arrow": "-.->",
+            "sourceIds": ["summary", "general"],
+            "note": "Section 101.2.1 requires specific adoption. The 2024 contents include appendix N on replicable buildings and appendix O on performance-based application."
+          }
         ]
       }
     }

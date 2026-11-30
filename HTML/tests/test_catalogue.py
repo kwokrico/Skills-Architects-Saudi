@@ -79,11 +79,12 @@ class CatalogueTest(unittest.TestCase):
         self.assertEqual(len(data["lessons"]), 43)
         self.assertEqual(sum(len(lesson["questions"]) for lesson in data["lessons"]), 86)
 
-    def test_release_requires_four_complete_maps(self):
+    def test_release_requires_five_complete_maps(self):
         data = load_catalogue(HTML / "content", SUITE, release=True)
         maps = {record["id"]: record for record in data["maps"]}
         self.assertEqual(set(maps), {"from-brief-to-use", "who-reviews-what",
-                                     "how-the-facade-deals-with-climate", "what-evidence-supports-handover"})
+                                     "how-the-facade-deals-with-climate", "what-evidence-supports-handover",
+                                     "statutory-relationships"})
         self.assertEqual(sum(item["id"].startswith("stage-") for item in maps["from-brief-to-use"]["selections"]), 8)
         self.assertEqual(len(maps["who-reviews-what"]["contexts"]), 3)
         self.assertEqual({item["feature"] for item in maps["how-the-facade-deals-with-climate"]["selections"]},

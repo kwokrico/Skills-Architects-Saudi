@@ -64,7 +64,7 @@ The stage spine is **0 Strategic Definition · 1 Preparation and Brief · 2 Conc
 | **Revision and persistence** | Save bookmarks, study marks, the last lesson, answers and the next unanswered position in the browser. Keep missed scenario questions and cards marked “Review again” in distinct queues. A successful retry clears that item from its queue while preserving the earlier session result. Resuming survives a reload. If browser storage is unavailable, allow the current session to proceed and visibly indicate that progress will not survive a reload. |
 | **Accessible reading and interaction** | Support narrow screens and keyboard-only operation. Use semantic controls, visible focus, text equivalents for visuals and text feedback for answers. Core lesson text and source navigation remain readable as HTML when scripting is unavailable. |
 
-### The four pilot maps
+### Atlas maps
 
 | View | Example interaction | Saudi skill basis |
 | --- | --- | --- |
@@ -72,6 +72,7 @@ The stage spine is **0 Strategic Definition · 1 Preparation and Brief · 2 Conc
 | **Who reviews what?** | Compare a municipal and a special-authority teaching example. Select the fire review or a permit entry to see its role, the documents involved and facts a project team would need to confirm. | Authority Submissions, Building Codes, Fire and Life Safety |
 | **How the façade deals with climate** | Switch between illustrative inland and coastal exposures. Select shading, a joint, an air intake or a fixing to see the heat, dust, movement or corrosion issue and the relevant design question. | Building Envelope, Building Sustainability, Building Services, Material Selection |
 | **What evidence supports handover?** | Follow three lanes for contract completion, fire acceptance/licensing and building completion/occupation. Select a missing record and follow the link from design intent through material approval, inspection and test evidence. | Practical Completion, SCD Licensing, Certificate of Compliance, T-24 closeout pack |
+| **Statutory relationships** | Follow four linked views from an instrument to a cited relationship. Read the diagram or its equivalent text and inspect the official publication. | Statutory graph and reviewed Mermaid source |
 
 ## 5. Pilot lesson and practice scope
 
@@ -111,7 +112,7 @@ Page layout, chart rendering and the content file format can be settled during i
 1. All 43 topics appear once in their primary groups and show coverage. The 12 published lessons each expose a citation, two practice items and a link from at least one project stage. All eight stages are accessible from the index.
 2. A learner reaches the same Technical Design lesson from Topics and Stage 4. Its bookmark appears in both places. Returning to search restores the query and filters.
 3. Searching `SCD NOC`, `SBC 601`, and both apostrophe variants of `Is'har` surfaces relevant lesson or reference entries. A combined filter can be cleared after an empty result.
-4. The four maps work by keyboard and touch. Each selectable explanation is available in text, directly linkable, and leads to a published lesson or a reviewed reading. Every published citation resolves to a usable source entry.
+4. The five maps work by keyboard and touch. Each selectable explanation is available in text, directly linkable, and leads to a published lesson or a reviewed reading. Every published citation resolves to a usable source entry.
 5. In the authority explorer, selecting unknown context shows verification questions. Selecting a different authority example clears the previous pathway assumptions. In handover practice, missing fire and evidence records yield feedback identifying the gaps, with distinct contract and authority lanes.
 6. A learner can reload partway through a set, resume at the next unanswered item, inspect a source and return to the same question, then retry a missed item. Successful retry clears the queue entry and preserves the earlier score. Recall ratings and skipped questions stay outside the scored total. Revising a question preserves any historical outcome, removes its stale retry entry and advances an unfinished set past the superseded item.
 7. On a narrow phone viewport and a desktop, a first-time learner can open the starter lesson, interpret why the case answer is correct and find where the information came from. The lesson and its references are readable with scripting off. Confirm this with a lay-reader walkthrough before release.

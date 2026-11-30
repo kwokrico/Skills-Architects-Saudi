@@ -788,5 +788,14 @@
         }
       }
     ]
+  },
+  {
+    "id": "statutory-relationships",
+    "title": "Statutory relationships",
+    "intro": "Trace a building requirement to the law, code or authority that gives it effect.",
+    "sourceIds": [
+      "statutory-graph",
+      "statutory-mermaid"
+    ]
   }
 ]

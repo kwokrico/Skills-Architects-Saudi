@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "playwright");
 const output = fileURLToPath(new URL("../public", import.meta.url));
-const types = { ".html": "text/html", ".css": "text/css", ".mjs": "text/javascript", ".json": "application/json" };
+const types = { ".svg": "image/svg+xml", ".html": "text/html", ".css": "text/css", ".mjs": "text/javascript", ".json": "application/json" };
 const learner = { viewport: { width: 1280, height: 900 } };
 const phone = { viewport: { width: 375, height: 812 }, hasTouch: true, isMobile: true };
 let server;
@@ -531,3 +531,51 @@ for (const [device, options] of [["desktop", learner], ["phone", phone]]) {
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
     }));
 }
+
+const statutoryViews = [
+  ["Code law and volumes", "code-law-and-volumes"],
+  ["Municipal building permits", "municipal-building-permits"],
+  ["Other project approvals", "other-project-approvals"],
+  ["How to resolve conflicting texts", "how-to-resolve-conflicting-texts"],
+];
+
+test("statutory views link from the authority map and open evidence by keyboard", async () => withPage(learner, async page => {
+  await page.goto(origin + "/atlas-preview/atlas/who-reviews-what/");
+  const route = page.getByRole("link", { name: "Legal basis for municipal building permits" });
+  await route.focus();
+  await page.keyboard.press("Enter");
+  await page.getByRole("heading", { name: "Municipal building permits" }).waitFor();
+  const citation = page.locator("#scd-permit [data-source]").first();
+  await citation.focus();
+  await page.keyboard.press("Enter");
+  const dialog = page.getByRole("dialog");
+  await dialog.getByText("Municipal licensing executive regulation", { exact: true }).waitFor();
+  const [sourcePage] = await Promise.all([
+    page.waitForEvent("popup"),
+    dialog.getByRole("link", { name: /Open the full source page/ }).click(),
+  ]);
+  assert.equal(await sourcePage.getByRole("link", { name: "Official publication" }).getAttribute("href"),
+    "https://www.uqn.gov.sa/details?p=24611");
+}));
+
+test("all four statutory figures, source rows and enlargement work on a phone without scripts", async () => withPage(
+  { ...phone, javaScriptEnabled: false }, async page => {
+    const base = origin + "/atlas-preview/atlas/statutory-relationships/";
+    await page.goto(origin + "/atlas-preview/atlas/");
+    await page.getByRole("link", { name: "Statutory relationships", exact: true }).tap();
+    for (const [title, slug] of statutoryViews) {
+      await page.getByRole("link", { name: title, exact: true }).tap();
+      await page.waitForURL(base + slug + "/index.html");
+      const img = page.getByRole("img").last();
+      assert.equal(await img.evaluate(node => node.complete && node.naturalWidth > 0 && !!node.alt), true);
+      await page.getByLabel("Enlarge diagram").check();
+      assert.ok(await page.locator(".diagram-window").evaluate(el => el.scrollWidth > el.clientWidth));
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      await page.getByRole("link", { name: "Read relationships and sources" }).tap();
+      await page.waitForURL(base + slug + "/index.html#relationships");
+      const ref = page.locator(".relationship-sources a").first();
+      await ref.tap();
+      await page.getByRole("link", { name: "Official publication" }).waitFor();
+      await page.goto(base);
+    }
+  }));

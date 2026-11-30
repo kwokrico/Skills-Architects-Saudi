@@ -7,6 +7,8 @@ from collections import Counter
 from datetime import date
 from pathlib import Path
 
+from statutory import MAP_ID, load_views
+
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 REVIEWED = "reviewed"
 PILOT_LESSONS = {
@@ -17,7 +19,7 @@ PILOT_LESSONS = {
     "who-takes-design-responsibility", "what-to-check-before-a-contract-notice",
 }
 PILOT_MAPS = {"from-brief-to-use", "who-reviews-what", "how-the-facade-deals-with-climate",
-              "what-evidence-supports-handover"}
+              "what-evidence-supports-handover", MAP_ID}
 
 
 def read_json(path: Path):
@@ -58,6 +60,12 @@ def validate_maps(maps, lessons, sources, release):
     selections = []
     for item in registry.values():
         key = item["id"]
+        if key == MAP_ID:
+            require_fields(item, ["title", "intro", "sourceIds"])
+            if set(item["sourceIds"]) != {"statutory-graph", "statutory-mermaid"}:
+                raise ValueError(f"{key}: the reviewed graph and Mermaid are required")
+            selections.append(item)
+            continue
         require_fields(item, ["title", "intro", "defaultContextId", "contexts", "lanes", "selections"])
         contexts = index(item["contexts"], f"{key} context")
         lanes = index(item["lanes"], f"{key} lane")
@@ -203,6 +211,14 @@ def load_catalogue(content_dir: Path, suite_dir: Path, *, release: bool = False)
         if source["inputSha256"] != source_fingerprint(path):
             affected = ", ".join(sorted(dependents[source["id"]]))
             raise ValueError(f"{source['id']}: source changed since review. Dependent records: {affected}")
+
+    for item in maps:
+        if item["id"] == MAP_ID:
+            graph = sources["statutory-graph"]
+            markdown = suite_dir / sources["statutory-mermaid"]["inputPath"]
+            item["views"], publications = load_views(read_json(suite_dir / graph["inputPath"]),
+                                                     markdown.read_text(encoding="utf-8"), graph)
+            sources = index([*sources.values(), *publications], "source")
 
     return {**curriculum, "lessons": lessons, "sources": list(sources.values()),
             "terms": list(terms.values()), "documents": list(documents.values()), "maps": maps}

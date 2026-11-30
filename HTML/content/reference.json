@@ -110,7 +110,7 @@
       "reviewStatus": "reviewed",
       "summary": "Working definitions and acronyms used by the Saudi Architect skill. Project meanings and adoption must be confirmed where relevant.",
       "inputPath": "references/domain_terms.json",
-      "inputSha256": "8bf358ed86753a8562c327271ef7e9965383cae43e3e75e874ae5a805a9c1e45"
+      "inputSha256": "548e3e8c19617d05321f014c00d6d802c55b77d78af3b9a556e33e4e346041ea"
     },
     {
       "id": "templates",
@@ -138,7 +138,7 @@
       "reviewStatus": "reviewed",
       "summary": "The suite’s orientation to Saudi stages, authority interfaces, Saudi Building Code families, climate, energy and completion evidence.",
       "inputPath": "SKILL.md",
-      "inputSha256": "a2db28ccf1b5e6ebfff5606cf4468f003572a2ed2c3daa3852fa267627eaccbd",
+      "inputSha256": "5a8c50dae056e66b3194ffd0af54d30689f1372e17b54b9d9db386c52ac0c3e5",
       "officialUrl": "https://sbc.gov.sa/en/bc/pages/buildingcode/BC.aspx?year=2024"
     },
     {
@@ -181,7 +181,7 @@
       "reviewStatus": "reviewed",
       "summary": "Establish project location, use, building type, stage and the adopted code basis before drawing a detailed compliance conclusion.",
       "inputPath": "subskills/sa-building-codes/sa-building-codes.md",
-      "inputSha256": "8dc6b2ffc97ea8f27a4cd36cbe723e34755fdbba453acd5ad164c20219099b17"
+      "inputSha256": "bd7d14d7f720af45d8ddeedc557e2f63123b8e6a6360b4522d9302c829ef4771"
     },
     {
       "id": "fit-out",
@@ -350,6 +350,34 @@
       "summary": "Track approvals as dependencies with owners, scope and evidence. Trace mismatches between drawings and technical submissions to the affected review or procurement date.",
       "inputPath": "subskills/sa-consent-scheduling/sa-consent-scheduling.md",
       "inputSha256": "1806fecff3c9938a1240cf76a4f1839e3476b87bea814d4f23cee6d581b346f9"
+    },
+    {
+      "id": "statutory-graph",
+      "title": "Statutory relationship source register",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Reviewed source map",
+      "section": "Four statutory views and supporting publications",
+      "scope": "Saudi building instruments and conditional project approvals",
+      "jurisdiction": "Saudi Arabia, subject to the competent authority and permit edition",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Shows how the code, municipal licensing and other project requirements relate, with a citation for every arrow.",
+      "inputPath": "references/statutory/statutory-relationships.canonical.json",
+      "inputSha256": "6720cfb5d7338b3e7c5ac34c3ba906188f8d0f05c7b5136bee0deefb20f67665"
+    },
+    {
+      "id": "statutory-mermaid",
+      "title": "Cited statutory diagrams",
+      "issuer": "Saudi Architect skill suite",
+      "type": "Reviewed source map",
+      "section": "Four statutory views and supporting publications",
+      "scope": "Saudi building instruments and conditional project approvals",
+      "jurisdiction": "Saudi Arabia, subject to the competent authority and permit edition",
+      "reviewedOn": "2026-11-30",
+      "reviewStatus": "reviewed",
+      "summary": "Shows how the code, municipal licensing and other project requirements relate, with a citation for every arrow.",
+      "inputPath": "references/statutory/statutory-relationships.md",
+      "inputSha256": "ba9d7fc11d3df911ebf4d79ae62eb887bf5519408473e1c08aca98c2ef26de9e"
     },
     {
       "id": "plot-planning",

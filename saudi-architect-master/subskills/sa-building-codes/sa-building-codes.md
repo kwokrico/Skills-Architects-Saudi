@@ -37,7 +37,7 @@ To provide a precise compliance roadmap, the following must be defined:
 ## 3. Core SBC Regulatory Framework
 *Confirm the edition named on the permit and applicable transition rules with the AHJ. The 2024 catalogue in [the statutory source register](../../references/statutory/source-register.md) identifies the volumes. Verify clause text in the official adopted edition.*
 - **SBC 201 (general building code):** Occupancy, heights and areas, construction type, means of egress, passive fire and smoke features, and accessibility (Chapter 11).
-- **SBC 801 (fire protection):** The fire-code critical path for Saudi Civil Defence (SCD, الدفاع المدني). Egress geometry stays in SBC 201.
+- **SBC 801 (fire protection):** The fire-code critical path for Saudi Civil Defence (SCD, الدفاع المدني). Coordinate means of egress under chapter 10 of both SBC 201 and SBC 801.
 - **SBC 501 (mechanical), SBC 401 (electrical), SBC 701 (plumbing):** Discipline codes. Do not call SBC 501 the fire code.
 - **SBC 601 / SBC 602 (energy):** Nonresidential and residential envelope performance, coordinated with Mostadam (مستدام) where the project requires that rating.
 - **SBC 1001 (green building):** The green code. It is not the accessibility volume.
