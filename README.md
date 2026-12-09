@@ -1,10 +1,9 @@
 # Saudi Architect Skills
 
-### A professional skill suite for architectural practice in the Kingdom of Saudi Arabia
-
-`Skills-Architect-Saudi` is a localized architecture plugin built for Saudi delivery realities. It centers on one master router skill and domain subskills aligned with KSA codes, authority pathways, and project conditions across municipalities and giga-project ecosystems.
+Saudi Architect Skills helps architects and delivery teams working in Saudi Arabia prepare for authority submissions, coordinate technical design, and review project decisions. The master skill answers routine questions and routes specialist questions to the relevant module.
 
 The suite is tuned for:
+
 - **SBC-based compliance strategy** across core code families (including life safety, accessibility, and energy-related checks)
 - **Saudi Civil Defence (SCD) integration** for NOC-sensitive scopes
 - **Baladiya/SBPS and authority-facing workflows** for permits, fit-out, and occupancy transitions
@@ -13,15 +12,8 @@ The suite is tuned for:
 
 ---
 
-- `SKILL.md`: Main entry skill (master router) with routing logic and quick-reference behavior.
-- `references/`: Governance (`compliance.md`, `operational.md`, `config.json`, `domain_terms.json`, `templates/`).
-- `subskills/<id>/<id>.md`: Specialized KSA subskills for compliance, technical coordination, delivery, and practice workflows.
-- `scripts/calculators.py`: Calculation helpers used by calculator workflows.
-- `main.py`: Runtime entry point for loading subskills and tool dispatch.
-- `evals/evals.json`: Formal eval test cases; `saudi-architect-master-workspace/` for run outputs.
-- `VERIFICATION.md`: Golden test prompts; `AGENTS.md` at repo root for Cursor activation.
-
 - [Quick Start](#quick-start)
+- [Revision Atlas](#revision-atlas)
 - [What You Get](#what-you-get)
 - [How It Works](#how-it-works)
 - [Router-Declared Subskills](#router-declared-subskills)
@@ -35,23 +27,45 @@ The suite is tuned for:
 
 ## Quick Start
 
-### Option 1: Use directly in Claude Desktop
+### Claude Code
 
-1. Copy or clone this folder into your Claude Desktop skills workspace.
-2. Keep the package structure unchanged:
-   - `SKILL.md`
-   - `references/`
-   - `subskills/`
-   - `scripts/`
-   - `main.py`
-3. Load the skill package from the `saudi-architect-master` directory.
-4. Start a new chat and ask a Saudi architecture question.
+With the [Claude Code CLI](https://code.claude.com/docs/en/quickstart) installed, run this from the repository root.
 
-### Option 2: Plugin directory launch
-
-```bash
-claude --plugin-dir "/path/to/Skills-Architect-Saudi/saudi-architect-master"
+```sh
+claude --plugin-dir ./saudi-architect-master
 ```
+
+In the Claude Code prompt, invoke the skill explicitly with this example from the [verification guide](saudi-architect-master/VERIFICATION.md#1-routine--quick-reference-only).
+
+```text
+/saudi-architect-master:saudi-architect-master What authorities typically govern a high-rise residential tower permit in Riyadh, and what are the first three documents I should lock before schematic design?
+```
+
+Expect an overview of the relevant authorities and documents, plus questions about any missing project details. The skill requires manual invocation in Claude Code. See [skill naming and invocation](https://code.claude.com/docs/en/skills#how-a-skill-gets-its-command-name).
+
+### Claude Desktop chat
+
+1. Copy the `saudi-architect-master` folder with its supporting files. Remove the `user-invocable` and `disable-model-invocation` frontmatter entries from the copy's `SKILL.md`. See [accepted frontmatter fields](https://code.claude.com/docs/en/skills#using-skill-frontmatter-outside-claude-code).
+2. ZIP the folder itself so the archive contains `saudi-architect-master/SKILL.md`. See [Claude's packaging guide](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills).
+3. With code execution and custom skills enabled, select **Plugins → Add → Upload plugin**. If your sidebar shows **Customize**, use **Customize → Skills → Create skill → Upload a skill**. After upload, check that the skill appears in your list and try the example question above. See [Claude's upload instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+The full ZIP is about 39 MB. If Claude rejects it for size, omit the bundled PDFs from the copy and ZIP it again. Keep the [statutory source register](saudi-architect-master/references/statutory/source-register.md) so readers can find the official references, and attach any PDF needed for a specific question. Desktop import for this suite is pending live verification.
+
+### Local dispatcher check
+
+With Python 3 installed, run this in PowerShell from the repository root. It reads an included module and prints its status and ID.
+
+```powershell
+'{"tool":"load_saudi_sub_skill","arguments":{"skill_id":"sa-building-codes"}}' |
+  python -B ./saudi-architect-master/main.py |
+  ConvertFrom-Json | Select-Object status, skill_id
+```
+
+Expect `success` and `sa-building-codes`. Run the dispatcher through Python for direct access to its tools.
+
+## Revision Atlas
+
+Use the Saudi Architecture Revision Atlas for lessons, recall cards, scored practice scenarios, and interactive maps. The [Atlas guide](HTML/README.md) links to the published site and explains how to build and preview it locally.
 
 ---
 
@@ -61,7 +75,7 @@ claude --plugin-dir "/path/to/Skills-Architect-Saudi/saudi-architect-master"
 - **Saudi-focused routing tree** covering code, authority, design, delivery, and practice operations
 - **Built-in quick-reference behavior** for practical first-pass guidance before deep dive routing
 - **Calculation support** via `scripts/calculators.py`
-- **Structured dispatch flow** through `load_saudi_sub_skill` and `run_saudi_calculator`
+- **Local dispatcher** with `load_saudi_sub_skill` and `run_saudi_calculator`
 
 ---
 
@@ -73,10 +87,10 @@ The system follows a progressive routing flow:
    The master skill handles straightforward queries with concise KSA-oriented guidance where possible.
 
 2. **Route to a specialist when needed**  
-   For deeper or risk-sensitive topics, it dispatches to the best-matching subskill using `load_saudi_sub_skill`.
+   For deeper or risk-sensitive topics, follow the routing tree to the best-matching subskill. The local dispatcher can load that module with `load_saudi_sub_skill`.
 
 3. **Run computations for numeric checks**  
-   For quantitative tasks, it calls calculator workflows through `run_saudi_calculator`.
+   For quantitative tasks, the local dispatcher runs calculator workflows through `run_saudi_calculator`.
 
 This keeps routine architectural support fast while preserving depth for high-risk regulatory and technical coordination work.
 
@@ -84,44 +98,7 @@ This keeps routine architectural support fast while preserving depth for high-ri
 
 ## Router-Declared Subskills
 
-The master router in `saudi-architect-master/SKILL.md` currently declares the following subskills:
-
-- `sa-building-codes`
-- `sa-fire-life-safety`
-- `sa-op-submission-strategy`
-- `sa-building-sustainability`
-- `sa-building-envelope`
-- `sa-building-services`
-- `sa-spatial-planning`
-- `sa-accessibility-design`
-- `sa-building-typology`
-- `sa-structural-systems`
-- `sa-building-programming`
-- `sa-concept-design`
-- `sa-construction-documentation`
-- `sa-acoustic-design`
-- `sa-daylighting-design`
-- `sa-material-selection`
-- `sa-architect-calculator`
-- `sa-design-theory`
-- `sa-minor-works`
-- `sa-consent-scheduling`
-- `sa-alterations-additions`
-- `sa-site-supervision`
-- `sa-tender-contract-administration`
-- `sa-fee-proposal-strategy`
-- `sa-cashflow-debt-recovery`
-- `sa-project-resource-levelling`
-- `sa-certificate-of-compliance`
-- `sa-scd-licensing-compliance`
-- `sa-practical-completion-snagging`
-- `sa-professional-indemnity`
-- `sa-mic-dfma`
-- `sa-unauthorised-building-works`
-- `sa-lease-compliance`
-- `sa-heritage-conservation`
-
-Note: this section reflects the router declaration in `SKILL.md` (source of truth for routing).
+The [routing decision tree](saudi-architect-master/SKILL.md#3-routing-decision-tree) indexes all 42 routable modules, from code and design through procurement, construction, and handover. Each module lives at `saudi-architect-master/subskills/<id>/<id>.md`. The [architect foundations module](saudi-architect-master/subskills/sa-architect-foundations/sa-architect-foundations.md) is a separate reference for design principles and professional practice.
 
 ---
 
@@ -129,11 +106,13 @@ Note: this section reflects the router declaration in `SKILL.md` (source of trut
 
 The calculator module currently supports:
 
-- **Egress check** (`egress_1004_7`): travel-distance style compliance logic from room geometry
-- **GFA aggregation** (`gfa_aggregator`): accountable vs exempt GFA roll-up logic
-- **U-value calculator** (`u_value_from_layers`): layered envelope thermal transmittance check
-- **Temperature delta check** (`delta_t_check`): simple delta-T verification helper
-- **Layout sorting utility** (`layout_sort`): OCR/layout ordering helper by X/Y coordinates
+- **Room diagonal** (`egress_1004_7`, also `egress_diagonal_proxy`) estimates the straight-line diagonal from length and width. Verify actual egress travel along the walking path under the adopted code.
+- **GFA aggregation** (`gfa_aggregator`) totals accountable and exempt gross floor areas from the supplied classifications.
+- **U-value** (`u_value_from_layers`) calculates thermal transmittance from material layers.
+- **Temperature difference** (`delta_t_check`) calculates the difference between indoor and outdoor temperatures.
+- **Area sorting** (`layout_sort`) orders items from largest to smallest area.
+- **Occupant load** (`occupancy_load`) estimates headcount from floor area using a built-in factor for the selected use type.
+- **Floor area ratio** (`far_check`) divides gross floor area by plot area and can compare the result with a supplied limit.
 
 ---
 
@@ -142,7 +121,7 @@ The calculator module currently supports:
 ```text
 saudi-architect-master/
 ├── SKILL.md                            # Master router entry
-├── main.py                             # Claude Desktop stdin/stdout entry
+├── main.py                             # Local JSON input and output via stdin/stdout
 ├── references/
 │   ├── config.json                     # Strict mode and governance flags
 │   ├── compliance.md
@@ -164,6 +143,8 @@ saudi-architect-master/
 saudi-architect-master-workspace/       # Sibling — eval run outputs
 └── iteration-1/
 ```
+
+See the [skill package guide](saudi-architect-master/README.md) for key files and [verification prompts](saudi-architect-master/VERIFICATION.md). The root [AGENTS.md](AGENTS.md) defines activation for repository-aware agents.
 
 ---
 
@@ -196,3 +177,5 @@ Always verify the latest authority circulars, municipality interpretation, and p
 ## Credits
 
 This project is a Saudi localization and expansion of the original [Skills-Architects](https://github.com/Amanbh997/Skills-Architects) framework by Abhinav Bhardwaj, adapted for KSA regulations, authority workflows, and delivery practice.
+
+The skill package is distributed under the [MIT License](saudi-architect-master/LICENSE).
