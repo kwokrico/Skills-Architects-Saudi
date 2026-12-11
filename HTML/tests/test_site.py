@@ -118,6 +118,12 @@ class SiteTest(unittest.TestCase):
         self.assertFalse("PRIVATE_MARKER" in payload, "an authoring field reached the practice export")
         self.assertIn(question["prompt"], payload)
 
+    def test_practice_stages_can_differ_from_the_lesson(self):
+        bank = json.loads(self.read("data/study.json"))["questions"]
+        self.assertEqual(bank["in-use-track-safety-licence-renewal"]["stageIds"], [7])
+        self.assertEqual(bank["when-a-fit-out-changes-the-use-scenario"]["stageIds"], [2, 3, 7])
+        self.assertEqual(bank["when-a-fit-out-changes-the-use-recall"]["stageIds"], [2, 3])
+
     def test_output_cannot_be_nested_under_render_inputs(self):
         with patch("build_site.render_site", side_effect=AssertionError("render started")):
             with self.assertRaisesRegex(ValueError, "dedicated output"):

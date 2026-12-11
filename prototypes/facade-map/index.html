@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Façade details · Saudi Architecture Revision Atlas</title>
+<style>
+:root{color-scheme:light;--paper:#f4f1e7;--sheet:#fffdf7;--ink:#20342e;--forest:#173c32;--rule:#b9c1af;--gold:#f3c780;--muted:#53625a;font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink)}main{max-width:34rem;margin:auto;padding:1.15rem}
+h1,h2,h3{font:500 1.5rem/1.16 Georgia,serif;margin:0 0 .6rem}h1{font-size:2rem}p{margin:.4rem 0 .85rem}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #8a402e;outline-offset:3px}
+.contexts{display:flex;gap:.45rem;margin:1rem 0 1.3rem}.contexts button{min-height:44px;background:var(--sheet);border:1px solid var(--forest);padding:.45rem .65rem}
+.contexts button[aria-pressed=true]{background:var(--forest);color:white}
+.map{border:1px solid var(--rule);padding:.8rem;background:var(--sheet)}.map h2{font-size:1.32rem}
+.drawing{position:relative;background:#24453a}.drawing svg{display:block;width:100%;height:auto}
+.face{stroke:#b4c6ad;stroke-width:.85;stroke-linejoin:round}.component{stroke:#d9e2c8;stroke-width:1.1;stroke-linejoin:round}
+.component.active{stroke:var(--gold);stroke-width:2}.lead{fill:none;stroke:#ccdac1;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.lead circle{fill:#24453a;stroke-width:1.5}.lead.active{stroke:var(--gold);stroke-width:1.8}.lead.active circle{fill:var(--gold)}
+.pin{position:absolute;width:44px;height:44px;display:grid;place-items:center;transform:translate(-50%,-50%);padding:0;background:transparent;border:0}
+.pin span,.num{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;font-weight:700;font-size:.9rem;line-height:1}
+.pin span{background:var(--paper);color:var(--forest);border:1.5px solid var(--forest)}.pin[aria-pressed=true] span{background:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.pin:focus-visible{outline-color:var(--gold)}.key{margin-top:.75rem;border-top:1px solid var(--rule)}.key button{width:100%;border:0;border-bottom:1px solid var(--rule);background:transparent;display:flex;align-items:center;gap:.65rem;text-align:left;padding:.55rem .65rem;min-height:46px}
+.num{border:1px solid #718474;color:var(--forest);flex:none}.key button[aria-pressed=true]{background:#e6ecd9;font-weight:650}.key button[aria-pressed=true] .num{color:#fff;background:var(--forest)}.key button[aria-pressed=true]::after{content:"✓";margin-left:auto;color:var(--forest)}
+.detail{margin:1rem 0;background:var(--sheet);padding:1rem;border:1px solid var(--rule)}.detail h3{font-size:1.45rem}
+.detail h4{margin:.9rem 0 .2rem}.detail ul{margin:.25rem 0;padding-left:1.3rem}.detail .context{font-size:.85rem;color:var(--muted);margin:0 0 .35rem}
+</style>
+</head><body><main>
+<h1>How the façade deals with climate</h1>
+<div class="contexts" role="group" aria-label="Exposure"><button data-context="inland">Inland exposure</button><button data-context="coastal">Coastal exposure</button></div>
+<section class="map" aria-labelledby="map-title"><h2 id="map-title">Façade details</h2>
+<div class="drawing">
+<svg viewBox="0 0 320 224" role="img" aria-labelledby="sketch-title sketch-desc">
+<title id="sketch-title">Façade assembly with four numbered callouts</title>
+<desc id="sketch-desc">A projecting shade sits above an intake louvre. A narrow vertical joint separates the cladding panels. A cutaway on the right exposes the fixing bracket and anchor behind the panel.</desc>
+<defs><pattern id="backing" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#556d5f"/><path d="M-1 1l2 -2m-1 7l6 -6m-1 7l2 -2" stroke="#738879" stroke-width=".6"/></pattern></defs>
+<g transform="matrix(1,-.18,0,1,0,26)">
+  <!-- The panel stops at x206 to expose the support and bracket on the right. -->
+  <path class="face" fill="#6e8275" d="M82 46l22 -12h139l-22 12z"/>
+  <path class="face" fill="url(#backing)" d="M101 37h141v148H101z"/>
+  <path class="face" fill="#435c50" d="M242 37l9 -5v148l-9 5z"/>
+  <path class="face" fill="#91a392" d="M229 39h5v145h-5z"/>
+  <path fill="#142e28" d="M81 46h126v150H81z"/>
+  <g class="face" fill="#79927f">
+    <path d="M82 46h61v73H82z"/><path fill="#8b9f89" d="M148 46h58v73h-58z"/>
+    <path fill="#688573" d="M82 123h61v71H82z"/><path fill="#849a84" d="M148 123h58v71h-58z"/>
+    <path fill="#566f60" d="M206 46l5 -3v73l-5 3z M206 123l5 -3v71l-5 3z"/>
+  </g>
+  <path class="component" data-part="joint" fill="#203b32" d="M143.5 46h4v73h-4z"/>
+  <g class="component" data-part="air-intake">
+    <rect fill="#142e28" x="89" y="134" width="47" height="40"/>
+    <path fill="#aec0a5" d="M92 138h41l-3 3H92z M92 145h41l-3 3H92z M92 152h41l-3 3H92z M92 159h41l-3 3H92z M92 166h41l-3 3H92z"/>
+  </g>
+  <g class="component" data-part="shading">
+    <path fill="#adc1a4" d="M83 108h59l-25 14H58z"/>
+    <path fill="#79927e" d="M58 122h59v4H58z"/><path fill="#506d59" d="M117 122l25 -14v4l-25 14z"/>
+  </g>
+  <g class="component" data-part="fixing">
+    <path fill="#a7b8a3" d="M206 132l19 -10v-10h8v15l-22 12h-5z"/>
+    <circle cx="229" cy="119" r="3.2" fill="#365346"/><path d="M227.5 119h3"/>
+  </g>
+</g>
+<!-- Endpoints use the drawing coordinates after the projection above. -->
+<g class="lead" data-line="shading"><path d="M28 87h18l40 42"/><circle cx="86" cy="129" r="2.6"/></g>
+<g class="lead" data-line="joint"><path d="M279 26h-46l-87.5 51.8"/><circle cx="145.5" cy="77.8" r="2.6"/></g>
+<g class="lead" data-line="air-intake"><path d="M29 193h36l45 -35"/><circle cx="110" cy="158" r="2.6"/></g>
+<g class="lead" data-line="fixing"><path d="M288 156h-21l-38 -52.2"/><circle cx="229" cy="103.8" r="2.6"/></g>
+</svg>
+</div><div class="key" role="group" aria-label="Façade components"></div></section>
+<section id="detail" class="detail" aria-live="polite" aria-atomic="true"><p class="context"></p><h3></h3><p class="explanation"></p>
+<p><strong>People involved</strong> Façade and building-services teams as applicable</p>
+<h4>Evidence</h4><ul></ul><h4>Sources</h4><p><a class="source"></a></p>
+<a href="../../HTML/public/lessons/detailing-for-heat-dust-and-coastal-exposure/index.html">Detailing for heat, dust and coastal exposure</a></section>
+</main><script src="map.js"></script></body></html>

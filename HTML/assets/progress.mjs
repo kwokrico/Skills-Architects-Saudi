@@ -66,13 +66,18 @@ export function reconcileProgress(state, questionBank) {
   };
 }
 
-export function buildSet(questionBank, progress, setKey) {
+export function buildSet(questionBank, progress, setKey, curatedSets = {}) {
   const state = progress || emptyProgress();
   const [kind, id] = setKey.split(":");
+  if (kind === "statutory" || kind === "map") {
+    return (curatedSets[id]?.questionIds || []).map(questionId => ({
+      questionId, revision: questionBank[questionId].revision,
+    }));
+  }
   return Object.values(questionBank).filter(question => {
     if (setKey === "missed") return state.missed[question.id] === question.revision;
     if (setKey === "recall") return state.recallReview[question.id] === question.revision;
-    if (setKey === "case:handover") return question.lessonId === "three-questions-at-handover" && question.type === "scenario";
+    if (setKey === "case:handover") return question.id === "three-questions-at-handover-scenario";
     if (kind === "lesson") return question.lessonId === id;
     if (kind === "topic") return question.topicIds.includes(id);
     if (kind === "stage") return question.stageIds.includes(Number(id));

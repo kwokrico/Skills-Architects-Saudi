@@ -318,7 +318,14 @@ test("practice reload, sourced feedback and retry preserve the original result",
   await dialog.getByRole("button", { name: "Close" }).click();
   assert.equal(await cite.evaluate(node => node === document.activeElement), true);
   assert.equal(page.url(), original);
-  await page.getByRole("button", { name: "See results" }).click();
+  await page.getByRole("button", { name: "Next question" }).click();
+  const study = JSON.parse(await readFile(resolve(output, "data/study.json"), "utf8"));
+  const remaining = Object.values(study.questions).filter(q => q.lessonId === "three-questions-at-handover"
+    && q.type === "scenario" && q.id !== "three-questions-at-handover-scenario");
+  for (const question of remaining) {
+    await page.getByRole("heading", { name: question.prompt, exact: true }).waitFor();
+    await page.getByRole("button", { name: "Skip question" }).click();
+  }
   await page.getByText("0 / 1", { exact: true }).waitFor();
   await nav(page, "My Revision").click();
   await main(page).getByRole("link", { name: "Review recall cards (1)" }).waitFor();
@@ -346,11 +353,13 @@ test("blocked storage leaves a usable phone-sized practice session", async () =>
 
 test("all published lessons keep recall optional and vary the cues to the scored answer", async () => withPage(learner, async page => {
   const study = JSON.parse(await readFile(resolve(output, "data/study.json"), "utf8"));
-  const scenarios = Object.values(study.questions).filter(question => question.type === "scenario");
   const positions = new Set();
   const lengthRanks = new Set();
-  for (const scenario of scenarios) {
-    const lesson = origin + "/lessons/" + scenario.lessonId + "/index.html";
+  for (const id of Object.keys(study.lessons)) {
+    const lesson = origin + "/lessons/" + id + "/index.html";
+    const questions = Object.values(study.questions).filter(question => question.lessonId === id);
+    const [first, ...others] = questions.filter(question => question.type === "scenario");
+    const recall = questions.find(question => question.type === "recall");
     await page.goto(lesson);
     await page.getByRole("link", { name: "Practise this lesson" }).click();
     await page.getByRole("button", { name: "Reveal answer" }).waitFor();
@@ -358,27 +367,35 @@ test("all published lessons keep recall optional and vary the cues to the scored
     await page.goto(lesson);
     await page.getByText("Reveal answer", { exact: true }).click();
     await page.getByRole("link", { name: "Practise this lesson" }).click();
-    await page.getByRole("heading", { name: scenario.prompt, exact: true }).waitFor();
-    const choices = await page.getByRole("radio").evaluateAll(inputs => inputs.map(input => ({
-      id: input.value, length: input.parentElement.textContent.length,
-    })));
-    const index = choices.findIndex(choice => choice.id === scenario.correctChoiceId);
-    assert.ok(index >= 0);
-    positions.add(index);
-    lengthRanks.add(choices.filter(choice => choice.length < choices[index].length).length);
-    await page.reload();
-    await page.getByRole("heading", { name: scenario.prompt, exact: true }).waitFor();
-    await page.getByRole("radio").nth(index).check();
-    await page.getByRole("button", { name: "Submit answer" }).click();
-    await page.getByRole("button", { name: "Next question" }).click();
-    await page.getByRole("button", { name: "Reveal answer" }).click();
-    await page.getByRole("button", { name: "Review again" }).click();
-    await page.getByText("1 / 1", { exact: true }).waitFor();
+    const sequence = [first, recall, ...others];
+    for (const [i, question] of sequence.entries()) {
+      await page.getByRole("heading", { name: question.prompt, exact: true }).waitFor();
+      if (question.type === "recall") {
+        await page.getByRole("button", { name: "Reveal answer" }).click();
+        await page.getByRole("button", { name: "Review again" }).click();
+        continue;
+      }
+      const choices = await page.getByRole("radio").evaluateAll(inputs => inputs.map(input => ({
+        id: input.value, length: input.parentElement.textContent.length,
+      })));
+      const index = choices.findIndex(choice => choice.id === question.correctChoiceId);
+      assert.ok(index >= 0);
+      positions.add(index);
+      lengthRanks.add(choices.filter(choice => choice.length < choices[index].length).length);
+      await page.reload();
+      await page.getByRole("heading", { name: question.prompt, exact: true }).waitFor();
+      await page.getByRole("radio").nth(index).check();
+      await page.getByRole("button", { name: "Submit answer" }).click();
+      const next = i === sequence.length - 1 ? "See results" : "Next question";
+      await page.getByRole("button", { name: next }).click();
+    }
+    const scored = 1 + others.length;
+    await page.getByText(scored + " / " + scored, { exact: true }).waitFor();
   }
   assert.equal(positions.size, 3);
   assert.equal(lengthRanks.size, 3);
   await nav(page, "My Revision").click();
-  await main(page).getByRole("link", { name: "Review recall cards (" + scenarios.length + ")" }).waitFor();
+  await main(page).getByRole("link", { name: "Review recall cards (" + Object.keys(study.lessons).length + ")" }).waitFor();
 }));
 
 for (const order of ["correct first", "incorrect first", "simultaneous"]) {
@@ -556,6 +573,30 @@ test("statutory views link from the authority map and open evidence by keyboard"
   ]);
   assert.equal(await sourcePage.getByRole("link", { name: "Official publication" }).getAttribute("href"),
     "https://www.uqn.gov.sa/details?p=24611");
+}));
+
+test("every map and statutory view opens its scored set from the diagram and practice index", async () => withPage(learner, async page => {
+  const study = JSON.parse(await readFile(resolve(output, "data/study.json"), "utf8"));
+  const routes = [
+    ...Object.entries(study.mapSets).map(([slug, set]) => [slug, set, "Choose an Atlas map", "Practise this map"]),
+    ...statutoryViews.map(([, slug]) => ["statutory-relationships/" + slug, study.statutoryViews[slug],
+      "Choose a statutory view", "Practise this view"]),
+  ];
+  assert.equal(routes.length, 8);
+  for (const [path, set, picker, label] of routes) {
+    await page.goto(origin + "/atlas-preview/practice/");
+    await page.getByText(picker, { exact: true }).click();
+    const target = await page.getByRole("link", { name: set.title, exact: true }).evaluate(link => link.href);
+    await page.goto(origin + "/atlas-preview/atlas/" + path + "/");
+    const practice = page.getByRole("link", { name: label });
+    assert.equal(await practice.evaluate(link => link.href), target);
+    await practice.click();
+    for (const id of set.questionIds) {
+      await page.getByRole("heading", { name: study.questions[id].prompt, exact: true }).waitFor();
+      await page.getByRole("button", { name: "Skip question" }).click();
+    }
+    await page.getByRole("heading", { name: "Session results" }).waitFor();
+  }
 }));
 
 test("all four statutory figures, source rows and enlargement work on a phone without scripts", async () => withPage(

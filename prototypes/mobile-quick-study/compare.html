@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quick-study mobile prototype</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:24px 16px 36px;background:#e8ebe5;color:#20342e;font:16px/1.5 "Segoe UI",sans-serif}
+main{max-width:800px;margin:auto}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.15}h1{font-size:32px;margin:0 0 14px}h2{font-size:20px;margin:14px 0 6px}
+.controls,.switch{display:flex;gap:7px;flex-wrap:wrap}button{font:inherit;background:#fffdf7;color:#173c32;border:1px solid #87988b;padding:7px 12px;cursor:pointer}
+button[aria-pressed=true]{background:#173c32;color:white}button:focus-visible{outline:3px solid #8a402e;outline-offset:2px}
+.panes{display:flex;flex-wrap:wrap;gap:20px}.pane{width:375px;max-width:100%}iframe{display:block;width:100%;height:812px;border:0;outline:1px solid #a5b1a4;background:#f4f1e7}
+.switch{display:none}p{margin:10px 0;color:#42544b}#offline img{max-width:100%;height:auto}a{color:#173c32}
+@media(max-width:800px){.switch{display:flex;margin-top:12px}.pane:not(.selected){display:none}body{padding:16px 0}h1,.controls,p,.switch,h2{margin-left:12px;margin-right:12px}main{max-width:375px}}
+</style></head><body><main><h1>Quick-study mobile prototype</h1>
+<div class="controls" aria-label="Study flow"><button data-route="home" aria-pressed="true">Returning Home</button><button data-route="revision" aria-pressed="false">My Revision</button><button data-route="lesson" aria-pressed="false">Lesson ending</button><button id="restart">Reset demo</button></div>
+<p id="hint">Resume the unfinished hotel handover case.</p>
+<div id="offline" hidden><a href="http://127.0.0.1:8778/">Open interactive preview</a><p>When the preview server is stopped, run <code>python preview.py</code> in this folder.</p><img alt="Before and after mobile comparison"></div>
+<div class="switch" aria-label="Version"><button data-version="before" aria-pressed="false">Before</button><button data-version="after" aria-pressed="true">After</button></div>
+<div class="panes"><section class="pane" id="before"><h2>Before</h2><iframe title="Current atlas, mobile"></iframe></section><section class="pane selected" id="after"><h2>After</h2><iframe title="Proposed atlas, mobile"></iframe></section></div>
+</main><script>
+const localFile = location.protocol === "file:";
+const routes = {home:"index.html",revision:"revision/index.html",lesson:"lessons/reading-a-project-brief/index.html#quick-recall"};
+let active = "home";
+function render(key) {
+  active = key;
+  document.querySelectorAll("[data-route]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.route===key));
+  document.querySelector("#hint").textContent = key==="lesson" ? "Reveal the answer, then practise what you just read." : "Resume the unfinished hotel handover case.";
+  if(localFile) {
+    document.querySelector("#offline img").src = key+"-comparison.png";
+  } else {
+    for(const version of ["before","after"]) document.querySelector("#"+version+" iframe").src="/"+version+"/"+routes[key];
+  }
+}
+for(const b of document.querySelectorAll("[data-route]")) b.onclick=()=>render(b.dataset.route);
+for(const b of document.querySelectorAll("[data-version]")) b.onclick=()=>{
+  document.querySelectorAll("[data-version]").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  document.querySelectorAll(".pane").forEach(p=>p.classList.toggle("selected",p.id===b.dataset.version));
+};
+document.querySelector("#restart").onclick=()=>{
+  for(const v of ["before","after"]) localStorage.removeItem("atlas-prototype-"+v+"-progress");
+  render(active);
+};
+if(localFile) {
+  document.querySelector("#offline").hidden=false;
+  for(const selector of [".panes",".switch","#restart"]) document.querySelector(selector).style.display="none";
+}
+render(active);
+</script></body></html>

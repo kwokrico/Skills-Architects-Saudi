@@ -77,7 +77,9 @@ class CatalogueTest(unittest.TestCase):
         self.assertEqual({lesson["primaryTopicId"] for lesson in data["lessons"]},
                          {topic["id"] for topic in data["topics"]})
         self.assertEqual(len(data["lessons"]), 43)
-        self.assertEqual(sum(len(lesson["questions"]) for lesson in data["lessons"]), 86)
+        counts = [len(lesson["questions"]) for lesson in data["lessons"]]
+        self.assertEqual(sum(counts), 167)
+        self.assertEqual(sum(count > 2 for count in counts), 43)
 
     def test_release_requires_five_complete_maps(self):
         data = load_catalogue(HTML / "content", SUITE, release=True)
@@ -118,6 +120,8 @@ class CatalogueTest(unittest.TestCase):
             "unreviewed answer source": (lambda lessons: lessons[0]["questions"][0].update(
                 sourceIds=["unreviewed"]), "reading-a-project-brief.*unreviewed"),
             "missing stage": (lambda lessons: lessons[0].update(stageIds=[]), "reading-a-project-brief.*stageIds"),
+            "unknown practice stage": (lambda lessons: lessons[0]["questions"][0].update(stageIds=[8]),
+                                       "reading-a-project-brief-recall.*stage IDs"),
         }
         for name, (change, message) in changes.items():
             with self.subTest(name=name), tempfile.TemporaryDirectory() as folder:

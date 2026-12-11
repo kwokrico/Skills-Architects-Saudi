@@ -4,6 +4,56 @@ Reviewed 30 November 2026.
 
 All 43 dedicated lessons were compared with their primary Saudi Architect subskills. The review updated 37 lessons and retained 6. Each row links to the source module and the public lesson.
 
+The practice review compared both existing questions in each of the 37 updated lessons with the teaching changes below. It added 37 scored scenarios across 36 lessons. Cost Consultancy gained two exercises, one on comparing bids with different inclusions and one on valuing measured work. Technical Design’s revised recall card already tests the four issue purposes, and its scenario tests the authority to release drawings for construction.
+
+The six retained lessons each had one recall card and one scored scenario. Comparing those twelve items with the lessons and their source sections identified seven further decisions to practise.
+
+| Retained lesson | Existing practice | Added decision |
+|---|---|---|
+| Certificate of Compliance | Identify the issued occupancy record and match its scope to the building. | Select the municipal process for an existing building. Track a missing installation test separately from the issued certificate. |
+| Design Theory | Test whether a changed design preserves the intended sightlines. | Check with residents which privacy need a precedent should help solve before adopting its layout. |
+| Lease Compliance | Identify underground easements and resolve differing boundary drawings. | Resolve a proposed use with the land adviser when the planning schedule allows it but the executed lease describes a different use. |
+| Plan of Work | Record agreed and open decisions at a stage review. | Use an observation after opening to test the building against its brief. |
+| Project Resource Levelling | Identify the specialist review that limits progress. | Calculate the hours available after a dependency clears and decide how to cover the shortfall. |
+| Unauthorised Building Works | Record the discrepancy, escalate its effects and identify closure evidence. | Check whether a later drawing authorises the specific work before accepting it as the baseline. |
+
+### Practice coverage of the statutory views
+
+Reviewing the four diagrams against the 130 existing items identified 18 new scored scenarios across seven lessons. The four sets use 21 distinct scenarios. The prototype-code and classified-heritage decisions each appear in two views because they exercise both relationships.
+
+| Statutory view | Earlier coverage | Decisions now tested in the view |
+|---|---|---|
+| Code law and volumes | Code-register practice recorded a chosen edition, and the energy lesson distinguished code evidence from Mostadam evidence. | Use the permit issue date to select the edition for a new project, assess an overseas prototype against the Saudi basis, and select the general and fire volumes for a shared-stair apartment building. |
+| Municipal building permits | Learners checked jurisdiction, distinguished receipts from decisions and compared lease and planning controls. | Identify the issued municipal permit, establish the parcel’s planning basis, apply the residential booklet’s hotel exclusion, and verify the Civil Defence prerequisite for the actual licence type. |
+| Other project approvals | Lessons covered consent tracking, conservation design, utility clashes and plot limits. | Check environmental permitting on a MODON plot, waste carrier licensing, water and sewer connections, stormwater outfalls, public-road excavation, traffic impact, aviation obstacles and classified heritage restoration. |
+| How to resolve conflicting texts | Existing exercises reconciled drawing revisions and tender information. | Trace the extent of a cited standard, resolve direct and companion-code conflicts, distinguish the English requirements from the Arabic summary, check appendix adoption, and recognise separate obligations under heritage law. |
+
+### Practice coverage of the four interactive maps
+
+The map review compared all 30 selectable entries with the 148 previously published practice items. The four sets contain 31 distinct scenarios. The hotel opening decision appears in both the workstage and handover sets.
+
+| Map | Existing practice used | Decisions added |
+|---|---|---|
+| From brief to use | Eight scenarios cover intake, briefing, concept access, spatial coordination, permit and construction releases, handover and evaluation in use. | Release a defined package for pricing, plan the required witnessed test and verify closure of a defect reported in use. |
+| Who reviews what? | Four scenarios cover missing jurisdiction information, the municipal issuer, licence-specific fire review and comments on drawings. | Establish the filing channel, signatory and fire acceptance record after a special-area developer endorses a concept. |
+| How the façade deals with climate | Five scenarios cover daylight, substrate movement, fixing inspections, coastal durability and filter access. | Assess coastal screen supports and cleaning access, dust sealing at a moving inland joint, drainage and seal renewal at a coastal joint, and intake exposure at both sites. |
+| What evidence supports handover? | Five scenarios cover the hotel opening decision, reinspection, escape-route changes, integrated fire tests and occupancy records. | Check the operator’s acceptance under a sectional taking-over condition and resolve a discrepancy between the approved and installed doorsets after a passed test. |
+
+### Practice coverage of the eight project stages
+
+On 2 December 2026, the stage review checked the 158 published questions against each stage’s decisions, evidence and responsibilities. Nine new scenarios cover decisions learners had yet to practise. Five existing scenarios now also appear at a stage where the same decision matters. Stage totals include recall cards and scored scenarios, and a question can appear in several stages. [Saudi Plan of Work](../saudi-architect-master/subskills/sa-plan-of-work/sa-plan-of-work.md) · [RIBA Plan of Work 2020](https://www.riba.org/media/syneeeto/2020ribaplanofworkoverviewpdf.pdf)
+
+| Stage | Earlier coverage | Added decision or reused scenario | Set size before → after |
+|---|---|---|---:|
+| 0 · Strategic Definition | Plot, jurisdiction and project intake | Test whether timetabling or reuse can meet demand before funding an extension. | 30 → 31 |
+| 1 · Preparation and Brief | Room schedules, flows, area and appointment scope | Resolve competing uses of a room with the client before signing off area and budget. | 64 → 65 |
+| 2 · Concept Design | Form, access, climate and emergency approach | Decide whether a preferred concept warrants a change to the brief. Reuse the special-area review scenario. | 76 → 78 |
+| 3 · Spatial Coordination | Clashes, routes, layout freezes and glazing performance | Update energy evidence when coordinated window areas change. Reuse the fire-compartment penetration scenario. | 83 → 85 |
+| 4 · Technical Design | Issue purpose, tender scope and construction release | Obtain the specialist loads and fixing layout before releasing support steel. Reuse the permit drawing coordination scenario. | 92 → 94 |
+| 5 · Manufacturing and Construction | Hold points, first-unit checks and drawing revisions | Separate panels already cast from panels awaiting a pour after a design change. Reuse the tender-versus-construction release check. | 61 → 63 |
+| 6 · Handover | Snags, testing, taking over and occupancy evidence | Establish the evidence for partial occupation where a system serves both phases. Reconcile permanent asset tags with tests and maintenance instructions. | 26 → 28 |
+| 7 · Use | Observation in use and defect closure | Track a safety-licence renewal alongside continuity of maintenance coverage. Reuse the operator’s change-of-use scenario. | 8 → 10 |
+
 | Lesson | Source sections reviewed | Teaching change or reason for retaining the lesson |
 | --- | --- | --- |
 | [Conducting the first project review](https://saudi-architecture-revision-atlas.aedas-hk-1316.chatgpt.site/lessons/conducting-the-first-project-review/) | [Architect Foundations](../saudi-architect-master/subskills/sa-architect-foundations/sa-architect-foundations.md), Critical project discovery and Immediate action items | Added procurement route and design responsibility to the existing intake step. |

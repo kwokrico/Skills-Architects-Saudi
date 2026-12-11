@@ -15,24 +15,20 @@ Tier 2 professional skill package for KSA architectural practice (GUIDELINE cano
 | `subskills/` | 43 domain modules (`<id>/<id>.md`) |
 | `scripts/dispatcher.py` | `load_saudi_sub_skill`, `run_saudi_calculator` logic |
 | `scripts/calculators.py` | Proxy calculators (not AHJ sign-off) |
-| `main.py` | Claude Desktop stdin/stdout entry point |
+| `main.py` | Local dispatcher that reads and writes JSON via stdin/stdout |
 | `evals/evals.json` | Eval test cases |
 | `VERIFICATION.md` | Golden test prompts |
 
 ## Quick start
 
-```bash
-claude --plugin-dir "/path/to/Skills-Architect-Saudi/saudi-architect-master"
-```
-
-Keep `SKILL.md`, `subskills/`, `references/`, `scripts/`, and `main.py` together.
+See the [repository quick start](../README.md#quick-start) for Claude Code invocation, Claude Desktop packaging, and a local dispatcher check. Keep `SKILL.md`, `subskills/`, `references/`, `scripts/`, and `main.py` together.
 
 ## Routing
 
 - **42 modules** are routable via `load_saudi_sub_skill`.
 - **`sa-architect-foundations`** is auto-activate persona/discovery only (not in dispatcher).
 
-See repo root [`README.md`](../README.md) for the full sub-skill index and example prompts.
+Use the [routing decision tree](SKILL.md#3-routing-decision-tree) to find the right module and the [example prompts](../README.md#example-prompts) to try it.
 
 ## Eval workspace
 

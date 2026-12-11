@@ -53,6 +53,14 @@ def require_links(owner, keys, registry):
             raise ValueError(f"{owner}: unknown or unreviewed linked record {key}")
 
 
+def validate_scored_set(owner, ids, questions):
+    if not isinstance(ids, list) or not ids:
+        raise ValueError(f"{owner}: missing scored scenarios")
+    require_links(owner, ids, questions)
+    if len(set(ids)) != len(ids) or any(questions[q]["type"] != "scenario" for q in ids):
+        raise ValueError(f"{owner}: expected distinct scored scenarios")
+
+
 def validate_maps(maps, lessons, sources, release):
     registry = index(maps, "map")
     if release and registry.keys() != PILOT_MAPS:
@@ -145,11 +153,17 @@ def load_catalogue(content_dir: Path, suite_dir: Path, *, release: bool = False)
         require_links(lesson["id"], [lesson["primaryTopicId"], *lesson["relatedTopicIds"]], topics)
         require_links(lesson["id"], lesson["stageIds"], stages)
         require_links(lesson["id"], lesson["termIds"], terms)
-        if sorted(q["type"] for q in lesson["questions"]) != ["recall", "scenario"]:
-            raise ValueError(f"{lesson['id']}: expected one recall and one scenario")
+        types = Counter(q["type"] for q in lesson["questions"])
+        if types.keys() != {"recall", "scenario"} or types["recall"] != 1:
+            raise ValueError(f"{lesson['id']}: expected one recall and at least one scenario")
 
     for question in question_index.values():
         require_fields(question, ["prompt", "sourceIds"])
+        if "stageIds" in question:
+            ids = question["stageIds"]
+            if (not isinstance(ids, list) or not ids or any(type(i) is not int or i not in stages for i in ids)
+                    or len(ids) != len(set(ids))):
+                raise ValueError(f"{question['id']}: expected distinct project stage IDs")
         revision = question.get("revision")
         if type(revision) is not int or revision < 1:
             raise ValueError(f"{question['id']}: expected positive revision")
@@ -191,11 +205,11 @@ def load_catalogue(content_dir: Path, suite_dir: Path, *, release: bool = False)
                 raise ValueError(f"{document['id']}: unknown template {template}")
 
     dependents = {key: set() for key in sources}
-    for record in [*stages.values(), *lessons, *question_index.values(), *terms.values(), *documents.values(), *selections]:
+    cited_records = [*stages.values(), *lessons, *question_index.values(), *terms.values(), *documents.values(), *selections]
+    for record in cited_records:
         owner = str(record["id"])
-        require_links(owner, record["sourceIds"], sources)
         for key in record["sourceIds"]:
-            dependents[key].add(owner)
+            dependents.setdefault(key, set()).add(owner)
     for topic in topics.values():
         if "readingSourceId" in topic:
             dependents[topic["readingSourceId"]].add(topic["id"])
@@ -214,11 +228,25 @@ def load_catalogue(content_dir: Path, suite_dir: Path, *, release: bool = False)
 
     for item in maps:
         if item["id"] == MAP_ID:
+            require_links(MAP_ID, item["sourceIds"], sources)
             graph = sources["statutory-graph"]
             markdown = suite_dir / sources["statutory-mermaid"]["inputPath"]
             item["views"], publications = load_views(read_json(suite_dir / graph["inputPath"]),
                                                      markdown.read_text(encoding="utf-8"), graph)
             sources = index([*sources.values(), *publications], "source")
+            sets = item.get("practiceByView", {})
+            if set(sets) != {view["slug"] for view in item["views"]}:
+                raise ValueError(f"{MAP_ID}: expected practice questions for each statutory view")
+            for view in item["views"]:
+                slug = view["slug"]
+                ids = sets[slug]
+                validate_scored_set(slug, ids, question_index)
+                view["questionIds"] = ids
+        else:
+            validate_scored_set(item["id"], item.get("questionIds"), question_index)
+
+    for record in cited_records:
+        require_links(str(record["id"]), record["sourceIds"], sources)
 
     return {**curriculum, "lessons": lessons, "sources": list(sources.values()),
             "terms": list(terms.values()), "documents": list(documents.values()), "maps": maps}

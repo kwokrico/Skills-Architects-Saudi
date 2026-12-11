@@ -1,7 +1,7 @@
 
 # Saudi Architecture Revision Atlas
 
-A static study site with a dedicated lesson for each of its 43 Saudi Architect topics, 86 practice items and five maps. Topic pages list their own lesson first, followed by related lessons where available. The [specification](SPEC.md) describes the learner journeys. The [implementation plan](IMPLEMENTATION-PLAN.md) records the original pilot.
+A static study site with 43 dedicated lessons, 43 recall cards, 124 scored scenarios and five maps. Each interactive map and each statutory view links to its own practice set. The eight project stages have sets that draw on decisions from across the lessons. Topic pages list their own lesson first, followed by related lessons where available. The [specification](SPEC.md) describes the learner journeys. The [implementation plan](IMPLEMENTATION-PLAN.md) records the original pilot.
 
 Open the [public Saudi Architecture Revision Atlas](https://saudi-architecture-revision-atlas.aedas-hk-1316.chatgpt.site/).
 
@@ -36,6 +36,8 @@ node --test tests/search.test.mjs tests/progress.test.mjs tests/maps.test.mjs te
 To use an existing Chrome installation, set CHROME_BINARY to its executable instead of installing Playwright Chromium. PLAYWRIGHT_MODULE can point to a bundled installation of Playwright. The browser tests open local fixture servers on loopback and close them when the tests finish.
 
 ## Update a lesson or source
+
+Practice questions inherit their lesson’s project stages. Set `stageIds` on an individual question when its decision belongs to a different set of stages.
 
 For a statutory change, edit the skill’s [canonical graph](../saudi-architect-master/references/statutory/statutory-relationships.canonical.json) and review its official sources. Regenerate the [Markdown diagrams](../saudi-architect-master/references/statutory/statutory-relationships.md) with `python ../saudi-architect-master/scripts/render_statutory.py` from this directory. Refresh both statutory source fingerprints in `content/reference.json` after review. The build checks their agreement and renders the SVGs from the reviewed relationships. The four statutory pages and their citations work without client-side JavaScript.
 

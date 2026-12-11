@@ -106,5 +106,15 @@ test("a revised scenario retains the original score and leaves the old retry que
   assert.equal(summarize(state.sessions[0]).incorrect, 1);
   assert.equal(state.sessions[0].items[0].availability, "updated");
   assert.deepEqual(buildSet(updatedBank, state, "missed"), []);
-  assert.deepEqual(buildSet(updatedBank, state, "case:handover"), [{ questionId: "hotel", revision: 2 }]);
+  assert.deepEqual(buildSet(updatedBank, state, "lesson:three-questions-at-handover"), [{ questionId: "hotel", revision: 2 }]);
+});
+
+test("the hotel case stays focused when the handover lesson gains another scenario", () => {
+  const caseId = "three-questions-at-handover-scenario";
+  const questions = {
+    [caseId]: { ...bank.hotel, id: caseId },
+    snag: { ...bank.hotel, id: "snag" },
+  };
+  assert.deepEqual(buildSet(questions, undefined, "case:handover"), [ref(caseId)]);
+  assert.deepEqual(buildSet(questions, undefined, "lesson:three-questions-at-handover"), [ref(caseId), ref("snag")]);
 });

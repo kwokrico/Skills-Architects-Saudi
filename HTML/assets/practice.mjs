@@ -123,7 +123,8 @@ function setName(key) {
   if (key === "recall") return "Recall cards to review";
   if (key === "case:handover") return "Fictional hotel handover";
   const [kind, id] = key.split(":");
-  const collection = { lesson: study.lessons, topic: study.topics, stage: study.stages }[kind];
+  const collection = { lesson: study.lessons, topic: study.topics, stage: study.stages,
+    statutory: study.statutoryViews, map: study.mapSets }[kind];
   return collection?.[id]?.title || "Practice";
 }
 
@@ -362,7 +363,8 @@ async function initPractice() {
   activeId = params.get("session");
   const setKey = params.get("set");
   if (!activeId && setKey) {
-    const items = buildSet(study.questions, current(), setKey);
+    const curatedSets = setKey.startsWith("map:") ? study.mapSets : study.statutoryViews;
+    const items = buildSet(study.questions, current(), setKey, curatedSets);
     if (setKey.startsWith("lesson:") && params.get("first") === "scenario") {
       const scenario = items.findIndex(item => study.questions[item.questionId].type === "scenario");
       if (scenario > 0) items.unshift(...items.splice(scenario, 1));

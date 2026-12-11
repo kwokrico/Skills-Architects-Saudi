@@ -1,0 +1,18 @@
+.returning {
+  display: grid;
+  justify-items: start;
+  gap: .8rem;
+  margin: 0 0 1.5rem;
+  padding: 0 0 1.5rem;
+  border-bottom: 1px solid var(--rule);
+}
+.returning h2 { margin: 0; font-size: 2rem; }
+.returning .revision-list { margin: 0; padding: 0; list-style: none; }
+.returning .revision-list li { margin: 0; }
+.resume-case, .lesson-practice { min-height: 46px; }
+.returning-cover .hero-button {
+  color: var(--sheet); background: none; border: 0; padding: 0;
+  font-weight: 500; text-decoration: underline;
+}
+.recall-jump { display: inline-block; margin-bottom: 1rem; }
+.lesson-next .onward { display: inline-flex; align-items: center; min-height: 44px; }

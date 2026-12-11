@@ -102,6 +102,9 @@ class Site:
         self.nav = [("Topics", route("topics")), ("Project Stages", route("stages"))]
         for kind in ("groups", "topics", "stages", "lessons", "sources", "terms", "documents", "maps"):
             setattr(self, kind, {item["id"]: item for item in catalogue[kind]})
+        self.statutory_views = self.maps.get(MAP_ID, {}).get("views", [])
+        self.map_sets = {key: {"title": item["title"], "questionIds": item["questionIds"]}
+                         for key, item in self.maps.items() if key != MAP_ID}
 
     def save(self, name, title, body, *, kind="", modules=()):
         if name in self.pages:
@@ -406,11 +409,17 @@ Progress is temporary in this browser and will be lost when you reload or leave 
                             for key, stage in self.stages.items()
                             if any(key in lesson["stageIds"] for lesson in self.lessons.values()))
         case = self.practice_link(page, "case:handover", "Start the hotel handover case")
+        map_links = lines(self.practice_link(page, f"map:{key}", item["title"], styled=False)
+                          for key, item in self.map_sets.items())
+        map_picker = f"<details><summary>Choose an Atlas map</summary>{map_links}</details>" if map_links else ""
+        view_links = lines(self.practice_link(page, f"statutory:{v['slug']}", v["title"], styled=False)
+                           for v in self.statutory_views)
+        view_picker = f"<details><summary>Choose a statutory view</summary>{view_links}</details>" if view_links else ""
         self.save(page, "Practise", f"""<div class="page-head"><h1>Practise</h1>
 <p>Recall a concept or work through a fictional project decision.</p></div>
 <div data-practice class="reading"><p>{case}</p>
 <div class="practice-pickers"><details><summary>Choose a topic</summary>{topic_links}</details>
-<details><summary>Choose a project stage</summary>{stage_links}</details></div>
+<details><summary>Choose a project stage</summary>{stage_links}</details>{map_picker}{view_picker}</div>
 <p>{self.link(page, route('revision'), 'Open your review queues in My Revision')}</p></div>
 <noscript><p>Enable JavaScript to answer and save practice items.</p></noscript>""", kind="practice")
         page = route("revision")
@@ -445,12 +454,16 @@ Progress is temporary in this browser and will be lost when you reload or leave 
                     public["checks"] = [{field: check[field] for field in ("title", "text")}
                                         for check in question.get("checks", [])]
                 questions[question["id"]] = {
-                    **public, "lessonId": key, "topicIds": topic_ids, "stageIds": lesson["stageIds"],
+                    **public, "lessonId": key, "topicIds": topic_ids,
+                    "stageIds": question.get("stageIds", lesson["stageIds"]),
                 }
         return {
             "lessons": lessons, "questions": questions,
             "topics": {key: {"title": item["title"]} for key, item in self.topics.items()},
             "stages": {key: {"title": item["title"]} for key, item in self.stages.items()},
+            "mapSets": self.map_sets,
+            "statutoryViews": {v["slug"]: {"title": v["title"], "questionIds": v["questionIds"]}
+                               for v in self.statutory_views},
             "sourceTitles": {key: item["title"] for key, item in self.sources.items()},
         }
 
@@ -484,6 +497,7 @@ Progress is temporary in this browser and will be lost when you reload or leave 
             self.save(page, view["title"], f"""<div class="page-head">
 <p>{self.link(page, landing, item["title"])}</p><h1>{e(view["title"])}</h1><p>{e(view["description"])}</p></div>
 <nav class="statutory-nav" aria-label="Statutory views">{navigation}</nav>
+<p>{self.practice_link(page, "statutory:" + view["slug"], "Practise this view")}</p>
 <p><a href="#relationships">Read relationships and sources</a> · {self.link(page, asset, "Open full-size diagram")}</p>
 <figure class="statutory-figure"><input type="checkbox" id="enlarge"><label for="enlarge">Enlarge diagram</label>
 <div class="diagram-window" tabindex="0" role="region" aria-label="Diagram, scroll when enlarged">
@@ -561,7 +575,8 @@ Progress is temporary in this browser and will be lost when you reload or leave 
                 text_map = f"<noscript>{text_map}</noscript>"
             live = ' aria-live="polite"' if has_facade else ""
             self.save(page, item["title"], f"""<div class="page-head">
-<p>{self.link(page, index_page, 'All maps')}</p><h1>{e(item['title'])}</h1><p>{e(item['intro'])}</p>{related}</div>
+<p>{self.link(page, index_page, 'All maps')}</p><h1>{e(item['title'])}</h1><p>{e(item['intro'])}</p>
+<p>{self.practice_link(page, "map:" + key, "Practise this map")}</p>{related}</div>
 <div data-atlas-map data-map-name="{key}">
 <script type="application/json" data-map-json>{state}</script>
 <div class="map-contexts">{contexts}</div>

@@ -288,6 +288,19 @@
           "kind": "lesson"
         }
       }
+    ],
+    "questionIds": [
+      "conducting-the-first-project-review-scenario",
+      "reading-a-project-brief-scenario",
+      "why-building-form-matters-test-emergency-access-at-concept",
+      "mapping-decisions-across-project-stages-scenario",
+      "what-technical-design-produces-release-for-pricing",
+      "scheduling-an-approval-decision-scenario",
+      "what-technical-design-produces-scenario",
+      "tracing-a-fire-test-to-the-licence-record-plan-the-witness",
+      "three-questions-at-handover-scenario",
+      "mapping-decisions-across-project-stages-test-in-use",
+      "mapping-decisions-across-project-stages-follow-up-a-defect"
     ]
   },
   {
@@ -433,6 +446,13 @@
           "kind": "lesson"
         }
       }
+    ],
+    "questionIds": [
+      "who-has-jurisdiction-scenario",
+      "who-has-jurisdiction-identify-the-issued-municipal-permit",
+      "who-has-jurisdiction-screen-civil-defence-by-licence",
+      "reconcile-a-review-comment",
+      "who-has-jurisdiction-special-area-reviewers"
     ]
   },
   {
@@ -643,6 +663,17 @@
         },
         "feature": "fixing"
       }
+    ],
+    "questionIds": [
+      "checking-daylight-at-the-desk-scenario",
+      "facade-review-a-coastal-screen",
+      "facade-trace-an-inland-panel-joint",
+      "facade-check-a-coastal-joint-cover",
+      "tracing-a-drain-through-the-ceiling-coordinate-the-air-intake",
+      "facade-compare-intake-exposures",
+      "allow-for-slab-edge-movement",
+      "detailing-for-heat-dust-and-coastal-exposure-scenario",
+      "recording-the-scope-of-a-site-inspection-scenario"
     ]
   },
   {
@@ -787,6 +818,15 @@
           "kind": "source"
         }
       }
+    ],
+    "questionIds": [
+      "three-questions-at-handover-scenario",
+      "three-questions-at-handover-section-training-record",
+      "reinspect-an-escape-door",
+      "investigating-a-deviation-from-approved-work-scenario",
+      "tracing-a-fire-test-to-the-licence-record-scenario",
+      "reading-the-certificate-in-the-handover-file-match-installed-assembly",
+      "reading-the-certificate-in-the-handover-file-scenario"
     ]
   },
   {
@@ -796,6 +836,39 @@
     "sourceIds": [
       "statutory-graph",
       "statutory-mermaid"
-    ]
+    ],
+    "practiceByView": {
+      "code-law-and-volumes": [
+        "building-a-code-basis-register-permit-edition-date",
+        "building-a-code-basis-register-international-prototype",
+        "what-a-fire-strategy-coordinates-choose-the-housing-egress-basis",
+        "energy-evidence-and-mostadam-scenario"
+      ],
+      "municipal-building-permits": [
+        "who-has-jurisdiction-scenario",
+        "who-has-jurisdiction-identify-the-issued-municipal-permit",
+        "drawing-the-buildable-envelope-establish-the-planning-basis",
+        "drawing-the-buildable-envelope-check-the-residential-booklet-scope",
+        "who-has-jurisdiction-screen-civil-defence-by-licence",
+        "scheduling-an-approval-decision-scenario"
+      ],
+      "other-project-approvals": [
+        "who-has-jurisdiction-industrial-environmental-permits",
+        "planning-the-first-site-delivery-waste-carrier-scope",
+        "tracing-a-drain-through-the-ceiling-receiving-network",
+        "planning-the-first-site-delivery-public-road-excavation",
+        "drawing-the-buildable-envelope-parking-traffic-study",
+        "drawing-the-buildable-envelope-airport-obstacle-screen",
+        "adapting-a-heritage-building-classified-restoration-permit",
+        "tracing-a-drain-through-the-ceiling-developer-water-connection"
+      ],
+      "how-to-resolve-conflicting-texts": [
+        "building-a-code-basis-register-international-prototype",
+        "building-a-code-basis-register-resolve-referenced-standard-conflict",
+        "building-a-code-basis-register-companion-code-precedence",
+        "building-a-code-basis-register-confirm-appendix-adoption",
+        "adapting-a-heritage-building-classified-restoration-permit"
+      ]
+    }
   }
 ]
